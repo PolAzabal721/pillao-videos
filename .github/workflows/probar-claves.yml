@@ -1,0 +1,26 @@
+name: Probar las claves
+# Solo comprueba que las claves funcionan (no gasta créditos): ElevenLabs (datos de la cuenta) y Kaggle (lista tus notebooks).
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: ElevenLabs
+        env: { K: "${{ secrets.ELEVENLABS_API_KEY }}" }
+        run: |
+          [ -n "$K" ] || { echo "Falta ELEVENLABS_API_KEY"; exit 1; }
+          c=$(curl -s -o r.json -w "%{http_code}" -H "xi-api-key: $K" https://api.elevenlabs.io/v1/user/subscription)
+          echo "ElevenLabs: HTTP $c"; [ "$c" = 200 ] && jq -r '"Plan: \(.tier) · caracteres usados \(.character_count) de \(.character_limit)"' r.json; [ "$c" = 200 ]
+      - name: Kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          [ -n "$KAGGLE_USERNAME" ] || { echo "Falta KAGGLE_USERNAME"; exit 1; }
+          [ -n "$KAGGLE_API_TOKEN" ] || { echo "Falta KAGGLE_API_TOKEN"; exit 1; }
+          pip install -q "kaggle>=1.8" >/dev/null
+          kaggle kernels list --mine --page-size 3 && echo "Kaggle: bien (usuario $KAGGLE_USERNAME)"
