@@ -14,8 +14,9 @@ jobs:
         run: |
           [ -n "$K" ] || { echo "Falta ELEVENLABS_API_KEY"; exit 1; }
           c=$(curl -s -o r.json -w "%{http_code}" -H "xi-api-key: $K" https://api.elevenlabs.io/v1/user/subscription)
-          echo "ElevenLabs: HTTP $c"; [ "$c" = 200 ] && jq -r '"Plan: \(.tier) · caracteres usados \(.character_count) de \(.character_limit)"' r.json; [ "$c" = 200 ]
+          echo "ElevenLabs: HTTP $c"; [ "$c" = 200 ] || head -c 400 r.json; echo; [ "$c" = 200 ] && jq -r '"Plan: \(.tier) · caracteres usados \(.character_count) de \(.character_limit)"' r.json; [ "$c" = 200 ]
       - name: Kaggle
+        if: always()
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
