@@ -1,0 +1,132 @@
+{
+ "slug": "cartas-magic-lorwyn",
+ "marca": "cartas",
+ "id": "Magic|Sobre|lorwyn eclipsado|EN",
+ "titulo": "Sobre Lorwyn Eclipsado (Magic)",
+ "tituloCaja": "LORWYN<br>ECLIPSADO",
+ "colores": {
+  "cian": [
+   0.4,
+   1.0,
+   0.5
+  ],
+  "amarillo": [
+   1.0,
+   0.85,
+   0.4
+  ],
+  "morado": [
+   0.3,
+   0.15,
+   0.5
+  ],
+  "magenta": [
+   0.7,
+   0.3,
+   1.0
+  ],
+  "rojo": [
+   1.0,
+   0.3,
+   0.3
+  ]
+ },
+ "cielo": [
+  [
+   0.04,
+   0.06,
+   0.05
+  ],
+  [
+   0.004,
+   0.006,
+   0.005
+  ]
+ ],
+ "niebla": [
+  0.052000000000000005,
+  0.078,
+  0.065
+ ],
+ "fondo": "magenta",
+ "acento": "#b06aff",
+ "gancho": "Un mundo de Magic donde no vive ni un solo humano 🌗",
+ "frases": [
+  {
+   "f": "En este mundo de Magic no vive *ni un solo humano*.",
+   "plano": {
+    "tipo": "titulo",
+    "p": {
+     "texto": "0",
+     "sub": "HUMANOS",
+     "color": "magenta"
+    }
+   }
+  },
+  {
+   "f": "Se llama *Lorwyn*: un mundo de *elfos*, *duendes* y *gigantes*.",
+   "plano": {
+    "tipo": "globo",
+    "p": {
+     "color": "magenta",
+     "marcas": 8
+    }
+   }
+  },
+  {
+   "f": "Es un mundo de cuento… donde el sol *nunca se pone*.",
+   "plano": {
+    "tipo": "contador",
+    "p": {
+     "texto": "SOL",
+     "sub": "QUE NO SE PONE",
+     "color": "amarillo"
+    }
+   }
+  },
+  {
+   "f": "Pero tiene un *secreto*: cada cierto tiempo se vuelve *oscuro* y *retorcido*.",
+   "plano": {
+    "tipo": "fallo",
+    "p": {}
+   },
+   "o": [
+    [
+     "fallo",
+     1.2,
+     0.45,
+     1.6
+    ]
+   ]
+  },
+  {
+   "f": "En *Lorwyn Eclipsado*, el día y la noche se mezclan *en las cartas*.",
+   "plano": {
+    "tipo": "cartas",
+    "p": {
+     "colores": [
+      "amarillo",
+      "morado",
+      "amarillo",
+      "morado",
+      "magenta"
+     ]
+    }
+   }
+  },
+  {
+   "f": "¿Qué te tocará: *luz* o *sombra*?",
+   "plano": {
+    "tipo": "sobre",
+    "p": {
+     "color": "morado",
+     "texto": "LORWYN"
+    }
+   }
+  }
+ ],
+ "desc": "Lorwyn es el plano de Magic sin humanos: elfos, duendes y gigantes bajo un sol que no se pone, hasta que se vuelve oscuro y retorcido. Lorwyn Eclipsado mezcla el día y la noche en sus cartas.",
+ "fraseCierre": "Compáralo en *pillaocartas.com*. Antes de que *anochezca*.",
+ "frasePrecio": "¿Y hoy? El sobre lo tienes a *{p}* euros en *{t}*.",
+ "musica": "m-fantasia"
+}

@@ -1,0 +1,139 @@
+{
+ "slug": "juego-amongus",
+ "marca": "juegos",
+ "id": "among-us",
+ "titulo": "Among Us",
+ "tituloCaja": "AMONG<br>US",
+ "colores": {
+  "cian": [
+   1.0,
+   0.2,
+   0.25
+  ],
+  "amarillo": [
+   0.3,
+   0.9,
+   1.0
+  ],
+  "morado": [
+   0.2,
+   0.15,
+   0.5
+  ],
+  "magenta": [
+   1.0,
+   0.3,
+   0.4
+  ]
+ },
+ "cielo": [
+  [
+   0.02,
+   0.02,
+   0.07
+  ],
+  [
+   0.002,
+   0.002,
+   0.01
+  ]
+ ],
+ "niebla": [
+  0.026000000000000002,
+  0.026000000000000002,
+  0.09100000000000001
+ ],
+ "fondo": "amarillo",
+ "acento": "#ff4a5a",
+ "gancho": "Nació de un juego de fiesta de 1986 inventado por un psicólogo 🕵️",
+ "frases": [
+  {
+   "f": "Este juego nació de un juego de *fiesta* inventado en *1986*.",
+   "plano": {
+    "tipo": "anio",
+    "p": {
+     "desde": 1986,
+     "hasta": 1986,
+     "color": "amarillo"
+    }
+   }
+  },
+  {
+   "f": "Lo creó un *psicólogo* de Moscú para sus alumnos: se llamaba *Mafia*.",
+   "plano": {
+    "tipo": "titulo",
+    "p": {
+     "texto": "MAFIA",
+     "sub": "1986",
+     "color": "amarillo"
+    }
+   }
+  },
+  {
+   "f": "Unos jugadores eran *mafiosos* en secreto… y el resto tenía que *descubrirlos*.",
+   "plano": {
+    "tipo": "cartas",
+    "p": {
+     "colores": [
+      "rojo",
+      "cian",
+      "rojo",
+      "cian",
+      "amarillo"
+     ]
+    }
+   }
+  },
+  {
+   "f": "*Among Us* lo llevó al *espacio*: tripulantes, tareas y un *impostor*.",
+   "plano": {
+    "tipo": "cohete",
+    "p": {
+     "color": "rojo",
+     "despega": 2.0
+    }
+   }
+  },
+  {
+   "f": "En *2020* llegó a *500 millones* de jugadores al mes.",
+   "plano": {
+    "tipo": "globo",
+    "p": {
+     "color": "amarillo",
+     "marcas": 14
+    }
+   },
+   "o": [
+    [
+     "cifra",
+     "500.000.000",
+     1.2,
+     "#ff4a5a",
+     380,
+     110
+    ]
+   ]
+  },
+  {
+   "f": "Y la palabra *sus* se volvió el mayor *meme* de internet.",
+   "plano": {
+    "tipo": "titulo",
+    "p": {
+     "texto": "SUS",
+     "sub": "",
+     "color": "cian"
+    }
+   },
+   "o": [
+    [
+     "fallo",
+     1.0,
+     0.35,
+     1.6
+    ]
+   ]
+  }
+ ],
+ "desc": "Among Us se inspira en Mafia, el juego de fiesta que un psicólogo de Moscú inventó en 1986: unos jugadores son mafiosos en secreto y el resto debe descubrirlos. En 2020 llegó a 500 millones de jugadores al mes.",
+ "fraseCierre": "Compáralo en *pillaojuegos.com*. Pero ojo, que hay un *impostor*."
+}

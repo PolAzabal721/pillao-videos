@@ -1,0 +1,106 @@
+{
+ "colores": {
+  "cian": [
+   1.0,
+   0.2,
+   0.25
+  ],
+  "amarillo": [
+   0.3,
+   0.9,
+   1.0
+  ],
+  "morado": [
+   0.2,
+   0.15,
+   0.5
+  ],
+  "magenta": [
+   1.0,
+   0.3,
+   0.4
+  ]
+ },
+ "planos": [
+  {
+   "tipo": "anio",
+   "p": {
+    "desde": 1986,
+    "hasta": 1986,
+    "color": "amarillo"
+   },
+   "frase": 0
+  },
+  {
+   "tipo": "titulo",
+   "p": {
+    "texto": "MAFIA",
+    "sub": "1986",
+    "color": "amarillo"
+   },
+   "frase": 1
+  },
+  {
+   "tipo": "cartas",
+   "p": {
+    "colores": [
+     "rojo",
+     "cian",
+     "rojo",
+     "cian",
+     "amarillo"
+    ]
+   },
+   "frase": 2
+  },
+  {
+   "tipo": "cohete",
+   "p": {
+    "color": "rojo",
+    "despega": 2.0
+   },
+   "frase": 3
+  },
+  {
+   "tipo": "globo",
+   "p": {
+    "color": "amarillo",
+    "marcas": 14
+   },
+   "frase": 4
+  },
+  {
+   "tipo": "titulo",
+   "p": {
+    "texto": "SUS",
+    "sub": "",
+    "color": "cian"
+   },
+   "frase": 5
+  },
+  {
+   "tipo": "fondo",
+   "frase": 6,
+   "p": {
+    "color": "amarillo"
+   }
+  }
+ ],
+ "cielo": [
+  [
+   0.02,
+   0.02,
+   0.07
+  ],
+  [
+   0.002,
+   0.002,
+   0.01
+  ]
+ ],
+ "niebla": [
+  0.026000000000000002,
+  0.026000000000000002,
+  0.09100000000000001
+ ]
+}

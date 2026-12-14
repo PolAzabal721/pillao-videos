@@ -1,0 +1,131 @@
+{
+ "slug": "juego-lethalcompany",
+ "marca": "juegos",
+ "id": "lethal-company",
+ "titulo": "Lethal Company",
+ "tituloCaja": "LETHAL<br>COMPANY",
+ "colores": {
+  "cian": [
+   1.0,
+   0.55,
+   0.1
+  ],
+  "amarillo": [
+   1.0,
+   0.8,
+   0.2
+  ],
+  "morado": [
+   0.15,
+   0.15,
+   0.2
+  ],
+  "magenta": [
+   1.0,
+   0.2,
+   0.15
+  ]
+ },
+ "cielo": [
+  [
+   0.03,
+   0.03,
+   0.03
+  ],
+  [
+   0.003,
+   0.003,
+   0.003
+  ]
+ ],
+ "niebla": [
+  0.039,
+  0.039,
+  0.039
+ ],
+ "fondo": "cian",
+ "acento": "#ff8a1f",
+ "gancho": "El jefe más tóxico de los videojuegos: o cumples la cuota… o al espacio 🚀",
+ "frases": [
+  {
+   "f": "En este juego trabajas para una empresa *muy*, muy *exigente*.",
+   "plano": {
+    "tipo": "titulo",
+    "p": {
+     "texto": "LA|EMPRESA",
+     "sub": "",
+     "color": "amarillo"
+    }
+   }
+  },
+  {
+   "f": "Te manda a *lunas abandonadas* a recoger *chatarra*… llenas de *monstruos*.",
+   "plano": {
+    "tipo": "globo",
+    "p": {
+     "color": "amarillo",
+     "marcas": 6
+    }
+   }
+  },
+  {
+   "f": "Tienes que llegar a una *cuota*… y cada vez es *más alta*.",
+   "plano": {
+    "tipo": "barras",
+    "p": {
+     "valores": [
+      2,
+      4,
+      7,
+      11
+     ],
+     "colores": [
+      "cian"
+     ],
+     "etiquetas": [
+      "",
+      "",
+      "",
+      "CUOTA"
+     ]
+    }
+   }
+  },
+  {
+   "f": "Si no llegas… la empresa te *despide*. Literalmente: *al espacio*.",
+   "plano": {
+    "tipo": "fallo",
+    "p": {}
+   },
+   "o": [
+    [
+     "fallo",
+     1.6,
+     0.5,
+     1.8
+    ]
+   ]
+  },
+  {
+   "f": "Con chat de *proximidad*, escuchas a tus amigos *gritar* cuando algo los atrapa.",
+   "plano": {
+    "tipo": "pantalla",
+    "p": {}
+   }
+  },
+  {
+   "f": "Así se hizo *viral*: más de *240.000* jugadores a la vez en Steam.",
+   "plano": {
+    "tipo": "contador",
+    "p": {
+     "texto": "240.000",
+     "sub": "A LA VEZ EN STEAM",
+     "color": "amarillo"
+    }
+   }
+  }
+ ],
+ "desc": "En Lethal Company trabajas para una empresa que te manda a lunas abandonadas a recoger chatarra entre monstruos para cumplir una cuota cada vez más alta; si fallas, te despiden… al espacio. Llegó a más de 240.000 jugadores simultáneos en Steam.",
+ "fraseCierre": "Compáralo en *pillaojuegos.com*. Y *cumple la cuota*.",
+ "musica": "m-misterio"
+}

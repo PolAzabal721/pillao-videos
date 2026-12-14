@@ -1,0 +1,174 @@
+name: Vídeo 3D en gráfica (Kaggle, Lightning, Colab)
+
+# Reparte el render de Blender entre máquinas con gráfica Nvidia. Explicado en render/_gpu/LEEME.md.
+#  · preparar: voz y tiempos → publicación «gpu-<proyecto>» (de ahí leen Lightning y Colab)
+#  · montar:   Kaggle renderiza sus trozos, se juntan con los subidos a la publicación y sale el vídeo
+#  · todo:     las dos cosas seguidas (para hacerlo todo en Kaggle)
+on:
+  workflow_dispatch:
+    inputs:
+      proyecto:
+        description: "Carpeta dentro de render/"
+        required: true
+      paso:
+        description: "Qué hacer"
+        type: choice
+        options: [todo, preparar, montar]
+        default: todo
+      total:
+        description: "En cuántos trozos se divide (solo en preparar/todo)"
+        default: "1"
+      partes_kaggle:
+        description: "Trozos que hace Kaggle (ej. 1 o 1,2). «no» = ninguno"
+        default: "1"
+      muestras:
+        description: "Muestras de Cycles (solo en preparar/todo)"
+        default: "20"
+      resolucion:
+        description: "Resolución del 3D en % de 1080x1920 (solo en preparar/todo)"
+        default: "80"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: videogpu-${{ inputs.proyecto }}
+  cancel-in-progress: false
+
+env:
+  D: render/${{ inputs.proyecto }}
+  TAG: gpu-${{ inputs.proyecto }}
+
+jobs:
+  preparar:
+    if: inputs.paso != 'montar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - name: Comprobar
+        env:
+          P: ${{ inputs.proyecto }}
+          TOTAL: ${{ inputs.total }}
+          M: ${{ inputs.muestras }}
+          R: ${{ inputs.resolucion }}
+        run: |
+          [[ "$P" =~ ^[a-z0-9][a-z0-9_-]*$ ]] || { echo "Proyecto no válido"; exit 1; }
+          for n in "$TOTAL" "$M" "$R"; do [[ "$n" =~ ^[1-9][0-9]{0,3}$ ]] || { echo "Número no válido: $n"; exit 1; }; done
+          test -f "$D/escena3d.py" -o -f "$D/escena.json"
+      - name: Navegador
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg zip
+          npm install --no-save playwright@1.65.2 && npx playwright install --with-deps chromium
+      - name: Voz y tiempos
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          VOZ_NOMBRE: "Marcos The Agent"
+        run: |
+          cd "$D"
+          cp -r ../_comun/fuentes ../_comun/kit.js ../_comun/historia.js ../_comun/piezas2.js ../_comun/voz.mjs .
+          python3 -m http.server 8744 >/dev/null 2>&1 & sleep 1
+          NODE_PATH="$GITHUB_WORKSPACE/node_modules" node voz.mjs
+          NODE_PATH="$GITHUB_WORKSPACE/node_modules" node tramos.mjs
+          if [ -f sonido.mjs ]; then node sonido.mjs || echo "sin efectos"; fi
+      - name: Publicar los ajustes del trabajo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TOTAL: ${{ inputs.total }}
+          M: ${{ inputs.muestras }}
+          R: ${{ inputs.resolucion }}
+        run: |
+          V=$(curl -fsSL https://download.blender.org/release/ | grep -o 'Blender5\.[0-9]*/' | sort -uV | tail -1)
+          F=$(curl -fsSL "https://download.blender.org/release/$V" | grep -o 'blender-5\.[0-9.]*-linux-x64\.tar\.xz' | sort -uV | tail -1)
+          export URL="https://download.blender.org/release/$V$F" ID="$GITHUB_RUN_ID"
+          cd "$D"
+          python3 -c 'import json,os; e=os.environ; json.dump({"id":e["ID"],"sha":e["GITHUB_SHA"],"total":int(e["TOTAL"]),"muestras":int(e["M"]),"res":int(e["R"]),"blender":e["URL"]},open("trabajo.json","w"))'
+          zip -qr voz.zip voz voz.json tramos.json $(ls -d sfx sonido.json 2>/dev/null)
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" trabajo.json tramos.json voz.zip --target "$GITHUB_SHA" --prerelease --title "$TAG" --notes "Trozos de render. Sube aquí los parte-*.zip de Lightning y Colab."
+
+  montar:
+    needs: preparar
+    if: ${{ !cancelled() && inputs.paso != 'preparar' && (needs.preparar.result == 'success' || needs.preparar.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - name: Bajar el trabajo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          P: ${{ inputs.proyecto }}
+        run: |
+          [[ "$P" =~ ^[a-z0-9][a-z0-9_-]*$ ]] || { echo "Proyecto no válido"; exit 1; }
+          mkdir -p /tmp/trabajo /tmp/zips
+          gh release download "$TAG" -D /tmp/trabajo -p trabajo.json -p tramos.json -p voz.zip
+          unzip -oq /tmp/trabajo/voz.zip -d "$D"
+      - name: Renderizar en Kaggle
+        if: inputs.partes_kaggle != 'no' && inputs.partes_kaggle != ''
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          P: ${{ inputs.proyecto }}
+          PARTES: ${{ inputs.partes_kaggle }}
+        run: |
+          [[ "$PARTES" =~ ^[0-9]+(,[0-9]+)*$ ]] || { echo "Trozos no válidos"; exit 1; }
+          [ -n "$KAGGLE_KEY" ] || unset KAGGLE_KEY
+          [ -n "$KAGGLE_API_TOKEN" ] || unset KAGGLE_API_TOKEN
+          pip install -q --upgrade kaggle
+          python3 render/_gpu/kaggle_render.py "$P" "$PARTES" /tmp/trabajo /tmp/zips
+      - name: Juntar los trozos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$TAG" -D /tmp/zips -p 'parte-*.zip' --skip-existing || echo "Sin trozos subidos a mano"
+          python3 render/_gpu/juntar.py /tmp/zips /tmp/trabajo "$D/fr"
+      - name: Herramientas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          npm install --no-save playwright@1.65.2 && npx playwright install --with-deps chromium
+      - name: Capa de subtítulos y montaje
+        env:
+          P: ${{ inputs.proyecto }}
+        run: |
+          cd "$D"; mkdir -p salida
+          cp -r ../_comun/fuentes ../_comun/kit.js ../_comun/historia.js ../_comun/piezas2.js .
+          python3 -m http.server 8744 >/dev/null 2>&1 & sleep 1
+          NODE_PATH="$GITHUB_WORKSPACE/node_modules" node capa.mjs
+          ls fr | wc -l; ls capa | wc -l
+          python3 - "$P" <<'PY'
+          import json, glob, subprocess, sys
+          p = sys.argv[1]; t0 = json.load(open("tramos.json"))["t0"]; voces = sorted(glob.glob("voz/*.mp3"))
+          a = ["ffmpeg", "-v", "error", "-y", "-framerate", "24", "-i", "fr/f_%04d.jpg", "-framerate", "30", "-i", "capa/c%05d.png"]
+          f = ["[0]scale=1080:1920:flags=lanczos,fps=30,format=yuv420p[b]", "[b][1]overlay=format=auto,format=yuv420p[v]"]
+          for i, v in enumerate(voces):
+              a += ["-i", v]; f.append(f"[{i+2}]adelay={int(t0[i]*1000)}:all=1[a{i}]")
+          # efectos y música (sonido.json, si el proyecto lo tiene)
+          import os
+          son = json.load(open("sonido.json")) if os.path.exists("sonido.json") else {"musica": None, "efectos": []}
+          k = len(voces); n_in = 2 + len(voces); extra = []
+          for e in son.get("efectos", []):
+              if os.path.exists(e["f"]):
+                  a += ["-i", e["f"]]; f.append(f"[{n_in}]volume={e['v']},adelay={int(e['t']*1000)}:all=1[a{k}]"); n_in += 1; k += 1
+          if son.get("musica") and os.path.exists(son["musica"]):
+              a += ["-stream_loop", "-1", "-i", son["musica"]]; dm = json.load(open('tramos.json'))['dur']; f.append(f"[{n_in}]atrim=0:{dm},asetpts=N/SR/TB,volume={son.get('vol', .22)},afade=t=in:d=0.3,afade=t=out:st={max(0, dm - 1.2)}:d=1.2[a{k}]"); n_in += 1; k += 1
+          f.append("".join(f"[a{i}]" for i in range(k)) + f"amix=inputs={k}:normalize=0,alimiter=limit=0.95[a]")
+          subprocess.run(a + ["-filter_complex", ";".join(f), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "slow", "-crf", "17",
+                              "-profile:v", "high", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", f"salida/{p}.mp4"], check=True)
+          PY
+          ls -la salida
+      - name: Guardar el resultado
+        run: |
+          git config user.name "pillao-bot"
+          git config user.email "pillao-bot@users.noreply.github.com"
+          git add "$D/salida"
+          git diff --cached --quiet && exit 0
+          git commit -qm "Vídeo 3D hecho: ${{ inputs.proyecto }}"
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 20 + 5)); done
+          exit 1

@@ -1,0 +1,141 @@
+{
+ "slug": "juego-phasmophobia",
+ "marca": "juegos",
+ "id": "phasmophobia",
+ "titulo": "Phasmophobia",
+ "tituloCaja": "PHASMOPHOBIA",
+ "colores": {
+  "cian": [
+   0.4,
+   1.0,
+   0.6
+  ],
+  "amarillo": [
+   0.9,
+   1.0,
+   0.7
+  ],
+  "morado": [
+   0.1,
+   0.2,
+   0.15
+  ],
+  "magenta": [
+   1.0,
+   0.2,
+   0.3
+  ]
+ },
+ "cielo": [
+  [
+   0.02,
+   0.04,
+   0.03
+  ],
+  [
+   0.002,
+   0.004,
+   0.003
+  ]
+ ],
+ "niebla": [
+  0.026000000000000002,
+  0.052000000000000005,
+  0.039
+ ],
+ "fondo": "cian",
+ "acento": "#6aff9a",
+ "gancho": "Si dices su nombre en voz alta… el fantasma te escucha 👻",
+ "frases": [
+  {
+   "f": "En este juego, si dices el *nombre del fantasma*… se *enfada*.",
+   "plano": {
+    "tipo": "lapida",
+    "p": {
+     "t1": "NO DIGAS",
+     "t2": "SU NOMBRE",
+     "vuelve": 2.2
+    }
+   },
+   "o": [
+    [
+     "oscuro",
+     0,
+     2.0
+    ]
+   ]
+  },
+  {
+   "f": "*Phasmophobia* usa tu *micrófono*: el fantasma te *escucha* de verdad.",
+   "plano": {
+    "tipo": "contador",
+    "p": {
+     "texto": "MIC",
+     "sub": "ENCENDIDO",
+     "color": "cian"
+    }
+   }
+  },
+  {
+   "f": "Le puedes *preguntar* cosas con una *radio*… y a veces *contesta*.",
+   "plano": {
+    "tipo": "consola",
+    "p": {
+     "color": "cian"
+    }
+   },
+   "o": [
+    [
+     "fallo",
+     1.8,
+     0.4,
+     1.6
+    ]
+   ]
+  },
+  {
+   "f": "Tu trabajo: descubrir *qué tipo* de fantasma es, con pruebas como un *detective*.",
+   "plano": {
+    "tipo": "titulo",
+    "p": {
+     "texto": "¿QUÉ|ES?",
+     "sub": "",
+     "color": "cian"
+    }
+   }
+  },
+  {
+   "f": "En el *Halloween de 2020*, los streamers lo hicieron *viral*.",
+   "plano": {
+    "tipo": "pantalla",
+    "p": {}
+   }
+  },
+  {
+   "f": "Y llegó a estar entre los juegos *más jugados* de Steam.",
+   "plano": {
+    "tipo": "barras",
+    "p": {
+     "valores": [
+      1,
+      2,
+      4,
+      9
+     ],
+     "colores": [
+      "cian"
+     ],
+     "etiquetas": [
+      "",
+      "",
+      "",
+      ""
+     ]
+    }
+   }
+  }
+ ],
+ "desc": "En Phasmophobia el fantasma te escucha por el micrófono: decir su nombre lo enfada y puedes preguntarle cosas con la radio. En Halloween de 2020 los streamers lo hicieron viral.",
+ "fraseCierre": "Compáralo en *pillaojuegos.com*. Si te *atreves*.",
+ "musica": "m-misterio"
+}

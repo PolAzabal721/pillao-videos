@@ -1,0 +1,133 @@
+{
+ "slug": "cartas-megaevolucion",
+ "marca": "cartas",
+ "id": "Pokémon|Blíster|1|EN",
+ "titulo": "Blíster Mega Evolution (EN)",
+ "tituloCaja": "MEGA<br>EVOLUTION",
+ "colores": {
+  "cian": [
+   0.3,
+   0.85,
+   1.0
+  ],
+  "amarillo": [
+   1.0,
+   0.85,
+   0.3
+  ],
+  "morado": [
+   0.35,
+   0.2,
+   0.6
+  ],
+  "magenta": [
+   1.0,
+   0.35,
+   0.6
+  ],
+  "rojo": [
+   1.0,
+   0.25,
+   0.25
+  ]
+ },
+ "cielo": [
+  [
+   0.04,
+   0.04,
+   0.1
+  ],
+  [
+   0.004,
+   0.004,
+   0.012
+  ]
+ ],
+ "niebla": [
+  0.052000000000000005,
+  0.052000000000000005,
+  0.13
+ ],
+ "fondo": "cian",
+ "acento": "#5ad0ff",
+ "gancho": "Solo dos Pokémon tienen dos megaevoluciones… ¿sabes cuáles? 💎",
+ "frases": [
+  {
+   "f": "Solo *dos* Pokémon tienen *dos megaevoluciones* distintas.",
+   "plano": {
+    "tipo": "contador",
+    "p": {
+     "texto": "2",
+     "sub": "POKÉMON",
+     "color": "cian"
+    }
+   }
+  },
+  {
+   "f": "*Charizard* y *Mewtwo*: cada uno con una versión *X* y otra *Y*.",
+   "plano": {
+    "tipo": "record",
+    "p": {
+     "a": "X",
+     "b": "Y",
+     "rompe": 2.0
+    }
+   }
+  },
+  {
+   "f": "Mega Charizard X se vuelve *negro* y de tipo *dragón*.",
+   "plano": {
+    "tipo": "fallo",
+    "p": {}
+   },
+   "o": [
+    [
+     "fallo",
+     1.0,
+     0.4,
+     1.4
+    ]
+   ]
+  },
+  {
+   "f": "La megaevolución llegó en *2013*, y para usarla necesitas una *piedra* especial.",
+   "plano": {
+    "tipo": "contador",
+    "p": {
+     "texto": "MEGA",
+     "sub": "PIEDRA",
+     "color": "cian"
+    }
+   }
+  },
+  {
+   "f": "Y en *2025* se convirtió en la nueva era de las *cartas Pokémon*.",
+   "plano": {
+    "tipo": "cartas",
+    "p": {
+     "colores": [
+      "cian",
+      "magenta",
+      "amarillo",
+      "morado",
+      "rojo"
+     ]
+    }
+   }
+  },
+  {
+   "f": "Este blíster es de la primera colección *Mega Evolution*.",
+   "plano": {
+    "tipo": "sobre",
+    "p": {
+     "color": "cian",
+     "texto": "MEGA"
+    }
+   }
+  }
+ ],
+ "desc": "Charizard y Mewtwo son los únicos Pokémon con dos megaevoluciones (X e Y). La megaevolución llegó en 2013 y en 2025 abrió una nueva era de cartas con la colección Mega Evolution.",
+ "fraseCierre": "Compáralo en *pillaocartas.com*. Y *megaevoluciona* tu ahorro.",
+ "frasePrecio": "¿Y hoy? El blíster lo tienes a *{p}* euros en *{t}*.",
+ "musica": "m-epica"
+}

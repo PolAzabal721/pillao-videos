@@ -1,2 +1,9 @@
-# pillao-videos
-Videos de Pillao (TikTok e Instagram) hechos con codigo: guiones, animaciones y render.
+# Pillao · vídeos
+
+Vídeos de [Pillao](https://pillaojuegos.com) para TikTok e Instagram, hechos con código.
+
+- `render/<proyecto>/`: cada vídeo (guion, escenas, `render.sh`). Lo que se genera queda en `render/<proyecto>/salida/`.
+- `render/_comun/`, `render/_gpu/`: piezas compartidas (sonidos, render con GPU en Kaggle).
+- Tareas (pestaña Actions): «Hacer vídeo con herramientas» (`render.yml`), voz (`video-voz*.yml`), 3D (`video-3d.yml`), GPU (`video-gpu.yml`) y sonidos (`sonidos-lote.yml`).
+
+Secretos que usan las tareas: `ELEVENLABS_API_KEY` (voces y sonidos) y, para la GPU, `KAGGLE_USERNAME`, `KAGGLE_KEY` y `KAGGLE_API_TOKEN`.
