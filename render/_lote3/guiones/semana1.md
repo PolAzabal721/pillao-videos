@@ -177,10 +177,10 @@ gancho: ¿VIKINGO O VAQUERO?
 - fogata | No hay vuelta atrás hasta pasado el año.
 - ab | ¿A dónde vas? ¿A o B?
 
-## s1-21 | ab | ea-sports-fc-27,football-manager-27 | PC
-gancho: ¿JUGADOR O MÍSTER?
-- estadio | Final del Mundial. Tienes que elegir cómo vivirla.
-- comparativa | A: dentro del campo, con el balón en los pies, en *EA Sports FC 27*.
-- comparativa_b | B: en el banquillo, con la pizarra, decidiendo todo en *Football Manager 27*.
-- pizarra | Minuto 90 y vais empatados.
-- ab | ¿Quién eres? ¿A o B?
+## s1-21 | ab | tunic,hi-fi-rush | PC
+gancho: ¿ESPADA O GUITARRA?
+- puerta_magica | Te mandan a vivir dentro de un juego durante un mes.
+- comparativa | A: un zorrito con espada en *Tunic*, en un mundo lleno de secretos que nadie te explica.
+- comparativa_b | B: pelear al ritmo de la música en *Hi-Fi Rush*, con una guitarra como arma.
+- reloj_arena | La maleta ya está hecha.
+- ab | ¿Adónde vas? ¿A o B?

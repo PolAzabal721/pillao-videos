@@ -386,12 +386,12 @@ Assassin's Creed Valhalla o Red Dead Redemption 2: ¿cuál eliges? Te leo en com
 ## s1-21.mp4
 
 ```
-¿Jugador o míster? 👀
+¿Espada o guitarra? 👀
 
-EA SPORTS FC 27 o Football Manager 27: ¿cuál eliges? Te leo en comentarios 👇
+TUNIC o Hi-Fi RUSH: ¿cuál eliges? Te leo en comentarios 👇
 
-🎮 EA SPORTS FC 27: hoy desde 25,33 € en Gamivo.
-🎮 Football Manager 27: hoy desde 32,28 € en G2A.
+🎮 TUNIC: hoy desde 4,19 € en Loaded.
+🎮 Hi-Fi RUSH: hoy desde 18,34 € en CJS CD Keys.
 
 💸 Compara precios de cualquier juego en Pillao (enlace en la bio).
 
