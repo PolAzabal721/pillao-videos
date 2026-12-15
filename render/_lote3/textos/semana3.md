@@ -87,7 +87,7 @@ Los dos enlaces están en mi bio 👆
 ## s3-05.mp4
 
 ```
-Iba a ser para mac 🤯
+Iba a ser para Mac 🤯
 
 🔥 CHOLLO DE HOY: Halo: The Master Chief Collection para PC a 8,83 € en Gamivo. 🎮
 
@@ -108,7 +108,7 @@ Los dos enlaces están en mi bio 👆
 ## s3-06.mp4
 
 ```
-Llegó al congreso 🤯
+Llegó al Congreso 🤯
 
 🔥 CHOLLO DE HOY: Mortal Kombat 1 para PC a 6,30 € en Green Man Gaming. 🎮
 
@@ -129,7 +129,7 @@ Los dos enlaces están en mi bio 👆
 ## s3-07.mp4
 
 ```
-Se llamaba puck-man 🤯
+Se llamaba Puck-Man 🤯
 
 🔥 CHOLLO DE HOY: PAC-MAN WORLD Re-PAC para PC a 4,48 € en Yuplay. 🎮
 
@@ -150,7 +150,7 @@ Los dos enlaces están en mi bio 👆
 ## s3-08.mp4
 
 ```
-Lo jugaba la nasa 🤯
+Lo jugaba la NASA 🤯
 
 🔥 CHOLLO DE HOY: Kerbal Space Program para PC a 6,52 € en G2A. 🎮
 
@@ -297,7 +297,7 @@ Los dos enlaces están en mi bio 👆
 ## s3-15.mp4
 
 ```
-¿el más bonito o el más difícil? 👀
+¿El más bonito o el más difícil? 👀
 
 Ori and the Will of the Wisps o Celeste: ¿cuál eliges? Te leo en comentarios 👇
 
@@ -312,7 +312,7 @@ Ori and the Will of the Wisps o Celeste: ¿cuál eliges? Te leo en comentarios �
 ## s3-16.mp4
 
 ```
-¿emperador o dios? 👀
+¿Emperador o dios? 👀
 
 Anno 117: Pax Romana o Age of Mythology: Retold: ¿cuál eliges? Te leo en comentarios 👇
 
@@ -327,7 +327,7 @@ Anno 117: Pax Romana o Age of Mythology: Retold: ¿cuál eliges? Te leo en comen
 ## s3-17.mp4
 
 ```
-¿qué trabajo coges? 👀
+¿Qué trabajo coges? 👀
 
 Lethal Company o R.E.P.O.: ¿cuál eliges? Te leo en comentarios 👇
 
@@ -372,7 +372,7 @@ Need for Speed Heat o Burnout Paradise Remastered: ¿cuál eliges? Te leo en com
 ## s3-20.mp4
 
 ```
-¿ki o chakra? 👀
+¿Ki o chakra? 👀
 
 DRAGON BALL: Sparking! ZERO o NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS: ¿cuál eliges? Te leo en comentarios 👇
 

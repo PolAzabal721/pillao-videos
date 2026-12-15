@@ -66,7 +66,7 @@ Los dos enlaces están en mi bio 👆
 ## s1-04.mp4
 
 ```
-Más viejo que windows 🤯
+Más viejo que Windows 🤯
 
 🔥 CHOLLO DE HOY: Microsoft Flight Simulator 2024 para PC a 43,89 € en Gamivo. 🎮
 
@@ -129,7 +129,7 @@ Los dos enlaces están en mi bio 👆
 ## s1-07.mp4
 
 ```
-Hecho en flash 🤯
+Hecho en Flash 🤯
 
 🔥 CHOLLO DE HOY: The Binding of Isaac para PC a 3,35 € en CJS CD Keys. 🎮
 
@@ -234,7 +234,7 @@ Los dos enlaces están en mi bio 👆
 ## s1-12.mp4
 
 ```
-Gta en una nes 🤯
+GTA en una NES 🤯
 
 🔥 CHOLLO DE HOY: Retro City Rampage DX para PC a 3,61 € en Kinguin. 🎮
 
@@ -276,7 +276,7 @@ Los dos enlaces están en mi bio 👆
 ## s1-14.mp4
 
 ```
-Se llamaba popopo 🤯
+Se llamaba Popopo 🤯
 
 🔥 CHOLLO DE HOY: Kirby Air Riders para Switch 2 a 32,98 € en MediaMarkt. 🎮
 
@@ -297,7 +297,7 @@ Los dos enlaces están en mi bio 👆
 ## s1-15.mp4
 
 ```
-Solo uno. para siempre. 👀
+Solo uno. Para siempre. 👀
 
 The Legend of Zelda: Breath of the Wild o The Legend of Zelda: Tears of the Kingdom: ¿cuál eliges? Te leo en comentarios 👇
 
@@ -312,7 +312,7 @@ The Legend of Zelda: Breath of the Wild o The Legend of Zelda: Tears of the King
 ## s1-16.mp4
 
 ```
-¿dónde te escondes? 👀
+¿Dónde te escondes? 👀
 
 Resident Evil Requiem o SILENT HILL f: ¿cuál eliges? Te leo en comentarios 👇
 
@@ -371,7 +371,7 @@ Split Fiction: ¿cuál eliges? Te leo en comentarios 👇
 ## s1-20.mp4
 
 ```
-¿vikingo o vaquero? 👀
+¿Vikingo o vaquero? 👀
 
 Assassin's Creed Valhalla o Red Dead Redemption 2: ¿cuál eliges? Te leo en comentarios 👇
 
@@ -386,7 +386,7 @@ Assassin's Creed Valhalla o Red Dead Redemption 2: ¿cuál eliges? Te leo en com
 ## s1-21.mp4
 
 ```
-¿jugador o míster? 👀
+¿Jugador o míster? 👀
 
 EA SPORTS FC 27 o Football Manager 27: ¿cuál eliges? Te leo en comentarios 👇
 

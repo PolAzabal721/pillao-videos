@@ -45,7 +45,7 @@ Los dos enlaces están en mi bio 👆
 ## s4-03.mp4
 
 ```
-El padre de half-life 🤯
+El padre de Half-Life 🤯
 
 🔥 CHOLLO DE HOY: QUAKE para PC a 2,99 € en Loaded. 🎮
 
@@ -192,7 +192,7 @@ Los dos enlaces están en mi bio 👆
 ## s4-10.mp4
 
 ```
-Pulsa x para… 🤯
+Pulsa X para… 🤯
 
 🔥 CHOLLO DE HOY: Heavy Rain para PC a 1,59 € en Loaded. 🎮
 
@@ -234,7 +234,7 @@ Los dos enlaces están en mi bio 👆
 ## s4-12.mp4
 
 ```
-¿y sus brazos? 🤯
+¿Y sus brazos? 🤯
 
 🔥 CHOLLO DE HOY: Rayman Legends para PC a 10,99 € en Gamivo. 🎮
 
@@ -255,7 +255,7 @@ Los dos enlaces están en mi bio 👆
 ## s4-13.mp4
 
 ```
-Iba a llamarse pete 🤯
+Iba a llamarse Pete 🤯
 
 🔥 CHOLLO DE HOY: Spyro Reignited Trilogy para PC a 27,44 € en Kinguin. 🎮
 
@@ -372,7 +372,7 @@ DOOM: The Dark Ages o Wolfenstein: The New Order: ¿cuál eliges? Te leo en come
 ## s4-20.mp4
 
 ```
-¿capitán o emperador? 👀
+¿Capitán o emperador? 👀
 
 Mass Effect Legendary Edition o Stellaris: ¿cuál eliges? Te leo en comentarios 👇
 
@@ -387,7 +387,7 @@ Mass Effect Legendary Edition o Stellaris: ¿cuál eliges? Te leo en comentarios
 ## s4-21.mp4
 
 ```
-¿frío o fábricas? 👀
+¿Frío o fábricas? 👀
 
 Frostpunk 2 o Satisfactory: ¿cuál eliges? Te leo en comentarios 👇
 

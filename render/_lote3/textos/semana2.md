@@ -3,7 +3,7 @@
 ## s2-01.mp4
 
 ```
-Le robaron el juego a valve 🤯
+Le robaron el juego a Valve 🤯
 
 🔥 CHOLLO DE HOY: Half-Life 2 para PC a 6,92 € en CJS CD Keys. 🎮
 
@@ -87,7 +87,7 @@ Los dos enlaces están en mi bio 👆
 ## s2-05.mp4
 
 ```
-3 euros y un bafta 🤯
+3 euros y un BAFTA 🤯
 
 🔥 CHOLLO DE HOY: Vampire Survivors para PC a 2,79 € en Driffle. 🎮
 
@@ -276,7 +276,7 @@ Los dos enlaces están en mi bio 👆
 ## s2-14.mp4
 
 ```
-Hecho en la urss 🤯
+Hecho en la URSS 🤯
 
 🔥 CHOLLO DE HOY: Tetris Effect: Connected para PC a 15,99 € en Epic Games Store. 🎮
 
@@ -312,7 +312,7 @@ Hades o Dead Cells: ¿cuál eliges? Te leo en comentarios 👇
 ## s2-16.mp4
 
 ```
-¿dónde te estrellas? 👀
+¿Dónde te estrellas? 👀
 
 Subnautica o The Forest: ¿cuál eliges? Te leo en comentarios 👇
 
@@ -357,7 +357,7 @@ Street Fighter 6 o TEKKEN 8: ¿cuál eliges? Te leo en comentarios 👇
 ## s2-19.mp4
 
 ```
-¿mar o espacio? 👀
+¿Mar o espacio? 👀
 
 Sea of Thieves: 2026 Edition o Elite Dangerous: ¿cuál eliges? Te leo en comentarios 👇
 
