@@ -30,7 +30,10 @@ def portada(j):
     for v in [j.get("cov"), j.get("img")]:
         if not v: continue
         if v.startswith("s:"): return STEAM + v[2:].split("/")[0] + "/library_600x900.jpg"
-        if v.startswith("sc:"): return STEAM + v[3:].split("/")[0] + "/library_600x900.jpg"
+        if v.startswith("sc:"):
+            r = v[3:]
+            if "library" in r: return STEAM + r
+            return STEAM + r.split("/")[0] + "/library_600x900.jpg"
         if v.startswith("http"): return v
     return ""
 

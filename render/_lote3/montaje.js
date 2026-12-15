@@ -39,7 +39,7 @@ D.frases.forEach((f, i) => { const pref = (window.PREF_PAL || {})[f.e]; if (pref
 const cargas = (D.juegos || []).map((j, i) => new Promise(res => { if (!j.img) return res(); const im = new Image(); im.onload = () => { IMGS[i] = im; res(); }; im.onerror = () => res(); im.src = j.img; }));
 Promise.all([document.fonts.ready, ...cargas]).then(() => { listo = true; window.__ready = true; });
 
-const SUBIR = new Set(["fogata", "casa_noche", "isla", "campo", "llanura", "desierto_noche", "sofa", "laboratorio", "oficina", "garaje", "banco", "juzgado", "carretera", "estadio", "dados", "ladron", "zombis", "puerta_magica", "revelado", "linterna", "bosque", "nieve", "volcan", "planeta_alien", "ciudad_sumergida", "oficina_noche", "ciudad_noche", "ciudad_dia", "ciudad_crece", "ciudad_pixel", "pizarra", "cohete", "llamas", "zombis", "aldea_japonesa", "cueva", "rascacielos", "servidores", "monedas"]);
+const SUBIR = new Set(["ordenador_viejo", "fogata", "casa_noche", "isla", "campo", "llanura", "desierto_noche", "sofa", "laboratorio", "oficina", "garaje", "banco", "juzgado", "carretera", "estadio", "dados", "ladron", "zombis", "puerta_magica", "revelado", "linterna", "bosque", "nieve", "volcan", "planeta_alien", "ciudad_sumergida", "oficina_noche", "ciudad_noche", "ciudad_dia", "ciudad_crece", "ciudad_pixel", "pizarra", "cohete", "llamas", "zombis", "aldea_japonesa", "cueva", "rascacielos", "servidores", "monedas"]);
 function camara(f, lt) {
   const p = cl(lt / Math.max(1, f.d + .3)), e = eio(p); let z = 1, x = 0, y = 0, r = 0;
   switch (f.cam) {
