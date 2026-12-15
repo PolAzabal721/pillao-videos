@@ -84,7 +84,7 @@ gancho: TU TRABAJO: DECIR NO
 
 ## s2-10 | historia | getting-over-it-with-bennett-foddy | PC
 gancho: EL JUEGO MÁS ODIADO
-- montana | Un hombre metido en una olla, con un martillo, tiene que subir una montaña.
+- cielo | Un hombre metido en una olla, con un martillo, tiene que subir una montaña.
 - linterna | Si fallas un movimiento, puedes caer *hasta el principio*.
 - chat_radio | Y mientras sufres, el propio creador, Bennett Foddy, te habla sobre el fracaso.
 - grafica_baja | Hay gente que ha perdido horas de progreso en un segundo.
@@ -159,11 +159,11 @@ gancho: UN SOLO COMBATE
 - velocimetro | El rival ya está calentando.
 - ab | ¿Con cuál te juegas el premio? ¿A o B?
 
-## s2-19 | ab | sea-of-thieves-2026-edition,no-man-s-sky | PC
+## s2-19 | ab | sea-of-thieves-2026-edition,elite-dangerous | PC
 gancho: ¿MAR O ESPACIO?
 - puerta_magica | Dos puertas. Detrás de cada una, un viaje sin fin.
 - comparativa | A: pirata en *Sea of Thieves*, con tu barco, tu tripulación y tesoros enterrados.
-- comparativa_b | B: explorador en *No Man's Sky*, saltando de planeta en planeta.
+- comparativa_b | B: piloto en *Elite Dangerous*, con tu nave y una galaxia del tamaño de la real.
 - cohete | Solo puedes cruzar una.
 - ab | ¿Cuál abres? ¿A o B?
 

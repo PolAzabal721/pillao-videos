@@ -89,9 +89,9 @@ function subtitulos(f, lt) {
   if (D.sinSubs) return; const tr = trozos(f); let tz = tr.find(c => lt >= c[0][1] - .05 && lt <= c[c.length - 1][2] + .2) || null;
   if (!tz) { const prev = tr.filter(c => c[0][1] <= lt); tz = prev[prev.length - 1]; if (!tz || lt > tz[tz.length - 1][2] + .5) return; }
   const t0 = tz[0][1], aparece = eb(cl((lt - t0) / .18)); const tam = 92, y = 1300;
-  const anchos = tz.map(w => textoAncho(w[0], tam)); const esp = 22; let tot = anchos.reduce((a, b) => a + b, 0) + esp * (tz.length - 1);
+  const anchos = tz.map(w => textoAncho(w[0], tam)); const esp = 48; let tot = anchos.reduce((a, b) => a + b, 0) + esp * (tz.length - 1);
   // si no cabe en una línea, dos líneas
-  let lineas = [tz]; if (tot > 930 && tz.length > 1) { const m = Math.ceil(tz.length / 2); lineas = [tz.slice(0, m), tz.slice(m)]; }
+  let lineas = [tz]; if (tot > 900 && tz.length > 1) { const m = Math.ceil(tz.length / 2); lineas = [tz.slice(0, m), tz.slice(m)]; }
   lineas.forEach((ln, li) => { const an = ln.map(w => textoAncho(w[0], tam)); const tw = an.reduce((a, b) => a + b, 0) + esp * (ln.length - 1); let x = W / 2 - tw / 2; const yy = y + (li - (lineas.length - 1) / 2) * tam * 1.12;
     ln.forEach((w, k) => { const activo = lt >= w[1] - .03; const ya = lt >= w[1] - .03; const pop = activo ? eb(cl((lt - w[1]) / .16)) : 0; const s = .9 + .1 * aparece + (activo && lt < w[2] ? .06 * pop : 0);
       const col = w[3] ? "#ffd23f" : "#ffffff";
