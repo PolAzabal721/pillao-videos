@@ -50,3 +50,32 @@ jobs:
           name: video-${{ matrix.p }}
           path: salida/*.mp4
           retention-days: 30
+  juntar:
+    needs: grabar
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: video-*
+          path: vids
+          merge-multiple: true
+      - name: Subir a la rama salida-lote3 y a la publicación de la semana
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LISTA: ${{ inputs.proyectos }}
+        run: |
+          ls -la vids
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git fetch -q --depth 1 origin salida-lote3 && git worktree add -q sal origin/salida-lote3 || { git worktree add -q --detach sal; (cd sal && git checkout -q --orphan salida-lote3 && git rm -rqf . || true); }
+          cd sal && git checkout -q -B salida-lote3 && cp ../vids/*.mp4 . && git add *.mp4 && (git diff --cached --quiet || git commit -qm "Vídeos: $LISTA") && git push -q -f origin salida-lote3 && cd ..
+          case "$LISTA" in semana*)
+            n="${LISTA#semana}"; mkdir -p "Pillao Juegos semana $n"; for f in vids/l3-s${n}-*.mp4; do b=$(basename "$f" .mp4); cp "$f" "Pillao Juegos semana $n/${b#l3-}.mp4"; done
+            cp "render/_lote3/textos/semana$n.md" "Pillao Juegos semana $n/Textos para publicar.md" 2>/dev/null || true
+            zip -qr "Pillao-Juegos-semana-$n.zip" "Pillao Juegos semana $n"
+            gh release delete "lote3-semana$n" --yes --cleanup-tag 2>/dev/null || true
+            gh release create "lote3-semana$n" "Pillao-Juegos-semana-$n.zip" --title "Pillao Juegos · semana $n (21 vídeos)" --notes "Vídeos y textos de la semana $n." ;;
+          esac
