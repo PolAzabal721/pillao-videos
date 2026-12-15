@@ -50,7 +50,7 @@ R = {
 "s3-03": (None, ["nieve", "c:plano_neon/camara:grande", "caminos", "oficina_noche", "c:plano_rayos/trofeo", "c:plano_cuadros/claqueta:grande"]),
 "s3-04": (None, ["c:nieve_pueblo/coche", "c:bosque_noche/hombre+mujer", "c:plano_papel/sobre=Cuidado:_trampa", "c:castillo/esqueleto+cartel=Tesoro_aquí", "c:plaza/hombre+mujer+nina", "fogata"]),
 "s3-05": (None, ["c:plano_neon/hombre:saluda+microfono", "c:plano_cuadros/ordenador=MAC", "c:plano_rayas/dinero+sobre=Comprado", "c:plano_rayos/consola:grande", "estadio", "c:plano_puntos/llave:grande"]),
-"s3-06": (None, ["c:recreativos/chico:sorpresa", "c:plaza/mujer+abogado+cartel=¡PROHIBIDLO!", "banco", "c:plano_papel/sello=+18", "c:plano_rayas/caja:grande=EDAD_+18", "c:plano_fuego/calavera"]),
+"s3-06": (None, ["c:recreativos/chico:sorpresa", "c:plaza/mujer+abogado+cartel=¡PROHIBIDLO!", "banco", "c:plano_papel/sello=MAYORES_DE_18", "c:plano_rayas/caja:grande=MAYORES_DE_18", "c:plano_fuego/calavera"]),
 "s3-07": (None, ["c:cocina/chef+pizza", "c:plano_puntos/pizza:grande+dice:¡Paku_paku!", "c:plano_papel/cartel=PAC-MAN", "c:callejon/hacker+arcade=PUCK-MAN", "c:plano_neon/arcade:grande=PAC", "c:plano_cuadros/interrogacion:grande"]),
 "s3-08": (None, ["oficina", "c:taller/robot+cohete", "c:luna/astronauta+cohete", "laboratorio", "c:aula/nina+pizarra=F_=_m_·_a", "c:plano_espacio/bicho:grande"]),
 "s3-09": (None, ["ciudad_crece", "c:plano_rayas/reloj", "c:tienda/cartel=SIN_REBAJAS", "c:playa/turista+cartel=0_%_DTO", "lupa", "c:plano_rayos/escudo:grande"]),

@@ -16,11 +16,11 @@ window.DATOS = {
    "f": "El tema llegó hasta el Congreso, junto a otros juegos violentos."
   },
   {
-   "e": "c:plano_papel/sello=+18",
+   "e": "c:plano_papel/sello=MAYORES_DE_18",
    "f": "Como resultado, se creó un sistema para poner *edad recomendada* a los juegos."
   },
   {
-   "e": "c:plano_rayas/caja:grande=EDAD_+18",
+   "e": "c:plano_rayas/caja:grande=MAYORES_DE_18",
    "f": "Esa etiqueta de edad que ves en cada caja nació, en parte, por este juego."
   },
   {
