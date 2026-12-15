@@ -1,0 +1,52 @@
+name: Lote 3 - grabar vídeos
+# Graba los vídeos del lote 3 en paralelo (uno por máquina) y deja cada MP4 como artefacto «video-<proyecto>».
+on:
+  workflow_dispatch:
+    inputs:
+      proyectos:
+        description: "Carpetas l3-... separadas por comas, o «semana1», «semana2»…"
+        required: true
+permissions:
+  contents: read
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.l.outputs.m }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - id: l
+        env:
+          LISTA: ${{ inputs.proyectos }}
+        run: |
+          L="$LISTA"; case "$L" in semana*) n="${L#semana}"; L=$(ls -d render/l3-s${n}-* | xargs -n1 basename | tr '\n' ',');; esac
+          echo "m=$(echo "$L" | tr ',' '\n' | grep -E '^l3-[a-z0-9-]+$' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  grabar:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        p: ${{ fromJson(needs.lista.outputs.m) }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - name: Herramientas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm install --no-save playwright@1.65.2 && npx playwright install --with-deps chromium
+      - name: Grabar
+        env:
+          P: ${{ matrix.p }}
+        run: |
+          cd "render/$P" && SALIDA="$GITHUB_WORKSPACE/salida" NODE_PATH="$GITHUB_WORKSPACE/node_modules" bash ../_lote3/grabar.sh "$P"
+          ls -la "$GITHUB_WORKSPACE/salida"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: video-${{ matrix.p }}
+          path: salida/*.mp4
+          retention-days: 30
