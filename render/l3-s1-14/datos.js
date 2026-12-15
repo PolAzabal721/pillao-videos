@@ -12,7 +12,7 @@ window.DATOS = {
    "f": "Al final le pusieron Kirby por un abogado, *John Kirby*, que había ganado un juicio para Nintendo."
   },
   {
-   "e": "caja_juego",
+   "e": "c:plano_cuadros/caja:grande=¡GRRR!",
    "f": "Y en las cajas de Estados Unidos le dibujaban con cara de enfadado."
   },
   {

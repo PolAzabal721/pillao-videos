@@ -20,7 +20,7 @@ window.DATOS = {
    "f": "Como resultado, se creó un sistema para poner *edad recomendada* a los juegos."
   },
   {
-   "e": "caja_juego",
+   "e": "c:plano_rayas/caja:grande=EDAD_+18",
    "f": "Esa etiqueta de edad que ves en cada caja nació, en parte, por este juego."
   },
   {
