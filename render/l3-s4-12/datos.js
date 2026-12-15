@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "¿Y SUS BRAZOS?",
  "frases": [
   {
-   "e": "dibujo_infantil",
+   "e": "c:plano_papel/hombre:sorpresa",
    "f": "Rayman no tiene brazos ni piernas. Sus manos y pies flotan."
   },
   {
-   "e": "ordenador_viejo",
+   "e": "c:plano_cuadros/ordenador=1995",
    "f": "No fue una idea artística: en los noventa, animar brazos y piernas era complicado."
   },
   {
-   "e": "herramientas",
+   "e": "c:taller/hombre+martillo",
    "f": "Así que su creador, Michel Ancel, simplemente los quitó."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:plano_neon/corazon",
    "f": "Y esa solución técnica se volvió su seña de identidad."
   },
   {
-   "e": "trofeo",
+   "e": "c:plano_cielo/medalla:grande",
    "f": "Rayman Legends es para muchos uno de los mejores juegos de plataformas en 2D."
   },
   {
-   "e": "pregunta",
+   "e": "paleta_color",
    "f": "Lo que parecía un defecto acabó siendo su estilo."
   },
   {

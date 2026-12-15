@@ -8,23 +8,23 @@ window.DATOS = {
    "f": "Payday va de planear el atraco perfecto."
   },
   {
-   "e": "calendario",
+   "e": "c:salon/gamer:salta+consola",
    "f": "En 2023 salió la tercera parte y la gente estaba deseando jugar."
   },
   {
-   "e": "pantalla_error",
+   "e": "servidores",
    "f": "Pero los servidores se cayeron, y había que estar conectado *hasta para jugar solo*."
   },
   {
-   "e": "grafica_baja",
+   "e": "pantalla_error",
    "f": "Durante días casi nadie pudo jugar."
   },
   {
-   "e": "sello",
+   "e": "c:despacho/jefe:triste+maleta",
    "f": "Al poco tiempo, el jefe de la empresa dejó su puesto."
   },
   {
-   "e": "pregunta",
+   "e": "grafica_baja",
    "f": "Un juego de atracos cuyo mayor golpe se lo llevó el propio estudio."
   },
   {

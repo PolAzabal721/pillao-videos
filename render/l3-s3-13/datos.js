@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "UN GATO DE PROTAGONISTA",
  "frases": [
   {
-   "e": "ciudad_noche",
+   "e": "c:callejon/gato+robot",
    "f": "En Stray eres un gato perdido en una ciudad llena de robots."
   },
   {
-   "e": "rascacielos",
+   "e": "ciudad_noche",
    "f": "La ciudad está inspirada en la ciudad amurallada de Kowloon, en Hong Kong."
   },
   {
-   "e": "sofa",
+   "e": "c:salon/gato+tele",
    "f": "Al salir pasó algo gracioso: los gatos de la gente se quedaban mirando la tele."
   },
   {
-   "e": "chat_movil",
+   "e": "c:plano_puntos/telefono+gato",
    "f": "Internet se llenó de vídeos de gatos jugando a Stray… con sus dueños."
   },
   {
-   "e": "trofeo",
+   "e": "c:escenario/gato+trofeo",
    "f": "Y se llevó premios por todo el mundo."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_cuadros/gato:grande",
    "f": "El público más fiel de este juego tenía cuatro patas."
   },
   {

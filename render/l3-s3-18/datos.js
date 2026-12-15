@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "NADIE PUEDE VERTE",
  "frases": [
   {
-   "e": "ciudad_noche",
+   "e": "c:callejon/ninja",
    "f": "Tienes una misión: entrar y salir sin que nadie te vea."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: con poderes en *Dishonored 2*, teletransportándote por los tejados."
   },
   {
-   "e": "reloj",
+   "e": "c:feria/payaso+globo",
    "f": "La fiesta empieza en diez minutos."
   },
   {

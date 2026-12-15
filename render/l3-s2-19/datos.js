@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: piloto en *Elite Dangerous*, con tu nave y una galaxia del tamaño de la real."
   },
   {
-   "e": "cohete",
+   "e": "c:plano_espacio/cohete",
    "f": "Solo puedes cruzar una."
   },
   {

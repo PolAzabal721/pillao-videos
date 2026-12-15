@@ -8,23 +8,23 @@ window.DATOS = {
    "f": "1991. Un incendio enorme arrasa barrios enteros en California."
   },
   {
-   "e": "casa_noche",
+   "e": "c:plano_fuego/hombre:triste",
    "f": "Will Wright, el creador de SimCity, pierde su casa."
   },
   {
-   "e": "herramientas",
+   "e": "c:plano_papel/cajas+hombre",
    "f": "Y mientras la reconstruía y compraba todo de nuevo, tuvo una idea."
   },
   {
-   "e": "caja_regalo",
+   "e": "c:jardin/hombre+planta",
    "f": "Un juego sobre construir una casa y llenarla de cosas: *Los Sims*."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:tienda/cajas+chico:salta",
    "f": "Se convirtió en una de las sagas más vendidas para ordenador."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_rayos/corazon",
    "f": "De perderlo todo… a hacer que millones de personas construyeran su casa ideal."
   },
   {

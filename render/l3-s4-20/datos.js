@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "¿CAPITÁN O EMPERADOR?",
  "frases": [
   {
-   "e": "espacio",
+   "e": "c:plano_espacio/ovni",
    "f": "La galaxia necesita a alguien al mando."
   },
   {

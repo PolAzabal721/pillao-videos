@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: un zoo en *Planet Zoo 2*, cuidando de cientos de animales."
   },
   {
-   "e": "monedas",
+   "e": "c:granja/granjero+dinero",
    "f": "Y tienes que conseguir que dé dinero."
   },
   {

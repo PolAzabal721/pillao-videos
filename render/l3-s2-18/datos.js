@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: *Tekken 8*, en 3D, combos larguísimos y puñetazos que suenan a gloria."
   },
   {
-   "e": "velocimetro",
+   "e": "c:campo_futbol/ninja+samurai",
    "f": "El rival ya está calentando."
   },
   {

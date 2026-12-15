@@ -16,15 +16,15 @@ window.DATOS = {
    "f": "En sus primeros once días vendió *más de 11 millones* de copias."
   },
   {
-   "e": "chat_movil",
+   "e": "c:plaza/mujer:baila+tarta+globo",
    "f": "La gente celebraba cumpleaños, bodas y graduaciones dentro del juego."
   },
   {
-   "e": "titular",
+   "e": "c:playa/jefe:saluda+cartel=VOTA_MI_ISLA",
    "f": "Hubo hasta políticos haciendo campaña en sus islas."
   },
   {
-   "e": "pregunta",
+   "e": "c:jardin/chico+nina+dice:¿Quedamos_en_mi_isla?",
    "f": "Un juego de pescar y pagar una hipoteca a un mapache se convirtió en el sitio donde quedar con los amigos."
   },
   {

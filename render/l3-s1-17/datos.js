@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: correr por las montañas de Japón en *Forza Horizon 6*, a toda velocidad."
   },
   {
-   "e": "velocimetro",
+   "e": "c:plano_puntos/dinero:grande",
    "f": "El sueldo es el mismo."
   },
   {

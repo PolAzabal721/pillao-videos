@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "¿DÓNDE TE ESCONDES?",
  "frases": [
   {
-   "e": "pasillo_oscuro",
+   "e": "casa_noche",
    "f": "Es medianoche. Se va la luz y tienes que pasar la noche dentro de un videojuego de terror."
   },
   {

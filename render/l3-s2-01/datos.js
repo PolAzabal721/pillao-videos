@@ -1,14 +1,14 @@
 window.DATOS = {
  "id": "s2-01",
  "tipo": "historia",
- "gancho": "LE ROBARON EL JUEGO A VALVE",
+ "gancho": "…Y LUEGO PIDIÓ TRABAJO",
  "frases": [
   {
-   "e": "oficina_noche",
+   "e": "c:oficina_abierta/cientifico+portatil",
    "f": "2003. Valve está terminando Half-Life 2, el juego más esperado del momento."
   },
   {
-   "e": "pantalla_error",
+   "e": "c:callejon/hacker+portatil=ENTRANDO...",
    "f": "Un día descubren que un hacker alemán se ha metido en sus ordenadores."
   },
   {
@@ -16,19 +16,19 @@ window.DATOS = {
    "f": "Se lleva el código del juego y lo cuelga en internet."
   },
   {
-   "e": "chat_movil",
+   "e": "c:plano_papel/hacker+dice:¿Me_contratáis?",
    "f": "Y meses después, el propio hacker escribe a Valve… *pidiendo trabajo*."
   },
   {
-   "e": "juzgado",
+   "e": "c:despacho/jefe+policia+dice:Pase,_pase...",
    "f": "Valve le siguió el juego y montó una entrevista falsa para que lo detuvieran."
   },
   {
-   "e": "titular",
+   "e": "c:aeropuerto/policia+hacker:triste=ARRESTADO",
    "f": "Acabó arrestado por la policía alemana antes de subirse al avión."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_rayos/trofeo:grande",
    "f": "Y Half-Life 2 salió en 2004 y cambió los juegos de disparos para siempre."
   },
   {

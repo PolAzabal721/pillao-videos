@@ -8,23 +8,23 @@ window.DATOS = {
    "f": "Al principio, el personaje de Donkey Kong ni siquiera se llamaba Mario: era *Jumpman*."
   },
   {
-   "e": "oficina",
+   "e": "c:plano_papel/cajas+abuelo",
    "f": "En las oficinas de Nintendo en Estados Unidos, el casero del almacén se llamaba *Mario Segale*."
   },
   {
-   "e": "chat_movil",
+   "e": "c:plano_puntos/abuelo+sobre=Alquiler",
    "f": "Cuentan que fue a reclamarles el alquiler atrasado… y se parecía al personaje."
   },
   {
-   "e": "sello",
+   "e": "c:plano_rayas/sello=APROBADO",
    "f": "Así que le pusieron su nombre."
   },
   {
-   "e": "corona",
+   "e": "c:plano_rayos/estrella",
    "f": "Hoy Mario es el personaje más famoso de los videojuegos."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_cuadros/abuelo",
    "f": "Y todo gracias a un casero enfadado."
   },
   {

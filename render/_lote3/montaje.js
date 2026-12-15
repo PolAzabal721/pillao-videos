@@ -3,6 +3,7 @@
 const D = window.DATOS;
 // Voz grabada (voz.js): duración real y tiempos de cada palabra
 if (window.VOZ && VOZ.frases) VOZ.frases.forEach((v, i) => { const f = D.frases[i]; if (f && v) { f.d = v.d; f.w = v.w; } });
+D.frases = D.frases.filter(f => f.e !== "precio");
 SEED = Math.floor(hash(D.id) * 1e6) % 10007 + 1;
 const IMGS = {}; let listo = false;
 const CAMS = ["acerca", "aleja", "izq", "der", "sube", "baja", "giro", "fija_viva", "acerca_rapido", "diagonal"];
@@ -22,15 +23,15 @@ const TRANS = ["flash", "zoom", "barrido", "glitch", "iris", "diagonal", "persia
     f.cam = CAMS[Math.floor(rnd(i * 17 + 3) * CAMS.length)]; f.trans = TRANS[Math.floor(rnd(i * 29 + 5) * TRANS.length)];
     f.pal = Math.floor(rnd(i * 13 + 1) * PALETAS.length);
   });
-  window.DUR = Math.ceil((t + 1.2) * 30) / 30; D.DUR = window.DUR;
+  window.DUR = Math.ceil((t + 1.9) * 30) / 30; D.DUR = window.DUR;
 })();
 // Mascota: sale en algunas escenas (no en portadas ni A/B), alternando lado, con gesto según la frase
 const SIN_MASCOTA = new Set(["portada", "pregunta", "comparativa", "comparativa_b", "ab", "titular", "pantalla_partida", "glitch", "linterna", "revelado", "chat_movil", "precio"]);
 D.frases.forEach((f, i) => { const txt = f.f;
-  f.masc = !SIN_MASCOTA.has(f.e) && (f.mascota != null ? f.mascota : rnd(i * 23 + 7) < .55);
+  f.masc = !SIN_MASCOTA.has(f.e) && !f.e.startsWith("c:") && (f.mascota != null ? f.mascota : rnd(i * 23 + 7) < .55);
   f.gesto = f.gesto || (/\?/.test(txt) ? "piensa" : /miedo|terror|oscur|zombi|muert|robar|robo/i.test(txt) ? "miedo" : /fracas|hundi|cay|perd|desastre|fatal|mal\b/i.test(txt) ? "triste" : /premio|récord|record|millon|vendi|arras|gan/i.test(txt) ? "celebra" : /\d|\*/.test(txt) ? "sorpresa" : ["feliz", "senala", "guino"][Math.floor(rnd(i * 5) * 3)]);
   f.lado = (i % 2) ? 1 : -1; });
-function mascotaEscena(f, lt) { if (!f.masc) return; const ent = eb(cl(lt / .45)), sal = 1 - sg(lt, f.d + .05, f.d + .28); const x = f.lado > 0 ? 900 : 180;
+function mascotaEscena(f, lt) { if (!f.masc) return; const ent = eb(cl(lt / .45)), sal = 1 - sg(lt, f.d + .05, f.d + .28); const x = f.lado > 0 ? 790 : 180;
   alfa(sal, () => mascota(x, 1215 + (1 - ent) * 500, .82, f.gesto, lt, -f.lado)); }
 // paletas: que dos escenas seguidas no compartan paleta, y que las escenas pidan su ambiente si lo tienen
 D.frases.forEach((f, i) => { const pref = (window.PREF_PAL || {})[f.e]; if (pref) f.pal = PALETAS.findIndex(p => p.n === pref[Math.floor(rnd(i * 41 + 2) * pref.length)]); if (i && f.pal === D.frases[i - 1].pal) f.pal = (f.pal + 5) % PALETAS.length; });
@@ -48,11 +49,11 @@ function camara(f, lt) {
     case "sube": z = 1.12; y = 60 - 120 * e; break; case "baja": z = 1.12; y = -60 + 120 * e; break;
     case "giro": z = 1.12 + .04 * e; r = (-.025 + .05 * e); break; case "fija_viva": z = 1.06 + Math.sin(lt * 1.3) * .01; x = Math.sin(lt * .9) * 8; y = Math.cos(lt * .7) * 8; break;
     case "acerca_rapido": z = 1.02 + .14 * eo(cl(lt / 1.2)); break; case "diagonal": z = 1.12; x = -40 + 80 * e; y = 40 - 80 * e; break; }
-  if (SUBIR.has(f.e)) y -= 210;
+  if (SUBIR.has(f.e)) y -= 130;
   g.translate(W / 2 + x, H / 2 + y); g.rotate(r); g.scale(z, z); g.translate(-W / 2, -H / 2);
 }
 function dibujaEscena(i, lt) {
-  const f = D.frases[i]; const fn = ESC[f.e] || ESC.portada;
+  const f = D.frases[i]; const fn = f.e.startsWith("c:") ? ((a, b, c, d) => ESC.__comp(a, b, c, d, f.e.slice(2))) : (ESC[f.e] || ESC.portada);
   g.save(); camara(f, lt); try { fn(lt, f.d, pal(f.pal), { i, f, n: Math.floor(rnd(i * 7 + 11) * 1000), juegos: D.juegos, IMGS }); } catch (e) { console.log("escena", f.e, e.message); } g.restore();
   mascotaEscena(f, lt);
 }
@@ -88,7 +89,7 @@ function trozos(f) { if (f._tr) return f._tr; const out = []; let cur = [];
 function subtitulos(f, lt) {
   if (D.sinSubs) return; const tr = trozos(f); let tz = tr.find(c => lt >= c[0][1] - .05 && lt <= c[c.length - 1][2] + .2) || null;
   if (!tz) { const prev = tr.filter(c => c[0][1] <= lt); tz = prev[prev.length - 1]; if (!tz || lt > tz[tz.length - 1][2] + .5) return; }
-  const t0 = tz[0][1], aparece = eb(cl((lt - t0) / .18)); const tam = 92, y = 1300;
+  const t0 = tz[0][1], aparece = eb(cl((lt - t0) / .18)); const tam = 92, y = 1385;
   const anchos = tz.map(w => textoAncho(w[0], tam)); const esp = 48; let tot = anchos.reduce((a, b) => a + b, 0) + esp * (tz.length - 1);
   // si no cabe en una línea, dos líneas
   let lineas = [tz]; if (tot > 900 && tz.length > 1) { const m = Math.ceil(tz.length / 2); lineas = [tz.slice(0, m), tz.slice(m)]; }
@@ -108,9 +109,10 @@ function gancho(t) {
     g.save(); g.shadowColor = "rgba(0,0,0,.55)"; g.shadowBlur = 40; g.shadowOffsetY = 16; rr(-ancho / 2, -alto / 2, ancho, alto, 34, "#ffd23f"); g.restore();
     lin.forEach((l, k) => texto(l, 0, (k - (lin.length - 1) / 2) * 124 + 6, 112, "#111111")); })); }
 // ---------------- marca discreta ----------------
-function marcaFinal(t) { const ult = D.frases[D.frases.length - 1]; const a = sg(t, ult.t0 + .3, ult.t0 + .9); if (a <= 0) return;
-  alfa(a * .92, () => { rr(W / 2 - 230, 1590, 460, 74, 37, "rgba(0,0,0,.55)"); texto("pillaojuegos.com", W / 2, 1628, 40, "#ffffff", 800, "center", "Inter"); }); }
-
+function marcaFinal(t) { const ult = D.frases[D.frases.length - 1]; const t1 = ult.t0 + ult.d + .15; const a = sg(t, t1, t1 + .35); if (a <= 0) return;
+  alfa(a * .78, () => rect(0, 0, W, H, "#0b0b14")); const s = eb(cl((t - t1) / .5));
+  en(W / 2, 860, .6 + .4 * s, 0, () => { g.save(); g.shadowColor = "rgba(0,0,0,.5)"; g.shadowBlur = 40; rr(-400, -120, 800, 240, 60, "#ffd23f"); g.restore(); texto("pillaojuegos.com", 0, 4, 84, "#111111"); });
+  alfa(a, () => texto("Síguenos para más historias", W / 2, 1080, 46, "#ffffff", 800)); }
 window.renderAt = function (t) {
   g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H);
   let i = D.frases.findIndex((f, k) => t < (D.frases[k + 1] ? D.frases[k + 1].t0 : 1e9)); if (i < 0) i = D.frases.length - 1;

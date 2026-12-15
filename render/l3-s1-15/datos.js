@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "Al otro, *Tears of the Kingdom*: el mismo mundo, pero con islas en el cielo y construir lo que quieras."
   },
   {
-   "e": "reloj",
+   "e": "c:plano_puntos/dice=Tres..._dos..._uno...",
    "f": "La voz cuenta hasta tres."
   },
   {

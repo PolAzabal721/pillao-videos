@@ -16,11 +16,11 @@ window.DATOS = {
    "f": "Y en las cajas de Estados Unidos le dibujaban con cara de enfadado."
   },
   {
-   "e": "paleta_color",
+   "e": "consola_portatil",
    "f": "Ah, y en la primera Game Boy no se sabía de qué color era: la pantalla era verde."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_cielo/corazon:grande",
    "f": "Treinta años después sigue siendo la bola rosa más querida de Nintendo."
   },
   {

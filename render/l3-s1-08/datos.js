@@ -12,19 +12,19 @@ window.DATOS = {
    "f": "Una noche entran a robar y se llevan *los portátiles*."
   },
   {
-   "e": "pantalla_error",
+   "e": "c:plano_rayas/portatil:peque+ventana_error=Código_perdido",
    "f": "Con ellos se fue gran parte del código que tenían hecho."
   },
   {
-   "e": "reloj_arena",
+   "e": "herramientas",
    "f": "Les tocó rehacer semanas de trabajo."
   },
   {
-   "e": "calendario",
+   "e": "c:taller/hombre+engranaje",
    "f": "Y no se rindieron: más de *diez años* después siguen actualizándolo."
   },
   {
-   "e": "zombis",
+   "e": "c:hospital/hombre:ko+doctor",
    "f": "Es uno de los juegos de zombis más completos que existen: puedes morir por un arañazo."
   },
   {

@@ -1,18 +1,18 @@
 window.DATOS = {
  "id": "s1-01",
  "tipo": "historia",
- "gancho": "17.000 FINALES",
+ "gancho": "UN JUEGO, 17.000 FINALES",
  "frases": [
   {
-   "e": "titular",
+   "e": "c:oficina_abierta/jefe+dinero:cae",
    "f": "Un estudio belga apostó casi todo a un solo juego."
   },
   {
-   "e": "oficina_noche",
+   "e": "reloj_arena",
    "f": "Larian pasó *seis años* haciendo Baldur's Gate 3, y casi tres de ellos en acceso anticipado, cambiándolo con lo que pedía la gente."
   },
   {
-   "e": "contador",
+   "e": "c:rodaje/hombre+claqueta",
    "f": "Grabaron tantas escenas que solo las cinemáticas duran *más de 170 horas*."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Y presumían de que tiene *17.000* finales distintos."
   },
   {
-   "e": "trofeo",
+   "e": "c:escenario/hombre:salta+trofeo",
    "f": "En 2023 se llevó el premio a mejor juego del año."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_cuadros/dado:grande",
    "f": "Lo raro es que nadie esperaba que un juego de dados y tiradas por turnos arrasara así."
   },
   {

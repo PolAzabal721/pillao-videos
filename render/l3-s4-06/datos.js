@@ -8,15 +8,15 @@ window.DATOS = {
    "f": "Ghost of Tsushima pasa en una isla real de Japón, Tsushima, en 1274."
   },
   {
-   "e": "cielo",
+   "e": "c:plano_cielo/samurai",
    "f": "En el juego no hay flechas que te guíen: te guía *el viento*."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:playa/turista+maleta",
    "f": "El juego fue un éxito, y la isla empezó a recibir turistas que lo habían jugado."
   },
   {
-   "e": "sello",
+   "e": "c:plano_papel/sobre=Embajadores",
    "f": "La propia isla nombró a sus directores *embajadores de turismo*."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Un estudio de Estados Unidos, homenajeado por una isla japonesa."
   },
   {
-   "e": "pregunta",
+   "e": "isla",
    "f": "No hay mejor publicidad para un lugar que un buen juego."
   },
   {

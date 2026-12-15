@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: el salvaje oeste de *Red Dead Redemption 2*: tu caballo, una fogata y forajidos."
   },
   {
-   "e": "fogata",
+   "e": "c:plano_espacio/reloj:grande",
    "f": "No hay vuelta atrás hasta pasado el año."
   },
   {

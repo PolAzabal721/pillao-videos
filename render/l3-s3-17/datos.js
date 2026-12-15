@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "¿QUÉ TRABAJO COGES?",
  "frases": [
   {
-   "e": "pasillo_oscuro",
+   "e": "c:sotano/hombre+mujer:miedo",
    "f": "Dos trabajos de recoger chatarra con tus amigos. Los dos acaban mal."
   },
   {

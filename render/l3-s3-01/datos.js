@@ -8,11 +8,11 @@ window.DATOS = {
    "f": "1994. Tres chavales de Naughty Dog quieren hacer un juego de plataformas en 3D."
   },
   {
-   "e": "lupa",
+   "e": "c:plano_cuadros/camara:grande",
    "f": "El problema: la cámara iba siempre detrás del personaje."
   },
   {
-   "e": "secreto",
+   "e": "c:oficina_abierta/hombre+mujer+dice:El_juego_del_trasero",
    "f": "Así que en el estudio lo llamaban, en broma, *«el juego del trasero de Sonic»*."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Vendió millones y tuvo secuelas durante décadas."
   },
   {
-   "e": "pregunta",
+   "e": "c:bar/hombre:baila+mujer:baila",
    "f": "Todo por un mote que se les escapó en una reunión."
   },
   {

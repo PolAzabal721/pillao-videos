@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "¿EMPERADOR O DIOS?",
  "frases": [
   {
-   "e": "maquina_tiempo",
+   "e": "c:templo/rey",
    "f": "Viajas al pasado y te dan poder absoluto. Pero solo uno."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: mandar ejércitos con monstruos y dioses en *Age of Mythology Retold*."
   },
   {
-   "e": "corona",
+   "e": "c:plano_rayos/rey:saluda",
    "f": "La corona ya está esperando."
   },
   {

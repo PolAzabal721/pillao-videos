@@ -1,7 +1,7 @@
 window.DATOS = {
  "id": "s1-06",
  "tipo": "historia",
- "gancho": "NADIE LO SABÍA",
+ "gancho": "NADIE VIO SU CARA",
  "frases": [
   {
    "e": "planeta_alien",
@@ -20,7 +20,7 @@ window.DATOS = {
    "f": "Y resultaba que era una mujer: *Samus Aran*."
   },
   {
-   "e": "titular",
+   "e": "c:salon/chico:sorpresa+nina:sorpresa+tele=¿¡QUÉ!?",
    "f": "En los ochenta, casi nadie se lo esperaba."
   },
   {

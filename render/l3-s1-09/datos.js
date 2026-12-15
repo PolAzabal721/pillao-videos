@@ -8,11 +8,11 @@ window.DATOS = {
    "f": "Slay the Spire convirtió las cartas en un vicio."
   },
   {
-   "e": "oficina",
+   "e": "c:despacho/jefe+portatil",
    "f": "Su secuela llevaba más de un año en marcha cuando, en 2023, pasó algo."
   },
   {
-   "e": "titular",
+   "e": "monedas",
    "f": "El programa con el que la hacían, Unity, anunció que cobraría por cada descarga."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Perder un año de trabajo para no depender de nadie."
   },
   {
-   "e": "pregunta",
+   "e": "c:feria/hombre:salta+nina:baila+globo",
    "f": "Al final la secuela salió igual, y con más fans que nunca."
   },
   {

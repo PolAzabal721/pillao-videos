@@ -8,7 +8,7 @@ window.DATOS = {
    "f": "God of War de 2018 tiene un truco que casi nadie nota a la primera."
   },
   {
-   "e": "reloj",
+   "e": "c:plano_neon/camara:grande",
    "f": "De principio a fin, la cámara *no se corta nunca*."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Al equipo le costó años, porque cada escena tenía que encajar con la siguiente."
   },
   {
-   "e": "trofeo",
+   "e": "c:plano_rayos/trofeo",
    "f": "Ganó el premio a mejor juego del año."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_cuadros/claqueta:grande",
    "f": "Unas 30 horas de juego… en una sola toma."
   },
   {

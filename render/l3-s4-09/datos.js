@@ -8,23 +8,23 @@ window.DATOS = {
    "f": "Mayo de 2012. Sale Diablo III, uno de los juegos más esperados."
   },
   {
-   "e": "servidores",
+   "e": "c:salon/gamer+ordenador=Conectando...",
    "f": "Para jugar, incluso solo, había que estar conectado a internet."
   },
   {
-   "e": "pantalla_error",
+   "e": "c:plano_rayas/ventana_error=Error_37",
    "f": "Millones de personas intentan entrar a la vez… y les sale el *Error 37*."
   },
   {
-   "e": "titular",
+   "e": "c:metro/hombre:triste+mujer:triste",
    "f": "Durante días, ese mensaje se convirtió en un meme mundial."
   },
   {
-   "e": "herramientas",
+   "e": "c:sotano/esqueleto:baila",
    "f": "Lo arreglaron, y años después el juego acabó siendo muy querido."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_neon/cartel=37",
    "f": "Un número que los fans de Diablo nunca olvidan."
   },
   {

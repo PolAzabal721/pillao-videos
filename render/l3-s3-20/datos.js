@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: luchar como en *Naruto Storm Connections*, con técnicas ninja."
   },
   {
-   "e": "llamas",
+   "e": "c:templo/ninja+samurai",
    "f": "El combate empieza ya."
   },
   {

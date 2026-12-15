@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "UNA VIDA DOBLE",
  "frases": [
   {
-   "e": "ciudad_noche",
+   "e": "aldea_japonesa",
    "f": "Puedes vivir dentro de un juego japonés durante un año entero."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: androide luchando por la humanidad en un mundo en ruinas en *NieR Automata*."
   },
   {
-   "e": "reloj_arena",
+   "e": "c:plano_papel/cartel=365_días",
    "f": "Solo tienes un año."
   },
   {

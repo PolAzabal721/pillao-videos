@@ -12,7 +12,7 @@ window.DATOS = {
    "f": "El estudio no tenía dinero para pagar a un actor para la cara del protagonista."
   },
   {
-   "e": "ficha",
+   "e": "c:rodaje/hombre+camara",
    "f": "Así que usaron la del guionista, *Sam Lake*."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Esa mueca tan rara de Max es, literalmente, la de Sam."
   },
   {
-   "e": "calendario",
+   "e": "c:plano_papel/boli:grande",
    "f": "Años después, Sam Lake siguió escribiendo juegos como Alan Wake."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_rayos/hombre:saluda=PROTAGONISTA",
    "f": "El guionista que acabó siendo el protagonista."
   },
   {

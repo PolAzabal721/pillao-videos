@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "TODO EMPEZÓ EN UN ASCENSOR",
  "frases": [
   {
-   "e": "rascacielos",
+   "e": "c:azotea/jefe+artista",
    "f": "Square y Disney tenían oficinas en el mismo edificio de Tokio."
   },
   {
-   "e": "puerta_magica",
+   "e": "c:ascensor/jefe+artista",
    "f": "Un día, un directivo de Square coincidió con uno de Disney *en el ascensor*."
   },
   {
-   "e": "chat_movil",
+   "e": "c:ascensor/jefe+artista+dice:¿Y_si_juntamos...?",
    "f": "Empezaron a hablar… y ahí nació la idea de juntar a sus personajes."
   },
   {
-   "e": "caminos",
+   "e": "c:castillo/rey+samurai",
    "f": "Así salió Kingdom Hearts: Final Fantasy y Disney en el mismo juego."
   },
   {
-   "e": "calendario",
+   "e": "c:plano_papel/hombre+piensa=No_entiendo_nada",
    "f": "Más de veinte años después, la historia sigue y nadie la entiende del todo."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_neon/ascensor_botones:grande",
    "f": "Una charla de ascensor convertida en una saga."
   },
   {

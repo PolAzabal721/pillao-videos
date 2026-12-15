@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "EL TRABAJO MÁS RELAJANTE",
  "frases": [
   {
-   "e": "reloj",
+   "e": "teclado",
    "f": "Un juego que es literalmente un trabajo… y engancha más que muchos."
   },
   {

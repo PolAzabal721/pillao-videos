@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "POR UN SOLO PUNTO",
  "frases": [
   {
-   "e": "desierto_noche",
+   "e": "reloj",
    "f": "Fallout: New Vegas se hizo en solo *18 meses*."
   },
   {
-   "e": "oficina",
+   "e": "c:despacho/jefe+abogado+sobre=Extra_si_hay_85",
    "f": "El estudio, Obsidian, tenía un trato: si la nota media llegaba a 85, cobraban un extra."
   },
   {
-   "e": "contador",
+   "e": "c:plano_puntos/pizarra=Nota:_84",
    "f": "La nota se quedó en *84*."
   },
   {
-   "e": "sello",
+   "e": "c:bar/hombre:triste+cowboy",
    "f": "Sin extra. Por un solo punto."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:plano_rayos/estrella:grande",
    "f": "Pero con los años, muchos lo consideran el mejor Fallout de todos."
   },
   {
-   "e": "pregunta",
+   "e": "c:campo_futbol/hombre:salta+trofeo",
    "f": "El juego que se quedó a un punto… y luego ganó por goleada."
   },
   {

@@ -8,23 +8,23 @@ window.DATOS = {
    "f": "En Outer Wilds el sol explota a los *22 minutos*. Siempre."
   },
   {
-   "e": "reloj_arena",
+   "e": "fogata",
    "f": "Y cuando explota, despiertas otra vez al principio."
   },
   {
-   "e": "lupa",
+   "e": "c:plano_papel/libro=Lo_que_sabes",
    "f": "Lo único que guardas es lo que has aprendido."
   },
   {
-   "e": "estudio_lejano",
+   "e": "c:aula/chico+pizarra",
    "f": "Empezó como un proyecto de fin de carrera de un estudiante en California."
   },
   {
-   "e": "trofeo",
+   "e": "c:plano_rayos/estrella",
    "f": "Hoy está en las listas de los mejores juegos de la historia."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_puntos/bombilla:grande",
    "f": "Un juego que no te da poderes nuevos: el poder eres tú, sabiendo más."
   },
   {

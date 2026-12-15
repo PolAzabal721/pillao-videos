@@ -4,11 +4,11 @@ window.DATOS = {
  "gancho": "EL JUEGO MÁS ODIADO",
  "frases": [
   {
-   "e": "cielo",
+   "e": "c:plano_cielo/olla:grande",
    "f": "Un hombre metido en una olla, con un martillo, tiene que subir una montaña."
   },
   {
-   "e": "linterna",
+   "e": "c:cima/olla:cae",
    "f": "Si fallas un movimiento, puedes caer *hasta el principio*."
   },
   {
@@ -16,15 +16,15 @@ window.DATOS = {
    "f": "Y mientras sufres, el propio creador, Bennett Foddy, te habla sobre el fracaso."
   },
   {
-   "e": "grafica_baja",
+   "e": "reloj_arena",
    "f": "Hay gente que ha perdido horas de progreso en un segundo."
   },
   {
-   "e": "ordenador_viejo",
+   "e": "c:plano_papel/ordenador=2002",
    "f": "Es un homenaje a un juego checo de 2002, Sexy Hiking."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_rayas/corazon:grande",
    "f": "Lo odias, lo dejas… y vuelves."
   },
   {

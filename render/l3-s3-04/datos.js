@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "TODO EMPEZÓ CON NIEVE",
  "frases": [
   {
-   "e": "nieve",
+   "e": "c:nieve_pueblo/coche",
    "f": "Un día de nieve, el coche de Hidetaka Miyazaki se quedó atascado en una cuesta."
   },
   {
-   "e": "casa_noche",
+   "e": "c:bosque_noche/hombre+mujer",
    "f": "Unos desconocidos le empujaron, se fueron… y nunca supo quiénes eran."
   },
   {
-   "e": "chat_movil",
+   "e": "c:plano_papel/sobre=Cuidado:_trampa",
    "f": "De ahí sacó una idea: en Dark Souls, otros jugadores te dejan *mensajes* en el suelo."
   },
   {
-   "e": "fogata",
+   "e": "c:castillo/esqueleto+cartel=Tesoro_aquí",
    "f": "Te avisan de trampas o te mienten, pero nunca sabes quién te ayudó."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:plaza/hombre+mujer+nina",
    "f": "El sistema se copió en decenas de juegos."
   },
   {
-   "e": "pregunta",
+   "e": "fogata",
    "f": "Un atasco en la nieve que cambió una forma de jugar."
   },
   {

@@ -4,15 +4,15 @@ window.DATOS = {
  "gancho": "LO HIZO CASI SOLO",
  "frases": [
   {
-   "e": "campo",
+   "e": "c:feria/nina:salta+globo",
    "f": "RollerCoaster Tycoon: construyes un parque de atracciones y ves a la gente divertirse… o vomitar."
   },
   {
-   "e": "teclado",
+   "e": "c:plano_cuadros/hombre+portatil",
    "f": "Lo programó casi entero *una sola persona*, Chris Sawyer."
   },
   {
-   "e": "ordenador_viejo",
+   "e": "c:plano_neon/ordenador=MOV_AX",
    "f": "Y en *lenguaje ensamblador*, uno de los más difíciles que hay."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Por eso iba rapidísimo incluso en ordenadores muy normales."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:plano_rayos/grafica",
    "f": "Fue uno de los juegos de ordenador más vendidos de su época."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_cielo/globo+globo+hombre:saluda",
    "f": "Un parque entero, construido por un hombre y su teclado."
   },
   {

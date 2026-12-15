@@ -8,7 +8,7 @@ window.DATOS = {
    "f": "Este juego de Microsoft salió en *1982*, tres años antes que el primer Windows."
   },
   {
-   "e": "cielo",
+   "e": "c:aeropuerto/hombre:saluda+avion",
    "f": "La idea era sencilla: volar un avión como si fuera de verdad."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Alguien había escrito mal un dato en un mapa de internet, y el juego se lo creyó."
   },
   {
-   "e": "pregunta",
+   "e": "c:azotea/turista+camara",
    "f": "Los jugadores volaban hasta allí solo para hacerse fotos con el edificio fantasma."
   },
   {

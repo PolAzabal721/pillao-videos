@@ -4,15 +4,15 @@ window.DATOS = {
  "gancho": "HECHO EN LA URSS",
  "frases": [
   {
-   "e": "ordenador_viejo",
+   "e": "c:nieve_pueblo/cientifico+ordenador",
    "f": "1984. Moscú. Un ingeniero de la Academia de Ciencias, Alexei Pajitnov, programa un juego de piezas."
   },
   {
-   "e": "dados",
+   "e": "c:plano_neon/arcade=PIEZAS",
    "f": "Siete piezas que caen y hay que encajar."
   },
   {
-   "e": "titular",
+   "e": "disquete",
    "f": "Se copió por toda la Unión Soviética, sin que él cobrara nada."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Los derechos eran del Estado, y varias empresas se pelearon por ellos."
   },
   {
-   "e": "consola_portatil",
+   "e": "c:plano_cuadros/consola:grande",
    "f": "Al final acabó en la Game Boy, y se vendió por todo el mundo."
   },
   {
-   "e": "pregunta",
+   "e": "nieve",
    "f": "El juego más famoso de la historia nació donde menos te lo esperas."
   },
   {

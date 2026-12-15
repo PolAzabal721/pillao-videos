@@ -4,19 +4,19 @@ window.DATOS = {
  "gancho": "IBA A SER PARA MAC",
  "frases": [
   {
-   "e": "titular",
+   "e": "c:plano_neon/hombre:saluda+microfono",
    "f": "1999. En una presentación de Apple, Steve Jobs enseña un juego nuevo: *Halo*."
   },
   {
-   "e": "ordenador_viejo",
+   "e": "c:plano_cuadros/ordenador=MAC",
    "f": "Al principio iba a ser de estrategia, y para ordenadores Mac."
   },
   {
-   "e": "monedas",
+   "e": "c:plano_rayas/dinero+sobre=Comprado",
    "f": "Pero al año siguiente, Microsoft compró el estudio."
   },
   {
-   "e": "consola_nueva",
+   "e": "c:plano_rayos/consola:grande",
    "f": "Y Halo salió como juego estrella de la primera Xbox."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Se convirtió en la saga más famosa de Microsoft."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_puntos/llave:grande",
    "f": "El juego que Apple presentó y Microsoft se quedó."
   },
   {

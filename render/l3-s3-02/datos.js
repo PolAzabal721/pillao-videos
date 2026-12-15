@@ -8,7 +8,7 @@ window.DATOS = {
    "f": "Un arqueólogo con sombrero explorando tumbas. Así empezó la idea de Tomb Raider."
   },
   {
-   "e": "sello",
+   "e": "c:plano_papel/sello=COPIA",
    "f": "Pero se parecía *demasiado a Indiana Jones*."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Lara acabó en portadas de revistas que ni hablaban de videojuegos."
   },
   {
-   "e": "calendario",
+   "e": "c:templo/mujer:saluda",
    "f": "Casi 30 años después, la saga sigue sacando juegos."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_rayos/bombilla",
    "f": "El cambio de última hora que creó a una de las heroínas más famosas."
   },
   {

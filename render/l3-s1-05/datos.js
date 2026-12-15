@@ -1,7 +1,7 @@
 window.DATOS = {
  "id": "s1-05",
  "tipo": "historia",
- "gancho": "TRES PALABRAS",
+ "gancho": "3 PALABRAS QUE DAN MIEDO",
  "frases": [
   {
    "e": "submarino",
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "Durante todo el juego, una voz amable por la radio te va guiando."
   },
   {
-   "e": "lupa",
+   "e": "c:plano_puntos/dice=¿Serías_tan_amable?",
    "f": "Siempre te pide las cosas con la misma frase: *«¿serías tan amable?»*."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Y cuando descubres por qué, el juego te da la vuelta entera."
   },
   {
-   "e": "pregunta",
+   "e": "secreto",
    "f": "Desde 2007, tres palabras que ningún jugador ha vuelto a oír igual."
   },
   {

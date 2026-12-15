@@ -4,11 +4,11 @@ window.DATOS = {
  "gancho": "ANUNCIADO Y A LA VENTA YA",
  "frases": [
   {
-   "e": "titular",
+   "e": "c:escenario/hombre:saluda+microfono",
    "f": "Junio de 2015. Bethesda anuncia Fallout 4."
   },
   {
-   "e": "calendario",
+   "e": "c:plano_papel/cartel=Noviembre",
    "f": "Y en lugar de hacer esperar años, dice que sale *en noviembre de ese mismo año*."
   },
   {
@@ -16,15 +16,15 @@ window.DATOS = {
    "f": "Solo unos meses de espera desde el anuncio."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:plano_neon/grafica",
    "f": "Fue uno de los juegos más vendidos de ese año."
   },
   {
-   "e": "desierto_noche",
+   "e": "c:desierto/hombre+perro",
    "f": "Explorar Boston destruida, con tu perro, buscando a tu hijo."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_neon/microfono:grande",
    "f": "Una forma de anunciar juegos que muchos querrían que se copiara."
   },
   {

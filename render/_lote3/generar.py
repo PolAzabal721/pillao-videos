@@ -60,20 +60,27 @@ HTML = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}canvas{display:block}</style></head>
 <body><canvas id="c" width="1080" height="1920"></canvas>
 <div style="position:absolute;left:-99px;font:900 10px 'Inter Display'">.<span style="font:800 10px Inter">.</span><span style="font:700 10px 'DejaVu Sans Mono'">.</span></div>
-<script src="datos.js"></script><script src="voz.js"></script><script src="motor.js"></script><script src="escenas.js"></script><script src="montaje.js"></script></body></html>"""
+<script src="datos.js"></script><script src="voz.js"></script><script src="motor.js"></script><script src="escenas.js"></script><script src="comp.js"></script><script src="montaje.js"></script></body></html>"""
 
+PROPIOS = {'valve': 'Valve', 'windows': 'Windows', 'gta': 'GTA', 'nes': 'NES', 'popopo': 'Popopo', 'flash': 'Flash', 'bafta': 'BAFTA', 'urss': 'URSS', 'mac': 'Mac',
+           'congreso': 'Congreso', 'puck-man': 'Puck-Man', 'nasa': 'NASA', 'half-life': 'Half-Life', 'pete': 'Pete', 'x': 'X'}
+def frase_gancho(g):
+    out = []
+    for w in g.lower().split(" "):
+        core = w.strip("¿?¡!.,:…"); out.append(w.replace(core, PROPIOS[core]) if core in PROPIOS else w)
+    s = " ".join(out); return re.sub(r"^([¿¡…]*)(\w)", lambda m: m.group(1) + m.group(2).upper(), s)
+try:
+    sys.path.insert(0, AQUI); from reparto import R as REPARTO
+except Exception: REPARTO = {}
 def textoPublicacion(v, js):
-    j0 = js[0]
+    g = (REPARTO.get(v["id"], (None,))[0]) or v["gancho"]
     if v["tipo"] == "ab":
         tit = " o ".join(j["titulo"] for j in js)
-        return (f"{v['gancho'].capitalize()} 👀\n\n{tit}: ¿cuál eliges? Te leo en comentarios 👇\n\n"
-                + "".join(f"🎮 {j['titulo']}: hoy desde {j['precio']} en {j['tienda']}.\n" for j in js)
-                + "\n💸 Compara precios de cualquier juego en Pillao (enlace en la bio).\n\n#videojuegos #gaming #gamer #aob #queprefieres #juegosbaratos #fyp #parati")
-    resumen = " ".join(re.sub(r"\*", "", f["f"]) for f in v["frases"][:3])
-    return (f"{v['gancho'].capitalize()} 🤯\n\n🔥 CHOLLO DE HOY: {j0['titulo']}{' para ' + j0['plat'] if j0.get('plat') else ''} a {j0['precio']} en {j0['tienda']}. 🎮\n\n"
-            f"{resumen}\n\n⏳ La oferta puede acabarse pronto.\n\n💸 ¿Quieres saber dónde está más barato cualquier juego? Compáralo en Pillao, el comparador de precios de videojuegos.\n\n"
-            f"📲 Y en mi Telegram te aviso de las ofertas en cuanto salen.\n\nLos dos enlaces están en mi bio 👆\n\n¿Lo sabías? Cuéntamelo en los comentarios 👇\n"
-            f"#videojuegos #historiasgaming #curiosidades #chollo #ofertas #gaming #juegosbaratos #gamer #fyp #parati")
+        return (f"{frase_gancho(g)} 👀\n\n{tit}: ¿cuál eliges? Te leo en comentarios 👇\n\n"
+                "📚 Más historias y curiosidades de videojuegos en pillaojuegos.com\n\n#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati")
+    limpio = [re.sub(r"\*", "", f["f"]) for f in v["frases"]]
+    return (f"{frase_gancho(g)} 🤯\n\n{' '.join(limpio[:3])}\n\n{limpio[-1]}\n\n¿Lo sabías? Cuéntamelo en los comentarios 👇\n\n"
+            "📚 Más historias y curiosidades de videojuegos en pillaojuegos.com\n\n#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati")
 
 for sem in SEMANAS:
     textos = [f"# Semana {sem}: textos para TikTok e Instagram\n"]

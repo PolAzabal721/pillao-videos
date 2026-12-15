@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "MONO PERO INQUIETANTE",
  "frases": [
   {
-   "e": "bosque",
+   "e": "c:pantanal/bicho+fantasma",
    "f": "Dos juegos que parecen tiernos… hasta que no."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: *DREDGE*, un pescador que saca del mar cosas que no deberían existir."
   },
   {
-   "e": "linterna",
+   "e": "c:azotea/gato",
    "f": "Se hace de noche."
   },
   {

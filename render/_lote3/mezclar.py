@@ -3,7 +3,7 @@
 Uso (en la carpeta del proyecto): python3 ../_lote3/mezclar.py video.mp4 salida.mp4"""
 import json, os, subprocess, sys, glob, hashlib
 v, sal = sys.argv[1], sys.argv[2]; AQUI = os.path.dirname(os.path.abspath(__file__)); SFX = os.path.join(AQUI, "..", "_comun", "sfx2")
-t0 = json.load(open("t0.json")); voces = sorted(glob.glob("voz/*.mp3")); dat = open("datos.js").read()
+t0 = json.load(open("t0.json")); voces = sorted(glob.glob("voz/*.mp3"))[:len(t0)]; dat = open("datos.js").read()
 sem = int(hashlib.md5(os.path.basename(os.getcwd()).encode()).hexdigest(), 16)
 tipo = "ab" if '"tipo": "ab"' in dat else "historia"
 txt = dat.lower()

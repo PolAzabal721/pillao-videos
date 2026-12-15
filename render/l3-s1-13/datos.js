@@ -12,7 +12,7 @@ window.DATOS = {
    "f": "En Steam llegó a tener *más de 1,3 millones* de personas jugando a la vez."
   },
   {
-   "e": "servidores",
+   "e": "c:plano_rayos/medalla:grande",
    "f": "Una de las cifras más altas de la historia de Steam."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Pero en ordenador iba fatal y las reseñas se hundieron."
   },
   {
-   "e": "herramientas",
+   "e": "laboratorio",
    "f": "Capcom se pasó meses arreglando el rendimiento."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_fuego/ordenador=95_ºC",
    "f": "Un juego de cazar monstruos donde el monstruo más difícil era tu tarjeta gráfica."
   },
   {

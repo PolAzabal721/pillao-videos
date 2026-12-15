@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "¿EL MÁS BONITO O EL MÁS DIFÍCIL?",
  "frases": [
   {
-   "e": "nieve",
+   "e": "c:cima/hombre",
    "f": "Te toca pasarte un juego de plataformas y no puedes dejarlo a medias."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: *Celeste*, subir una montaña muriendo cientos de veces."
   },
   {
-   "e": "contador",
+   "e": "c:plano_puntos/cartel=Muertes:_0",
    "f": "El contador de muertes empieza en cero."
   },
   {

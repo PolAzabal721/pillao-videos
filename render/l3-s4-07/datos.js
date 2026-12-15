@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "SALIÓ DE UN JARDÍN",
  "frases": [
   {
-   "e": "bosque",
+   "e": "c:jardin/abuelo+regadera",
    "f": "A Shigeru Miyamoto, el creador de Mario y Zelda, le encanta la jardinería."
   },
   {
-   "e": "lupa",
+   "e": "c:plano_cielo/brote:grande",
    "f": "Mirando de cerca su jardín, se imaginó un mundo diminuto entre las plantas."
   },
   {
-   "e": "planeta",
+   "e": "planeta_alien",
    "f": "Así nació Pikmin: un astronauta del tamaño de una moneda en un planeta lleno de criaturas."
   },
   {
-   "e": "herramientas",
+   "e": "c:plano_cuadros/brote+brote+caja",
    "f": "Tú mandas a los Pikmin a cargar cosas, pelear y construir."
   },
   {
-   "e": "calendario",
+   "e": "c:plano_papel/cartel=4",
    "f": "La saga ya va por su cuarta entrega."
   },
   {
-   "e": "pregunta",
+   "e": "c:granja/granjero+regadera",
    "f": "Un juego entero salido de un rato regando plantas."
   },
   {

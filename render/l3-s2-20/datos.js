@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: buceador de día y cocinero de sushi de noche en *Dave the Diver*."
   },
   {
-   "e": "isla",
+   "e": "c:submarino_fondo/buzo+gema",
    "f": "Los dos pagan bien."
   },
   {

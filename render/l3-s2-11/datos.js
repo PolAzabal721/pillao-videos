@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "TODO EMPEZÓ CON UNA FOTO",
  "frases": [
   {
-   "e": "campo",
+   "e": "c:plano_papel/camara+ganso",
    "f": "Un estudio de Melbourne vio una foto de archivo de *un ganso*."
   },
   {
-   "e": "dibujo_infantil",
+   "e": "c:plano_puntos/ganso:grande+piensa=¿Y_si...?",
    "f": "Y pensaron: ¿y si el juego fuera ser ese ganso… y molestar a todo el mundo?"
   },
   {
-   "e": "casa_noche",
+   "e": "c:jardin/abuelo:miedo+ganso",
    "f": "Robas cosas, asustas a vecinos y les arruinas el día."
   },
   {
-   "e": "trofeo",
+   "e": "c:escenario/ganso+trofeo",
    "f": "Ganó el premio a *juego del año* en los DICE de 2020."
   },
   {
-   "e": "grafica_sube",
+   "e": "chat_movil",
    "f": "Y se convirtió en un meme mundial."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_rayos/ganso:grande=VILLANO",
    "f": "El villano del juego eres tú. Y tienes plumas."
   },
   {

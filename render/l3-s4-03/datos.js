@@ -12,19 +12,19 @@ window.DATOS = {
    "f": "Y además se podía jugar por internet, contra gente de todo el mundo."
   },
   {
-   "e": "herramientas",
+   "e": "c:plano_neon/engranaje",
    "f": "Lo más importante: dejaron que los jugadores lo modificaran."
   },
   {
-   "e": "ordenador_viejo",
+   "e": "c:plano_cuadros/ordenador=MOTOR",
    "f": "Un estudio nuevo cogió su motor gráfico, lo cambió a fondo… y creó Half-Life."
   },
   {
-   "e": "caminos",
+   "e": "c:plano_puntos/brote+brote+brote",
    "f": "De ahí salieron Counter-Strike y Team Fortress."
   },
   {
-   "e": "pregunta",
+   "e": "planeta",
    "f": "Medio mundo de los shooters salió de un solo juego."
   },
   {

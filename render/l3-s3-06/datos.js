@@ -4,19 +4,19 @@ window.DATOS = {
  "gancho": "LLEGÓ AL CONGRESO",
  "frases": [
   {
-   "e": "consola_retro",
+   "e": "c:recreativos/chico:sorpresa",
    "f": "1992. Mortal Kombat llega a los salones recreativos con algo nuevo: *sangre*."
   },
   {
-   "e": "titular",
+   "e": "c:plaza/mujer+abogado+cartel=¡PROHIBIDLO!",
    "f": "Padres y políticos de Estados Unidos ponen el grito en el cielo."
   },
   {
-   "e": "juzgado",
+   "e": "banco",
    "f": "El tema llegó hasta el Congreso, junto a otros juegos violentos."
   },
   {
-   "e": "sello",
+   "e": "c:plano_papel/sello=+18",
    "f": "Como resultado, se creó un sistema para poner *edad recomendada* a los juegos."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Esa etiqueta de edad que ves en cada caja nació, en parte, por este juego."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_fuego/calavera",
    "f": "Y la saga sigue sacando juegos más de 30 años después."
   },
   {

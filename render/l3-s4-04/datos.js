@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "ENFERMEDADES INVENTADAS",
  "frases": [
   {
-   "e": "laboratorio",
+   "e": "c:hospital/doctor+cama",
    "f": "En Theme Hospital diriges un hospital… con enfermedades que no existen."
   },
   {
-   "e": "burbuja",
+   "e": "c:plano_puntos/globo:grande",
    "f": "Como la *cabeza hinchada*: el remedio es pincharla y volver a inflarla a su tamaño."
   },
   {
-   "e": "dibujo_infantil",
+   "e": "c:plano_neon/hombre:baila",
    "f": "O pacientes que se creen que son Elvis."
   },
   {
-   "e": "monedas",
+   "e": "c:hospital/doctor:miedo+hombre+mujer+chico",
    "f": "Y si no das abasto, tus pacientes se mueren o se van… y pierdes dinero."
   },
   {
-   "e": "maquina_tiempo",
+   "e": "c:plano_rayas/cama",
    "f": "Años después, parte de sus creadores hicieron una especie de secuela: *Two Point Hospital*."
   },
   {
-   "e": "pregunta",
+   "e": "c:hospital/payaso:baila+doctor",
    "f": "Un juego de medicina en el que nada es serio."
   },
   {

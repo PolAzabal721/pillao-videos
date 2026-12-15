@@ -4,11 +4,11 @@ window.DATOS = {
  "gancho": "3 EUROS Y UN BAFTA",
  "frases": [
   {
-   "e": "maquina_tiempo",
+   "e": "c:recreativos/hombre",
    "f": "Su creador, Luca Galante, venía de hacer máquinas tragaperras."
   },
   {
-   "e": "teclado",
+   "e": "c:cocina/hombre+portatil",
    "f": "Un día decidió hacer un juego pequeño, con gráficos sencillos, a ratos."
   },
   {
@@ -16,15 +16,15 @@ window.DATOS = {
    "f": "Lo puso a la venta por *unos 3 euros*."
   },
   {
-   "e": "grafica_sube",
+   "e": "chat_movil",
    "f": "Se hizo viral, y miles de juegos empezaron a copiar su fórmula."
   },
   {
-   "e": "trofeo",
+   "e": "c:plano_rayos/medalla:grande",
    "f": "En 2023 ganó el *BAFTA* al mejor juego."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_neon/arcade=SIN_APUESTAS",
    "f": "Lo aprendido haciendo tragaperras, usado para algo que engancha… pero sin apostar."
   },
   {

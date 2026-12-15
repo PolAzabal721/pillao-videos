@@ -4,15 +4,15 @@ window.DATOS = {
  "gancho": "TU TRABAJO: DECIR NO",
  "frases": [
   {
-   "e": "banco",
+   "e": "c:aduana/policia",
    "f": "En este juego eres un funcionario de aduanas en un país inventado, Arstotzka."
   },
   {
-   "e": "lupa",
+   "e": "c:plano_papel/pasaporte:grande",
    "f": "Revisas pasaportes y decides quién entra y quién no."
   },
   {
-   "e": "sello",
+   "e": "c:plano_rayas/sello=DENEGADO",
    "f": "*Aprobado* o *denegado*."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Pero tu familia pasa hambre si fallas, y cada persona tiene su historia."
   },
   {
-   "e": "estudio_lejano",
+   "e": "c:aduana/turista+maleta",
    "f": "Su creador, Lucas Pope, se inspiró en los controles de pasaporte de sus viajes."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_puntos/hombre:triste+sello",
    "f": "Un juego de sellar papeles que te hace sentir culpable."
   },
   {

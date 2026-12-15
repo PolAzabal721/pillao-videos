@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "ELIGE COMPAÑERO",
  "frases": [
   {
-   "e": "sofa",
+   "e": "pantalla_partida",
    "f": "Split Fiction solo se puede jugar *en pareja*: dos personas, una pantalla partida."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: con tu mejor amigo. Más risas… y más gritos."
   },
   {
-   "e": "pantalla_partida",
+   "e": "c:cima/hombre:miedo+mujer:miedo",
    "f": "Hay saltos donde uno depende del otro, y si falla uno, caéis los dos."
   },
   {

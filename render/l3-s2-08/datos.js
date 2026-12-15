@@ -1,30 +1,30 @@
 window.DATOS = {
  "id": "s2-08",
  "tipo": "historia",
- "gancho": "CINCO PERSONAS",
+ "gancho": "5 PERSONAS CONTRA LA INDUSTRIA",
  "frases": [
   {
-   "e": "bosque",
+   "e": "c:nieve_pueblo/hombre+mujer+chico",
    "f": "Valheim lo hizo un estudio sueco de *cinco personas*."
   },
   {
-   "e": "fogata",
+   "e": "c:cima/vikingo:saluda+hacha",
    "f": "Vikingos, construir casas y sobrevivir con amigos."
   },
   {
-   "e": "contador",
+   "e": "c:plano_cuadros/dinero:grande",
    "f": "En su primer mes vendió *5 millones* de copias."
   },
   {
-   "e": "servidores",
+   "e": "rascacielos",
    "f": "Más de lo que muchos estudios enormes venden en años."
   },
   {
-   "e": "grafica_sube",
+   "e": "herramientas",
    "f": "Y eso que estaba en acceso anticipado, sin terminar."
   },
   {
-   "e": "pregunta",
+   "e": "c:castillo/vikingo:salta+escudo",
    "f": "Cinco personas contra la industria entera."
   },
   {

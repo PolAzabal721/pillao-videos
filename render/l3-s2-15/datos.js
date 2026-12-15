@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "MORIR 1.000 VECES",
  "frases": [
   {
-   "e": "maquina_tiempo",
+   "e": "c:plano_fuego/calavera:grande",
    "f": "Tienes que morir mil veces para pasarte un juego. Eliges cuál."
   },
   {

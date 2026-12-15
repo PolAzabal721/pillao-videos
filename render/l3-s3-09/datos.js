@@ -8,23 +8,23 @@ window.DATOS = {
    "f": "En Factorio construyes fábricas enormes que se montan solas."
   },
   {
-   "e": "reloj",
+   "e": "c:plano_rayas/reloj",
    "f": "Es tan adictivo que la gente pierde *cientos de horas* sin darse cuenta."
   },
   {
-   "e": "sello",
+   "e": "c:tienda/cartel=SIN_REBAJAS",
    "f": "Y sus creadores, de la República Checa, tienen una norma: en su tienda oficial *nunca lo rebajan*."
   },
   {
-   "e": "monedas",
+   "e": "c:playa/turista+cartel=0_%_DTO",
    "f": "Ni en verano, ni en Navidad, ni en el Black Friday."
   },
   {
-   "e": "caja_regalo",
+   "e": "lupa",
    "f": "Por eso mucha gente lo busca en tiendas de claves."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_rayos/escudo:grande",
    "f": "Un estudio pequeño que se plantó ante las rebajas."
   },
   {

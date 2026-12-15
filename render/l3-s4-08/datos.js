@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "AYUDÓ A LOS PIRATAS",
  "frases": [
   {
-   "e": "ciudad_noche",
+   "e": "c:azotea/hombre+hacker",
    "f": "Hotline Miami lo hicieron *dos personas* de Suecia."
   },
   {
-   "e": "teclado",
+   "e": "c:plano_neon/portatil",
    "f": "Con un programa sencillo para hacer juegos."
   },
   {
-   "e": "ladron",
+   "e": "c:cubierta/pirata+portatil",
    "f": "Al salir, se filtró en páginas pirata."
   },
   {
-   "e": "chat_movil",
+   "e": "c:plano_puntos/hacker+dice:¿Os_ayudo?",
    "f": "Y uno de sus creadores fue a esas páginas… pero no a quejarse: a *ayudar a arreglar fallos*."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:plano_rayas/corazon",
    "f": "Mucha gente acabó comprándolo después."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_cuadros/pirata:sorpresa",
    "f": "La reacción más rara de un creador ante la piratería."
   },
   {

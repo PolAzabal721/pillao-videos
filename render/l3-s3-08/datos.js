@@ -8,11 +8,11 @@ window.DATOS = {
    "f": "Kerbal Space Program lo hizo una empresa de marketing de México, sin experiencia en juegos."
   },
   {
-   "e": "cohete",
+   "e": "c:taller/robot+cohete",
    "f": "Construyes cohetes con piezas y los lanzas con unos muñequitos verdes."
   },
   {
-   "e": "planeta",
+   "e": "c:luna/astronauta+cohete",
    "f": "Y la física es tan real que para llegar a órbita tienes que aprender de verdad."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Ingenieros de la NASA reconocieron jugarlo, y hasta colaboraron en una actualización."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:aula/nina+pizarra=F_=_m_·_a",
    "f": "Mucha gente dice que aprendió física espacial gracias a él."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_espacio/bicho:grande",
    "f": "Un juego de muñecos verdes que enseña más que una clase."
   },
   {

@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "GTA EN UNA NES",
  "frases": [
   {
-   "e": "ordenador_viejo",
+   "e": "c:plano_cuadros/ordenador=GTA?",
    "f": "Un chaval canadiense se propuso algo imposible: meter *GTA III* en una Nintendo de los ochenta."
   },
   {
@@ -12,7 +12,7 @@ window.DATOS = {
    "f": "Lo llamó *Grand Theftendo*, y lo programó en sus ratos libres."
   },
   {
-   "e": "calendario",
+   "e": "maquina_tiempo",
    "f": "Le llevó años, y el proyecto acabó convirtiéndose en su propio juego."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Años después lo sacó también para MS-DOS, en disquetes."
   },
   {
-   "e": "pregunta",
+   "e": "c:recreativos/chico:baila",
    "f": "Empezó como un capricho y acabó siendo su trabajo."
   },
   {

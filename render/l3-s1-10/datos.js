@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "Y pensó: ¿y si los bichos pudieran *pasar de una consola a otra*?"
   },
   {
-   "e": "secreto",
+   "e": "c:plano_espacio/gema:grande",
    "f": "En el primer juego, un programador escondió a escondidas un Pokémon extra: *Mew*."
   },
   {
-   "e": "pregunta",
+   "e": "corona",
    "f": "De cazar bichos en un campo a la saga que más dinero ha ganado del mundo."
   },
   {

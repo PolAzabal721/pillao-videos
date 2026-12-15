@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "LOS FALLOS ERAN A PROPÓSITO",
  "frases": [
   {
-   "e": "oficina",
+   "e": "c:taller/hombre+cientifico",
    "f": "Goat Simulator nació como una broma en una competición interna del estudio."
   },
   {
@@ -12,19 +12,19 @@ window.DATOS = {
    "f": "Estaba lleno de fallos, y decidieron *dejarlos* porque eran graciosos."
   },
   {
-   "e": "grafica_sube",
+   "e": "c:tienda/chico:salta+caja",
    "f": "Lo publicaron así… y vendió millones."
   },
   {
-   "e": "calendario",
+   "e": "c:plano_cuadros/cartel=Parte_2...",
    "f": "Años después sacaron la secuela."
   },
   {
-   "e": "contador",
+   "e": "c:plano_puntos/cartel=¿Y_el_2?",
    "f": "Y se saltaron el número dos: la llamaron directamente *Goat Simulator 3*."
   },
   {
-   "e": "pregunta",
+   "e": "c:feria/payaso:baila",
    "f": "Un juego que nunca se tomó en serio a sí mismo."
   },
   {

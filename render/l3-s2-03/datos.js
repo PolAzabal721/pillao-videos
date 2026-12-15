@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "UN JUEGO SIN OBJETIVO",
  "frases": [
   {
-   "e": "garaje",
+   "e": "c:plano_puntos/ordenador=???",
    "f": "Garry Newman hizo un mod para Half-Life 2 en el que no había que hacer *nada*."
   },
   {
-   "e": "herramientas",
+   "e": "c:plano_cielo/coche+cohete",
    "f": "Solo coger objetos, pegarlos, ponerles cohetes y ver qué pasaba."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_papel/libro=Misiones:_0",
    "f": "Sin misiones, sin enemigos, sin final."
   },
   {
-   "e": "grafica_sube",
+   "e": "dibujo_infantil",
    "f": "La gente se volvió loca creando cosas, y lo convirtió en un juego de pago."
   },
   {
-   "e": "contador",
+   "e": "c:plano_rayos/pila_oro:grande",
    "f": "Ha vendido *más de 20 millones* de copias."
   },
   {
-   "e": "ciudad_crece",
+   "e": "c:bosque_noche/hombre+hacha",
    "f": "Y con ese dinero, Garry hizo después Rust."
   },
   {

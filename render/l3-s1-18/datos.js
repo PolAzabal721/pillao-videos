@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "SOLO CABE UNO",
  "frases": [
   {
-   "e": "consola_nueva",
+   "e": "caja_regalo",
    "f": "Te regalan una Switch 2, pero solo cabe un juego en la caja."
   },
   {

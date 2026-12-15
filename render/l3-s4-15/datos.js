@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "EL JEFE MÁS DIFÍCIL",
  "frases": [
   {
-   "e": "llamas",
+   "e": "c:plano_fuego/esqueleto",
    "f": "Tienes que pasarte un jefe imposible. Si no, no sales de casa."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: *Lies of P*, Pinocho en una ciudad oscura llena de marionetas."
   },
   {
-   "e": "contador",
+   "e": "c:plano_puntos/cartel=Intentos:_0",
    "f": "Intentos: cero, de momento."
   },
   {

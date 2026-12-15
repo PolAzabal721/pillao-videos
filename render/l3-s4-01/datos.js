@@ -4,27 +4,27 @@ window.DATOS = {
  "gancho": "14 AÑOS ESPERANDO",
  "frases": [
   {
-   "e": "calendario",
+   "e": "c:plano_cuadros/cartel=1997",
    "f": "1997. Anuncian Duke Nukem Forever."
   },
   {
-   "e": "reloj_arena",
+   "e": "c:plano_rayas/engranaje:grande",
    "f": "Pasan los años y el juego no sale. Cambian de motor gráfico varias veces y lo empiezan casi de cero."
   },
   {
-   "e": "titular",
+   "e": "c:plano_puntos/payaso:baila",
    "f": "Se convirtió en el chiste de la industria: el juego que *nunca* iba a salir."
   },
   {
-   "e": "pantalla_error",
+   "e": "oficina_noche",
    "f": "El estudio original acabó cerrando por el camino."
   },
   {
-   "e": "caja_regalo",
+   "e": "c:plano_cuadros/caja:grande",
    "f": "Hasta que en *2011*, otro estudio lo terminó y lo sacó a la venta."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_rayas/hombre:triste",
    "f": "Catorce años de espera. ¿Valió la pena? Las notas dijeron que no mucho."
   },
   {

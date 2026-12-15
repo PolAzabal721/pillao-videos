@@ -4,19 +4,19 @@ window.DATOS = {
  "gancho": "IBA A LLAMARSE PETE",
  "frases": [
   {
-   "e": "isla",
+   "e": "c:desierto/fuego",
    "f": "Un pequeño dragón morado que va rescatando a otros dragones."
   },
   {
-   "e": "ficha",
+   "e": "c:plano_papel/cartel=PETE",
    "f": "En el estudio, Insomniac, al principio se llamaba *Pete*."
   },
   {
-   "e": "juzgado",
+   "e": "c:plano_puntos/abogado+sobre=Aviso_legal",
    "f": "Pero ya existía una película de Disney con un dragón llamado Pete, y temían problemas legales."
   },
   {
-   "e": "sello",
+   "e": "c:plano_rayas/sello=SPYRO",
    "f": "Así que lo cambiaron por *Spyro*."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Y en 2018 los tres primeros juegos se rehicieron enteros."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_rayos/huevo",
    "f": "Un nombre cambiado por culpa de otro dragón."
   },
   {

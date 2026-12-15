@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "TE DAN UN EDIFICIO",
  "frases": [
   {
-   "e": "rascacielos",
+   "e": "c:ascensor/jefe",
    "f": "Te dan un edificio vacío y tienes que dirigirlo."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: una cárcel en *Prison Architect*, intentando que nadie se escape."
   },
   {
-   "e": "secreto",
+   "e": "c:plano_puntos/llave:grande",
    "f": "Las llaves ya son tuyas."
   },
   {

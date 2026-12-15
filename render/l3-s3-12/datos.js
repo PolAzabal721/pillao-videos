@@ -12,7 +12,7 @@ window.DATOS = {
    "f": "El protagonista se llama *Isaac Clarke*."
   },
   {
-   "e": "titular",
+   "e": "c:museo/libro=Asimov+libro=Clarke",
    "f": "Y no es casualidad: es por dos escritores de ciencia ficción, *Isaac* Asimov y Arthur C. *Clarke*."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "En Dead Space, a los enemigos no les das en la cabeza: les cortas las extremidades."
   },
   {
-   "e": "monedas",
+   "e": "zombis",
    "f": "Hoy el remake está a precio de risa."
   },
   {
-   "e": "pregunta",
+   "e": "c:plano_espacio/calavera",
    "f": "Ciencia ficción clásica… convertida en terror."
   },
   {

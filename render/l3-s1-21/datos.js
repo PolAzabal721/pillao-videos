@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "¿ESPADA O GUITARRA?",
  "frases": [
   {
-   "e": "puerta_magica",
+   "e": "c:aeropuerto/mujer:saluda+maleta",
    "f": "Te mandan a vivir dentro de un juego durante un mes."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: pelear al ritmo de la música en *Hi-Fi Rush*, con una guitarra como arma."
   },
   {
-   "e": "reloj_arena",
+   "e": "c:plano_rayas/maleta:grande",
    "f": "La maleta ya está hecha."
   },
   {

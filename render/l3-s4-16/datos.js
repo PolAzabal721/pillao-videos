@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "TU COLONIA, TUS REGLAS",
  "frases": [
   {
-   "e": "planeta_alien",
+   "e": "c:luna/astronauta+astronauta+robot",
    "f": "Llegas a un planeta nuevo con un puñado de colonos."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: *Oxygen Not Included*, bajo tierra, controlando hasta el último gramo de oxígeno."
   },
   {
-   "e": "reloj_arena",
+   "e": "c:nieve_pueblo/perro",
    "f": "El primer invierno se acerca."
   },
   {

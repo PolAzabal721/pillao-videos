@@ -4,19 +4,19 @@ window.DATOS = {
  "gancho": "PULSA X PARA…",
  "frases": [
   {
-   "e": "ciudad_noche",
+   "e": "c:metro/hombre:miedo",
    "f": "Heavy Rain es un thriller muy serio: un padre busca a su hijo desaparecido."
   },
   {
-   "e": "ficha",
+   "e": "c:plano_papel/chico=JASON",
    "f": "El hijo se llama *Jason*."
   },
   {
-   "e": "chat_movil",
+   "e": "c:plano_puntos/consola:grande",
    "f": "En una escena, pulsas un botón para llamarle, una y otra vez."
   },
   {
-   "e": "titular",
+   "e": "c:plano_cuadros/telefono=X_X_X_X",
    "f": "Y la gente lo convirtió en un meme: *«Press X to Jason»*."
   },
   {
@@ -24,7 +24,7 @@ window.DATOS = {
    "f": "Aun así, el juego vendió millones y emocionó a muchísima gente."
   },
   {
-   "e": "pregunta",
+   "e": "c:pantanal/hombre:triste+nube_lluvia",
    "f": "Un drama que internet recuerda por un botón."
   },
   {

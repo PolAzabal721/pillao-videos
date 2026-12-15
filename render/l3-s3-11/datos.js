@@ -4,15 +4,15 @@ window.DATOS = {
  "gancho": "GRABÓ A SU HERMANO",
  "frases": [
   {
-   "e": "ordenador_viejo",
+   "e": "c:plano_cuadros/ordenador=1989",
    "f": "1989. Jordan Mechner quiere que su príncipe se mueva como una persona de verdad."
   },
   {
-   "e": "pantalla_partida",
+   "e": "c:rodaje/chico:salta+camara",
    "f": "Así que graba en vídeo a *su hermano pequeño* corriendo, saltando y trepando."
   },
   {
-   "e": "dibujo_infantil",
+   "e": "c:plano_papel/pizarra",
    "f": "Y calca sus movimientos, fotograma a fotograma, para animar al personaje."
   },
   {
@@ -20,11 +20,11 @@ window.DATOS = {
    "f": "El resultado era tan fluido que parecía imposible para la época."
   },
   {
-   "e": "reloj_arena",
+   "e": "c:plano_espacio/reloj:grande",
    "f": "Años después, Las Arenas del Tiempo añadió el poder de *rebobinar* tus errores."
   },
   {
-   "e": "pregunta",
+   "e": "c:desierto/chico:salta",
    "f": "Todo empezó con un hermano corriendo delante de una cámara."
   },
   {

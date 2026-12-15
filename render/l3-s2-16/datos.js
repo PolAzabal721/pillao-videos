@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: en un bosque de *The Forest*, donde alguien te observa entre los árboles."
   },
   {
-   "e": "reloj",
+   "e": "c:plano_rayas/reloj:grande",
    "f": "Tienes cinco segundos."
   },
   {

@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "DISPARAR Y NO PENSAR",
  "frases": [
   {
-   "e": "volcan",
+   "e": "c:plano_rayas/exclamacion",
    "f": "Hoy toca desconectar: dispara a todo lo que se mueva."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: *Wolfenstein The New Order*, en una historia alternativa de los años sesenta."
   },
   {
-   "e": "velocimetro",
+   "e": "c:plano_cuadros/tele=VOL_100",
    "f": "El volumen, al máximo."
   },
   {

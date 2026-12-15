@@ -4,7 +4,7 @@ window.DATOS = {
  "gancho": "¿FRÍO O FÁBRICAS?",
  "frases": [
   {
-   "e": "nieve",
+   "e": "c:plano_papel/sobre=Oferta_de_trabajo",
    "f": "Te ofrecen dos trabajos para el resto de tu vida."
   },
   {
@@ -16,7 +16,7 @@ window.DATOS = {
    "f": "B: ingeniero en otro planeta en *Satisfactory*, construyendo fábricas gigantes."
   },
   {
-   "e": "reloj",
+   "e": "c:plano_rayas/reloj",
    "f": "Tienes que decidir hoy."
   },
   {
