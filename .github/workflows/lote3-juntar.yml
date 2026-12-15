@@ -1,0 +1,54 @@
+name: Lote 3 - juntar vídeos
+on:
+  workflow_call:
+    inputs:
+      proyectos: {type: string, required: true}
+      run_id: {type: string, required: true}
+  workflow_dispatch:
+    inputs:
+      proyectos: {description: "semanaN", required: true}
+      run_id: {description: "Id de la ejecución de grabar", required: true}
+concurrency:
+  group: lote3-juntar
+  cancel-in-progress: false
+jobs:
+  juntar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: video-*
+          path: vids
+          merge-multiple: true
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Zip y publicación de la semana
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LISTA: ${{ inputs.proyectos }}
+        run: |
+          ls vids | wc -l
+          case "$LISTA" in semana*)
+            n="${LISTA#semana}"; d="Pillao Juegos semana $n"; mkdir -p "$d"
+            for f in vids/l3-s${n}-*.mp4; do b=$(basename "$f" .mp4); cp "$f" "$d/${b#l3-}.mp4"; done
+            cp "render/_lote3/textos/semana$n.md" "$d/Textos para publicar.md" 2>/dev/null || true
+            zip -qr "Pillao-Juegos-semana-$n.zip" "$d"
+            gh release delete "lote3-semana$n" --yes --cleanup-tag 2>/dev/null || true
+            gh release create "lote3-semana$n" "Pillao-Juegos-semana-$n.zip" --title "Pillao Juegos · semana $n (21 vídeos)" --notes "Vídeos y textos de la semana $n." ;;
+          esac
+      - name: Copia en la rama salida-lote3 (para revisar)
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            rm -rf sal
+            if git ls-remote --exit-code origin salida-lote3 >/dev/null; then git clone -q --depth 1 -b salida-lote3 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sal
+            else mkdir sal && (cd sal && git init -q -b salida-lote3 && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"); fi
+            cp vids/*.mp4 sal/ && cd sal && git add -A && (git diff --cached --quiet || git commit -qm "Vídeos: $LISTA") && git push -q origin HEAD:salida-lote3 && cd .. && break
+            cd ..; sleep $((i*7))
+          done
+        env:
+          LISTA: ${{ inputs.proyectos }}
