@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_espacio/bicho:grande",
    "f": "Un juego de muñecos verdes que enseña más que una clase."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 6 con 52 en G2A.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

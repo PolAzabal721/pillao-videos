@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:jardin/chico+nina+dice:¿Quedamos_en_mi_isla?",
    "f": "Un juego de pescar y pagar una hipoteca a un mapache se convirtió en el sitio donde quedar con los amigos."
-  },
-  {
-   "e": "precio",
-   "f": "Y si te ha picado: hoy lo tienes a 26 con 99 en Aussui.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

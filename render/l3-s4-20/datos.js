@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s4-20",
- "tipo": "ab",
- "gancho": "¿CAPITÁN O EMPERADOR?",
+ "tipo": "historia",
+ "gancho": "CINCO AÑOS PARA UN JUEGO",
  "frases": [
   {
-   "e": "c:plano_espacio/ovni",
-   "f": "La galaxia necesita a alguien al mando."
+   "e": "c:plano_papel/portatil",
+   "f": "Phil Fish pasó *cinco años* haciendo Fez."
   },
   {
-   "e": "comparativa",
-   "f": "A: capitán de una nave en *Mass Effect*, tomando decisiones que cambian la historia."
+   "e": "c:plano_cuadros/caja:grande",
+   "f": "Un juego en 2D donde puedes *girar el mundo* y descubrir que en realidad es 3D."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: emperador de una civilización entera en *Stellaris*."
+   "e": "c:rodaje/hombre+camara",
+   "f": "Su historia salió en un documental sobre creadores de juegos independientes."
   },
   {
-   "e": "corona",
-   "f": "Solo hay un puesto libre."
+   "e": "c:plano_rayos/trofeo",
+   "f": "Fez salió en 2012 y fue un éxito."
   },
   {
-   "e": "ab",
-   "f": "¿Cuál aceptas? ¿A o B?"
+   "e": "c:plano_rayas/sello=CANCELADO",
+   "f": "Pero después de una pelea en redes, Phil Fish canceló la segunda parte."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Mass Effect Legendary Edition está hoy a 7 con 78, y Stellaris a 10 con 14.",
-   "pausa": 0.6
+   "e": "c:plano_puntos/interrogacion:grande",
+   "f": "Un juego lleno de secretos que algunos todavía no han resuelto."
   }
  ],
  "juegos": [
   {
-   "titulo": "Mass Effect Legendary Edition",
-   "precio": "7,78 €",
-   "tienda": "Yuplay",
+   "titulo": "FEZ",
+   "precio": "5,28 €",
+   "tienda": "Kinguin",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Stellaris",
-   "precio": "10,14 €",
-   "tienda": "Yuplay",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

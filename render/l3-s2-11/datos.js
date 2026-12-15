@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_rayos/ganso:grande=VILLANO",
    "f": "El villano del juego eres tú. Y tienes plumas."
-  },
-  {
-   "e": "precio",
-   "f": "Si te lo quieres pillar, está a 7 con 19 en Epic Games Store.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

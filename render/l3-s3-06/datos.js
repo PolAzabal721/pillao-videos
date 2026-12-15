@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_fuego/calavera",
    "f": "Y la saga sigue sacando juegos más de 30 años después."
-  },
-  {
-   "e": "precio",
-   "f": "Si te lo quieres pillar, está a 6 con 30 en Green Man Gaming.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

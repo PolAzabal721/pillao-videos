@@ -22,11 +22,6 @@ window.DATOS = {
   {
    "e": "c:plano_cielo/corazon:grande",
    "f": "Treinta años después sigue siendo la bola rosa más querida de Nintendo."
-  },
-  {
-   "e": "precio",
-   "f": "Y si te ha picado: hoy lo tienes a 32 con 98 en MediaMarkt.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

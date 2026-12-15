@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s4-17",
- "tipo": "ab",
- "gancho": "TE DAN UN EDIFICIO",
+ "tipo": "historia",
+ "gancho": "CAMBIA EL MANDO DE SITIO",
  "frases": [
   {
-   "e": "c:ascensor/jefe",
-   "f": "Te dan un edificio vacío y tienes que dirigirlo."
+   "e": "c:plano_neon/ninja",
+   "f": "1998. Metal Gear Solid tiene un jefe que lee la mente: *Psycho Mantis*."
   },
   {
-   "e": "comparativa",
-   "f": "A: un hospital en *Two Point Hospital*, con enfermedades absurdas."
+   "e": "c:plano_cuadros/consola:grande",
+   "f": "Te dice a qué otros juegos has jugado mirando tu tarjeta de memoria."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: una cárcel en *Prison Architect*, intentando que nadie se escape."
+   "e": "c:plano_rayas/dice=Sé_lo_que_piensas",
+   "f": "Y esquiva todos tus golpes, porque *sabe lo que vas a pulsar*."
   },
   {
-   "e": "c:plano_puntos/llave:grande",
-   "f": "Las llaves ya son tuyas."
+   "e": "c:salon/chico:sorpresa+consola",
+   "f": "La solución: conectar el mando en el *segundo puerto* de la consola."
   },
   {
-   "e": "ab",
-   "f": "¿Qué diriges? ¿A o B?"
+   "e": "c:plano_puntos/bombilla:grande",
+   "f": "Así ya no puede leerte."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Two Point Hospital está hoy a 4 con 49, y Prison Architect a 5 con 39.",
-   "pausa": 0.6
+   "e": "c:plano_rayos/interrogacion",
+   "f": "Un jefe que rompía la cuarta pared."
   }
  ],
  "juegos": [
   {
-   "titulo": "Two Point Hospital",
-   "precio": "4,49 €",
-   "tienda": "GOG",
+   "titulo": "METAL GEAR SOLID: MASTER COLLECTION Vol.1",
+   "precio": "20,43 €",
+   "tienda": "Gamivo",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Prison Architect",
-   "precio": "5,39 €",
-   "tienda": "Loaded",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

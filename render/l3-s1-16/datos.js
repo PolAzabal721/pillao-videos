@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s1-16",
- "tipo": "ab",
- "gancho": "¿DÓNDE TE ESCONDES?",
+ "tipo": "historia",
+ "gancho": "HECHO EN 4 DÍAS",
  "frases": [
   {
-   "e": "casa_noche",
-   "f": "Es medianoche. Se va la luz y tienes que pasar la noche dentro de un videojuego de terror."
+   "e": "c:cima/nina:saluda",
+   "f": "Una chica quiere subir a lo más alto de una montaña."
   },
   {
-   "e": "comparativa",
-   "f": "Puerta A: el mundo de *Resident Evil Requiem*. Hay zombis, pero también hay armas."
+   "e": "c:plano_cuadros/reloj:grande",
+   "f": "La primera versión de Celeste se hizo en *solo cuatro días*, para un concurso de juegos."
   },
   {
-   "e": "comparativa_b",
-   "f": "Puerta B: el pueblo japonés de *Silent Hill f*. Casi sin armas, y la niebla esconde cosas peores."
+   "e": "c:plano_neon/ordenador=PICO-8",
+   "f": "Y en una consola de fantasía con una pantalla diminuta."
   },
   {
-   "e": "linterna",
-   "f": "Tu linterna parpadea."
+   "e": "c:plano_puntos/nina:miedo",
+   "f": "Con los años se convirtió en un juego completo que habla de la *ansiedad*."
   },
   {
-   "e": "ab",
-   "f": "¿Qué puerta abres? ¿A o B?"
+   "e": "c:plano_rayos/estrella:grande",
+   "f": "Y aunque es muy difícil, tiene un modo de ayuda para que nadie se quede fuera."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Resident Evil Requiem está hoy a 23 con 98, y SILENT HILL f a 22 con 79.",
-   "pausa": 0.6
+   "e": "c:cima/nina:salta+estrella",
+   "f": "Una montaña que en realidad era un juego sobre no rendirse."
   }
  ],
  "juegos": [
   {
-   "titulo": "Resident Evil Requiem",
-   "precio": "23,98 €",
+   "titulo": "Celeste",
+   "precio": "2,50 €",
    "tienda": "Yuplay",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "SILENT HILL f",
-   "precio": "22,79 €",
-   "tienda": "Loaded",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

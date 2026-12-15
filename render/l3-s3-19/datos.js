@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s3-19",
- "tipo": "ab",
- "gancho": "CARRERA ILEGAL",
+ "tipo": "historia",
+ "gancho": "LE LLAMARON DEL GOBIERNO",
  "frases": [
   {
-   "e": "carretera",
-   "f": "Medianoche. Te retan a una carrera por toda la ciudad."
+   "e": "c:plano_neon/bicho:grande",
+   "f": "En Plague Inc. eres un virus, y tu objetivo es infectar al mundo entero."
   },
   {
-   "e": "comparativa",
-   "f": "A: *Need for Speed Heat*, con la policía persiguiéndote toda la noche."
+   "e": "c:plano_puntos/hombre+portatil",
+   "f": "Lo creó un programador inglés en sus ratos libres."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: *Burnout Paradise*, donde estrellarte a lo bestia es parte de la diversión."
+   "e": "c:hospital/doctor+cientifico",
+   "f": "El juego era tan realista que en 2013 la agencia de salud de Estados Unidos le invitó a dar una charla."
   },
   {
-   "e": "velocimetro",
-   "f": "El semáforo se pone en verde."
+   "e": "c:plano_papel/sobre=Invitación",
+   "f": "Querían usarlo para explicar cómo se propagan las enfermedades."
   },
   {
-   "e": "ab",
-   "f": "¿En cuál corres? ¿A o B?"
+   "e": "c:plano_rayos/grafica",
+   "f": "Y en 2020 volvió a lo más alto de las tiendas, por razones obvias."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Need for Speed Heat está hoy a 13 con 27, y Burnout Paradise Remastered a 4 con 99.",
-   "pausa": 0.6
+   "e": "c:plano_cuadros/bicho",
+   "f": "Un juego de destruir el mundo que acabó ayudando a entenderlo."
   }
  ],
  "juegos": [
   {
-   "titulo": "Need for Speed Heat",
-   "precio": "13,27 €",
-   "tienda": "G2A",
+   "titulo": "Plague Inc: Evolved",
+   "precio": "5,79 €",
+   "tienda": "Instant Gaming",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Burnout Paradise Remastered",
-   "precio": "4,99 €",
-   "tienda": "Epic Games Store",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

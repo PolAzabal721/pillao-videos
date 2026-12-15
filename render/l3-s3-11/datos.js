@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:desierto/chico:salta",
    "f": "Todo empezó con un hermano corriendo delante de una cámara."
-  },
-  {
-   "e": "precio",
-   "f": "Y está a 1 con 41 en Kinguin, por si acaso.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

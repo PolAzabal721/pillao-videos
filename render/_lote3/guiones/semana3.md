@@ -126,58 +126,66 @@ gancho: TODO EMPEZÓ EN UN ASCENSOR
 - calendario | Más de veinte años después, la historia sigue y nadie la entiende del todo.
 - pregunta | Una charla de ascensor convertida en una saga.
 
-## s3-15 | ab | ori-and-the-will-of-the-wisps,celeste | PC
-gancho: ¿EL MÁS BONITO O EL MÁS DIFÍCIL?
-- nieve | Te toca pasarte un juego de plataformas y no puedes dejarlo a medias.
-- comparativa | A: *Ori and the Will of the Wisps*, precioso, emocionante… y con alguna persecución que te hará sudar.
-- comparativa_b | B: *Celeste*, subir una montaña muriendo cientos de veces.
-- contador | El contador de muertes empieza en cero.
-- ab | ¿Cuál eliges? ¿A o B?
+## s3-15 | historia | dwarf-fortress | PC
+gancho: GRATIS DURANTE 16 AÑOS
+- c:castillo/abuelo+abuelo | Dos hermanos, Tarn y Zach Adams, llevan casi toda la vida haciendo el mismo juego.
+- c:plano_papel/cartel=GRATIS | Dwarf Fortress estuvo *gratis durante dieciséis años*, con gráficos hechos de letras.
+- c:plano_neon/ordenador=@_#_% | Y aun así era uno de los juegos más complejos que existen.
+- c:hospital/doctor+abuelo | En 2022 lo pusieron a la venta en Steam, con gráficos nuevos, entre otras cosas para pagar gastos médicos de uno de ellos.
+- c:plano_rayos/pila_oro:grande | Se vendió muchísimo en pocas semanas.
+- c:plano_cuadros/corazon | Los fans llevaban años esperando para darles las gracias.
 
-## s3-16 | ab | anno-117-pax-romana,age-of-mythology-retold | PC
-gancho: ¿EMPERADOR O DIOS?
-- maquina_tiempo | Viajas al pasado y te dan poder absoluto. Pero solo uno.
-- comparativa | A: gobernar una ciudad romana en *Anno 117*, con comercio, pan y circo.
-- comparativa_b | B: mandar ejércitos con monstruos y dioses en *Age of Mythology Retold*.
-- corona | La corona ya está esperando.
-- ab | ¿Qué eliges? ¿A o B?
+## s3-16 | historia | sleeping-dogs-definitive-edition | PC
+gancho: LO SALVARON DE LA BASURA
+- c:callejon/policia | Un policía infiltrado en las mafias de Hong Kong.
+- c:plano_papel/libro=True_Crime | Al principio se llamaba True Crime: Hong Kong.
+- c:plano_rayas/sello=CANCELADO | En 2011, la empresa que lo pagaba *lo canceló*, casi terminado.
+- c:despacho/jefe+dinero | Meses después, otra empresa compró el juego y le cambió el nombre.
+- c:plano_neon/coche | Salió como Sleeping Dogs, y a la gente le encantó.
+- c:plano_rayos/corazon | Un juego cancelado que acabó siendo de culto.
 
-## s3-17 | ab | lethal-company,r-e-p-o | PC
-gancho: ¿QUÉ TRABAJO COGES?
-- pasillo_oscuro | Dos trabajos de recoger chatarra con tus amigos. Los dos acaban mal.
-- comparativa | A: en *Lethal Company*, sacando chatarra de lunas abandonadas con monstruos.
-- comparativa_b | B: en *R.E.P.O.*, sacando objetos frágiles de casas encantadas sin romper nada.
-- linterna | Tu linterna tiene la batería al 10 por ciento.
-- ab | ¿Con cuál te juegas la vida? ¿A o B?
+## s3-17 | historia | l-a-noire | PC
+gancho: LAS CARAS NO MIENTEN
+- c:rodaje/hombre+camara | Para L.A. Noire grabaron a los actores con *32 cámaras* alrededor de la cara.
+- c:plano_neon/camara:grande | Así cada gesto pasaba al juego tal cual.
+- c:despacho/policia+jefe:miedo | Y eso era clave: interrogas sospechosos y tienes que *pillarles mintiendo* por la cara.
+- c:plano_puntos/lupa | Un parpadeo, una mirada a otro lado… y ya sabes que esconde algo.
+- c:plano_rayas/sello=CERRADO | El juego vendió bien, pero el estudio que lo hizo cerró poco después.
+- c:plano_cuadros/interrogacion | Un juego entero basado en leer caras.
 
-## s3-18 | ab | hitman-world-of-assassination,dishonored-2 | PC
-gancho: NADIE PUEDE VERTE
-- ciudad_noche | Tienes una misión: entrar y salir sin que nadie te vea.
-- comparativa | A: como el agente 47 en *Hitman*, disfrazándote de quien haga falta.
-- comparativa_b | B: con poderes en *Dishonored 2*, teletransportándote por los tejados.
-- reloj | La fiesta empieza en diez minutos.
-- ab | ¿Cómo lo haces? ¿A o B?
+## s3-18 | historia | mount-blade-warband | PC
+gancho: UN MATRIMONIO Y UN JUEGO
+- c:salon/hombre+mujer | Un matrimonio de Turquía decidió hacer un juego en casa.
+- c:plano_cuadros/espada | Batallas medievales a caballo, sin magia ni dragones.
+- c:plano_papel/cartel=Versión_de_prueba | Lo vendían por internet *antes de terminarlo*, y con ese dinero seguían haciéndolo.
+- c:castillo/rey+vikingo | Así nació Mount & Blade, donde puedes ser soldado, mercenario o rey.
+- c:plano_rayos/pila_oro | Hoy su estudio tiene cientos de trabajadores.
+- c:plano_rayas/corazon | Todo empezó en el salón de una casa.
 
-## s3-19 | ab | need-for-speed-heat,burnout-paradise-remastered | PC
-gancho: CARRERA ILEGAL
-- carretera | Medianoche. Te retan a una carrera por toda la ciudad.
-- comparativa | A: *Need for Speed Heat*, con la policía persiguiéndote toda la noche.
-- comparativa_b | B: *Burnout Paradise*, donde estrellarte a lo bestia es parte de la diversión.
-- velocimetro | El semáforo se pone en verde.
-- ab | ¿En cuál corres? ¿A o B?
+## s3-19 | historia | plague-inc-evolved | PC
+gancho: LE LLAMARON DEL GOBIERNO
+- c:plano_neon/bicho:grande | En Plague Inc. eres un virus, y tu objetivo es infectar al mundo entero.
+- c:plano_puntos/hombre+portatil | Lo creó un programador inglés en sus ratos libres.
+- c:hospital/doctor+cientifico | El juego era tan realista que en 2013 la agencia de salud de Estados Unidos le invitó a dar una charla.
+- c:plano_papel/sobre=Invitación | Querían usarlo para explicar cómo se propagan las enfermedades.
+- c:plano_rayos/grafica | Y en 2020 volvió a lo más alto de las tiendas, por razones obvias.
+- c:plano_cuadros/bicho | Un juego de destruir el mundo que acabó ayudando a entenderlo.
 
-## s3-20 | ab | dragon-ball-sparking-zero,naruto-x-boruto-ultimate-ninja-storm-connections | PC
-gancho: ¿KI O CHAKRA?
-- volcan | Te dan un poder para siempre, pero solo de un mundo.
-- comparativa | A: luchar como en *Dragon Ball Sparking Zero*, volando y lanzando ondas de energía.
-- comparativa_b | B: luchar como en *Naruto Storm Connections*, con técnicas ninja.
-- llamas | El combate empieza ya.
-- ab | ¿Qué poder te quedas? ¿A o B?
+## s3-20 | historia | dayz | PC
+gancho: UN MOD SALVÓ A OTRO JUEGO
+- c:bosque_noche/zombi | 2012. Un mod de zombis para un juego militar llamado ARMA 2.
+- c:plano_neon/hombre=Dean_Hall | Lo hizo Dean Hall, un neozelandés que había estado en el ejército.
+- c:plano_rayos/grafica | El mod se hizo tan famoso que ARMA 2, un juego de hacía años, se puso entre *los más vendidos de Steam*.
+- c:plano_cuadros/caja:grande | Solo para poder jugar al mod.
+- c:sotano/zombi+hombre:miedo | Acabó siendo un juego propio, DayZ, e inspiró juegos como Rust.
+- c:plano_papel/brote+brote | Un mod que creó un género entero.
 
-## s3-21 | ab | persona-5-royal,nier-automata | PC
-gancho: UNA VIDA DOBLE
-- ciudad_noche | Puedes vivir dentro de un juego japonés durante un año entero.
-- comparativa | A: estudiante de día y ladrón de corazones de noche en *Persona 5 Royal*.
-- comparativa_b | B: androide luchando por la humanidad en un mundo en ruinas en *NieR Automata*.
-- reloj_arena | Solo tienes un año.
-- ab | ¿Qué vida eliges? ¿A o B?
+## s3-21 | historia | black-mesa | PC
+gancho: 14 AÑOS REHACIENDO UN JUEGO
+- c:plano_cuadros/ordenador=2004 | 2004. Un grupo de fans decide rehacer Half-Life entero, por amor al juego.
+- c:oficina_abierta/hombre+mujer+chico | Sin cobrar, en su tiempo libre.
+- c:plano_papel/sello=APROBADO | Valve les dejó *venderlo*, algo que casi nunca pasa.
+- c:plano_cuadros/reloj:grande | La versión completa no salió hasta *2020*.
+- c:plano_neon/estrella | Para muchos, está a la altura del original.
+- c:plano_rayos/corazon | Catorce años de trabajo de fans.
+

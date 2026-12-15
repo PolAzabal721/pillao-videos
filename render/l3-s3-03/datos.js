@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_cuadros/claqueta:grande",
    "f": "Unas 30 horas de juego… en una sola toma."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 14 con 39 en Loaded.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

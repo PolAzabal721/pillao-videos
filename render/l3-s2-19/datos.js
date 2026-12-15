@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s2-19",
- "tipo": "ab",
- "gancho": "¿MAR O ESPACIO?",
+ "tipo": "historia",
+ "gancho": "ERA UNA DEMO",
  "frases": [
   {
-   "e": "puerta_magica",
-   "f": "Dos puertas. Detrás de cada una, un viaje sin fin."
+   "e": "c:plano_neon/ordenador=X-ISLE",
+   "f": "Crytek, un estudio alemán, hizo una demo para presumir de gráficos."
   },
   {
-   "e": "comparativa",
-   "f": "A: pirata en *Sea of Thieves*, con tu barco, tu tripulación y tesoros enterrados."
+   "e": "c:playa/turista+cartel=X-ISLE",
+   "f": "Una isla tropical llena de árboles, agua y luz, como nunca se había visto."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: piloto en *Elite Dangerous*, con tu nave y una galaxia del tamaño de la real."
+   "e": "c:plano_cuadros/dinero:grande",
+   "f": "Ubisoft la vio y decidió convertirla en juego."
   },
   {
-   "e": "c:plano_espacio/cohete",
-   "f": "Solo puedes cruzar una."
+   "e": "c:plano_rayos/consola:grande",
+   "f": "Así nació Far Cry, en 2004."
   },
   {
-   "e": "ab",
-   "f": "¿Cuál abres? ¿A o B?"
+   "e": "c:desierto/cowboy+coche",
+   "f": "Hoy es una saga de mundos abiertos con villanos inolvidables."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Sea of Thieves: 2026 Edition está hoy a 12 con 01, y Elite Dangerous a 3 con 99.",
-   "pausa": 0.6
+   "e": "c:plano_cielo/avion",
+   "f": "Empezó como un anuncio de tarjetas gráficas."
   }
  ],
  "juegos": [
   {
-   "titulo": "Sea of Thieves: 2026 Edition",
-   "precio": "12,01 €",
-   "tienda": "Gamivo",
+   "titulo": "Far Cry",
+   "precio": "2,16 €",
+   "tienda": "Kinguin",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Elite Dangerous",
-   "precio": "3,99 €",
-   "tienda": "Loaded",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:campo_futbol/hombre:salta+trofeo",
    "f": "El juego que se quedó a un punto… y luego ganó por goleada."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 2 con 42 en Driffle.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

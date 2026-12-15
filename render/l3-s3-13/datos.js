@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_cuadros/gato:grande",
    "f": "El público más fiel de este juego tenía cuatro patas."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 9 con 47 en Gamivo.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

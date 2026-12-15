@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:pantanal/hombre:triste+nube_lluvia",
    "f": "Un drama que internet recuerda por un botón."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 1 con 59 en Loaded.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

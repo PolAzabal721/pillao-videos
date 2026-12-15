@@ -129,58 +129,66 @@ gancho: SE LLAMABA POPOPO
 - paleta_color | Ah, y en la primera Game Boy no se sabía de qué color era: la pantalla era verde.
 - pregunta | Treinta años después sigue siendo la bola rosa más querida de Nintendo.
 
-## s1-15 | ab | the-legend-of-zelda-breath-of-the-wild,the-legend-of-zelda-tears-of-the-kingdom | Switch
-gancho: SOLO UNO. PARA SIEMPRE.
-- puerta_magica | Te despiertas en una sala blanca y una voz te dice: «solo podrás jugar a un juego el resto de tu vida».
-- comparativa | A un lado, *Breath of the Wild*: el mundo abierto que lo cambió todo.
-- comparativa_b | Al otro, *Tears of the Kingdom*: el mismo mundo, pero con islas en el cielo y construir lo que quieras.
-- reloj | La voz cuenta hasta tres.
-- ab | ¿Cuál eliges? ¿A o B? Te leo en comentarios.
+## s1-15 | historia | hades | PC
+gancho: UN PREMIO QUE NINGÚN JUEGO TENÍA
+- c:plano_papel/libro=Premio_Hugo | Los premios Hugo son de los más importantes de la ciencia ficción y la fantasía.
+- c:museo/abuelo+libro | Durante décadas se los llevaron libros, películas y series.
+- c:plano_neon/consola:grande | Hasta que en *2021* lo ganó, por primera vez, *un videojuego*.
+- c:plano_fuego/calavera | Era Hades: un príncipe intentando escapar del inframundo griego, muriendo una y otra vez.
+- c:plano_rayas/libro=Cada_muerte,_más_historia | Lo especial es que cada vez que mueres, la historia avanza y los dioses te dicen algo nuevo.
+- c:escenario/hombre:salta+trofeo | Un juego donde perder es la forma de seguir leyendo.
 
-## s1-16 | ab | resident-evil-requiem,silent-hill-f | PC
-gancho: ¿DÓNDE TE ESCONDES?
-- pasillo_oscuro | Es medianoche. Se va la luz y tienes que pasar la noche dentro de un videojuego de terror.
-- comparativa | Puerta A: el mundo de *Resident Evil Requiem*. Hay zombis, pero también hay armas.
-- comparativa_b | Puerta B: el pueblo japonés de *Silent Hill f*. Casi sin armas, y la niebla esconde cosas peores.
-- linterna | Tu linterna parpadea.
-- ab | ¿Qué puerta abres? ¿A o B?
+## s1-16 | historia | celeste | PC
+gancho: HECHO EN 4 DÍAS
+- c:cima/nina:saluda | Una chica quiere subir a lo más alto de una montaña.
+- c:plano_cuadros/reloj:grande | La primera versión de Celeste se hizo en *solo cuatro días*, para un concurso de juegos.
+- c:plano_neon/ordenador=PICO-8 | Y en una consola de fantasía con una pantalla diminuta.
+- c:plano_puntos/nina:miedo | Con los años se convirtió en un juego completo que habla de la *ansiedad*.
+- c:plano_rayos/estrella:grande | Y aunque es muy difícil, tiene un modo de ayuda para que nadie se quede fuera.
+- c:cima/nina:salta+estrella | Una montaña que en realidad era un juego sobre no rendirse.
 
-## s1-17 | ab | euro-truck-simulator-2,forza-horizon-6 | PC
-gancho: 10 HORAS AL VOLANTE
-- carretera | Te ofrecen dos trabajos de diez horas al volante.
-- comparativa | A: llevar un camión por Europa en *Euro Truck Simulator 2*, sin prisa, con la radio puesta.
-- comparativa_b | B: correr por las montañas de Japón en *Forza Horizon 6*, a toda velocidad.
-- velocimetro | El sueldo es el mismo.
-- ab | ¿Cuál coges? ¿A o B?
+## s1-17 | historia | ftl-faster-than-light | PC
+gancho: PIDIERON 10.000. LES DIERON 20 VECES MÁS
+- c:plano_espacio/cohete | Dos amigos querían hacer un juego de naves espaciales.
+- c:plano_papel/cartel=Meta:_10.000_$ | En 2012 pidieron *10.000 dólares* en Kickstarter para poder terminarlo.
+- c:plano_rayos/pila_oro:grande | Consiguieron *unos 200.000*.
+- c:luna/astronauta:miedo+ovni | En FTL llevas una nave que huye de una flota rebelde, y todo puede salir mal en cualquier momento.
+- c:plano_fuego/fuego | Un incendio, una puerta abierta al vacío… y adiós a tu tripulación.
+- c:plano_puntos/hombre:salta+hombre:baila | Dos amigos, una idea pequeña y miles de personas que creyeron en ellos.
 
-## s1-18 | ab | mario-kart-world,donkey-kong-bananza | Switch 2
-gancho: SOLO CABE UNO
-- consola_nueva | Te regalan una Switch 2, pero solo cabe un juego en la caja.
-- comparativa | A: *Mario Kart World*, para picarte con todo el mundo.
-- comparativa_b | B: *Donkey Kong Bananza*, para romper montañas a puñetazos tú solo.
-- caja_regalo | El lazo ya está puesto.
-- ab | ¿Cuál metes en la caja? ¿A o B?
+## s1-18 | historia | elite-dangerous | PC
+gancho: 8 GALAXIAS EN 22 KB
+- c:plano_cuadros/ordenador=1984 | 1984. Dos estudiantes de Cambridge hacen un juego de naves espaciales.
+- c:plano_espacio/gema:grande | Querían meter *ocho galaxias* en un ordenador con muy poca memoria.
+- c:plano_neon/engranaje | Así que no guardaron los planetas: los *generaba una fórmula* cada vez que llegabas.
+- c:plano_papel/sobre=22_KB | Todo el juego ocupaba unos *22 kilobytes*. Menos que una foto de tu móvil.
+- c:luna/astronauta:saluda+cohete | Hoy su heredero, Elite Dangerous, tiene la Vía Láctea a tamaño real: *400.000 millones* de estrellas.
+- c:plano_espacio/ovni | Y la mayoría siguen sin que nadie las haya visitado.
 
-## s1-19 | ab | split-fiction | PC
-gancho: ELIGE COMPAÑERO
-- sofa | Split Fiction solo se puede jugar *en pareja*: dos personas, una pantalla partida.
-- comparativa | A: lo juegas con tu pareja. Más bonito… y más peligro de discusión.
-- comparativa_b | B: con tu mejor amigo. Más risas… y más gritos.
-- pantalla_partida | Hay saltos donde uno depende del otro, y si falla uno, caéis los dos.
-- ab | ¿Con quién lo juegas? ¿A o B? Etiquétale.
+## s1-19 | historia | portal | PC
+gancho: UNOS ESTUDIANTES Y UNA PISTOLA
+- c:aula/chico+chico+nina | Unos estudiantes de una universidad de videojuegos hicieron un proyecto de clase.
+- c:plano_neon/hombre:saluda | Un juego en el que podías abrir *dos puertas* en las paredes y pasar de una a otra.
+- c:oficina_abierta/jefe+chico:sorpresa | Valve lo vio y los contrató a todos.
+- c:plano_puntos/robot | De ahí salió Portal, con una inteligencia artificial que te promete *una tarta* si superas las pruebas.
+- c:plano_rayos/tarta:grande | Spoiler: *la tarta es mentira*.
+- c:plano_cuadros/interrogacion | Un trabajo de clase convertido en uno de los mejores juegos de puzles de la historia.
 
-## s1-20 | ab | assassin-s-creed-valhalla,red-dead-redemption-2 | PC
-gancho: ¿VIKINGO O VAQUERO?
-- maquina_tiempo | Una máquina del tiempo te deja escoger dónde vivir un año.
-- comparativa | A: la Inglaterra de los vikingos de *Assassin's Creed Valhalla*: barcos, saqueos y frío.
-- comparativa_b | B: el salvaje oeste de *Red Dead Redemption 2*: tu caballo, una fogata y forajidos.
-- fogata | No hay vuelta atrás hasta pasado el año.
-- ab | ¿A dónde vas? ¿A o B?
+## s1-20 | historia | doom | PC
+gancho: ¿Y EN TU NEVERA?
+- c:plano_fuego/calavera | 1993. Sale Doom y cambia los juegos de disparos.
+- c:plano_neon/hombre:saluda | Sus creadores hicieron algo muy raro: compartieron el código para que cualquiera pudiera tocarlo.
+- c:cocina/hombre:sorpresa | Desde entonces, la gente ha metido Doom en *de todo*: neveras, calculadoras, impresoras…
+- c:plano_puntos/telefono=DOOM | Hasta en la pantallita de un test de embarazo.
+- c:plano_rayas/dice=¿Pero_corre_el_Doom? | En internet ya es una pregunta fija con cada aparato nuevo: *¿pero corre el Doom?*
+- c:plano_cuadros/estrella | Más de 30 años después, sigue apareciendo donde menos te lo esperas.
 
-## s1-21 | ab | tunic,hi-fi-rush | PC
-gancho: ¿ESPADA O GUITARRA?
-- puerta_magica | Te mandan a vivir dentro de un juego durante un mes.
-- comparativa | A: un zorrito con espada en *Tunic*, en un mundo lleno de secretos que nadie te explica.
-- comparativa_b | B: pelear al ritmo de la música en *Hi-Fi Rush*, con una guitarra como arma.
-- reloj_arena | La maleta ya está hecha.
-- ab | ¿Adónde vas? ¿A o B?
+## s1-21 | historia | hi-fi-rush | PC
+gancho: ANUNCIADO Y A LA VENTA EL MISMO DÍA
+- c:plano_neon/microfono:grande | Enero de 2023. En una presentación de Xbox enseñan un juego que nadie conocía.
+- c:plano_rayas/cartel=¡YA_DISPONIBLE! | Y al acabar dicen: *ya está a la venta*. Hoy mismo.
+- c:plano_puntos/guitarra:grande | Hi-Fi Rush: un chico con una guitarra que pelea al ritmo de la música.
+- c:salon/gamer:baila+tele | Sin anuncios previos, sin esperas, y fue un éxito.
+- c:oficina_abierta/jefe:triste+caja | Aun así, en 2024 cerraron el estudio que lo hizo.
+- c:plano_rayos/corazon:grande | Meses después, otra empresa lo compró y lo salvó.
+

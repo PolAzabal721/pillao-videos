@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plaza/hombre+cartel=GRATIS",
    "f": "Regalarlo fue la mejor publicidad que podían pagar."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 3 con 53 en Yuplay.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

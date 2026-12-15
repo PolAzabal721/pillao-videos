@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:bar/hombre:baila+mujer:baila",
    "f": "Todo por un mote que se les escapó en una reunión."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 17 con 13 en Gamivo.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

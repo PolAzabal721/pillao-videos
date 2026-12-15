@@ -98,7 +98,7 @@ for sem in SEMANAS:
             fr = f"Por cierto: {js[0]['titulo']} está hoy a {js[0]['voz']}" + (f", y {js[1]['titulo']} a {js[1]['voz']}." if len(js) > 1 else ".")
         else:
             fr = FRASE_H[(k * 5 + int(sem)) % len(FRASE_H)].format(p=js[0]["voz"], t=js[0]["tienda"])
-        frases.append(dict(e="precio", f=fr, pausa=.6))
+        pass  # sin frase de precio (Pol no quiere promoción en los vídeos)
         for i, j in enumerate(js): j["img"] = f"portada{i}.jpg"
         slug = "l3-" + v["id"]; carp = os.path.join(RENDER, slug); os.makedirs(carp, exist_ok=True)
         datos = dict(id=v["id"], tipo=v["tipo"], gancho=v["gancho"], frases=frases, juegos=[{x: j[x] for x in ("titulo", "precio", "tienda", "plat", "img")} for j in js])

@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:recreativos/chico:baila",
    "f": "Empezó como un capricho y acabó siendo su trabajo."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 3 con 61 en Kinguin.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

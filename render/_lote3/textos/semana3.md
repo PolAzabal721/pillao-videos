@@ -227,83 +227,111 @@ Una charla de ascensor convertida en una saga.
 ## s3-15.mp4
 
 ```
-¿El más bonito o el más difícil? 👀
+Gratis durante 16 años 🤯
 
-Ori and the Will of the Wisps o Celeste: ¿cuál eliges? Te leo en comentarios 👇
+Dos hermanos, Tarn y Zach Adams, llevan casi toda la vida haciendo el mismo juego. Dwarf Fortress estuvo gratis durante dieciséis años, con gráficos hechos de letras. Y aun así era uno de los juegos más complejos que existen.
+
+Los fans llevaban años esperando para darles las gracias.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s3-16.mp4
 
 ```
-¿Emperador o dios? 👀
+Lo salvaron de la basura 🤯
 
-Anno 117: Pax Romana o Age of Mythology: Retold: ¿cuál eliges? Te leo en comentarios 👇
+Un policía infiltrado en las mafias de Hong Kong. Al principio se llamaba True Crime: Hong Kong. En 2011, la empresa que lo pagaba lo canceló, casi terminado.
+
+Un juego cancelado que acabó siendo de culto.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s3-17.mp4
 
 ```
-¿Qué trabajo coges? 👀
+Las caras no mienten 🤯
 
-Lethal Company o R.E.P.O.: ¿cuál eliges? Te leo en comentarios 👇
+Para L.A. Noire grabaron a los actores con 32 cámaras alrededor de la cara. Así cada gesto pasaba al juego tal cual. Y eso era clave: interrogas sospechosos y tienes que pillarles mintiendo por la cara.
+
+Un juego entero basado en leer caras.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s3-18.mp4
 
 ```
-Nadie puede verte 👀
+Un matrimonio y un juego 🤯
 
-HITMAN World of Assassination o Dishonored 2: ¿cuál eliges? Te leo en comentarios 👇
+Un matrimonio de Turquía decidió hacer un juego en casa. Batallas medievales a caballo, sin magia ni dragones. Lo vendían por internet antes de terminarlo, y con ese dinero seguían haciéndolo.
+
+Todo empezó en el salón de una casa.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s3-19.mp4
 
 ```
-Carrera ilegal 👀
+Le llamaron del gobierno 🤯
 
-Need for Speed Heat o Burnout Paradise Remastered: ¿cuál eliges? Te leo en comentarios 👇
+En Plague Inc. eres un virus, y tu objetivo es infectar al mundo entero. Lo creó un programador inglés en sus ratos libres. El juego era tan realista que en 2013 la agencia de salud de Estados Unidos le invitó a dar una charla.
+
+Un juego de destruir el mundo que acabó ayudando a entenderlo.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s3-20.mp4
 
 ```
-¿Ki o chakra? 👀
+Un mod salvó a otro juego 🤯
 
-DRAGON BALL: Sparking! ZERO o NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS: ¿cuál eliges? Te leo en comentarios 👇
+2012. Un mod de zombis para un juego militar llamado ARMA 2. Lo hizo Dean Hall, un neozelandés que había estado en el ejército. El mod se hizo tan famoso que ARMA 2, un juego de hacía años, se puso entre los más vendidos de Steam.
+
+Un mod que creó un género entero.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s3-21.mp4
 
 ```
-Una vida doble 👀
+14 años rehaciendo un juego 🤯
 
-Persona 5 Royal o NieR:Automata: ¿cuál eliges? Te leo en comentarios 👇
+2004. Un grupo de fans decide rehacer Half-Life entero, por amor al juego. Sin cobrar, en su tiempo libre. Valve les dejó venderlo, algo que casi nunca pasa.
+
+Catorce años de trabajo de fans.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```

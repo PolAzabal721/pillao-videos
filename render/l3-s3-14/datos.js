@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_neon/ascensor_botones:grande",
    "f": "Una charla de ascensor convertida en una saga."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 16 con 65 en CJS CD Keys.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

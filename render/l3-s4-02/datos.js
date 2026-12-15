@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_cuadros/abuelo",
    "f": "Y todo gracias a un casero enfadado."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 38 con 76 en MediaMarkt.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

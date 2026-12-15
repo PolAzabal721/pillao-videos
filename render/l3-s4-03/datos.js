@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "planeta",
    "f": "Medio mundo de los shooters salió de un solo juego."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 2 con 99 en Loaded.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

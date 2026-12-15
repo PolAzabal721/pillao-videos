@@ -30,11 +30,6 @@ window.DATOS = {
   {
    "e": "c:plano_rayos/trofeo:grande",
    "f": "Y Half-Life 2 salió en 2004 y cambió los juegos de disparos para siempre."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 6 con 92 en CJS CD Keys.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:hospital/hombre:ko+doctor",
    "f": "Es uno de los juegos de zombis más completos que existen: puedes morir por un arañazo."
-  },
-  {
-   "e": "precio",
-   "f": "Y si te ha picado: hoy lo tienes a 7 con 15 en Gamivo.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

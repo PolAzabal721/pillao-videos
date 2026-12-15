@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s3-21",
- "tipo": "ab",
- "gancho": "UNA VIDA DOBLE",
+ "tipo": "historia",
+ "gancho": "14 AÑOS REHACIENDO UN JUEGO",
  "frases": [
   {
-   "e": "aldea_japonesa",
-   "f": "Puedes vivir dentro de un juego japonés durante un año entero."
+   "e": "c:plano_cuadros/ordenador=2004",
+   "f": "2004. Un grupo de fans decide rehacer Half-Life entero, por amor al juego."
   },
   {
-   "e": "comparativa",
-   "f": "A: estudiante de día y ladrón de corazones de noche en *Persona 5 Royal*."
+   "e": "c:oficina_abierta/hombre+mujer+chico",
+   "f": "Sin cobrar, en su tiempo libre."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: androide luchando por la humanidad en un mundo en ruinas en *NieR Automata*."
+   "e": "c:plano_papel/sello=APROBADO",
+   "f": "Valve les dejó *venderlo*, algo que casi nunca pasa."
   },
   {
-   "e": "c:plano_papel/cartel=365_días",
-   "f": "Solo tienes un año."
+   "e": "c:plano_cuadros/reloj:grande",
+   "f": "La versión completa no salió hasta *2020*."
   },
   {
-   "e": "ab",
-   "f": "¿Qué vida eliges? ¿A o B?"
+   "e": "c:plano_neon/estrella",
+   "f": "Para muchos, está a la altura del original."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Persona 5 Royal está hoy a 11 con 06, y NieR:Automata a 12 con 44.",
-   "pausa": 0.6
+   "e": "c:plano_rayos/corazon",
+   "f": "Catorce años de trabajo de fans."
   }
  ],
  "juegos": [
   {
-   "titulo": "Persona 5 Royal",
-   "precio": "11,06 €",
+   "titulo": "Black Mesa",
+   "precio": "7,15 €",
    "tienda": "Yuplay",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "NieR:Automata",
-   "precio": "12,44 €",
-   "tienda": "Yuplay",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

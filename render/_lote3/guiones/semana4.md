@@ -126,58 +126,65 @@ gancho: ANUNCIADO Y A LA VENTA YA
 - desierto_noche | Explorar Boston destruida, con tu perro, buscando a tu hijo.
 - pregunta | Una forma de anunciar juegos que muchos querrían que se copiara.
 
-## s4-15 | ab | sekiro-shadows-die-twice-goty-edition,lies-of-p | PC
-gancho: EL JEFE MÁS DIFÍCIL
-- llamas | Tienes que pasarte un jefe imposible. Si no, no sales de casa.
-- comparativa | A: *Sekiro*, un ninja contra samuráis en el Japón antiguo.
-- comparativa_b | B: *Lies of P*, Pinocho en una ciudad oscura llena de marionetas.
-- contador | Intentos: cero, de momento.
-- ab | ¿Con cuál sufres? ¿A o B?
+## s4-15 | historia | the-stanley-parable-ultra-deluxe | PC
+gancho: EL NARRADOR SE ENFADA
+- c:oficina_abierta/hombre | Stanley trabaja en una oficina pulsando botones.
+- c:plano_neon/microfono:grande | Y una voz va narrando todo lo que haces.
+- c:plano_puntos/hombre+dice=Fue_por_la_izquierda | El narrador dice que vas por la puerta de la izquierda… y tú puedes ir por la de la derecha.
+- c:plano_rayas/dice=¡Stanley! | Y ahí el narrador se enfada contigo.
+- c:plano_cuadros/caja:grande | Empezó como un mod gratuito para Half-Life 2.
+- c:plano_rayos/hombre:saluda | Un juego entero sobre desobedecer.
 
-## s4-16 | ab | rimworld,oxygen-not-included | PC
-gancho: TU COLONIA, TUS REGLAS
-- planeta_alien | Llegas a un planeta nuevo con un puñado de colonos.
-- comparativa | A: *RimWorld*, donde cada colono tiene su carácter… y sus dramas.
-- comparativa_b | B: *Oxygen Not Included*, bajo tierra, controlando hasta el último gramo de oxígeno.
-- reloj_arena | El primer invierno se acerca.
-- ab | ¿Dónde montas tu colonia? ¿A o B?
+## s4-16 | historia | spelunky-2 | PC
+gancho: NUNCA ES LA MISMA CUEVA
+- c:plano_papel/portatil | 2008. Derek Yu saca gratis un juego de explorar cuevas.
+- c:plano_cuadros/pico | Cada vez que entras, *la cueva cambia*: el juego la monta a piezas en el momento.
+- c:sotano/esqueleto+hombre:miedo | Y si mueres, vuelves al principio.
+- c:plano_rayos/pila_oro | Se hizo tan famoso que lo rehicieron para consolas y ordenador.
+- c:plano_neon/gema:grande | Muchos juegos de ahora que cambian en cada partida beben de él.
+- c:plano_puntos/hombre+pico | Una cueva distinta para cada intento.
 
-## s4-17 | ab | two-point-hospital,prison-architect | PC
-gancho: TE DAN UN EDIFICIO
-- rascacielos | Te dan un edificio vacío y tienes que dirigirlo.
-- comparativa | A: un hospital en *Two Point Hospital*, con enfermedades absurdas.
-- comparativa_b | B: una cárcel en *Prison Architect*, intentando que nadie se escape.
-- secreto | Las llaves ya son tuyas.
-- ab | ¿Qué diriges? ¿A o B?
+## s4-17 | historia | metal-gear-solid-master-collection-vol-1 | PC
+gancho: CAMBIA EL MANDO DE SITIO
+- c:plano_neon/ninja | 1998. Metal Gear Solid tiene un jefe que lee la mente: *Psycho Mantis*.
+- c:plano_cuadros/consola:grande | Te dice a qué otros juegos has jugado mirando tu tarjeta de memoria.
+- c:plano_rayas/dice=Sé_lo_que_piensas | Y esquiva todos tus golpes, porque *sabe lo que vas a pulsar*.
+- c:salon/chico:sorpresa+consola | La solución: conectar el mando en el *segundo puerto* de la consola.
+- c:plano_puntos/bombilla:grande | Así ya no puede leerte.
+- c:plano_rayos/interrogacion | Un jefe que rompía la cuarta pared.
 
-## s4-18 | ab | cult-of-the-lamb,dredge | PC
-gancho: MONO PERO INQUIETANTE
-- bosque | Dos juegos que parecen tiernos… hasta que no.
-- comparativa | A: *Cult of the Lamb*, un corderito que funda su propia secta.
-- comparativa_b | B: *DREDGE*, un pescador que saca del mar cosas que no deberían existir.
-- linterna | Se hace de noche.
-- ab | ¿Cuál te atreves a jugar? ¿A o B?
+## s4-18 | historia | braid-anniversary-edition | PC
+gancho: SE GASTÓ TODOS SUS AHORROS
+- c:sotano/hombre+portatil | Jonathan Blow pasó años haciendo un juego él solo.
+- c:plano_cuadros/dinero:grande | Se gastó *unos 200.000 dólares* de su propio bolsillo.
+- c:plano_neon/reloj:grande | Braid es un juego de plataformas donde puedes *rebobinar el tiempo*.
+- c:plano_papel/pizarra | Cada mundo cambia las reglas del tiempo de una forma distinta.
+- c:plano_rayos/trofeo | Salió en 2008 y ayudó a que los juegos independientes se tomaran en serio.
+- c:plano_puntos/hombre:salta | Una apuesta enorme que salió bien.
 
-## s4-19 | ab | doom-the-dark-ages,wolfenstein-the-new-order | PC
-gancho: DISPARAR Y NO PENSAR
-- volcan | Hoy toca desconectar: dispara a todo lo que se mueva.
-- comparativa | A: *DOOM The Dark Ages*, contra demonios, con escudo y motosierra.
-- comparativa_b | B: *Wolfenstein The New Order*, en una historia alternativa de los años sesenta.
-- velocimetro | El volumen, al máximo.
-- ab | ¿Cuál pones? ¿A o B?
+## s4-19 | historia | rocket-league | PC
+gancho: SU PRIMERA VERSIÓN NO LA JUGÓ NADIE
+- c:plano_papel/coche | 2008. Un estudio pequeño saca un juego de coches que juegan al fútbol.
+- c:plano_rayas/pizarra=Supersonic_Acrobatic_Rocket-Powered_Battle-Cars | Se llamaba… *Supersonic Acrobatic Rocket-Powered Battle-Cars*.
+- c:plano_cuadros/grafica=baja | No lo jugó casi nadie.
+- c:campo_futbol/coche | Siete años después lo intentaron otra vez, con un nombre más corto: *Rocket League*.
+- c:plano_rayos/trofeo:grande | Y se convirtió en uno de los juegos más jugados del mundo.
+- c:plano_neon/coche | A veces solo hace falta un segundo intento… y un nombre más corto.
 
-## s4-20 | ab | mass-effect-legendary-edition,stellaris | PC
-gancho: ¿CAPITÁN O EMPERADOR?
-- espacio | La galaxia necesita a alguien al mando.
-- comparativa | A: capitán de una nave en *Mass Effect*, tomando decisiones que cambian la historia.
-- comparativa_b | B: emperador de una civilización entera en *Stellaris*.
-- corona | Solo hay un puesto libre.
-- ab | ¿Cuál aceptas? ¿A o B?
+## s4-20 | historia | fez | PC
+gancho: CINCO AÑOS PARA UN JUEGO
+- c:plano_papel/portatil | Phil Fish pasó *cinco años* haciendo Fez.
+- c:plano_cuadros/caja:grande | Un juego en 2D donde puedes *girar el mundo* y descubrir que en realidad es 3D.
+- c:rodaje/hombre+camara | Su historia salió en un documental sobre creadores de juegos independientes.
+- c:plano_rayos/trofeo | Fez salió en 2012 y fue un éxito.
+- c:plano_rayas/sello=CANCELADO | Pero después de una pelea en redes, Phil Fish canceló la segunda parte.
+- c:plano_puntos/interrogacion:grande | Un juego lleno de secretos que algunos todavía no han resuelto.
 
-## s4-21 | ab | frostpunk-2,satisfactory | PC
-gancho: ¿FRÍO O FÁBRICAS?
-- nieve | Te ofrecen dos trabajos para el resto de tu vida.
-- comparativa | A: alcalde de una ciudad helada en *Frostpunk 2*, donde cada decisión duele.
-- comparativa_b | B: ingeniero en otro planeta en *Satisfactory*, construyendo fábricas gigantes.
-- reloj | Tienes que decidir hoy.
-- ab | ¿Qué eliges? ¿A o B?
+## s4-21 | historia | super-meat-boy | PC
+gancho: UN CUBO DE CARNE Y DOS AMIGOS
+- c:plano_cuadros/bicho | Un cubito de carne que quiere rescatar a su novia, hecha de vendas.
+- c:plano_puntos/hombre+hombre | Lo hicieron dos personas, y estaban casi sin dinero cuando lo terminaron.
+- c:plano_neon/calavera | Cada nivel es cortísimo, pero puedes morir cientos de veces.
+- c:plano_rayas/camara:grande | Al final, te enseña *todos tus intentos a la vez*.
+- c:rodaje/hombre+hombre | Su historia también salió en aquel documental de juegos independientes.
+- c:plano_rayos/pila_oro | Vendió millones, y de un pequeño juego de Flash pasó a ser un clásico.

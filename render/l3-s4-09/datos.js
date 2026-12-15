@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_neon/cartel=37",
    "f": "Un número que los fans de Diablo nunca olvidan."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 39 con 99 en Blizzard.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

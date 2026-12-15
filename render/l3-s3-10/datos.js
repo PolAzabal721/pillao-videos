@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_rayos/corazon",
    "f": "De perderlo todo… a hacer que millones de personas construyeran su casa ideal."
-  },
-  {
-   "e": "precio",
-   "f": "Y si te ha picado: hoy lo tienes a 1 con 15 en Kinguin.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_cuadros/interrogacion:grande",
    "f": "Un nombre cambiado por miedo a una sola letra."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 4 con 48 en Yuplay.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

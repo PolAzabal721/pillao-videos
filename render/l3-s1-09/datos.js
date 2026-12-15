@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:feria/hombre:salta+nina:baila+globo",
    "f": "Al final la secuela salió igual, y con más fans que nunca."
-  },
-  {
-   "e": "precio",
-   "f": "Y está a 16 con 55 en CJS CD Keys, por si acaso.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

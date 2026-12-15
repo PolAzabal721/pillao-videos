@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "secreto",
    "f": "Desde 2007, tres palabras que ningún jugador ha vuelto a oír igual."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 3 con 99 en Steam.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_neon/microfono:grande",
    "f": "Una forma de anunciar juegos que muchos querrían que se copiara."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 4 con 99 en Epic Games Store.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

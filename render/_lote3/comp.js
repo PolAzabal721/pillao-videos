@@ -25,7 +25,9 @@ const TIPOS = {
   doctor: { ropa: "#e9f5ff", pelo: "#2b1b10", fonendo: 1 }, preso: { ropa: "#ff8c1a", pelo: "#3b2414" }, artista: { ropa: "#118ab2", pelo: "#1b1b1b", boina: 1 }, cowboy: { ropa: "#a0522d", pelo: "#5a3a1a", sombrero: "#7b4a1e", barba: "#5a3a1a" },
   turista: { ropa: "#ffd23f", pelo: "#c68642", camara: 1 }, cocinero: { ropa: "#ffffff", pelo: "#111", gorro: 1 }, fantasma: { fantasma: 1 }, esqueleto: { esqueleto: 1 }
 };
-function personaje(tipo, t, pose = 0, ojos, boca) { const T = TIPOS[tipo] || TIPOS.hombre;
+const ROPAS = ["#4f7cff", "#2ec27e", "#ff5d8f", "#ffb020", "#9b5de5", "#00b4d8", "#e63946", "#6c757d"], PELOS = ["#3b2414", "#1b1b1b", "#a0522d", "#e3a04a", "#6b3a1e"];
+let VAR_ROPA = 0;
+function personaje(tipo, t, pose = 0, ojos, boca) { let T = TIPOS[tipo] || TIPOS.hombre; if (VAR_ROPA && ["hombre", "mujer", "chico", "nina"].includes(tipo)) T = Object.assign({}, T, { ropa: ROPAS[VAR_ROPA % ROPAS.length], pelo: PELOS[(VAR_ROPA * 3) % PELOS.length] });
   if (T.fantasma) { const b = Math.sin(t * 2) * 14; en(0, b, 1, 0, () => { g.beginPath(); g.moveTo(-90, -40); g.lineTo(-90, -300); g.arc(0, -300, 90, Math.PI, 0); g.lineTo(90, -40); for (let i = 0; i < 4; i++) g.quadraticCurveTo(90 - i * 45 - 22, -10 + (i % 2) * 30, 90 - (i + 1) * 45, -40); g.fillStyle = "rgba(240,244,255,.92)"; g.fill(); borde(); circulo(-30, -300, 14, "#1b1b1b"); circulo(30, -300, 14, "#1b1b1b"); g.beginPath(); g.ellipse(0, -250, 14, 20, 0, 0, TAU); g.fillStyle = "#1b1b1b"; g.fill(); }); return; }
   if (T.esqueleto) { const c = "#f3efe2"; rr(-30, -150, 18, 150, 9, c); rr(12, -150, 18, 150, 9, c); for (let i = 0; i < 4; i++) rr(-50, -320 + i * 42, 100, 22, 11, c); rr(-8, -330, 16, 190, 8, c); circulo(0, -390, 60, c); circulo(-22, -392, 15, "#1b1b1b"); circulo(22, -392, 15, "#1b1b1b"); for (let i = -2; i <= 2; i++) rr(i * 12 - 5, -352, 9, 18, 3, "#1b1b1b"); return; }
   if (T.robot) { const b = Math.sin(t * 5) * 4; rr(-40, -150, 30, 150, 8, "#6b7a8f"); rr(10, -150, 30, 150, 8, "#6b7a8f"); rr(-70, -340 + b, 140, 200, 24, T.ropa); circulo(0, -240 + b, 22, "#ffd23f"); rr(-62, -470 + b, 124, 110, 26, "#c8d3e0"); linea(0, -470 + b, 0, -510 + b, "#6b7a8f", 8); circulo(0, -518 + b, 14, "#ff5d8f");
@@ -117,7 +119,9 @@ Object.assign(COSA, {
   pila_oro: (t) => { sinBorde(() => { for (let i = 0; i < 26; i++) { const r = rnd(i + 4), x = (r - .5) * 300 * (1 - i / 34), y = -i * 9; moneda(x, y - 20, 34, Math.cos(t * 3 + i)); } }); destellos(4, t, "#fff3b0", 7, [-200, -320, 400, 300]); },
   ordenador: (t, k, x) => { monitor(-150, -420, 300, 220, pal(k.n % 16), t, (X, Y, W2, H2) => { if (x) texto(txt_(x), X + W2 / 2, Y + H2 / 2, 36, "#2ec27e", 700, "center", "Inter"); else for (let i = 0; i < 5; i++) rect(X + 20, Y + 24 + i * 34, 40 + rnd(i + Math.floor(t * 3)) * 200, 12, "#2ec27e"); }, true); },
   ventana_error: (t, k, x) => { en(0, -260, 1, 0, () => { rr(-230, -150, 460, 300, 14, "#e4e6eb"); rr(-230, -150, 460, 50, 14, "#3b6cff"); texto("Error", -150, -125, 30, "#ffffff", 800, "center", "Inter"); circulo(-140, 20, 46, "#e63946"); texto("✕", -140, 22, 50, "#ffffff", 900, "center", "Inter"); textoCaja(txt_(x || "Algo ha ido mal"), 60, 20, 240, 36, "#2b2b36", 800, "center", "Inter"); }); },
-  bocadillo: (t, k, x) => { const w = Math.min(620, textoAncho(txt_(x), 52) + 80); en(0, -380, eb(cl(t / .3)), 0, () => { rr(-w / 2, -80, w, 160, 40, "#ffffff"); poli([[-30, 78], [10, 78], [-50, 140]], "#ffffff"); sinBorde(() => rect(-28, 70, 36, 12, "#ffffff")); texto(txt_(x), 0, 4, 52, "#2b2b36"); }); },
+  bocadillo: (t, k, x) => { const tx = txt_(x); let tam = 52; const una = textoAncho(tx, tam) <= 560; const w = una ? textoAncho(tx, tam) + 80 : 640, h = una ? 160 : 230;
+    en(0, -380, eb(cl(t / .3)), 0, () => { rr(-w / 2, -h / 2, w, h, 40, "#ffffff"); poli([[-30, h / 2 - 2], [10, h / 2 - 2], [-50, h / 2 + 60]], "#ffffff"); sinBorde(() => rect(-28, h / 2 - 10, 36, 12, "#ffffff"));
+      if (una) texto(tx, 0, 4, tam, "#2b2b36"); else textoCaja(tx, 0, 4, 560, 48, "#2b2b36"); }); },
   pensamiento: (t, k, x) => { en(0, -400, eb(cl(t / .3)), 0, () => { for (const [cx, cy, r] of [[-160, 0, 90], [-50, -40, 110], [80, -30, 100], [160, 20, 80], [0, 50, 100]]) circulo(cx, cy, r, "#ffffff"); sinBorde(() => { for (const [cx, cy, r] of [[-160, 0, 90], [-50, -40, 110], [80, -30, 100], [160, 20, 80], [0, 50, 100]]) circulo(cx, cy, r - 6, "#ffffff"); }); circulo(-120, 170, 26, "#ffffff"); circulo(-160, 220, 16, "#ffffff"); textoCaja(txt_(x), 0, 0, 380, 48, "#2b2b36"); }); },
   exclamacion: (t) => { en(0, -260, 1 + Math.sin(t * 8) * .06, Math.sin(t * 5) * .1, () => { rr(-34, -200, 68, 240, 34, "#e63946"); circulo(0, 110, 38, "#e63946"); }); },
   interrogacion: (t) => { en(0, -260, 1 + Math.sin(t * 4) * .06, Math.sin(t * 3) * .12, () => texto("?", 0, 0, 420, "#ffd23f")); },
@@ -214,7 +218,7 @@ ESC.__comp = (t, d, p, k, spec) => {
       const ojos = it.mod === "miedo" ? "grande" : it.mod === "ko" ? "x" : undefined, boca = it.mod === "miedo" || it.mod === "sorpresa" ? "o" : it.mod === "triste" ? "triste" : undefined;
       const salto = it.mod === "salta" ? -Math.abs(Math.sin(t2 * 6)) * 70 : it.mod === "baila" ? -Math.abs(Math.sin(t2 * 8)) * 30 : 0;
       const tiembla = it.mod === "miedo" ? Math.sin(t2 * 50) * 5 : 0;
-      en(x + dx + tiembla, base + salto, s * (TIPOS[it.n].s || 1), it.mod === "ko" ? -1.4 : 0, () => { if (it.mod !== "ko") sombra(0, 0, 90, .3); g.scale(x > 540 ? -1 : 1, 1); personaje(it.n, t2, pose, ojos, boca); });
+      en(x + dx + tiembla, base + salto, s * (TIPOS[it.n].s || 1), it.mod === "ko" ? -1.4 : 0, () => { if (it.mod !== "ko") sombra(0, 0, 90, .3); g.scale(x > 540 ? -1 : 1, 1); VAR_ROPA = k.n + idx * 3; personaje(it.n, t2, pose, ojos, boca); VAR_ROPA = 0; });
       if (it.x) en(x + dx, base - 520 * s, 1, 0, () => chapa(txt_(it.x), 0, 0, 40, "#ffd23f", "#111"));
     } else {
       const ent = cl(t2 / .45), sc = it.mod === "cae" ? 1 : eb(ent), caida = it.mod === "cae" ? (1 - eo(ent)) * -900 + (ent >= 1 ? 0 : 0) : 0;

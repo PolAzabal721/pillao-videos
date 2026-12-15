@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_cuadros/pirata:sorpresa",
    "f": "La reacción más rara de un creador ante la piratería."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 1 con 70 en Humble.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

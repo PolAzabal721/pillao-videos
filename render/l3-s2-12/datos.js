@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:feria/payaso:baila",
    "f": "Un juego que nunca se tomó en serio a sí mismo."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 8 con 37 en Humble.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

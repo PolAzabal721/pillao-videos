@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s2-15",
- "tipo": "ab",
- "gancho": "MORIR 1.000 VECES",
+ "tipo": "historia",
+ "gancho": "IBA A SER OTRO JUEGO",
  "frases": [
   {
-   "e": "c:plano_fuego/calavera:grande",
-   "f": "Tienes que morir mil veces para pasarte un juego. Eliges cuál."
+   "e": "c:castillo/rey+ninja",
+   "f": "Al principio, Assassin's Creed no era Assassin's Creed."
   },
   {
-   "e": "comparativa",
-   "f": "A: *Hades*, escapando del inframundo griego, con dioses que te ayudan."
+   "e": "c:plano_papel/libro=Prince_of_Persia",
+   "f": "Ubisoft lo empezó como un juego de *Prince of Persia*."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: *Dead Cells*, en un castillo que cambia cada vez que mueres."
+   "e": "c:plano_cuadros/ninja",
+   "f": "El protagonista iba a ser un asesino encargado de proteger al príncipe."
   },
   {
-   "e": "llamas",
-   "f": "En los dos, empiezas de cero cada vez."
+   "e": "c:despacho/jefe+abogado",
+   "f": "Pero el asesino gustaba tanto que acabaron quitando al príncipe."
   },
   {
-   "e": "ab",
-   "f": "¿Dónde mueres mejor? ¿A o B?"
+   "e": "c:plano_rayos/espada:grande",
+   "f": "Y así nació una saga nueva."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Hades está hoy a 15 con 13, y Dead Cells a 4 con 52.",
-   "pausa": 0.6
+   "e": "c:plano_cielo/ninja:salta",
+   "f": "Un personaje secundario que se quedó con todo el juego."
   }
  ],
  "juegos": [
   {
-   "titulo": "Hades",
-   "precio": "15,13 €",
-   "tienda": "CJS CD Keys",
+   "titulo": "Assassin's Creed: Director's Cut Edition",
+   "precio": "2,49 €",
+   "tienda": "Steam",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Dead Cells",
-   "precio": "4,52 €",
-   "tienda": "G2A",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

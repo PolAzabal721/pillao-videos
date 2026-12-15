@@ -30,11 +30,6 @@ window.DATOS = {
   {
    "e": "trofeo",
    "f": "Hoy está entre los juegos mejor valorados de la historia."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 19 con 99 en Aussui.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

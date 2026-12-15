@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s2-21",
- "tipo": "ab",
- "gancho": "EL TRABAJO MÁS RELAJANTE",
+ "tipo": "historia",
+ "gancho": "12 AÑOS. UNA PERSONA.",
  "frases": [
   {
-   "e": "teclado",
-   "f": "Un juego que es literalmente un trabajo… y engancha más que muchos."
+   "e": "c:callejon/hombre",
+   "f": "Chris Hunt trabajaba de *guardia de seguridad* a tiempo parcial."
   },
   {
-   "e": "comparativa",
-   "f": "A: llevar tu propio supermercado en *Supermarket Simulator*."
+   "e": "c:sotano/hombre+portatil",
+   "f": "Y en sus horas libres empezó a hacer un juego él solo."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: dejar todo reluciente con agua a presión en *PowerWash Simulator 2*."
+   "e": "c:plano_cuadros/reloj:grande",
+   "f": "Le llevó *unos doce años*."
   },
   {
-   "e": "sofa",
-   "f": "Mañana es tu primer día."
+   "e": "c:desierto/hombre+robot",
+   "f": "Kenshi es un mundo abierto donde no eres el elegido de nada: puedes ser esclavo, ladrón o comerciante."
   },
   {
-   "e": "ab",
-   "f": "¿Qué turno coges? ¿A o B?"
+   "e": "c:plano_rayos/pila_oro",
+   "f": "Se vendió muy bien, y ahora tiene un estudio entero haciendo la segunda parte."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Supermarket Simulator está hoy a 8 con 20, y PowerWash Simulator 2 a 9 con 77.",
-   "pausa": 0.6
+   "e": "c:plano_papel/hombre:saluda",
+   "f": "De vigilar un edificio a crear un mundo entero."
   }
  ],
  "juegos": [
   {
-   "titulo": "Supermarket Simulator",
-   "precio": "8,20 €",
-   "tienda": "Gamivo",
+   "titulo": "Kenshi",
+   "precio": "4,25 €",
+   "tienda": "Yuplay",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "PowerWash Simulator 2",
-   "precio": "9,77 €",
-   "tienda": "CJS CD Keys",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

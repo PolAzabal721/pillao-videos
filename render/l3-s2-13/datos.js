@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_rayos/hombre:saluda=PROTAGONISTA",
    "f": "El guionista que acabó siendo el protagonista."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 3 con 50 en AllYouPlay.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

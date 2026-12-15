@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s1-20",
- "tipo": "ab",
- "gancho": "¿VIKINGO O VAQUERO?",
+ "tipo": "historia",
+ "gancho": "¿Y EN TU NEVERA?",
  "frases": [
   {
-   "e": "maquina_tiempo",
-   "f": "Una máquina del tiempo te deja escoger dónde vivir un año."
+   "e": "c:plano_fuego/calavera",
+   "f": "1993. Sale Doom y cambia los juegos de disparos."
   },
   {
-   "e": "comparativa",
-   "f": "A: la Inglaterra de los vikingos de *Assassin's Creed Valhalla*: barcos, saqueos y frío."
+   "e": "c:plano_neon/hombre:saluda",
+   "f": "Sus creadores hicieron algo muy raro: compartieron el código para que cualquiera pudiera tocarlo."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: el salvaje oeste de *Red Dead Redemption 2*: tu caballo, una fogata y forajidos."
+   "e": "c:cocina/hombre:sorpresa",
+   "f": "Desde entonces, la gente ha metido Doom en *de todo*: neveras, calculadoras, impresoras…"
   },
   {
-   "e": "c:plano_espacio/reloj:grande",
-   "f": "No hay vuelta atrás hasta pasado el año."
+   "e": "c:plano_puntos/telefono=DOOM",
+   "f": "Hasta en la pantallita de un test de embarazo."
   },
   {
-   "e": "ab",
-   "f": "¿A dónde vas? ¿A o B?"
+   "e": "c:plano_rayas/dice=¿Pero_corre_el_Doom?",
+   "f": "En internet ya es una pregunta fija con cada aparato nuevo: *¿pero corre el Doom?*"
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Assassin's Creed Valhalla está hoy a 5 con 28, y Red Dead Redemption 2 a 12 con 18.",
-   "pausa": 0.6
+   "e": "c:plano_cuadros/estrella",
+   "f": "Más de 30 años después, sigue apareciendo donde menos te lo esperas."
   }
  ],
  "juegos": [
   {
-   "titulo": "Assassin's Creed Valhalla",
-   "precio": "5,28 €",
-   "tienda": "Green Man Gaming",
-   "plat": "PC",
-   "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Red Dead Redemption 2",
-   "precio": "12,18 €",
+   "titulo": "DOOM",
+   "precio": "2,45 €",
    "tienda": "Yuplay",
    "plat": "PC",
-   "img": "portada1.jpg"
+   "img": "portada0.jpg"
   }
  ]
 };

@@ -1,39 +1,38 @@
 window.DATOS = {
  "id": "s1-19",
- "tipo": "ab",
- "gancho": "ELIGE COMPAÑERO",
+ "tipo": "historia",
+ "gancho": "UNOS ESTUDIANTES Y UNA PISTOLA",
  "frases": [
   {
-   "e": "pantalla_partida",
-   "f": "Split Fiction solo se puede jugar *en pareja*: dos personas, una pantalla partida."
+   "e": "c:aula/chico+chico+nina",
+   "f": "Unos estudiantes de una universidad de videojuegos hicieron un proyecto de clase."
   },
   {
-   "e": "comparativa",
-   "f": "A: lo juegas con tu pareja. Más bonito… y más peligro de discusión."
+   "e": "c:plano_neon/hombre:saluda",
+   "f": "Un juego en el que podías abrir *dos puertas* en las paredes y pasar de una a otra."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: con tu mejor amigo. Más risas… y más gritos."
+   "e": "c:oficina_abierta/jefe+chico:sorpresa",
+   "f": "Valve lo vio y los contrató a todos."
   },
   {
-   "e": "c:cima/hombre:miedo+mujer:miedo",
-   "f": "Hay saltos donde uno depende del otro, y si falla uno, caéis los dos."
+   "e": "c:plano_puntos/robot",
+   "f": "De ahí salió Portal, con una inteligencia artificial que te promete *una tarta* si superas las pruebas."
   },
   {
-   "e": "ab",
-   "f": "¿Con quién lo juegas? ¿A o B? Etiquétale."
+   "e": "c:plano_rayos/tarta:grande",
+   "f": "Spoiler: *la tarta es mentira*."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Split Fiction está hoy a 26 con 36.",
-   "pausa": 0.6
+   "e": "c:plano_cuadros/interrogacion",
+   "f": "Un trabajo de clase convertido en uno de los mejores juegos de puzles de la historia."
   }
  ],
  "juegos": [
   {
-   "titulo": "Split Fiction",
-   "precio": "26,36 €",
-   "tienda": "Gamivo",
+   "titulo": "Portal",
+   "precio": "9,28 €",
+   "tienda": "Difmark",
    "plat": "PC",
    "img": "portada0.jpg"
   }

@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_fuego/ordenador=95_ºC",
    "f": "Un juego de cazar monstruos donde el monstruo más difícil era tu tarjeta gráfica."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 13 con 73 en Yuplay.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

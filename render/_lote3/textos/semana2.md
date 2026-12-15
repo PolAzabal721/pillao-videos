@@ -227,83 +227,111 @@ El juego más famoso de la historia nació donde menos te lo esperas.
 ## s2-15.mp4
 
 ```
-Morir 1.000 veces 👀
+Iba a ser otro juego 🤯
 
-Hades o Dead Cells: ¿cuál eliges? Te leo en comentarios 👇
+Al principio, Assassin's Creed no era Assassin's Creed. Ubisoft lo empezó como un juego de Prince of Persia. El protagonista iba a ser un asesino encargado de proteger al príncipe.
+
+Un personaje secundario que se quedó con todo el juego.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s2-16.mp4
 
 ```
-¿Dónde te estrellas? 👀
+Lo tiraron casi acabado 🤯
 
-Subnautica o The Forest: ¿cuál eliges? Te leo en comentarios 👇
+Resident Evil 2 iba a ser muy distinto. Capcom lo tenía muy avanzado, cuando decidió tirarlo y empezar de nuevo. Sentían que era aburrido y que no daba miedo.
+
+A veces, tirar trabajo es la mejor decisión.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s2-17.mp4
 
 ```
-Te dan un terreno 👀
+Iba a ser resident evil 4 🤯
 
-Planet Coaster 2 o Planet Zoo 2: ¿cuál eliges? Te leo en comentarios 👇
+Capcom estaba haciendo Resident Evil 4. El director, Hideki Kamiya, lo llenó de saltos imposibles, combos y espadas. Era tan distinto que dejó de parecer Resident Evil.
+
+Lo que iba a dar miedo acabó siendo pura acción.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s2-18.mp4
 
 ```
-Un solo combate 👀
+Fue un fallo 🤯
 
-Street Fighter 6 o TEKKEN 8: ¿cuál eliges? Te leo en comentarios 👇
+1991. Street Fighter II llena los salones recreativos. Durante las pruebas, los creadores vieron algo raro. Podías encadenar golpes antes de que acabara la animación del anterior.
+
+Hoy casi todos los juegos de lucha tienen combos. Todo por un fallo.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s2-19.mp4
 
 ```
-¿Mar o espacio? 👀
+Era una demo 🤯
 
-Sea of Thieves: 2026 Edition o Elite Dangerous: ¿cuál eliges? Te leo en comentarios 👇
+Crytek, un estudio alemán, hizo una demo para presumir de gráficos. Una isla tropical llena de árboles, agua y luz, como nunca se había visto. Ubisoft la vio y decidió convertirla en juego.
+
+Empezó como un anuncio de tarjetas gráficas.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s2-20.mp4
 
 ```
-Trabajo de tus sueños 👀
+¿Pero corre el crysis? 🤯
 
-Slime Rancher 2 o DAVE THE DIVER: ¿cuál eliges? Te leo en comentarios 👇
+2007. Sale Crysis, y casi ningún ordenador puede moverlo bien. Ni los más caros. Iba a tirones con todo al máximo. Y nació un meme: cada vez que alguien enseñaba su ordenador nuevo, le preguntaban…
+
+Un juego que se adelantó tanto que tuvo que esperar a los ordenadores.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s2-21.mp4
 
 ```
-El trabajo más relajante 👀
+12 años. una persona. 🤯
 
-Supermarket Simulator o PowerWash Simulator 2: ¿cuál eliges? Te leo en comentarios 👇
+Chris Hunt trabajaba de guardia de seguridad a tiempo parcial. Y en sus horas libres empezó a hacer un juego él solo. Le llevó unos doce años.
+
+De vigilar un edificio a crear un mundo entero.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```

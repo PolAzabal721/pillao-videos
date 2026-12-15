@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "isla",
    "f": "No hay mejor publicidad para un lugar que un buen juego."
-  },
-  {
-   "e": "precio",
-   "f": "Y está a 59 con 99 en Steam, por si acaso.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

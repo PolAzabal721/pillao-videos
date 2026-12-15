@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:bosque_noche/hombre+hacha",
    "f": "Y con ese dinero, Garry hizo después Rust."
-  },
-  {
-   "e": "precio",
-   "f": "Y si te ha picado: hoy lo tienes a 5 con 39 en Gamivo.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

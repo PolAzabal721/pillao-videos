@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:hospital/payaso:baila+doctor",
    "f": "Un juego de medicina en el que nada es serio."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 1 con 24 en Kinguin.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

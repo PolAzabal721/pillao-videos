@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "corona",
    "f": "De cazar bichos en un campo a la saga que más dinero ha ganado del mundo."
-  },
-  {
-   "e": "precio",
-   "f": "Si te lo quieres pillar, está a 34 con 95 en Todo Consolas.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

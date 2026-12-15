@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s3-18",
- "tipo": "ab",
- "gancho": "NADIE PUEDE VERTE",
+ "tipo": "historia",
+ "gancho": "UN MATRIMONIO Y UN JUEGO",
  "frases": [
   {
-   "e": "c:callejon/ninja",
-   "f": "Tienes una misión: entrar y salir sin que nadie te vea."
+   "e": "c:salon/hombre+mujer",
+   "f": "Un matrimonio de Turquía decidió hacer un juego en casa."
   },
   {
-   "e": "comparativa",
-   "f": "A: como el agente 47 en *Hitman*, disfrazándote de quien haga falta."
+   "e": "c:plano_cuadros/espada",
+   "f": "Batallas medievales a caballo, sin magia ni dragones."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: con poderes en *Dishonored 2*, teletransportándote por los tejados."
+   "e": "c:plano_papel/cartel=Versión_de_prueba",
+   "f": "Lo vendían por internet *antes de terminarlo*, y con ese dinero seguían haciéndolo."
   },
   {
-   "e": "c:feria/payaso+globo",
-   "f": "La fiesta empieza en diez minutos."
+   "e": "c:castillo/rey+vikingo",
+   "f": "Así nació Mount & Blade, donde puedes ser soldado, mercenario o rey."
   },
   {
-   "e": "ab",
-   "f": "¿Cómo lo haces? ¿A o B?"
+   "e": "c:plano_rayos/pila_oro",
+   "f": "Hoy su estudio tiene cientos de trabajadores."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: HITMAN World of Assassination está hoy a 23 con 39, y Dishonored 2 a 4 con 14.",
-   "pausa": 0.6
+   "e": "c:plano_rayas/corazon",
+   "f": "Todo empezó en el salón de una casa."
   }
  ],
  "juegos": [
   {
-   "titulo": "HITMAN World of Assassination",
-   "precio": "23,39 €",
-   "tienda": "Instant Gaming",
+   "titulo": "Mount & Blade: Warband",
+   "precio": "3,14 €",
+   "tienda": "Yuplay",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Dishonored 2",
-   "precio": "4,14 €",
-   "tienda": "G2A",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

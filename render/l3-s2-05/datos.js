@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_neon/arcade=SIN_APUESTAS",
    "f": "Lo aprendido haciendo tragaperras, usado para algo que engancha… pero sin apostar."
-  },
-  {
-   "e": "precio",
-   "f": "Si te lo quieres pillar, está a 2 con 79 en Driffle.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

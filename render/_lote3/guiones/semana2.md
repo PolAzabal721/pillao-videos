@@ -127,58 +127,66 @@ gancho: HECHO EN LA URSS
 - consola_portatil | Al final acabó en la Game Boy, y se vendió por todo el mundo.
 - pregunta | El juego más famoso de la historia nació donde menos te lo esperas.
 
-## s2-15 | ab | hades,dead-cells | PC
-gancho: MORIR 1.000 VECES
-- maquina_tiempo | Tienes que morir mil veces para pasarte un juego. Eliges cuál.
-- comparativa | A: *Hades*, escapando del inframundo griego, con dioses que te ayudan.
-- comparativa_b | B: *Dead Cells*, en un castillo que cambia cada vez que mueres.
-- llamas | En los dos, empiezas de cero cada vez.
-- ab | ¿Dónde mueres mejor? ¿A o B?
+## s2-15 | historia | assassin-s-creed-director-s-cut-edition | PC
+gancho: IBA A SER OTRO JUEGO
+- c:castillo/rey+ninja | Al principio, Assassin's Creed no era Assassin's Creed.
+- c:plano_papel/libro=Prince_of_Persia | Ubisoft lo empezó como un juego de *Prince of Persia*.
+- c:plano_cuadros/ninja | El protagonista iba a ser un asesino encargado de proteger al príncipe.
+- c:despacho/jefe+abogado | Pero el asesino gustaba tanto que acabaron quitando al príncipe.
+- c:plano_rayos/espada:grande | Y así nació una saga nueva.
+- c:plano_cielo/ninja:salta | Un personaje secundario que se quedó con todo el juego.
 
-## s2-16 | ab | subnautica,the-forest | PC
-gancho: ¿DÓNDE TE ESTRELLAS?
-- cielo | Tu avión va a estrellarse y puedes elegir dónde.
-- comparativa | A: en un planeta de agua en *Subnautica*, con bichos gigantes bajo tus pies.
-- comparativa_b | B: en un bosque de *The Forest*, donde alguien te observa entre los árboles.
-- reloj | Tienes cinco segundos.
-- ab | ¿Agua o bosque? ¿A o B?
+## s2-16 | historia | resident-evil-2 | PC
+gancho: LO TIRARON CASI ACABADO
+- c:carcel/policia:miedo | Resident Evil 2 iba a ser muy distinto.
+- c:plano_papel/cartel=CASI_ACABADO | Capcom lo tenía muy avanzado, cuando decidió *tirarlo y empezar de nuevo*.
+- c:plano_rayas/dice=No_da_miedo | Sentían que era aburrido y que no daba miedo.
+- c:plano_neon/hombre=1.5 | Los fans llaman a esa versión perdida *Resident Evil 1.5*.
+- c:sotano/zombi+policia:miedo | La nueva versión salió en 1998 y se convirtió en un clásico.
+- c:plano_fuego/calavera:grande | A veces, tirar trabajo es la mejor decisión.
 
-## s2-17 | ab | planet-coaster-2,planet-zoo-2 | PC
-gancho: TE DAN UN TERRENO
-- campo | Te regalan un terreno enorme para construir lo que quieras.
-- comparativa | A: un parque de atracciones en *Planet Coaster 2*, con montañas rusas imposibles.
-- comparativa_b | B: un zoo en *Planet Zoo 2*, cuidando de cientos de animales.
-- monedas | Y tienes que conseguir que dé dinero.
-- ab | ¿Qué construyes? ¿A o B?
+## s2-17 | historia | devil-may-cry | PC
+gancho: IBA A SER RESIDENT EVIL 4
+- c:sotano/zombi | Capcom estaba haciendo Resident Evil 4.
+- c:plano_neon/hombre:salta | El director, Hideki Kamiya, lo llenó de saltos imposibles, combos y espadas.
+- c:plano_rayas/dice=Esto_ya_no_es_Resident_Evil | Era tan distinto que dejó de parecer Resident Evil.
+- c:plano_puntos/espada | Así que lo convirtieron en un juego nuevo: *Devil May Cry*.
+- c:escenario/hombre:baila+guitarra | Un cazador de demonios con estilo, que puntúa lo bien que peleas.
+- c:plano_cuadros/espada | Lo que iba a dar miedo acabó siendo pura acción.
 
-## s2-18 | ab | street-fighter-6,tekken-8 | PC
-gancho: UN SOLO COMBATE
-- estadio | Final de un torneo. Un solo combate decide el premio.
-- comparativa | A: *Street Fighter 6*, el clásico de siempre, en dos dimensiones.
-- comparativa_b | B: *Tekken 8*, en 3D, combos larguísimos y puñetazos que suenan a gloria.
-- velocimetro | El rival ya está calentando.
-- ab | ¿Con cuál te juegas el premio? ¿A o B?
+## s2-18 | historia | street-fighter-30th-anniversary-collection | PC
+gancho: FUE UN FALLO
+- c:recreativos/chico+nina | 1991. Street Fighter II llena los salones recreativos.
+- c:plano_cuadros/ventana_error=Fallo_en_los_golpes | Durante las pruebas, los creadores vieron algo raro.
+- c:plano_neon/ninja:salta | Podías *encadenar golpes* antes de que acabara la animación del anterior.
+- c:plano_puntos/samurai+ninja:ko | Era un fallo, pero pensaron que era tan difícil de hacer que nadie lo notaría.
+- c:plano_rayos/medalla:grande | Los jugadores lo descubrieron. Así nacieron *los combos*.
+- c:plano_rayas/estrella | Hoy casi todos los juegos de lucha tienen combos. Todo por un fallo.
 
-## s2-19 | ab | sea-of-thieves-2026-edition,elite-dangerous | PC
-gancho: ¿MAR O ESPACIO?
-- puerta_magica | Dos puertas. Detrás de cada una, un viaje sin fin.
-- comparativa | A: pirata en *Sea of Thieves*, con tu barco, tu tripulación y tesoros enterrados.
-- comparativa_b | B: piloto en *Elite Dangerous*, con tu nave y una galaxia del tamaño de la real.
-- cohete | Solo puedes cruzar una.
-- ab | ¿Cuál abres? ¿A o B?
+## s2-19 | historia | far-cry | PC
+gancho: ERA UNA DEMO
+- c:plano_neon/ordenador=X-ISLE | Crytek, un estudio alemán, hizo una demo para presumir de gráficos.
+- c:playa/turista+cartel=X-ISLE | Una isla tropical llena de árboles, agua y luz, como nunca se había visto.
+- c:plano_cuadros/dinero:grande | Ubisoft la vio y decidió convertirla en juego.
+- c:plano_rayos/consola:grande | Así nació Far Cry, en 2004.
+- c:desierto/cowboy+coche | Hoy es una saga de mundos abiertos con villanos inolvidables.
+- c:plano_cielo/avion | Empezó como un anuncio de tarjetas gráficas.
 
-## s2-20 | ab | slime-rancher-2,dave-the-diver | PC
-gancho: TRABAJO DE TUS SUEÑOS
-- oficina | Te ofrecen dejar tu trabajo por uno de estos dos.
-- comparativa | A: granjero de bichos blanditos en *Slime Rancher 2*.
-- comparativa_b | B: buceador de día y cocinero de sushi de noche en *Dave the Diver*.
-- isla | Los dos pagan bien.
-- ab | ¿Cuál aceptas? ¿A o B?
+## s2-20 | historia | crysis-remastered | PC
+gancho: ¿PERO CORRE EL CRYSIS?
+- c:plano_fuego/ordenador=CRYSIS | 2007. Sale Crysis, y casi ningún ordenador puede moverlo bien.
+- c:plano_rayas/ventana_error=Va_a_8_FPS | Ni los más caros. Iba a tirones con todo al máximo.
+- c:plano_puntos/dice=¿Pero_corre_el_Crysis? | Y nació un meme: cada vez que alguien enseñaba su ordenador nuevo, le preguntaban…
+- c:plano_neon/cartel=¿Corre_el_Crysis? | *¿Pero corre el Crysis?*
+- c:plano_cuadros/grafica | Durante años fue la prueba de fuego de cualquier ordenador.
+- c:plano_rayos/hombre:salta+ordenador | Un juego que se adelantó tanto que tuvo que esperar a los ordenadores.
 
-## s2-21 | ab | supermarket-simulator,powerwash-simulator-2 | PC
-gancho: EL TRABAJO MÁS RELAJANTE
-- reloj | Un juego que es literalmente un trabajo… y engancha más que muchos.
-- comparativa | A: llevar tu propio supermercado en *Supermarket Simulator*.
-- comparativa_b | B: dejar todo reluciente con agua a presión en *PowerWash Simulator 2*.
-- sofa | Mañana es tu primer día.
-- ab | ¿Qué turno coges? ¿A o B?
+## s2-21 | historia | kenshi | PC
+gancho: 12 AÑOS. UNA PERSONA.
+- c:callejon/hombre | Chris Hunt trabajaba de *guardia de seguridad* a tiempo parcial.
+- c:sotano/hombre+portatil | Y en sus horas libres empezó a hacer un juego él solo.
+- c:plano_cuadros/reloj:grande | Le llevó *unos doce años*.
+- c:desierto/hombre+robot | Kenshi es un mundo abierto donde no eres el elegido de nada: puedes ser esclavo, ladrón o comerciante.
+- c:plano_rayos/pila_oro | Se vendió muy bien, y ahora tiene un estudio entero haciendo la segunda parte.
+- c:plano_papel/hombre:saluda | De vigilar un edificio a crear un mundo entero.
+

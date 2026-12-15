@@ -227,83 +227,111 @@ Una forma de anunciar juegos que muchos querrían que se copiara.
 ## s4-15.mp4
 
 ```
-El jefe más difícil 👀
+El narrador se enfada 🤯
 
-Sekiro: Shadows Die Twice - GOTY Edition o Lies of P: ¿cuál eliges? Te leo en comentarios 👇
+Stanley trabaja en una oficina pulsando botones. Y una voz va narrando todo lo que haces. El narrador dice que vas por la puerta de la izquierda… y tú puedes ir por la de la derecha.
+
+Un juego entero sobre desobedecer.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s4-16.mp4
 
 ```
-Tu colonia, tus reglas 👀
+Nunca es la misma cueva 🤯
 
-RimWorld o Oxygen Not Included: ¿cuál eliges? Te leo en comentarios 👇
+2008. Derek Yu saca gratis un juego de explorar cuevas. Cada vez que entras, la cueva cambia: el juego la monta a piezas en el momento. Y si mueres, vuelves al principio.
+
+Una cueva distinta para cada intento.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s4-17.mp4
 
 ```
-Te dan un edificio 👀
+Cambia el mando de sitio 🤯
 
-Two Point Hospital o Prison Architect: ¿cuál eliges? Te leo en comentarios 👇
+1998. Metal Gear Solid tiene un jefe que lee la mente: Psycho Mantis. Te dice a qué otros juegos has jugado mirando tu tarjeta de memoria. Y esquiva todos tus golpes, porque sabe lo que vas a pulsar.
+
+Un jefe que rompía la cuarta pared.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s4-18.mp4
 
 ```
-Mono pero inquietante 👀
+Se gastó todos sus ahorros 🤯
 
-Cult of the Lamb o DREDGE: ¿cuál eliges? Te leo en comentarios 👇
+Jonathan Blow pasó años haciendo un juego él solo. Se gastó unos 200.000 dólares de su propio bolsillo. Braid es un juego de plataformas donde puedes rebobinar el tiempo.
+
+Una apuesta enorme que salió bien.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s4-19.mp4
 
 ```
-Disparar y no pensar 👀
+Su primera versión no la jugó nadie 🤯
 
-DOOM: The Dark Ages o Wolfenstein: The New Order: ¿cuál eliges? Te leo en comentarios 👇
+2008. Un estudio pequeño saca un juego de coches que juegan al fútbol. Se llamaba… Supersonic Acrobatic Rocket-Powered Battle-Cars. No lo jugó casi nadie.
+
+A veces solo hace falta un segundo intento… y un nombre más corto.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s4-20.mp4
 
 ```
-¿Capitán o emperador? 👀
+Cinco años para un juego 🤯
 
-Mass Effect Legendary Edition o Stellaris: ¿cuál eliges? Te leo en comentarios 👇
+Phil Fish pasó cinco años haciendo Fez. Un juego en 2D donde puedes girar el mundo y descubrir que en realidad es 3D. Su historia salió en un documental sobre creadores de juegos independientes.
+
+Un juego lleno de secretos que algunos todavía no han resuelto.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s4-21.mp4
 
 ```
-¿Frío o fábricas? 👀
+Un cubo de carne y dos amigos 🤯
 
-Frostpunk 2 o Satisfactory: ¿cuál eliges? Te leo en comentarios 👇
+Un cubito de carne que quiere rescatar a su novia, hecha de vendas. Lo hicieron dos personas, y estaban casi sin dinero cuando lo terminaron. Cada nivel es cortísimo, pero puedes morir cientos de veces.
+
+Vendió millones, y de un pequeño juego de Flash pasó a ser un clásico.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```

@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s3-15",
- "tipo": "ab",
- "gancho": "¿EL MÁS BONITO O EL MÁS DIFÍCIL?",
+ "tipo": "historia",
+ "gancho": "GRATIS DURANTE 16 AÑOS",
  "frases": [
   {
-   "e": "c:cima/hombre",
-   "f": "Te toca pasarte un juego de plataformas y no puedes dejarlo a medias."
+   "e": "c:castillo/abuelo+abuelo",
+   "f": "Dos hermanos, Tarn y Zach Adams, llevan casi toda la vida haciendo el mismo juego."
   },
   {
-   "e": "comparativa",
-   "f": "A: *Ori and the Will of the Wisps*, precioso, emocionante… y con alguna persecución que te hará sudar."
+   "e": "c:plano_papel/cartel=GRATIS",
+   "f": "Dwarf Fortress estuvo *gratis durante dieciséis años*, con gráficos hechos de letras."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: *Celeste*, subir una montaña muriendo cientos de veces."
+   "e": "c:plano_neon/ordenador=@_#_%",
+   "f": "Y aun así era uno de los juegos más complejos que existen."
   },
   {
-   "e": "c:plano_puntos/cartel=Muertes:_0",
-   "f": "El contador de muertes empieza en cero."
+   "e": "c:hospital/doctor+abuelo",
+   "f": "En 2022 lo pusieron a la venta en Steam, con gráficos nuevos, entre otras cosas para pagar gastos médicos de uno de ellos."
   },
   {
-   "e": "ab",
-   "f": "¿Cuál eliges? ¿A o B?"
+   "e": "c:plano_rayos/pila_oro:grande",
+   "f": "Se vendió muchísimo en pocas semanas."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Ori and the Will of the Wisps está hoy a 5 con 83, y Celeste a 2 con 50.",
-   "pausa": 0.6
+   "e": "c:plano_cuadros/corazon",
+   "f": "Los fans llevaban años esperando para darles las gracias."
   }
  ],
  "juegos": [
   {
-   "titulo": "Ori and the Will of the Wisps",
-   "precio": "5,83 €",
-   "tienda": "Gamivo",
+   "titulo": "Dwarf Fortress",
+   "precio": "20,14 €",
+   "tienda": "CJS CD Keys",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Celeste",
-   "precio": "2,50 €",
-   "tienda": "Yuplay",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

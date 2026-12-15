@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_cuadros/interrogacion",
    "f": "No te contamos más. Es mejor no saber nada."
-  },
-  {
-   "e": "precio",
-   "f": "Y si te ha picado: hoy lo tienes a 4 con 99 en Steam.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s4-21",
- "tipo": "ab",
- "gancho": "¿FRÍO O FÁBRICAS?",
+ "tipo": "historia",
+ "gancho": "UN CUBO DE CARNE Y DOS AMIGOS",
  "frases": [
   {
-   "e": "c:plano_papel/sobre=Oferta_de_trabajo",
-   "f": "Te ofrecen dos trabajos para el resto de tu vida."
+   "e": "c:plano_cuadros/bicho",
+   "f": "Un cubito de carne que quiere rescatar a su novia, hecha de vendas."
   },
   {
-   "e": "comparativa",
-   "f": "A: alcalde de una ciudad helada en *Frostpunk 2*, donde cada decisión duele."
+   "e": "c:plano_puntos/hombre+hombre",
+   "f": "Lo hicieron dos personas, y estaban casi sin dinero cuando lo terminaron."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: ingeniero en otro planeta en *Satisfactory*, construyendo fábricas gigantes."
+   "e": "c:plano_neon/calavera",
+   "f": "Cada nivel es cortísimo, pero puedes morir cientos de veces."
   },
   {
-   "e": "c:plano_rayas/reloj",
-   "f": "Tienes que decidir hoy."
+   "e": "c:plano_rayas/camara:grande",
+   "f": "Al final, te enseña *todos tus intentos a la vez*."
   },
   {
-   "e": "ab",
-   "f": "¿Qué eliges? ¿A o B?"
+   "e": "c:rodaje/hombre+hombre",
+   "f": "Su historia también salió en aquel documental de juegos independientes."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Frostpunk 2 está hoy a 5 con 99, y Satisfactory a 15 con 66.",
-   "pausa": 0.6
+   "e": "c:plano_rayos/pila_oro",
+   "f": "Vendió millones, y de un pequeño juego de Flash pasó a ser un clásico."
   }
  ],
  "juegos": [
   {
-   "titulo": "Frostpunk 2",
-   "precio": "5,99 €",
-   "tienda": "Loaded",
+   "titulo": "Super Meat Boy",
+   "precio": "13,99 €",
+   "tienda": "Gamesplanet",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Satisfactory",
-   "precio": "15,66 €",
-   "tienda": "CJS CD Keys",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

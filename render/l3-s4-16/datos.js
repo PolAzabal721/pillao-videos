@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s4-16",
- "tipo": "ab",
- "gancho": "TU COLONIA, TUS REGLAS",
+ "tipo": "historia",
+ "gancho": "NUNCA ES LA MISMA CUEVA",
  "frases": [
   {
-   "e": "c:luna/astronauta+astronauta+robot",
-   "f": "Llegas a un planeta nuevo con un puñado de colonos."
+   "e": "c:plano_papel/portatil",
+   "f": "2008. Derek Yu saca gratis un juego de explorar cuevas."
   },
   {
-   "e": "comparativa",
-   "f": "A: *RimWorld*, donde cada colono tiene su carácter… y sus dramas."
+   "e": "c:plano_cuadros/pico",
+   "f": "Cada vez que entras, *la cueva cambia*: el juego la monta a piezas en el momento."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: *Oxygen Not Included*, bajo tierra, controlando hasta el último gramo de oxígeno."
+   "e": "c:sotano/esqueleto+hombre:miedo",
+   "f": "Y si mueres, vuelves al principio."
   },
   {
-   "e": "c:nieve_pueblo/perro",
-   "f": "El primer invierno se acerca."
+   "e": "c:plano_rayos/pila_oro",
+   "f": "Se hizo tan famoso que lo rehicieron para consolas y ordenador."
   },
   {
-   "e": "ab",
-   "f": "¿Dónde montas tu colonia? ¿A o B?"
+   "e": "c:plano_neon/gema:grande",
+   "f": "Muchos juegos de ahora que cambian en cada partida beben de él."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: RimWorld está hoy a 15 con 66, y Oxygen Not Included a 6 con 08.",
-   "pausa": 0.6
+   "e": "c:plano_puntos/hombre+pico",
+   "f": "Una cueva distinta para cada intento."
   }
  ],
  "juegos": [
   {
-   "titulo": "RimWorld",
-   "precio": "15,66 €",
-   "tienda": "CJS CD Keys",
+   "titulo": "Spelunky 2",
+   "precio": "13,08 €",
+   "tienda": "Difmark",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Oxygen Not Included",
-   "precio": "6,08 €",
-   "tienda": "Key4Games",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

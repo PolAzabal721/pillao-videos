@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_cuadros/dado:grande",
    "f": "Lo raro es que nadie esperaba que un juego de dados y tiradas por turnos arrasara así."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 39 con 22 en Difmark.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

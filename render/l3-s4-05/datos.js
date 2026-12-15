@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_cielo/globo+globo+hombre:saluda",
    "f": "Un parque entero, construido por un hombre y su teclado."
-  },
-  {
-   "e": "precio",
-   "f": "Y si te ha picado: hoy lo tienes a 2 con 11 en Yuplay.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

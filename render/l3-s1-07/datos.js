@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "lupa",
    "f": "Hay gente que lleva miles de horas y todavía descubre combinaciones nuevas."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 3 con 35 en CJS CD Keys.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

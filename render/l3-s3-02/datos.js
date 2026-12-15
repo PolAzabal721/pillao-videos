@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_rayos/bombilla",
    "f": "El cambio de última hora que creó a una de las heroínas más famosas."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 9 con 15 en Yuplay.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_rayas/corazon:grande",
    "f": "Lo odias, lo dejas… y vuelves."
-  },
-  {
-   "e": "precio",
-   "f": "Y está a 3 con 25 en Kinguin, por si acaso.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

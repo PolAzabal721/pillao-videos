@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_puntos/llave:grande",
    "f": "El juego que Apple presentó y Microsoft se quedó."
-  },
-  {
-   "e": "precio",
-   "f": "Y está a 8 con 83 en Gamivo, por si acaso.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

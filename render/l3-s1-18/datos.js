@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s1-18",
- "tipo": "ab",
- "gancho": "SOLO CABE UNO",
+ "tipo": "historia",
+ "gancho": "8 GALAXIAS EN 22 KB",
  "frases": [
   {
-   "e": "caja_regalo",
-   "f": "Te regalan una Switch 2, pero solo cabe un juego en la caja."
+   "e": "c:plano_cuadros/ordenador=1984",
+   "f": "1984. Dos estudiantes de Cambridge hacen un juego de naves espaciales."
   },
   {
-   "e": "comparativa",
-   "f": "A: *Mario Kart World*, para picarte con todo el mundo."
+   "e": "c:plano_espacio/gema:grande",
+   "f": "Querían meter *ocho galaxias* en un ordenador con muy poca memoria."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: *Donkey Kong Bananza*, para romper montañas a puñetazos tú solo."
+   "e": "c:plano_neon/engranaje",
+   "f": "Así que no guardaron los planetas: los *generaba una fórmula* cada vez que llegabas."
   },
   {
-   "e": "caja_regalo",
-   "f": "El lazo ya está puesto."
+   "e": "c:plano_papel/sobre=22_KB",
+   "f": "Todo el juego ocupaba unos *22 kilobytes*. Menos que una foto de tu móvil."
   },
   {
-   "e": "ab",
-   "f": "¿Cuál metes en la caja? ¿A o B?"
+   "e": "c:luna/astronauta:saluda+cohete",
+   "f": "Hoy su heredero, Elite Dangerous, tiene la Vía Láctea a tamaño real: *400.000 millones* de estrellas."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Mario Kart World está hoy a 44 con 99, y Donkey Kong Bananza a 44 con 99.",
-   "pausa": 0.6
+   "e": "c:plano_espacio/ovni",
+   "f": "Y la mayoría siguen sin que nadie las haya visitado."
   }
  ],
  "juegos": [
   {
-   "titulo": "Mario Kart World",
-   "precio": "44,99 €",
-   "tienda": "Aussui",
-   "plat": "Switch 2",
+   "titulo": "Elite Dangerous",
+   "precio": "3,99 €",
+   "tienda": "Loaded",
+   "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Donkey Kong Bananza",
-   "precio": "44,99 €",
-   "tienda": "Aussui",
-   "plat": "Switch 2",
-   "img": "portada1.jpg"
   }
  ]
 };

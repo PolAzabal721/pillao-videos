@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_puntos/bombilla:grande",
    "f": "Un juego que no te da poderes nuevos: el poder eres tú, sabiendo más."
-  },
-  {
-   "e": "precio",
-   "f": "¿Te apetece? Hoy está a 8 con 39 en Loaded.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

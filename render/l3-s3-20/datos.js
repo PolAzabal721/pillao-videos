@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s3-20",
- "tipo": "ab",
- "gancho": "¿KI O CHAKRA?",
+ "tipo": "historia",
+ "gancho": "UN MOD SALVÓ A OTRO JUEGO",
  "frases": [
   {
-   "e": "volcan",
-   "f": "Te dan un poder para siempre, pero solo de un mundo."
+   "e": "c:bosque_noche/zombi",
+   "f": "2012. Un mod de zombis para un juego militar llamado ARMA 2."
   },
   {
-   "e": "comparativa",
-   "f": "A: luchar como en *Dragon Ball Sparking Zero*, volando y lanzando ondas de energía."
+   "e": "c:plano_neon/hombre=Dean_Hall",
+   "f": "Lo hizo Dean Hall, un neozelandés que había estado en el ejército."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: luchar como en *Naruto Storm Connections*, con técnicas ninja."
+   "e": "c:plano_rayos/grafica",
+   "f": "El mod se hizo tan famoso que ARMA 2, un juego de hacía años, se puso entre *los más vendidos de Steam*."
   },
   {
-   "e": "c:templo/ninja+samurai",
-   "f": "El combate empieza ya."
+   "e": "c:plano_cuadros/caja:grande",
+   "f": "Solo para poder jugar al mod."
   },
   {
-   "e": "ab",
-   "f": "¿Qué poder te quedas? ¿A o B?"
+   "e": "c:sotano/zombi+hombre:miedo",
+   "f": "Acabó siendo un juego propio, DayZ, e inspiró juegos como Rust."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: DRAGON BALL: Sparking! ZERO está hoy a 24 con 35, y NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS a 14 con 09.",
-   "pausa": 0.6
+   "e": "c:plano_papel/brote+brote",
+   "f": "Un mod que creó un género entero."
   }
  ],
  "juegos": [
   {
-   "titulo": "DRAGON BALL: Sparking! ZERO",
-   "precio": "24,35 €",
+   "titulo": "DayZ",
+   "precio": "16,84 €",
    "tienda": "CJS CD Keys",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
-   "precio": "14,09 €",
-   "tienda": "Yuplay",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

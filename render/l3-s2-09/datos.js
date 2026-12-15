@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_puntos/hombre:triste+sello",
    "f": "Un juego de sellar papeles que te hace sentir culpable."
-  },
-  {
-   "e": "precio",
-   "f": "Y si te ha picado: hoy lo tienes a 7 con 19 en Loaded.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

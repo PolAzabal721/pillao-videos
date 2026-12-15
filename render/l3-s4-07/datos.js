@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:granja/granjero+regadera",
    "f": "Un juego entero salido de un rato regando plantas."
-  },
-  {
-   "e": "precio",
-   "f": "Si te lo quieres pillar, está a 34 con 99 en Aussui.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

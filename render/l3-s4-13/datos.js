@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_rayos/huevo",
    "f": "Un nombre cambiado por culpa de otro dragón."
-  },
-  {
-   "e": "precio",
-   "f": "Si te lo quieres pillar, está a 27 con 44 en Kinguin.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

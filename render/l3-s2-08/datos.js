@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:castillo/vikingo:salta+escudo",
    "f": "Cinco personas contra la industria entera."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 17 con 93 en Gamivo.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

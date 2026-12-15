@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "fogata",
    "f": "Un atasco en la nieve que cambió una forma de jugar."
-  },
-  {
-   "e": "precio",
-   "f": "Y si te ha picado: hoy lo tienes a 14 con 99 en Kinguin.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

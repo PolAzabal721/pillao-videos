@@ -1,2 +1,1 @@
-https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/893b14fe999e64777ad2660cf88c52f1f403053f/library_capsule.jpg
-https://store-images.s-microsoft.com/image/apps.24615.70043444627144466.07c9aa2e-cabd-4198-941b-534a009f5e9b.82f0bbc8-0892-41c5-9af8-1cfec85abca1?w=300
+https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48700/library_600x900.jpg

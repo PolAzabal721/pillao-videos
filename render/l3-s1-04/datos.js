@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:azotea/turista+camara",
    "f": "Los jugadores volaban hasta allí solo para hacerse fotos con el edificio fantasma."
-  },
-  {
-   "e": "precio",
-   "f": "Si te lo quieres pillar, está a 43 con 89 en Gamivo.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

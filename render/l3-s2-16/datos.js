@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s2-16",
- "tipo": "ab",
- "gancho": "¿DÓNDE TE ESTRELLAS?",
+ "tipo": "historia",
+ "gancho": "LO TIRARON CASI ACABADO",
  "frases": [
   {
-   "e": "cielo",
-   "f": "Tu avión va a estrellarse y puedes elegir dónde."
+   "e": "c:carcel/policia:miedo",
+   "f": "Resident Evil 2 iba a ser muy distinto."
   },
   {
-   "e": "comparativa",
-   "f": "A: en un planeta de agua en *Subnautica*, con bichos gigantes bajo tus pies."
+   "e": "c:plano_papel/cartel=CASI_ACABADO",
+   "f": "Capcom lo tenía muy avanzado, cuando decidió *tirarlo y empezar de nuevo*."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: en un bosque de *The Forest*, donde alguien te observa entre los árboles."
+   "e": "c:plano_rayas/dice=No_da_miedo",
+   "f": "Sentían que era aburrido y que no daba miedo."
   },
   {
-   "e": "c:plano_rayas/reloj:grande",
-   "f": "Tienes cinco segundos."
+   "e": "c:plano_neon/hombre=1.5",
+   "f": "Los fans llaman a esa versión perdida *Resident Evil 1.5*."
   },
   {
-   "e": "ab",
-   "f": "¿Agua o bosque? ¿A o B?"
+   "e": "c:sotano/zombi+policia:miedo",
+   "f": "La nueva versión salió en 1998 y se convirtió en un clásico."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Subnautica está hoy a 5 con 99, y The Forest a 7 con 35.",
-   "pausa": 0.6
+   "e": "c:plano_fuego/calavera:grande",
+   "f": "A veces, tirar trabajo es la mejor decisión."
   }
  ],
  "juegos": [
   {
-   "titulo": "Subnautica",
-   "precio": "5,99 €",
-   "tienda": "Loaded",
+   "titulo": "Resident Evil 2",
+   "precio": "4,73 €",
+   "tienda": "Gamesplanet",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "The Forest",
-   "precio": "7,35 €",
-   "tienda": "Gamivo",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

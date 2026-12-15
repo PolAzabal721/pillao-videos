@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_rayas/hombre:triste",
    "f": "Catorce años de espera. ¿Valió la pena? Las notas dijeron que no mucho."
-  },
-  {
-   "e": "precio",
-   "f": "Si te lo quieres pillar, está a 17 con 99 en Gamesplanet.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

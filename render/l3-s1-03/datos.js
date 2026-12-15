@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "dados",
    "f": "Lo que eres en Rust te tocó, como en la vida misma."
-  },
-  {
-   "e": "precio",
-   "f": "Y está a 14 con 08 en CJS CD Keys, por si acaso.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

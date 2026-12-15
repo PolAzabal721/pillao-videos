@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s4-19",
- "tipo": "ab",
- "gancho": "DISPARAR Y NO PENSAR",
+ "tipo": "historia",
+ "gancho": "SU PRIMERA VERSIÓN NO LA JUGÓ NADIE",
  "frases": [
   {
-   "e": "c:plano_rayas/exclamacion",
-   "f": "Hoy toca desconectar: dispara a todo lo que se mueva."
+   "e": "c:plano_papel/coche",
+   "f": "2008. Un estudio pequeño saca un juego de coches que juegan al fútbol."
   },
   {
-   "e": "comparativa",
-   "f": "A: *DOOM The Dark Ages*, contra demonios, con escudo y motosierra."
+   "e": "c:plano_rayas/pizarra=Supersonic_Acrobatic_Rocket-Powered_Battle-Cars",
+   "f": "Se llamaba… *Supersonic Acrobatic Rocket-Powered Battle-Cars*."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: *Wolfenstein The New Order*, en una historia alternativa de los años sesenta."
+   "e": "c:plano_cuadros/grafica=baja",
+   "f": "No lo jugó casi nadie."
   },
   {
-   "e": "c:plano_cuadros/tele=VOL_100",
-   "f": "El volumen, al máximo."
+   "e": "c:campo_futbol/coche",
+   "f": "Siete años después lo intentaron otra vez, con un nombre más corto: *Rocket League*."
   },
   {
-   "e": "ab",
-   "f": "¿Cuál pones? ¿A o B?"
+   "e": "c:plano_rayos/trofeo:grande",
+   "f": "Y se convirtió en uno de los juegos más jugados del mundo."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: DOOM: The Dark Ages está hoy a 17 con 99, y Wolfenstein: The New Order a 4 con 19.",
-   "pausa": 0.6
+   "e": "c:plano_neon/coche",
+   "f": "A veces solo hace falta un segundo intento… y un nombre más corto."
   }
  ],
  "juegos": [
   {
-   "titulo": "DOOM: The Dark Ages",
-   "precio": "17,99 €",
-   "tienda": "Loaded",
-   "plat": "PC",
+   "titulo": "Rocket League",
+   "precio": "23,81 €",
+   "tienda": "CJS CD Keys",
+   "plat": "Xbox Series",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Wolfenstein: The New Order",
-   "precio": "4,19 €",
-   "tienda": "Loaded",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

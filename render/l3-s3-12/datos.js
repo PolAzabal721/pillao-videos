@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_espacio/calavera",
    "f": "Ciencia ficción clásica… convertida en terror."
-  },
-  {
-   "e": "precio",
-   "f": "Si te lo quieres pillar, está a 5 con 99 en Epic Games Store.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

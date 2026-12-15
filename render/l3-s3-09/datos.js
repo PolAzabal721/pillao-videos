@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:plano_rayos/escudo:grande",
    "f": "Un estudio pequeño que se plantó ante las rebajas."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 10 con 95 en CJS CD Keys.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

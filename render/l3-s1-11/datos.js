@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "grafica_baja",
    "f": "Un juego de atracos cuyo mayor golpe se lo llevó el propio estudio."
-  },
-  {
-   "e": "precio",
-   "f": "Hoy lo tienes a 12 con 86 en CJS CD Keys.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

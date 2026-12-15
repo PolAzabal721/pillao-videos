@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s2-17",
- "tipo": "ab",
- "gancho": "TE DAN UN TERRENO",
+ "tipo": "historia",
+ "gancho": "IBA A SER RESIDENT EVIL 4",
  "frases": [
   {
-   "e": "campo",
-   "f": "Te regalan un terreno enorme para construir lo que quieras."
+   "e": "c:sotano/zombi",
+   "f": "Capcom estaba haciendo Resident Evil 4."
   },
   {
-   "e": "comparativa",
-   "f": "A: un parque de atracciones en *Planet Coaster 2*, con montañas rusas imposibles."
+   "e": "c:plano_neon/hombre:salta",
+   "f": "El director, Hideki Kamiya, lo llenó de saltos imposibles, combos y espadas."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: un zoo en *Planet Zoo 2*, cuidando de cientos de animales."
+   "e": "c:plano_rayas/dice=Esto_ya_no_es_Resident_Evil",
+   "f": "Era tan distinto que dejó de parecer Resident Evil."
   },
   {
-   "e": "c:granja/granjero+dinero",
-   "f": "Y tienes que conseguir que dé dinero."
+   "e": "c:plano_puntos/espada",
+   "f": "Así que lo convirtieron en un juego nuevo: *Devil May Cry*."
   },
   {
-   "e": "ab",
-   "f": "¿Qué construyes? ¿A o B?"
+   "e": "c:escenario/hombre:baila+guitarra",
+   "f": "Un cazador de demonios con estilo, que puntúa lo bien que peleas."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Planet Coaster 2 está hoy a 14 con 26, y Planet Zoo 2 a 22 con 27.",
-   "pausa": 0.6
+   "e": "c:plano_cuadros/espada",
+   "f": "Lo que iba a dar miedo acabó siendo pura acción."
   }
  ],
  "juegos": [
   {
-   "titulo": "Planet Coaster 2",
-   "precio": "14,26 €",
-   "tienda": "G2A",
-   "plat": "PC",
+   "titulo": "Devil May Cry",
+   "precio": "19,99 €",
+   "tienda": "la eShop de Nintendo",
+   "plat": "Switch",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Planet Zoo 2",
-   "precio": "22,27 €",
-   "tienda": "CJS CD Keys",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s3-16",
- "tipo": "ab",
- "gancho": "¿EMPERADOR O DIOS?",
+ "tipo": "historia",
+ "gancho": "LO SALVARON DE LA BASURA",
  "frases": [
   {
-   "e": "c:templo/rey",
-   "f": "Viajas al pasado y te dan poder absoluto. Pero solo uno."
+   "e": "c:callejon/policia",
+   "f": "Un policía infiltrado en las mafias de Hong Kong."
   },
   {
-   "e": "comparativa",
-   "f": "A: gobernar una ciudad romana en *Anno 117*, con comercio, pan y circo."
+   "e": "c:plano_papel/libro=True_Crime",
+   "f": "Al principio se llamaba True Crime: Hong Kong."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: mandar ejércitos con monstruos y dioses en *Age of Mythology Retold*."
+   "e": "c:plano_rayas/sello=CANCELADO",
+   "f": "En 2011, la empresa que lo pagaba *lo canceló*, casi terminado."
   },
   {
-   "e": "c:plano_rayos/rey:saluda",
-   "f": "La corona ya está esperando."
+   "e": "c:despacho/jefe+dinero",
+   "f": "Meses después, otra empresa compró el juego y le cambió el nombre."
   },
   {
-   "e": "ab",
-   "f": "¿Qué eliges? ¿A o B?"
+   "e": "c:plano_neon/coche",
+   "f": "Salió como Sleeping Dogs, y a la gente le encantó."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Anno 117: Pax Romana está hoy a 26 con 49, y Age of Mythology: Retold a 11 con 60.",
-   "pausa": 0.6
+   "e": "c:plano_rayos/corazon",
+   "f": "Un juego cancelado que acabó siendo de culto."
   }
  ],
  "juegos": [
   {
-   "titulo": "Anno 117: Pax Romana",
-   "precio": "26,49 €",
-   "tienda": "Gamivo",
+   "titulo": "Sleeping Dogs: Definitive Edition",
+   "precio": "2,99 €",
+   "tienda": "GOG",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Age of Mythology: Retold",
-   "precio": "11,60 €",
-   "tienda": "Yuplay",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

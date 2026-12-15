@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s1-17",
- "tipo": "ab",
- "gancho": "10 HORAS AL VOLANTE",
+ "tipo": "historia",
+ "gancho": "PIDIERON 10.000. LES DIERON 20 VECES MÁS",
  "frases": [
   {
-   "e": "carretera",
-   "f": "Te ofrecen dos trabajos de diez horas al volante."
+   "e": "c:plano_espacio/cohete",
+   "f": "Dos amigos querían hacer un juego de naves espaciales."
   },
   {
-   "e": "comparativa",
-   "f": "A: llevar un camión por Europa en *Euro Truck Simulator 2*, sin prisa, con la radio puesta."
+   "e": "c:plano_papel/cartel=Meta:_10.000_$",
+   "f": "En 2012 pidieron *10.000 dólares* en Kickstarter para poder terminarlo."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: correr por las montañas de Japón en *Forza Horizon 6*, a toda velocidad."
+   "e": "c:plano_rayos/pila_oro:grande",
+   "f": "Consiguieron *unos 200.000*."
   },
   {
-   "e": "c:plano_puntos/dinero:grande",
-   "f": "El sueldo es el mismo."
+   "e": "c:luna/astronauta:miedo+ovni",
+   "f": "En FTL llevas una nave que huye de una flota rebelde, y todo puede salir mal en cualquier momento."
   },
   {
-   "e": "ab",
-   "f": "¿Cuál coges? ¿A o B?"
+   "e": "c:plano_fuego/fuego",
+   "f": "Un incendio, una puerta abierta al vacío… y adiós a tu tripulación."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Euro Truck Simulator 2 está hoy a 4 con 74, y Forza Horizon 6 a 40 con 80.",
-   "pausa": 0.6
+   "e": "c:plano_puntos/hombre:salta+hombre:baila",
+   "f": "Dos amigos, una idea pequeña y miles de personas que creyeron en ellos."
   }
  ],
  "juegos": [
   {
-   "titulo": "Euro Truck Simulator 2",
-   "precio": "4,74 €",
-   "tienda": "CJS CD Keys",
+   "titulo": "FTL: Faster Than Light",
+   "precio": "2,19 €",
+   "tienda": "Loaded",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "Forza Horizon 6",
-   "precio": "40,80 €",
-   "tienda": "Gamivo",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

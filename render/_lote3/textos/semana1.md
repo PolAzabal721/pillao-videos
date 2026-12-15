@@ -227,83 +227,111 @@ Treinta años después sigue siendo la bola rosa más querida de Nintendo.
 ## s1-15.mp4
 
 ```
-Solo uno. para siempre. 👀
+Un premio que ningún juego tenía 🤯
 
-The Legend of Zelda: Breath of the Wild o The Legend of Zelda: Tears of the Kingdom: ¿cuál eliges? Te leo en comentarios 👇
+Los premios Hugo son de los más importantes de la ciencia ficción y la fantasía. Durante décadas se los llevaron libros, películas y series. Hasta que en 2021 lo ganó, por primera vez, un videojuego.
+
+Un juego donde perder es la forma de seguir leyendo.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s1-16.mp4
 
 ```
-¿Dónde te escondes? 👀
+Hecho en 4 días 🤯
 
-Resident Evil Requiem o SILENT HILL f: ¿cuál eliges? Te leo en comentarios 👇
+Una chica quiere subir a lo más alto de una montaña. La primera versión de Celeste se hizo en solo cuatro días, para un concurso de juegos. Y en una consola de fantasía con una pantalla diminuta.
+
+Una montaña que en realidad era un juego sobre no rendirse.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s1-17.mp4
 
 ```
-10 horas al volante 👀
+Pidieron 10.000. les dieron 20 veces más 🤯
 
-Euro Truck Simulator 2 o Forza Horizon 6: ¿cuál eliges? Te leo en comentarios 👇
+Dos amigos querían hacer un juego de naves espaciales. En 2012 pidieron 10.000 dólares en Kickstarter para poder terminarlo. Consiguieron unos 200.000.
+
+Dos amigos, una idea pequeña y miles de personas que creyeron en ellos.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s1-18.mp4
 
 ```
-Solo cabe uno 👀
+8 galaxias en 22 kb 🤯
 
-Mario Kart World o Donkey Kong Bananza: ¿cuál eliges? Te leo en comentarios 👇
+1984. Dos estudiantes de Cambridge hacen un juego de naves espaciales. Querían meter ocho galaxias en un ordenador con muy poca memoria. Así que no guardaron los planetas: los generaba una fórmula cada vez que llegabas.
+
+Y la mayoría siguen sin que nadie las haya visitado.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s1-19.mp4
 
 ```
-Elige compañero 👀
+Unos estudiantes y una pistola 🤯
 
-Split Fiction: ¿cuál eliges? Te leo en comentarios 👇
+Unos estudiantes de una universidad de videojuegos hicieron un proyecto de clase. Un juego en el que podías abrir dos puertas en las paredes y pasar de una a otra. Valve lo vio y los contrató a todos.
+
+Un trabajo de clase convertido en uno de los mejores juegos de puzles de la historia.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s1-20.mp4
 
 ```
-¿Vikingo o vaquero? 👀
+¿Y en tu nevera? 🤯
 
-Assassin's Creed Valhalla o Red Dead Redemption 2: ¿cuál eliges? Te leo en comentarios 👇
+1993. Sale Doom y cambia los juegos de disparos. Sus creadores hicieron algo muy raro: compartieron el código para que cualquiera pudiera tocarlo. Desde entonces, la gente ha metido Doom en de todo: neveras, calculadoras, impresoras…
+
+Más de 30 años después, sigue apareciendo donde menos te lo esperas.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```
 
 ## s1-21.mp4
 
 ```
-¿Espada o guitarra? 👀
+Anunciado y a la venta el mismo día 🤯
 
-TUNIC o Hi-Fi RUSH: ¿cuál eliges? Te leo en comentarios 👇
+Enero de 2023. En una presentación de Xbox enseñan un juego que nadie conocía. Y al acabar dicen: ya está a la venta. Hoy mismo. Hi-Fi Rush: un chico con una guitarra que pelea al ritmo de la música.
+
+Meses después, otra empresa lo compró y lo salvó.
+
+¿Lo sabías? Cuéntamelo en los comentarios 👇
 
 📚 Más historias y curiosidades de videojuegos en pillaojuegos.com
 
-#videojuegos #gaming #gamer #aob #queprefieres #fyp #parati
+#videojuegos #historiasgaming #curiosidades #gaming #gamer #fyp #parati
 ```

@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "paleta_color",
    "f": "Lo que parecía un defecto acabó siendo su estilo."
-  },
-  {
-   "e": "precio",
-   "f": "Y está a 10 con 99 en Gamivo, por si acaso.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

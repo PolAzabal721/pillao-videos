@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "nieve",
    "f": "El juego más famoso de la historia nació donde menos te lo esperas."
-  },
-  {
-   "e": "precio",
-   "f": "Por cierto, ahora mismo está a 15 con 99 en Epic Games Store.",
-   "pausa": 0.6
   }
  ],
  "juegos": [

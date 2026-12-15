@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s1-21",
- "tipo": "ab",
- "gancho": "¿ESPADA O GUITARRA?",
+ "tipo": "historia",
+ "gancho": "ANUNCIADO Y A LA VENTA EL MISMO DÍA",
  "frases": [
   {
-   "e": "c:aeropuerto/mujer:saluda+maleta",
-   "f": "Te mandan a vivir dentro de un juego durante un mes."
+   "e": "c:plano_neon/microfono:grande",
+   "f": "Enero de 2023. En una presentación de Xbox enseñan un juego que nadie conocía."
   },
   {
-   "e": "comparativa",
-   "f": "A: un zorrito con espada en *Tunic*, en un mundo lleno de secretos que nadie te explica."
+   "e": "c:plano_rayas/cartel=¡YA_DISPONIBLE!",
+   "f": "Y al acabar dicen: *ya está a la venta*. Hoy mismo."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: pelear al ritmo de la música en *Hi-Fi Rush*, con una guitarra como arma."
+   "e": "c:plano_puntos/guitarra:grande",
+   "f": "Hi-Fi Rush: un chico con una guitarra que pelea al ritmo de la música."
   },
   {
-   "e": "c:plano_rayas/maleta:grande",
-   "f": "La maleta ya está hecha."
+   "e": "c:salon/gamer:baila+tele",
+   "f": "Sin anuncios previos, sin esperas, y fue un éxito."
   },
   {
-   "e": "ab",
-   "f": "¿Adónde vas? ¿A o B?"
+   "e": "c:oficina_abierta/jefe:triste+caja",
+   "f": "Aun así, en 2024 cerraron el estudio que lo hizo."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: TUNIC está hoy a 4 con 19, y Hi-Fi RUSH a 18 con 34.",
-   "pausa": 0.6
+   "e": "c:plano_rayos/corazon:grande",
+   "f": "Meses después, otra empresa lo compró y lo salvó."
   }
  ],
  "juegos": [
-  {
-   "titulo": "TUNIC",
-   "precio": "4,19 €",
-   "tienda": "Loaded",
-   "plat": "PC",
-   "img": "portada0.jpg"
-  },
   {
    "titulo": "Hi-Fi RUSH",
    "precio": "18,34 €",
    "tienda": "CJS CD Keys",
    "plat": "PC",
-   "img": "portada1.jpg"
+   "img": "portada0.jpg"
   }
  ]
 };

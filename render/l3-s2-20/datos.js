@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s2-20",
- "tipo": "ab",
- "gancho": "TRABAJO DE TUS SUEÑOS",
+ "tipo": "historia",
+ "gancho": "¿PERO CORRE EL CRYSIS?",
  "frases": [
   {
-   "e": "oficina",
-   "f": "Te ofrecen dejar tu trabajo por uno de estos dos."
+   "e": "c:plano_fuego/ordenador=CRYSIS",
+   "f": "2007. Sale Crysis, y casi ningún ordenador puede moverlo bien."
   },
   {
-   "e": "comparativa",
-   "f": "A: granjero de bichos blanditos en *Slime Rancher 2*."
+   "e": "c:plano_rayas/ventana_error=Va_a_8_FPS",
+   "f": "Ni los más caros. Iba a tirones con todo al máximo."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: buceador de día y cocinero de sushi de noche en *Dave the Diver*."
+   "e": "c:plano_puntos/dice=¿Pero_corre_el_Crysis?",
+   "f": "Y nació un meme: cada vez que alguien enseñaba su ordenador nuevo, le preguntaban…"
   },
   {
-   "e": "c:submarino_fondo/buzo+gema",
-   "f": "Los dos pagan bien."
+   "e": "c:plano_neon/cartel=¿Corre_el_Crysis?",
+   "f": "*¿Pero corre el Crysis?*"
   },
   {
-   "e": "ab",
-   "f": "¿Cuál aceptas? ¿A o B?"
+   "e": "c:plano_cuadros/grafica",
+   "f": "Durante años fue la prueba de fuego de cualquier ordenador."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Slime Rancher 2 está hoy a 9 con 19, y DAVE THE DIVER a 6 con 38.",
-   "pausa": 0.6
+   "e": "c:plano_rayos/hombre:salta+ordenador",
+   "f": "Un juego que se adelantó tanto que tuvo que esperar a los ordenadores."
   }
  ],
  "juegos": [
   {
-   "titulo": "Slime Rancher 2",
-   "precio": "9,19 €",
-   "tienda": "Kinguin",
+   "titulo": "Crysis Remastered",
+   "precio": "3,59 €",
+   "tienda": "Loaded",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "DAVE THE DIVER",
-   "precio": "6,38 €",
-   "tienda": "Yuplay",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s3-17",
- "tipo": "ab",
- "gancho": "¿QUÉ TRABAJO COGES?",
+ "tipo": "historia",
+ "gancho": "LAS CARAS NO MIENTEN",
  "frases": [
   {
-   "e": "c:sotano/hombre+mujer:miedo",
-   "f": "Dos trabajos de recoger chatarra con tus amigos. Los dos acaban mal."
+   "e": "c:rodaje/hombre+camara",
+   "f": "Para L.A. Noire grabaron a los actores con *32 cámaras* alrededor de la cara."
   },
   {
-   "e": "comparativa",
-   "f": "A: en *Lethal Company*, sacando chatarra de lunas abandonadas con monstruos."
+   "e": "c:plano_neon/camara:grande",
+   "f": "Así cada gesto pasaba al juego tal cual."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: en *R.E.P.O.*, sacando objetos frágiles de casas encantadas sin romper nada."
+   "e": "c:despacho/policia+jefe:miedo",
+   "f": "Y eso era clave: interrogas sospechosos y tienes que *pillarles mintiendo* por la cara."
   },
   {
-   "e": "linterna",
-   "f": "Tu linterna tiene la batería al 10 por ciento."
+   "e": "c:plano_puntos/lupa",
+   "f": "Un parpadeo, una mirada a otro lado… y ya sabes que esconde algo."
   },
   {
-   "e": "ab",
-   "f": "¿Con cuál te juegas la vida? ¿A o B?"
+   "e": "c:plano_rayas/sello=CERRADO",
+   "f": "El juego vendió bien, pero el estudio que lo hizo cerró poco después."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Lethal Company está hoy a 7 con 23, y R.E.P.O. a 5 con 81.",
-   "pausa": 0.6
+   "e": "c:plano_cuadros/interrogacion",
+   "f": "Un juego entero basado en leer caras."
   }
  ],
  "juegos": [
   {
-   "titulo": "Lethal Company",
-   "precio": "7,23 €",
-   "tienda": "Gamivo",
+   "titulo": "L.A. Noire",
+   "precio": "5,99 €",
+   "tienda": "Steam",
    "plat": "PC",
    "img": "portada0.jpg"
-  },
-  {
-   "titulo": "R.E.P.O.",
-   "precio": "5,81 €",
-   "tienda": "CJS CD Keys",
-   "plat": "PC",
-   "img": "portada1.jpg"
   }
  ]
 };

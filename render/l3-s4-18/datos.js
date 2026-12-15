@@ -1,48 +1,40 @@
 window.DATOS = {
  "id": "s4-18",
- "tipo": "ab",
- "gancho": "MONO PERO INQUIETANTE",
+ "tipo": "historia",
+ "gancho": "SE GASTÓ TODOS SUS AHORROS",
  "frases": [
   {
-   "e": "c:pantanal/bicho+fantasma",
-   "f": "Dos juegos que parecen tiernos… hasta que no."
+   "e": "c:sotano/hombre+portatil",
+   "f": "Jonathan Blow pasó años haciendo un juego él solo."
   },
   {
-   "e": "comparativa",
-   "f": "A: *Cult of the Lamb*, un corderito que funda su propia secta."
+   "e": "c:plano_cuadros/dinero:grande",
+   "f": "Se gastó *unos 200.000 dólares* de su propio bolsillo."
   },
   {
-   "e": "comparativa_b",
-   "f": "B: *DREDGE*, un pescador que saca del mar cosas que no deberían existir."
+   "e": "c:plano_neon/reloj:grande",
+   "f": "Braid es un juego de plataformas donde puedes *rebobinar el tiempo*."
   },
   {
-   "e": "c:azotea/gato",
-   "f": "Se hace de noche."
+   "e": "c:plano_papel/pizarra",
+   "f": "Cada mundo cambia las reglas del tiempo de una forma distinta."
   },
   {
-   "e": "ab",
-   "f": "¿Cuál te atreves a jugar? ¿A o B?"
+   "e": "c:plano_rayos/trofeo",
+   "f": "Salió en 2008 y ayudó a que los juegos independientes se tomaran en serio."
   },
   {
-   "e": "precio",
-   "f": "Por cierto: Cult of the Lamb está hoy a 8 con 49, y DREDGE a 5 con 11.",
-   "pausa": 0.6
+   "e": "c:plano_puntos/hombre:salta",
+   "f": "Una apuesta enorme que salió bien."
   }
  ],
  "juegos": [
   {
-   "titulo": "Cult of the Lamb",
-   "precio": "8,49 €",
-   "tienda": "Instant Gaming",
-   "plat": "PC",
-   "img": "portada0.jpg"
-  },
-  {
-   "titulo": "DREDGE",
-   "precio": "5,11 €",
+   "titulo": "Braid, Anniversary Edition",
+   "precio": "1,48 €",
    "tienda": "Yuplay",
    "plat": "PC",
-   "img": "portada1.jpg"
+   "img": "portada0.jpg"
   }
  ]
 };

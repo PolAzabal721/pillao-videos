@@ -26,11 +26,6 @@ window.DATOS = {
   {
    "e": "c:oficina_abierta/jefe:miedo+cientifico:miedo",
    "f": "Un juego de cartas hecho en casa que puso nerviosos a los grandes estudios."
-  },
-  {
-   "e": "precio",
-   "f": "Y está a 7 con 06 en CJS CD Keys, por si acaso.",
-   "pausa": 0.6
   }
  ],
  "juegos": [
