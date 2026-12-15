@@ -8,9 +8,6 @@ on:
     inputs:
       proyectos: {description: "semanaN", required: true}
       run_id: {description: "Id de la ejecución de grabar", required: true}
-concurrency:
-  group: lote3-juntar
-  cancel-in-progress: false
 jobs:
   juntar:
     runs-on: ubuntu-latest
@@ -43,7 +40,7 @@ jobs:
       - name: Copia en la rama salida-lote3 (para revisar)
         run: |
           git config --global user.name "github-actions"; git config --global user.email "github-actions@users.noreply.github.com"
-          for i in 1 2 3 4 5; do
+          for i in 1 2 3 4 5 6 7 8; do
             rm -rf sal
             if git ls-remote --exit-code origin salida-lote3 >/dev/null; then git clone -q --depth 1 -b salida-lote3 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sal
             else mkdir sal && (cd sal && git init -q -b salida-lote3 && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"); fi
