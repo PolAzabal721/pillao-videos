@@ -8,3 +8,6 @@ render/l3-*/t0.json
 render/l3-*/video.mp4
 render/l3-*/salida/
 __pycache__/
+render/*/bloques.blend*
+render/_bloques/tex/
+render/_bloques/__pycache__/

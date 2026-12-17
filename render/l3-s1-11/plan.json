@@ -1,0 +1,445 @@
+{
+ "id": "s1-11",
+ "gancho": "EL GOLPE QUE SALIÓ MAL",
+ "juegos": [
+  {
+   "titulo": "PAYDAY 3",
+   "precio": "12,54 €",
+   "tienda": "Green Man Gaming",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 22.833333333333332,
+ "fin": 20.931,
+ "semilla": 2990,
+ "frames": 685,
+ "frases": [
+  {
+   "e": "banco",
+   "f": "Payday va de planear el atraco perfecto.",
+   "t0": 0.35,
+   "d": 2.322,
+   "w": [
+    [
+     "Payday",
+     0,
+     0.464,
+     false
+    ],
+    [
+     "va",
+     0.522,
+     0.604,
+     false
+    ],
+    [
+     "de",
+     0.65,
+     0.708,
+     false
+    ],
+    [
+     "planear",
+     0.755,
+     1.091,
+     false
+    ],
+    [
+     "el",
+     1.126,
+     1.173,
+     false
+    ],
+    [
+     "atraco",
+     1.207,
+     1.509,
+     false
+    ],
+    [
+     "perfecto.",
+     1.556,
+     2.322,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:salon/gamer:salta+consola",
+   "f": "En 2023 salió la tercera parte y la gente estaba deseando jugar.",
+   "t0": 2.952,
+   "d": 3.715,
+   "w": [
+    [
+     "En",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "2023",
+     0.221,
+     0.871,
+     false
+    ],
+    [
+     "salió",
+     0.917,
+     1.115,
+     false
+    ],
+    [
+     "la",
+     1.138,
+     1.196,
+     false
+    ],
+    [
+     "tercera",
+     1.242,
+     1.509,
+     false
+    ],
+    [
+     "parte",
+     1.556,
+     1.776,
+     false
+    ],
+    [
+     "y",
+     1.8,
+     1.823,
+     false
+    ],
+    [
+     "la",
+     1.869,
+     1.939,
+     false
+    ],
+    [
+     "gente",
+     1.985,
+     2.183,
+     false
+    ],
+    [
+     "estaba",
+     2.206,
+     2.508,
+     false
+    ],
+    [
+     "deseando",
+     2.554,
+     3.019,
+     false
+    ],
+    [
+     "jugar.",
+     3.065,
+     3.715,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "servidores",
+   "f": "Pero los servidores se cayeron, y había que estar conectado *hasta para jugar solo*.",
+   "t0": 6.947,
+   "d": 4.133,
+   "w": [
+    [
+     "Pero",
+     0,
+     0.244,
+     false
+    ],
+    [
+     "los",
+     0.29,
+     0.406,
+     false
+    ],
+    [
+     "servidores",
+     0.43,
+     0.906,
+     false
+    ],
+    [
+     "se",
+     0.929,
+     1.022,
+     false
+    ],
+    [
+     "cayeron,",
+     1.068,
+     1.591,
+     false
+    ],
+    [
+     "y",
+     1.707,
+     1.765,
+     false
+    ],
+    [
+     "había",
+     1.8,
+     1.95,
+     false
+    ],
+    [
+     "que",
+     1.997,
+     2.067,
+     false
+    ],
+    [
+     "estar",
+     2.09,
+     2.287,
+     false
+    ],
+    [
+     "conectado",
+     2.345,
+     2.833,
+     false
+    ],
+    [
+     "hasta",
+     2.868,
+     3.065,
+     true
+    ],
+    [
+     "para",
+     3.111,
+     3.262,
+     true
+    ],
+    [
+     "jugar",
+     3.297,
+     3.529,
+     true
+    ],
+    [
+     "solo.",
+     3.576,
+     4.133,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "pantalla_error",
+   "f": "Durante días casi nadie pudo jugar.",
+   "t0": 11.36,
+   "d": 2.183,
+   "w": [
+    [
+     "Durante",
+     0,
+     0.406,
+     false
+    ],
+    [
+     "días",
+     0.453,
+     0.743,
+     false
+    ],
+    [
+     "casi",
+     0.813,
+     1.022,
+     false
+    ],
+    [
+     "nadie",
+     1.068,
+     1.277,
+     false
+    ],
+    [
+     "pudo",
+     1.324,
+     1.533,
+     false
+    ],
+    [
+     "jugar.",
+     1.567,
+     2.183,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:despacho/jefe:triste+maleta",
+   "f": "Al poco tiempo, el jefe de la empresa dejó su puesto.",
+   "t0": 13.822999999999999,
+   "d": 2.833,
+   "w": [
+    [
+     "Al",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "poco",
+     0.209,
+     0.406,
+     false
+    ],
+    [
+     "tiempo,",
+     0.441,
+     0.778,
+     false
+    ],
+    [
+     "el",
+     0.801,
+     0.871,
+     false
+    ],
+    [
+     "jefe",
+     0.929,
+     1.138,
+     false
+    ],
+    [
+     "de",
+     1.161,
+     1.207,
+     false
+    ],
+    [
+     "la",
+     1.242,
+     1.289,
+     false
+    ],
+    [
+     "empresa",
+     1.312,
+     1.625,
+     false
+    ],
+    [
+     "dejó",
+     1.672,
+     1.892,
+     false
+    ],
+    [
+     "su",
+     1.939,
+     2.043,
+     false
+    ],
+    [
+     "puesto.",
+     2.09,
+     2.833,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "grafica_baja",
+   "f": "Un juego de atracos cuyo mayor golpe se lo llevó el propio estudio.",
+   "t0": 16.936,
+   "d": 3.715,
+   "w": [
+    [
+     "Un",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "juego",
+     0.221,
+     0.453,
+     false
+    ],
+    [
+     "de",
+     0.511,
+     0.557,
+     false
+    ],
+    [
+     "atracos",
+     0.592,
+     1.01,
+     false
+    ],
+    [
+     "cuyo",
+     1.068,
+     1.3,
+     false
+    ],
+    [
+     "mayor",
+     1.347,
+     1.602,
+     false
+    ],
+    [
+     "golpe",
+     1.649,
+     1.939,
+     false
+    ],
+    [
+     "se",
+     1.985,
+     2.067,
+     false
+    ],
+    [
+     "lo",
+     2.101,
+     2.171,
+     false
+    ],
+    [
+     "llevó",
+     2.194,
+     2.426,
+     false
+    ],
+    [
+     "el",
+     2.473,
+     2.531,
+     false
+    ],
+    [
+     "propio",
+     2.612,
+     2.937,
+     false
+    ],
+    [
+     "estudio.",
+     2.961,
+     3.715,
+     false
+    ]
+   ]
+  }
+ ]
+}

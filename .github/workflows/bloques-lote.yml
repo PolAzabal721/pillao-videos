@@ -1,0 +1,149 @@
+name: Historias en bloques (Blender)
+
+# Pasa historias del lote 3 a animación de bloques 3D (render/_bloques). Usa plan.json de cada proyecto (con el precio del día).
+# 1) preparar: reparte cada vídeo en trozos  2) render: Blender (Cycles CPU) por trozos  3) juntar: capa de subtítulos, voz y música
+# 4) publicar: los MP4 en la publicación «bloques-<nombre>» del repo.
+on:
+  workflow_dispatch:
+    inputs:
+      proyectos:
+        description: "Proyectos separados por espacios (p. ej. l3-s1-01 l3-s1-02) o un patrón como l3-s1-*"
+        required: true
+      nombre:
+        description: "Nombre de la publicación (bloques-<nombre>)"
+        default: "semana1"
+      trozo:
+        description: "Fotogramas por trozo"
+        default: "150"
+      muestras:
+        default: "14"
+      resolucion:
+        description: "% de 1080x1920 en Blender (luego se escala)"
+        default: "67"
+
+permissions:
+  contents: write
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      trozos: ${{ steps.r.outputs.trozos }}
+      proyectos: ${{ steps.r.outputs.proyectos }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - id: r
+        env:
+          LISTA: ${{ inputs.proyectos }}
+          TROZO: ${{ inputs.trozo }}
+        run: |
+          cd render
+          python3 - <<'PY'
+          import os, json, glob, re
+          pro = []
+          for x in os.environ["LISTA"].split():
+              if not re.fullmatch(r"[A-Za-z0-9_*-]+", x): raise SystemExit("nombre no válido: " + x)
+              pro += sorted(p for p in glob.glob(x) if os.path.exists(os.path.join(p, "plan.json")))
+          pro = list(dict.fromkeys(pro)); tz = int(os.environ["TROZO"]); tr = []
+          for p in pro:
+              n = json.load(open(os.path.join(p, "plan.json")))["frames"]
+              for a in range(1, n + 1, tz): tr.append({"p": p, "a": a, "b": min(n, a + tz - 1)})
+          if len(tr) > 256: raise SystemExit(f"demasiados trozos ({len(tr)}): sube «trozo» o lanza menos vídeos")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("trozos=" + json.dumps(tr) + "\n"); f.write("proyectos=" + json.dumps(pro) + "\n")
+          print(len(pro), "vídeos,", len(tr), "trozos")
+          PY
+
+  render:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        t: ${{ fromJSON(needs.preparar.outputs.trozos) }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Blender
+        run: |
+          sudo apt-get install -y -qq fonts-noto-color-emoji >/dev/null 2>&1 || true
+          pip install -q uv
+          uv venv -q --python 3.13 "$HOME/venv"
+          VIRTUAL_ENV="$HOME/venv" uv pip install -q bpy==5.3.1 pillow
+          echo "$HOME/venv/bin" >> "$GITHUB_PATH"
+      - name: Render del trozo
+        env:
+          P: ${{ matrix.t.p }}
+          DESDE: ${{ matrix.t.a }}
+          HASTA: ${{ matrix.t.b }}
+          MUESTRAS: ${{ inputs.muestras }}
+          RES: ${{ inputs.resolucion }}
+        run: |
+          cd render
+          u=$(head -1 "$P/portadas.txt" 2>/dev/null || true); [ -n "$u" ] && curl -fsSL --max-time 30 -A "Mozilla/5.0" "$u" -o "$P/portada0.jpg" || true
+          export SALIDA="$GITHUB_WORKSPACE/fot"
+          python3 _bloques/motor.py "$P" 2>&1 | grep -E "ESCENA|Error|Traceback|fotograma ($DESDE|$HASTA)$" || true
+          n=$(ls "$SALIDA" | wc -l); echo "$n fotogramas"; test "$n" -eq $(( HASTA - DESDE + 1 ))
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: fot-${{ matrix.t.p }}-${{ matrix.t.a }}
+          path: fot/
+          retention-days: 2
+
+  juntar:
+    needs: [preparar, render]
+    if: always() && needs.preparar.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        p: ${{ fromJSON(needs.preparar.outputs.proyectos) }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: fot-${{ matrix.p }}-*
+          merge-multiple: true
+          path: fot/
+      - name: Subtítulos, voz y música
+        env:
+          P: ${{ matrix.p }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+          pip install -q pillow
+          cd render
+          n=$(python3 -c "import json;print(json.load(open('$P/plan.json'))['frames'])"); h=$(ls ../fot | wc -l); echo "$h de $n fotogramas"; test "$h" -eq "$n"
+          python3 _bloques/capa.py "$P" ../fot ../fot2
+          ffmpeg -loglevel error -y -framerate 30 -pattern_type glob -i '../fot2/*.jpg' -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p "$P/video.mp4"
+          mkdir -p ../salida
+          python3 -c "import json;p=json.load(open('$P/plan.json'));json.dump([{'e':f['e'].split('/')[0].replace('c:',''),'t0':f['t0']} for f in p['frases']],open('$P/t0.json','w'))"
+          (cd "$P" && python3 ../_lote3/mezclar.py video.mp4 "../../salida/$P.mp4")
+          ls -la ../salida
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: mp4-${{ matrix.p }}
+          path: salida/
+          retention-days: 14
+
+  publicar:
+    needs: juntar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: mp4-*
+          merge-multiple: true
+          path: salida/
+      - name: Publicación
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOMBRE: bloques-${{ inputs.nombre }}
+        run: |
+          case "$NOMBRE" in *[!A-Za-z0-9_-]*) echo "nombre no válido"; exit 1;; esac
+          ls salida | head -50
+          gh release view "$NOMBRE" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$NOMBRE" -R "$GITHUB_REPOSITORY" --title "$NOMBRE" --notes "Historias del lote 3 en animación de bloques (Blender)."
+          gh release upload "$NOMBRE" salida/*.mp4 -R "$GITHUB_REPOSITORY" --clobber
