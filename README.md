@@ -1,5 +1,7 @@
 # Pillao · vídeos
 
+> **Bitácoras (léelas antes de trabajar):** lo de vídeos y redes se apunta en `BITACORA-VIDEOS.md` y lo de la web en `BITACORA.md`, las dos en el repo GameCheaper (raíz). Lee las dos y apunta en la que toque.
+
 Vídeos de [Pillao](https://pillaojuegos.com) para TikTok e Instagram, hechos con código.
 
 - `render/<proyecto>/`: cada vídeo (guion, escenas, `render.sh`). Lo que se genera queda en `render/<proyecto>/salida/`.
