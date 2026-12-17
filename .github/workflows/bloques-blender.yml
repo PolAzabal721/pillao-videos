@@ -1,0 +1,92 @@
+name: Vídeo de bloques (Blender)
+
+# Vídeo estilo bloques en Blender (Cycles CPU) repartido en trozos a la vez, luego subtítulos encima y MP4.
+# Carpeta render/<proyecto> con: escena.py (escena y animación), texturas.py, subtitulos.py, bricolage.woff2
+on:
+  workflow_dispatch:
+    inputs:
+      proyecto:
+        description: "Carpeta dentro de render/"
+        required: true
+        default: "bloques-prueba"
+      muestras:
+        description: "Muestras de Cycles"
+        default: "24"
+      resolucion:
+        description: "Resolución en % de 1080x1920"
+        default: "100"
+      fotogramas:
+        description: "Fotogramas totales"
+        default: "300"
+
+permissions:
+  contents: read
+
+env:
+  D: render/${{ inputs.proyecto }}
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: true
+      matrix:
+        parte: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Comprobar proyecto
+        env:
+          P: ${{ inputs.proyecto }}
+        run: case "$P" in *..*|/*|"") echo "Proyecto no válido"; exit 1;; esac; test -f "$D/escena.py"
+      - name: Blender
+        run: |
+          pip install -q uv
+          uv venv -q --python 3.13 "$HOME/venv"
+          VIRTUAL_ENV="$HOME/venv" uv pip install -q bpy==5.3.1 pillow
+          echo "$HOME/venv/bin" >> "$GITHUB_PATH"
+      - name: Render de mi trozo
+        env:
+          MUESTRAS: ${{ inputs.muestras }}
+          RES: ${{ inputs.resolucion }}
+          TOTAL: ${{ inputs.fotogramas }}
+          PARTE: ${{ matrix.parte }}
+        run: |
+          N=20; POR=$(( (TOTAL + N - 1) / N ))
+          export DESDE=$(( PARTE * POR + 1 )); export HASTA=$(( (PARTE + 1) * POR )); [ $HASTA -gt $TOTAL ] && export HASTA=$TOTAL
+          export SALIDA="$GITHUB_WORKSPACE/fot"; mkdir -p "$SALIDA"
+          python3 "$D/texturas.py"
+          python3 "$D/escena.py" 2>&1 | grep -E "fotograma|Error|ESCENA" || true
+          ls "$SALIDA" | wc -l
+          test "$(ls "$SALIDA" | wc -l)" -eq $(( HASTA - DESDE + 1 ))
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: fot-${{ matrix.parte }}
+          path: fot/
+          retention-days: 2
+
+  juntar:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: fot-*
+          merge-multiple: true
+          path: fot/
+      - name: Subtítulos y MP4
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          pip install -q pillow
+          python3 "$D/subtitulos.py" fot fot2
+          mkdir -p salida
+          ffmpeg -loglevel error -y -framerate 30 -pattern_type glob -i 'fot2/*.jpg' -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -movflags +faststart "salida/${{ inputs.proyecto }}.mp4"
+          ffmpeg -loglevel error -y -framerate 30 -pattern_type glob -i 'fot/*.jpg' -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -movflags +faststart "salida/${{ inputs.proyecto }}-sin-texto.mp4"
+          ls -la salida
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: video
+          path: salida/
+          retention-days: 7
