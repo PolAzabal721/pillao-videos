@@ -1,0 +1,463 @@
+{
+ "id": "s4-09",
+ "gancho": "ERROR 37",
+ "juegos": [
+  {
+   "titulo": "Diablo III: Eternal Collection",
+   "precio": "10,19 €",
+   "tienda": "Gamivo",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 25.633333333333333,
+ "fin": 23.717000000000002,
+ "semilla": 6683,
+ "frames": 769,
+ "frases": [
+  {
+   "e": "calendario",
+   "f": "Mayo de 2012. Sale Diablo III, uno de los juegos más esperados.",
+   "t0": 0.35,
+   "d": 3.994,
+   "w": [
+    [
+     "Mayo",
+     0,
+     0.313,
+     false
+    ],
+    [
+     "de",
+     0.36,
+     0.418,
+     false
+    ],
+    [
+     "2012.",
+     0.488,
+     1.115,
+     false
+    ],
+    [
+     "Sale",
+     1.184,
+     1.44,
+     false
+    ],
+    [
+     "Diablo",
+     1.486,
+     1.776,
+     false
+    ],
+    [
+     "III,",
+     1.8,
+     2.229,
+     false
+    ],
+    [
+     "uno",
+     2.357,
+     2.519,
+     false
+    ],
+    [
+     "de",
+     2.543,
+     2.589,
+     false
+    ],
+    [
+     "los",
+     2.624,
+     2.728,
+     false
+    ],
+    [
+     "juegos",
+     2.775,
+     2.995,
+     false
+    ],
+    [
+     "más",
+     3.042,
+     3.158,
+     false
+    ],
+    [
+     "esperados.",
+     3.204,
+     3.994,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:salon/gamer+ordenador=Conectando...",
+   "f": "Para jugar, incluso solo, había que estar conectado a internet.",
+   "t0": 4.6240000000000006,
+   "d": 3.344,
+   "w": [
+    [
+     "Para",
+     0,
+     0.232,
+     false
+    ],
+    [
+     "jugar,",
+     0.267,
+     0.604,
+     false
+    ],
+    [
+     "incluso",
+     0.65,
+     1.033,
+     false
+    ],
+    [
+     "solo,",
+     1.08,
+     1.44,
+     false
+    ],
+    [
+     "había",
+     1.474,
+     1.672,
+     false
+    ],
+    [
+     "que",
+     1.718,
+     1.788,
+     false
+    ],
+    [
+     "estar",
+     1.811,
+     1.985,
+     false
+    ],
+    [
+     "conectado",
+     2.02,
+     2.485,
+     false
+    ],
+    [
+     "a",
+     2.508,
+     2.531,
+     false
+    ],
+    [
+     "internet.",
+     2.566,
+     3.344,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/ventana_error=Error_37",
+   "f": "Millones de personas intentan entrar a la vez… y les sale el *Error 37*.",
+   "t0": 8.248,
+   "d": 4.551,
+   "w": [
+    [
+     "Millones",
+     0,
+     0.488,
+     false
+    ],
+    [
+     "de",
+     0.522,
+     0.569,
+     false
+    ],
+    [
+     "personas",
+     0.615,
+     0.975,
+     false
+    ],
+    [
+     "intentan",
+     1.045,
+     1.358,
+     false
+    ],
+    [
+     "entrar",
+     1.405,
+     1.66,
+     false
+    ],
+    [
+     "a",
+     1.695,
+     1.718,
+     false
+    ],
+    [
+     "la",
+     1.753,
+     1.811,
+     false
+    ],
+    [
+     "vez…",
+     1.858,
+     2.276,
+     false
+    ],
+    [
+     "y",
+     2.659,
+     2.74,
+     false
+    ],
+    [
+     "les",
+     2.833,
+     2.961,
+     false
+    ],
+    [
+     "sale",
+     2.984,
+     3.216,
+     false
+    ],
+    [
+     "el",
+     3.239,
+     3.309,
+     false
+    ],
+    [
+     "Error",
+     3.367,
+     3.553,
+     true
+    ],
+    [
+     "37.",
+     3.634,
+     4.551,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:metro/hombre:triste+mujer:triste",
+   "f": "Durante días, ese mensaje se convirtió en un meme mundial.",
+   "t0": 13.078999999999999,
+   "d": 3.204,
+   "w": [
+    [
+     "Durante",
+     0,
+     0.36,
+     false
+    ],
+    [
+     "días,",
+     0.406,
+     0.755,
+     false
+    ],
+    [
+     "ese",
+     0.789,
+     0.964,
+     false
+    ],
+    [
+     "mensaje",
+     1.01,
+     1.405,
+     false
+    ],
+    [
+     "se",
+     1.44,
+     1.521,
+     false
+    ],
+    [
+     "convirtió",
+     1.567,
+     1.974,
+     false
+    ],
+    [
+     "en",
+     1.997,
+     2.043,
+     false
+    ],
+    [
+     "un",
+     2.113,
+     2.171,
+     false
+    ],
+    [
+     "meme",
+     2.218,
+     2.415,
+     false
+    ],
+    [
+     "mundial.",
+     2.461,
+     3.204,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:sotano/esqueleto:baila",
+   "f": "Lo arreglaron, y años después el juego acabó siendo muy querido.",
+   "t0": 16.563,
+   "d": 3.715,
+   "w": [
+    [
+     "Lo",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "arreglaron,",
+     0.186,
+     0.824,
+     false
+    ],
+    [
+     "y",
+     1.149,
+     1.207,
+     false
+    ],
+    [
+     "años",
+     1.265,
+     1.474,
+     false
+    ],
+    [
+     "después",
+     1.521,
+     1.834,
+     false
+    ],
+    [
+     "el",
+     1.881,
+     1.939,
+     false
+    ],
+    [
+     "juego",
+     1.985,
+     2.194,
+     false
+    ],
+    [
+     "acabó",
+     2.218,
+     2.45,
+     false
+    ],
+    [
+     "siendo",
+     2.496,
+     2.752,
+     false
+    ],
+    [
+     "muy",
+     2.798,
+     2.972,
+     false
+    ],
+    [
+     "querido.",
+     3.03,
+     3.715,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/cartel=37",
+   "f": "Un número que los fans de Diablo nunca olvidan.",
+   "t0": 20.558,
+   "d": 2.879,
+   "w": [
+    [
+     "Un",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "número",
+     0.197,
+     0.499,
+     false
+    ],
+    [
+     "que",
+     0.546,
+     0.615,
+     false
+    ],
+    [
+     "los",
+     0.65,
+     0.766,
+     false
+    ],
+    [
+     "fans",
+     0.813,
+     1.01,
+     false
+    ],
+    [
+     "de",
+     1.033,
+     1.091,
+     false
+    ],
+    [
+     "Diablo",
+     1.138,
+     1.579,
+     false
+    ],
+    [
+     "nunca",
+     1.753,
+     2.09,
+     false
+    ],
+    [
+     "olvidan.",
+     2.125,
+     2.879,
+     false
+    ]
+   ]
+  }
+ ]
+}

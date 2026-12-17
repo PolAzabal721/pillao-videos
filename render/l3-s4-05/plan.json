@@ -1,0 +1,463 @@
+{
+ "id": "s4-05",
+ "gancho": "LO HIZO CASI SOLO",
+ "juegos": [
+  {
+   "titulo": "RollerCoaster Tycoon Classic",
+   "precio": "2,11 €",
+   "tienda": "Yuplay",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 25.766666666666666,
+ "fin": 23.856000000000005,
+ "semilla": 5402,
+ "frames": 773,
+ "frases": [
+  {
+   "e": "c:feria/nina:salta+globo",
+   "f": "RollerCoaster Tycoon: construyes un parque de atracciones y ves a la gente divertirse… o vomitar.",
+   "t0": 0.35,
+   "d": 6.362,
+   "w": [
+    [
+     "RollerCoaster",
+     0,
+     0.766,
+     false
+    ],
+    [
+     "Tycoon:",
+     0.848,
+     1.428,
+     false
+    ],
+    [
+     "construyes",
+     1.707,
+     2.183,
+     false
+    ],
+    [
+     "un",
+     2.276,
+     2.334,
+     false
+    ],
+    [
+     "parque",
+     2.392,
+     2.694,
+     false
+    ],
+    [
+     "de",
+     2.74,
+     2.798,
+     false
+    ],
+    [
+     "atracciones",
+     2.833,
+     3.495,
+     false
+    ],
+    [
+     "y",
+     3.587,
+     3.657,
+     false
+    ],
+    [
+     "ves",
+     3.727,
+     3.855,
+     false
+    ],
+    [
+     "a",
+     3.913,
+     3.936,
+     false
+    ],
+    [
+     "la",
+     3.971,
+     4.04,
+     false
+    ],
+    [
+     "gente",
+     4.087,
+     4.319,
+     false
+    ],
+    [
+     "divertirse…",
+     4.365,
+     5.143,
+     false
+    ],
+    [
+     "o",
+     5.526,
+     5.561,
+     false
+    ],
+    [
+     "vomitar.",
+     5.608,
+     6.362,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/hombre+portatil",
+   "f": "Lo programó casi entero *una sola persona*, Chris Sawyer.",
+   "t0": 6.992,
+   "d": 3.065,
+   "w": [
+    [
+     "Lo",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "programó",
+     0.209,
+     0.58,
+     false
+    ],
+    [
+     "casi",
+     0.639,
+     0.871,
+     false
+    ],
+    [
+     "entero",
+     0.906,
+     1.242,
+     false
+    ],
+    [
+     "una",
+     1.3,
+     1.44,
+     true
+    ],
+    [
+     "sola",
+     1.486,
+     1.66,
+     true
+    ],
+    [
+     "persona,",
+     1.707,
+     2.101,
+     true
+    ],
+    [
+     "Chris",
+     2.148,
+     2.357,
+     false
+    ],
+    [
+     "Sawyer.",
+     2.392,
+     3.065,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/ordenador=MOV_AX",
+   "f": "Y en *lenguaje ensamblador*, uno de los más difíciles que hay.",
+   "t0": 10.337,
+   "d": 3.158,
+   "w": [
+    [
+     "Y",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "en",
+     0.163,
+     0.221,
+     false
+    ],
+    [
+     "lenguaje",
+     0.267,
+     0.627,
+     true
+    ],
+    [
+     "ensamblador,",
+     0.65,
+     1.324,
+     true
+    ],
+    [
+     "uno",
+     1.474,
+     1.637,
+     false
+    ],
+    [
+     "de",
+     1.672,
+     1.73,
+     false
+    ],
+    [
+     "los",
+     1.753,
+     1.869,
+     false
+    ],
+    [
+     "más",
+     1.916,
+     2.032,
+     false
+    ],
+    [
+     "difíciles",
+     2.067,
+     2.543,
+     false
+    ],
+    [
+     "que",
+     2.589,
+     2.67,
+     false
+    ],
+    [
+     "hay.",
+     2.694,
+     3.158,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "velocimetro",
+   "f": "Por eso iba rapidísimo incluso en ordenadores muy normales.",
+   "t0": 13.774999999999999,
+   "d": 3.111,
+   "w": [
+    [
+     "Por",
+     0,
+     0.186,
+     false
+    ],
+    [
+     "eso",
+     0.221,
+     0.348,
+     false
+    ],
+    [
+     "iba",
+     0.395,
+     0.522,
+     false
+    ],
+    [
+     "rapidísimo",
+     0.592,
+     1.138,
+     false
+    ],
+    [
+     "incluso",
+     1.173,
+     1.474,
+     false
+    ],
+    [
+     "en",
+     1.498,
+     1.544,
+     false
+    ],
+    [
+     "ordenadores",
+     1.591,
+     2.078,
+     false
+    ],
+    [
+     "muy",
+     2.136,
+     2.299,
+     false
+    ],
+    [
+     "normales.",
+     2.345,
+     3.111,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/grafica",
+   "f": "Fue uno de los juegos de ordenador más vendidos de su época.",
+   "t0": 17.166,
+   "d": 3.158,
+   "w": [
+    [
+     "Fue",
+     0,
+     0.209,
+     false
+    ],
+    [
+     "uno",
+     0.255,
+     0.418,
+     false
+    ],
+    [
+     "de",
+     0.453,
+     0.499,
+     false
+    ],
+    [
+     "los",
+     0.534,
+     0.662,
+     false
+    ],
+    [
+     "juegos",
+     0.708,
+     0.929,
+     false
+    ],
+    [
+     "de",
+     0.964,
+     1.01,
+     false
+    ],
+    [
+     "ordenador",
+     1.033,
+     1.463,
+     false
+    ],
+    [
+     "más",
+     1.556,
+     1.741,
+     false
+    ],
+    [
+     "vendidos",
+     1.788,
+     2.194,
+     false
+    ],
+    [
+     "de",
+     2.229,
+     2.287,
+     false
+    ],
+    [
+     "su",
+     2.334,
+     2.415,
+     false
+    ],
+    [
+     "época.",
+     2.485,
+     3.158,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cielo/globo+globo+hombre:saluda",
+   "f": "Un parque entero, construido por un hombre y su teclado.",
+   "t0": 20.604000000000003,
+   "d": 2.972,
+   "w": [
+    [
+     "Un",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "parque",
+     0.209,
+     0.464,
+     false
+    ],
+    [
+     "entero,",
+     0.488,
+     0.894,
+     false
+    ],
+    [
+     "construido",
+     0.929,
+     1.382,
+     false
+    ],
+    [
+     "por",
+     1.428,
+     1.533,
+     false
+    ],
+    [
+     "un",
+     1.579,
+     1.649,
+     false
+    ],
+    [
+     "hombre",
+     1.683,
+     1.927,
+     false
+    ],
+    [
+     "y",
+     1.95,
+     1.974,
+     false
+    ],
+    [
+     "su",
+     2.032,
+     2.125,
+     false
+    ],
+    [
+     "teclado.",
+     2.183,
+     2.972,
+     false
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "id": "s4-18",
+ "gancho": "SE GASTÓ TODOS SUS AHORROS",
+ "juegos": [
+  {
+   "titulo": "Braid, Anniversary Edition",
+   "precio": "1,48 €",
+   "tienda": "Yuplay",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 23.533333333333335,
+ "fin": 21.627000000000002,
+ "semilla": 3888,
+ "frames": 706,
+ "frases": [
+  {
+   "e": "c:sotano/hombre+portatil",
+   "f": "Jonathan Blow pasó años haciendo un juego él solo.",
+   "t0": 0.35,
+   "d": 3.111,
+   "w": [
+    [
+     "Jonathan",
+     0,
+     0.441,
+     false
+    ],
+    [
+     "Blow",
+     0.476,
+     0.755,
+     false
+    ],
+    [
+     "pasó",
+     0.929,
+     1.231,
+     false
+    ],
+    [
+     "años",
+     1.289,
+     1.556,
+     false
+    ],
+    [
+     "haciendo",
+     1.602,
+     1.916,
+     false
+    ],
+    [
+     "un",
+     1.95,
+     2.009,
+     false
+    ],
+    [
+     "juego",
+     2.055,
+     2.31,
+     false
+    ],
+    [
+     "él",
+     2.357,
+     2.438,
+     false
+    ],
+    [
+     "solo.",
+     2.496,
+     3.111,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/dinero:grande",
+   "f": "Se gastó *unos 200.000 dólares* de su propio bolsillo.",
+   "t0": 3.7410000000000005,
+   "d": 3.111,
+   "w": [
+    [
+     "Se",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "gastó",
+     0.197,
+     0.441,
+     false
+    ],
+    [
+     "unos",
+     0.476,
+     0.685,
+     true
+    ],
+    [
+     "200.000",
+     0.766,
+     1.44,
+     true
+    ],
+    [
+     "dólares",
+     1.486,
+     1.8,
+     true
+    ],
+    [
+     "de",
+     1.834,
+     1.881,
+     false
+    ],
+    [
+     "su",
+     1.916,
+     2.009,
+     false
+    ],
+    [
+     "propio",
+     2.043,
+     2.299,
+     false
+    ],
+    [
+     "bolsillo.",
+     2.322,
+     3.111,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/reloj:grande",
+   "f": "Braid es un juego de plataformas donde puedes *rebobinar el tiempo*.",
+   "t0": 7.132000000000001,
+   "d": 3.762,
+   "w": [
+    [
+     "Braid",
+     0,
+     0.43,
+     false
+    ],
+    [
+     "es",
+     0.755,
+     0.952,
+     false
+    ],
+    [
+     "un",
+     1.01,
+     1.091,
+     false
+    ],
+    [
+     "juego",
+     1.115,
+     1.289,
+     false
+    ],
+    [
+     "de",
+     1.324,
+     1.393,
+     false
+    ],
+    [
+     "plataformas",
+     1.428,
+     2.009,
+     false
+    ],
+    [
+     "donde",
+     2.032,
+     2.206,
+     false
+    ],
+    [
+     "puedes",
+     2.252,
+     2.485,
+     false
+    ],
+    [
+     "rebobinar",
+     2.531,
+     2.926,
+     true
+    ],
+    [
+     "el",
+     2.961,
+     3.019,
+     true
+    ],
+    [
+     "tiempo.",
+     3.077,
+     3.762,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/pizarra",
+   "f": "Cada mundo cambia las reglas del tiempo de una forma distinta.",
+   "t0": 11.174,
+   "d": 3.204,
+   "w": [
+    [
+     "Cada",
+     0,
+     0.255,
+     false
+    ],
+    [
+     "mundo",
+     0.29,
+     0.592,
+     false
+    ],
+    [
+     "cambia",
+     0.662,
+     0.94,
+     false
+    ],
+    [
+     "las",
+     0.975,
+     1.068,
+     false
+    ],
+    [
+     "reglas",
+     1.115,
+     1.37,
+     false
+    ],
+    [
+     "del",
+     1.405,
+     1.498,
+     false
+    ],
+    [
+     "tiempo",
+     1.544,
+     1.811,
+     false
+    ],
+    [
+     "de",
+     1.846,
+     1.892,
+     false
+    ],
+    [
+     "una",
+     1.927,
+     2.032,
+     false
+    ],
+    [
+     "forma",
+     2.078,
+     2.322,
+     false
+    ],
+    [
+     "distinta.",
+     2.368,
+     3.204,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/trofeo",
+   "f": "Salió en 2008 y ayudó a que los juegos independientes se tomaran en serio.",
+   "t0": 14.658,
+   "d": 4.226,
+   "w": [
+    [
+     "Salió",
+     0,
+     0.337,
+     false
+    ],
+    [
+     "en",
+     0.383,
+     0.43,
+     false
+    ],
+    [
+     "2008",
+     0.499,
+     1.091,
+     false
+    ],
+    [
+     "y",
+     1.242,
+     1.277,
+     false
+    ],
+    [
+     "ayudó",
+     1.312,
+     1.579,
+     false
+    ],
+    [
+     "a",
+     1.602,
+     1.625,
+     false
+    ],
+    [
+     "que",
+     1.66,
+     1.73,
+     false
+    ],
+    [
+     "los",
+     1.765,
+     1.892,
+     false
+    ],
+    [
+     "juegos",
+     1.927,
+     2.159,
+     false
+    ],
+    [
+     "independientes",
+     2.218,
+     2.891,
+     false
+    ],
+    [
+     "se",
+     2.914,
+     2.995,
+     false
+    ],
+    [
+     "tomaran",
+     3.053,
+     3.39,
+     false
+    ],
+    [
+     "en",
+     3.437,
+     3.495,
+     false
+    ],
+    [
+     "serio.",
+     3.553,
+     4.226,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/hombre:salta",
+   "f": "Una apuesta enorme que salió bien.",
+   "t0": 19.164,
+   "d": 2.183,
+   "w": [
+    [
+     "Una",
+     0,
+     0.279,
+     false
+    ],
+    [
+     "apuesta",
+     0.302,
+     0.743,
+     false
+    ],
+    [
+     "enorme",
+     0.789,
+     1.126,
+     false
+    ],
+    [
+     "que",
+     1.173,
+     1.254,
+     false
+    ],
+    [
+     "salió",
+     1.3,
+     1.567,
+     false
+    ],
+    [
+     "bien.",
+     1.602,
+     2.183,
+     false
+    ]
+   ]
+  }
+ ]
+}

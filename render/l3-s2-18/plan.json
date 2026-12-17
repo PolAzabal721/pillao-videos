@@ -1,0 +1,445 @@
+{
+ "id": "s2-18",
+ "gancho": "FUE UN FALLO",
+ "juegos": [
+  {
+   "titulo": "Street Fighter 30th Anniversary Collection",
+   "precio": "3,88 €",
+   "tienda": "G2A",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 25.6,
+ "fin": 23.670000000000005,
+ "semilla": 7549,
+ "frames": 768,
+ "frases": [
+  {
+   "e": "c:recreativos/chico+nina",
+   "f": "1991. Street Fighter II llena los salones recreativos.",
+   "t0": 0.35,
+   "d": 4.133,
+   "w": [
+    [
+     "1991.",
+     0,
+     1.347,
+     false
+    ],
+    [
+     "Street",
+     1.672,
+     1.916,
+     false
+    ],
+    [
+     "Fighter",
+     1.974,
+     2.252,
+     false
+    ],
+    [
+     "II",
+     2.276,
+     2.508,
+     false
+    ],
+    [
+     "llena",
+     2.531,
+     2.728,
+     false
+    ],
+    [
+     "los",
+     2.763,
+     2.879,
+     false
+    ],
+    [
+     "salones",
+     2.902,
+     3.216,
+     false
+    ],
+    [
+     "recreativos.",
+     3.274,
+     4.133,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/ventana_error=Fallo_en_los_golpes",
+   "f": "Durante las pruebas, los creadores vieron algo raro.",
+   "t0": 4.763,
+   "d": 2.786,
+   "w": [
+    [
+     "Durante",
+     0,
+     0.36,
+     false
+    ],
+    [
+     "las",
+     0.395,
+     0.511,
+     false
+    ],
+    [
+     "pruebas,",
+     0.557,
+     0.94,
+     false
+    ],
+    [
+     "los",
+     1.068,
+     1.242,
+     false
+    ],
+    [
+     "creadores",
+     1.277,
+     1.637,
+     false
+    ],
+    [
+     "vieron",
+     1.672,
+     1.881,
+     false
+    ],
+    [
+     "algo",
+     1.927,
+     2.101,
+     false
+    ],
+    [
+     "raro.",
+     2.183,
+     2.786,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/ninja:salta",
+   "f": "Podías *encadenar golpes* antes de que acabara la animación del anterior.",
+   "t0": 7.829,
+   "d": 3.622,
+   "w": [
+    [
+     "Podías",
+     0,
+     0.372,
+     false
+    ],
+    [
+     "encadenar",
+     0.43,
+     0.848,
+     true
+    ],
+    [
+     "golpes",
+     0.894,
+     1.265,
+     true
+    ],
+    [
+     "antes",
+     1.324,
+     1.533,
+     false
+    ],
+    [
+     "de",
+     1.567,
+     1.625,
+     false
+    ],
+    [
+     "que",
+     1.672,
+     1.741,
+     false
+    ],
+    [
+     "acabara",
+     1.765,
+     2.125,
+     false
+    ],
+    [
+     "la",
+     2.159,
+     2.229,
+     false
+    ],
+    [
+     "animación",
+     2.264,
+     2.74,
+     false
+    ],
+    [
+     "del",
+     2.775,
+     2.868,
+     false
+    ],
+    [
+     "anterior.",
+     2.902,
+     3.622,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/samurai+ninja:ko",
+   "f": "Era un fallo, pero pensaron que era tan difícil de hacer que nadie lo notaría.",
+   "t0": 11.731,
+   "d": 4.133,
+   "w": [
+    [
+     "Era",
+     0,
+     0.186,
+     false
+    ],
+    [
+     "un",
+     0.221,
+     0.267,
+     false
+    ],
+    [
+     "fallo,",
+     0.337,
+     0.708,
+     false
+    ],
+    [
+     "pero",
+     0.824,
+     1.022,
+     false
+    ],
+    [
+     "pensaron",
+     1.103,
+     1.533,
+     false
+    ],
+    [
+     "que",
+     1.591,
+     1.66,
+     false
+    ],
+    [
+     "era",
+     1.683,
+     1.8,
+     false
+    ],
+    [
+     "tan",
+     1.846,
+     1.962,
+     false
+    ],
+    [
+     "difícil",
+     1.997,
+     2.357,
+     false
+    ],
+    [
+     "de",
+     2.403,
+     2.45,
+     false
+    ],
+    [
+     "hacer",
+     2.473,
+     2.705,
+     false
+    ],
+    [
+     "que",
+     2.786,
+     2.868,
+     false
+    ],
+    [
+     "nadie",
+     2.914,
+     3.146,
+     false
+    ],
+    [
+     "lo",
+     3.181,
+     3.251,
+     false
+    ],
+    [
+     "notaría.",
+     3.286,
+     4.133,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/medalla:grande",
+   "f": "Los jugadores lo descubrieron. Así nacieron *los combos*.",
+   "t0": 16.144000000000002,
+   "d": 3.065,
+   "w": [
+    [
+     "Los",
+     0,
+     0.209,
+     true
+    ],
+    [
+     "jugadores",
+     0.255,
+     0.731,
+     false
+    ],
+    [
+     "lo",
+     0.813,
+     0.906,
+     false
+    ],
+    [
+     "descubrieron.",
+     0.952,
+     1.591,
+     false
+    ],
+    [
+     "Así",
+     1.637,
+     1.823,
+     false
+    ],
+    [
+     "nacieron",
+     1.869,
+     2.194,
+     false
+    ],
+    [
+     "los",
+     2.218,
+     2.345,
+     true
+    ],
+    [
+     "combos.",
+     2.392,
+     3.065,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/estrella",
+   "f": "Hoy casi todos los juegos de lucha tienen combos. Todo por un fallo.",
+   "t0": 19.489000000000004,
+   "d": 3.901,
+   "w": [
+    [
+     "Hoy",
+     0,
+     0.209,
+     false
+    ],
+    [
+     "casi",
+     0.302,
+     0.546,
+     false
+    ],
+    [
+     "todos",
+     0.604,
+     0.848,
+     false
+    ],
+    [
+     "los",
+     0.871,
+     0.987,
+     false
+    ],
+    [
+     "juegos",
+     1.045,
+     1.254,
+     false
+    ],
+    [
+     "de",
+     1.289,
+     1.347,
+     false
+    ],
+    [
+     "lucha",
+     1.382,
+     1.672,
+     false
+    ],
+    [
+     "tienen",
+     1.741,
+     2.043,
+     false
+    ],
+    [
+     "combos.",
+     2.101,
+     2.531,
+     false
+    ],
+    [
+     "Todo",
+     2.647,
+     2.914,
+     false
+    ],
+    [
+     "por",
+     2.972,
+     3.077,
+     false
+    ],
+    [
+     "un",
+     3.135,
+     3.193,
+     false
+    ],
+    [
+     "fallo.",
+     3.262,
+     3.901,
+     false
+    ]
+   ]
+  }
+ ]
+}

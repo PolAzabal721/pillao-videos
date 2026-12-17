@@ -1,0 +1,439 @@
+{
+ "id": "s2-02",
+ "gancho": "POR UN SOLO PUNTO",
+ "juegos": [
+  {
+   "titulo": "Fallout: New Vegas",
+   "precio": "2,10 €",
+   "tienda": "Green Man Gaming",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 23.866666666666667,
+ "fin": 21.951999999999998,
+ "semilla": 1066,
+ "frames": 716,
+ "frases": [
+  {
+   "e": "reloj",
+   "f": "Fallout: New Vegas se hizo en solo *18 meses*.",
+   "t0": 0.35,
+   "d": 3.111,
+   "w": [
+    [
+     "Fallout:",
+     0,
+     0.534,
+     false
+    ],
+    [
+     "New",
+     0.859,
+     1.033,
+     false
+    ],
+    [
+     "Vegas",
+     1.091,
+     1.358,
+     false
+    ],
+    [
+     "se",
+     1.405,
+     1.474,
+     false
+    ],
+    [
+     "hizo",
+     1.498,
+     1.672,
+     false
+    ],
+    [
+     "en",
+     1.695,
+     1.741,
+     false
+    ],
+    [
+     "solo",
+     1.788,
+     1.962,
+     false
+    ],
+    [
+     "18",
+     2.02,
+     2.38,
+     true
+    ],
+    [
+     "meses.",
+     2.473,
+     3.111,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:despacho/jefe+abogado+sobre=Extra_si_hay_85",
+   "f": "El estudio, Obsidian, tenía un trato: si la nota media llegaba a 85, cobraban un extra.",
+   "t0": 3.7410000000000005,
+   "d": 5.991,
+   "w": [
+    [
+     "El",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "estudio,",
+     0.221,
+     0.766,
+     false
+    ],
+    [
+     "Obsidian,",
+     0.859,
+     1.567,
+     false
+    ],
+    [
+     "tenía",
+     1.741,
+     2.009,
+     false
+    ],
+    [
+     "un",
+     2.055,
+     2.113,
+     false
+    ],
+    [
+     "trato:",
+     2.148,
+     2.577,
+     false
+    ],
+    [
+     "si",
+     2.902,
+     2.995,
+     false
+    ],
+    [
+     "la",
+     3.042,
+     3.088,
+     false
+    ],
+    [
+     "nota",
+     3.135,
+     3.297,
+     false
+    ],
+    [
+     "media",
+     3.344,
+     3.564,
+     false
+    ],
+    [
+     "llegaba",
+     3.587,
+     3.936,
+     false
+    ],
+    [
+     "a",
+     3.971,
+     3.994,
+     false
+    ],
+    [
+     "85,",
+     4.063,
+     4.748,
+     false
+    ],
+    [
+     "cobraban",
+     4.783,
+     5.132,
+     false
+    ],
+    [
+     "un",
+     5.19,
+     5.259,
+     false
+    ],
+    [
+     "extra.",
+     5.306,
+     5.991,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/pizarra=Nota:_84",
+   "f": "La nota se quedó en *84*.",
+   "t0": 10.011999999999999,
+   "d": 1.904,
+   "w": [
+    [
+     "La",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "nota",
+     0.221,
+     0.418,
+     false
+    ],
+    [
+     "se",
+     0.464,
+     0.534,
+     false
+    ],
+    [
+     "quedó",
+     0.58,
+     0.755,
+     false
+    ],
+    [
+     "en",
+     0.778,
+     0.836,
+     false
+    ],
+    [
+     "84.",
+     0.882,
+     1.904,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:bar/hombre:triste+cowboy",
+   "f": "Sin extra. Por un solo punto.",
+   "t0": 12.195999999999998,
+   "d": 1.95,
+   "w": [
+    [
+     "Sin",
+     0,
+     0.255,
+     false
+    ],
+    [
+     "extra.",
+     0.313,
+     0.697,
+     false
+    ],
+    [
+     "Por",
+     0.755,
+     0.906,
+     false
+    ],
+    [
+     "un",
+     0.964,
+     1.022,
+     false
+    ],
+    [
+     "solo",
+     1.068,
+     1.242,
+     false
+    ],
+    [
+     "punto.",
+     1.277,
+     1.95,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/estrella:grande",
+   "f": "Pero con los años, muchos lo consideran el mejor Fallout de todos.",
+   "t0": 14.425999999999997,
+   "d": 3.437,
+   "w": [
+    [
+     "Pero",
+     0,
+     0.244,
+     false
+    ],
+    [
+     "con",
+     0.279,
+     0.383,
+     false
+    ],
+    [
+     "los",
+     0.418,
+     0.534,
+     false
+    ],
+    [
+     "años,",
+     0.569,
+     0.964,
+     false
+    ],
+    [
+     "muchos",
+     1.033,
+     1.324,
+     false
+    ],
+    [
+     "lo",
+     1.358,
+     1.416,
+     false
+    ],
+    [
+     "consideran",
+     1.451,
+     1.881,
+     false
+    ],
+    [
+     "el",
+     1.927,
+     1.985,
+     false
+    ],
+    [
+     "mejor",
+     2.02,
+     2.287,
+     false
+    ],
+    [
+     "Fallout",
+     2.345,
+     2.647,
+     false
+    ],
+    [
+     "de",
+     2.694,
+     2.752,
+     false
+    ],
+    [
+     "todos.",
+     2.798,
+     3.437,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:campo_futbol/hombre:salta+trofeo",
+   "f": "El juego que se quedó a un punto… y luego ganó por goleada.",
+   "t0": 18.142999999999997,
+   "d": 3.529,
+   "w": [
+    [
+     "El",
+     0,
+     0.186,
+     false
+    ],
+    [
+     "juego",
+     0.255,
+     0.464,
+     false
+    ],
+    [
+     "que",
+     0.511,
+     0.58,
+     false
+    ],
+    [
+     "se",
+     0.615,
+     0.697,
+     false
+    ],
+    [
+     "quedó",
+     0.743,
+     0.964,
+     false
+    ],
+    [
+     "a",
+     0.987,
+     1.01,
+     false
+    ],
+    [
+     "un",
+     1.103,
+     1.161,
+     false
+    ],
+    [
+     "punto…",
+     1.219,
+     1.695,
+     false
+    ],
+    [
+     "y",
+     2.02,
+     2.067,
+     false
+    ],
+    [
+     "luego",
+     2.148,
+     2.368,
+     false
+    ],
+    [
+     "ganó",
+     2.403,
+     2.589,
+     false
+    ],
+    [
+     "por",
+     2.635,
+     2.752,
+     false
+    ],
+    [
+     "goleada.",
+     2.786,
+     3.529,
+     false
+    ]
+   ]
+  }
+ ]
+}

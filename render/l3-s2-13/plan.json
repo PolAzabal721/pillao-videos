@@ -1,0 +1,457 @@
+{
+ "id": "s2-13",
+ "gancho": "LA CARA DEL GUIONISTA",
+ "juegos": [
+  {
+   "titulo": "Max Payne",
+   "precio": "3,30 €",
+   "tienda": "Key4Games",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 25.3,
+ "fin": 23.392999999999997,
+ "semilla": 8477,
+ "frames": 759,
+ "frases": [
+  {
+   "e": "ciudad_noche",
+   "f": "Nueva York, nieve y tiroteos a cámara lenta: así era Max Payne en 2001.",
+   "t0": 0.35,
+   "d": 5.433,
+   "w": [
+    [
+     "Nueva",
+     0,
+     0.29,
+     false
+    ],
+    [
+     "York,",
+     0.348,
+     0.755,
+     false
+    ],
+    [
+     "nieve",
+     0.906,
+     1.242,
+     false
+    ],
+    [
+     "y",
+     1.277,
+     1.3,
+     false
+    ],
+    [
+     "tiroteos",
+     1.37,
+     1.858,
+     false
+    ],
+    [
+     "a",
+     1.927,
+     1.95,
+     false
+    ],
+    [
+     "cámara",
+     1.997,
+     2.287,
+     false
+    ],
+    [
+     "lenta:",
+     2.334,
+     2.763,
+     false
+    ],
+    [
+     "así",
+     3.088,
+     3.367,
+     false
+    ],
+    [
+     "era",
+     3.437,
+     3.564,
+     false
+    ],
+    [
+     "Max",
+     3.634,
+     3.831,
+     false
+    ],
+    [
+     "Payne",
+     3.878,
+     4.214,
+     false
+    ],
+    [
+     "en",
+     4.307,
+     4.458,
+     false
+    ],
+    [
+     "2001.",
+     4.54,
+     5.433,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "monedas",
+   "f": "El estudio no tenía dinero para pagar a un actor para la cara del protagonista.",
+   "t0": 6.063,
+   "d": 3.901,
+   "w": [
+    [
+     "El",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "estudio",
+     0.209,
+     0.522,
+     false
+    ],
+    [
+     "no",
+     0.557,
+     0.627,
+     false
+    ],
+    [
+     "tenía",
+     0.662,
+     0.871,
+     false
+    ],
+    [
+     "dinero",
+     0.906,
+     1.196,
+     false
+    ],
+    [
+     "para",
+     1.254,
+     1.416,
+     false
+    ],
+    [
+     "pagar",
+     1.463,
+     1.718,
+     false
+    ],
+    [
+     "a",
+     1.741,
+     1.765,
+     false
+    ],
+    [
+     "un",
+     1.811,
+     1.892,
+     false
+    ],
+    [
+     "actor",
+     1.939,
+     2.229,
+     false
+    ],
+    [
+     "para",
+     2.299,
+     2.438,
+     false
+    ],
+    [
+     "la",
+     2.473,
+     2.543,
+     false
+    ],
+    [
+     "cara",
+     2.589,
+     2.752,
+     false
+    ],
+    [
+     "del",
+     2.786,
+     2.879,
+     false
+    ],
+    [
+     "protagonista.",
+     2.926,
+     3.901,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:rodaje/hombre+camara",
+   "f": "Así que usaron la del guionista, *Sam Lake*.",
+   "t0": 10.243999999999998,
+   "d": 2.276,
+   "w": [
+    [
+     "Así",
+     0,
+     0.232,
+     false
+    ],
+    [
+     "que",
+     0.279,
+     0.36,
+     false
+    ],
+    [
+     "usaron",
+     0.395,
+     0.685,
+     false
+    ],
+    [
+     "la",
+     0.708,
+     0.778,
+     false
+    ],
+    [
+     "del",
+     0.824,
+     0.906,
+     false
+    ],
+    [
+     "guionista,",
+     0.952,
+     1.416,
+     false
+    ],
+    [
+     "Sam",
+     1.463,
+     1.649,
+     true
+    ],
+    [
+     "Lake.",
+     1.718,
+     2.276,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "revelado",
+   "f": "Esa mueca tan rara de Max es, literalmente, la de Sam.",
+   "t0": 12.799999999999997,
+   "d": 3.019,
+   "w": [
+    [
+     "Esa",
+     0,
+     0.244,
+     false
+    ],
+    [
+     "mueca",
+     0.29,
+     0.546,
+     false
+    ],
+    [
+     "tan",
+     0.592,
+     0.72,
+     false
+    ],
+    [
+     "rara",
+     0.813,
+     0.987,
+     false
+    ],
+    [
+     "de",
+     1.022,
+     1.08,
+     false
+    ],
+    [
+     "Max",
+     1.138,
+     1.37,
+     false
+    ],
+    [
+     "es,",
+     1.44,
+     1.544,
+     false
+    ],
+    [
+     "literalmente,",
+     1.567,
+     2.183,
+     false
+    ],
+    [
+     "la",
+     2.206,
+     2.276,
+     false
+    ],
+    [
+     "de",
+     2.31,
+     2.38,
+     false
+    ],
+    [
+     "Sam.",
+     2.426,
+     3.019,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/boli:grande",
+   "f": "Años después, Sam Lake siguió escribiendo juegos como Alan Wake.",
+   "t0": 16.098999999999997,
+   "d": 4.133,
+   "w": [
+    [
+     "Años",
+     0,
+     0.29,
+     false
+    ],
+    [
+     "después,",
+     0.325,
+     0.906,
+     false
+    ],
+    [
+     "Sam",
+     1.231,
+     1.463,
+     false
+    ],
+    [
+     "Lake",
+     1.544,
+     1.788,
+     false
+    ],
+    [
+     "siguió",
+     1.811,
+     2.09,
+     false
+    ],
+    [
+     "escribiendo",
+     2.113,
+     2.577,
+     false
+    ],
+    [
+     "juegos",
+     2.635,
+     2.902,
+     false
+    ],
+    [
+     "como",
+     2.961,
+     3.204,
+     false
+    ],
+    [
+     "Alan",
+     3.274,
+     3.448,
+     false
+    ],
+    [
+     "Wake.",
+     3.529,
+     4.133,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/hombre:saluda=PROTAGONISTA",
+   "f": "El guionista que acabó siendo el protagonista.",
+   "t0": 20.511999999999997,
+   "d": 2.601,
+   "w": [
+    [
+     "El",
+     0,
+     0.186,
+     false
+    ],
+    [
+     "guionista",
+     0.221,
+     0.731,
+     false
+    ],
+    [
+     "que",
+     0.789,
+     0.859,
+     false
+    ],
+    [
+     "acabó",
+     0.882,
+     1.149,
+     false
+    ],
+    [
+     "siendo",
+     1.207,
+     1.463,
+     false
+    ],
+    [
+     "el",
+     1.486,
+     1.533,
+     false
+    ],
+    [
+     "protagonista.",
+     1.591,
+     2.601,
+     false
+    ]
+   ]
+  }
+ ]
+}

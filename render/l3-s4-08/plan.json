@@ -1,0 +1,397 @@
+{
+ "id": "s4-08",
+ "gancho": "AYUDÓ A LOS PIRATAS",
+ "juegos": [
+  {
+   "titulo": "Hotline Miami",
+   "precio": "1,70 €",
+   "tienda": "Humble",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 22.333333333333332,
+ "fin": 20.42,
+ "semilla": 6641,
+ "frames": 670,
+ "frases": [
+  {
+   "e": "c:azotea/hombre+hacker",
+   "f": "Hotline Miami lo hicieron *dos personas* de Suecia.",
+   "t0": 0.35,
+   "d": 2.833,
+   "w": [
+    [
+     "Hotline",
+     0,
+     0.476,
+     false
+    ],
+    [
+     "Miami",
+     0.511,
+     0.894,
+     false
+    ],
+    [
+     "lo",
+     0.94,
+     1.01,
+     false
+    ],
+    [
+     "hicieron",
+     1.033,
+     1.358,
+     false
+    ],
+    [
+     "dos",
+     1.405,
+     1.544,
+     true
+    ],
+    [
+     "personas",
+     1.602,
+     1.997,
+     true
+    ],
+    [
+     "de",
+     2.032,
+     2.101,
+     false
+    ],
+    [
+     "Suecia.",
+     2.148,
+     2.833,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/portatil",
+   "f": "Con un programa sencillo para hacer juegos.",
+   "t0": 3.463,
+   "d": 2.322,
+   "w": [
+    [
+     "Con",
+     0,
+     0.197,
+     false
+    ],
+    [
+     "un",
+     0.255,
+     0.302,
+     false
+    ],
+    [
+     "programa",
+     0.337,
+     0.662,
+     false
+    ],
+    [
+     "sencillo",
+     0.708,
+     1.126,
+     false
+    ],
+    [
+     "para",
+     1.184,
+     1.335,
+     false
+    ],
+    [
+     "hacer",
+     1.37,
+     1.579,
+     false
+    ],
+    [
+     "juegos.",
+     1.614,
+     2.322,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:cubierta/pirata+portatil",
+   "f": "Al salir, se filtró en páginas pirata.",
+   "t0": 6.065,
+   "d": 2.368,
+   "w": [
+    [
+     "Al",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "salir,",
+     0.232,
+     0.604,
+     false
+    ],
+    [
+     "se",
+     0.673,
+     0.789,
+     false
+    ],
+    [
+     "filtró",
+     0.836,
+     1.126,
+     false
+    ],
+    [
+     "en",
+     1.173,
+     1.219,
+     false
+    ],
+    [
+     "páginas",
+     1.289,
+     1.637,
+     false
+    ],
+    [
+     "pirata.",
+     1.683,
+     2.368,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/hacker+dice:¿Os_ayudo?",
+   "f": "Y uno de sus creadores fue a esas páginas… pero no a quejarse: a *ayudar a arreglar fallos*.",
+   "t0": 8.713,
+   "d": 6.13,
+   "w": [
+    [
+     "Y",
+     0,
+     0.104,
+     false
+    ],
+    [
+     "uno",
+     0.186,
+     0.325,
+     false
+    ],
+    [
+     "de",
+     0.36,
+     0.418,
+     false
+    ],
+    [
+     "sus",
+     0.453,
+     0.604,
+     false
+    ],
+    [
+     "creadores",
+     0.65,
+     1.173,
+     false
+    ],
+    [
+     "fue",
+     1.324,
+     1.579,
+     false
+    ],
+    [
+     "a",
+     1.614,
+     1.637,
+     true
+    ],
+    [
+     "esas",
+     1.718,
+     1.927,
+     false
+    ],
+    [
+     "páginas…",
+     1.985,
+     2.601,
+     false
+    ],
+    [
+     "pero",
+     2.844,
+     3.065,
+     false
+    ],
+    [
+     "no",
+     3.123,
+     3.204,
+     false
+    ],
+    [
+     "a",
+     3.262,
+     3.286,
+     true
+    ],
+    [
+     "quejarse:",
+     3.332,
+     3.971,
+     false
+    ],
+    [
+     "a",
+     4.296,
+     4.354,
+     true
+    ],
+    [
+     "ayudar",
+     4.389,
+     4.737,
+     true
+    ],
+    [
+     "a",
+     4.783,
+     4.992,
+     true
+    ],
+    [
+     "arreglar",
+     5.039,
+     5.399,
+     true
+    ],
+    [
+     "fallos.",
+     5.457,
+     6.13,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/corazon",
+   "f": "Mucha gente acabó comprándolo después.",
+   "t0": 15.123,
+   "d": 2.043,
+   "w": [
+    [
+     "Mucha",
+     0,
+     0.279,
+     false
+    ],
+    [
+     "gente",
+     0.325,
+     0.511,
+     false
+    ],
+    [
+     "acabó",
+     0.534,
+     0.755,
+     false
+    ],
+    [
+     "comprándolo",
+     0.801,
+     1.312,
+     false
+    ],
+    [
+     "después.",
+     1.358,
+     2.043,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/pirata:sorpresa",
+   "f": "La reacción más rara de un creador ante la piratería.",
+   "t0": 17.446,
+   "d": 2.694,
+   "w": [
+    [
+     "La",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "reacción",
+     0.209,
+     0.499,
+     false
+    ],
+    [
+     "más",
+     0.546,
+     0.662,
+     false
+    ],
+    [
+     "rara",
+     0.743,
+     0.94,
+     false
+    ],
+    [
+     "de",
+     0.975,
+     1.022,
+     false
+    ],
+    [
+     "un",
+     1.08,
+     1.138,
+     false
+    ],
+    [
+     "creador",
+     1.184,
+     1.486,
+     false
+    ],
+    [
+     "ante",
+     1.521,
+     1.672,
+     false
+    ],
+    [
+     "la",
+     1.707,
+     1.776,
+     false
+    ],
+    [
+     "piratería.",
+     1.811,
+     2.694,
+     false
+    ]
+   ]
+  }
+ ]
+}

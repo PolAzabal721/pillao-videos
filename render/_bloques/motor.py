@@ -383,7 +383,7 @@ def lugar(nombre, g):
     n = nombre
     if n.startswith("plano_") or n not in LUGARES:
         tipo, c1, c2 = PAL_PLANO.get(n, OTRAS_PAL[int(rnd(len(n)) * 4)]); suelo_y_luces_estudio(g, c1, c2, tipo)
-        return "noche" if tipo in ("espacio",) else ("exterior" if tipo == "cielo" else "interior")
+        return "espacio" if tipo == "espacio" else ("exterior" if tipo == "cielo" else "interior")
     return LUGARES[n](g)
 
 def L_oficina(g, jefe=False):
@@ -478,6 +478,7 @@ def L_ciudad(g, noche=False):
     for k, (x, a, h, c) in enumerate([(-14, 8, 12, "#d9c9a8"), (-5, 9, 15, "#b7c4cf"), (5, 8, 11, "#e4b8a0"), (14, 9, 14, "#c9d2c0")]): edificio(g, x, -11.5, a, h, c)
     for x in (-8, 8): arbol(g, x, -4, 1.1)
     if noche:
+        luz_area((0, 9, 10), 1300, 10, (.75, .8, 1), g, (math.radians(-45), 0, 0))
         for x in (-6, 6): cilindro(.12, 5, (x, -3.5, 2.5), mat("#2b2f38", .4, .6), 0, g); luz_punto((x, -3.3, 5.2), 600, (1, .8, .5), g)
     return "noche" if noche else "exterior"
 def L_naturaleza(g, sueloA, sueloB, cosas="arboles", noche=False):
@@ -502,6 +503,7 @@ def L_naturaleza(g, sueloA, sueloB, cosas="arboles", noche=False):
     if cosas == "feria":
         for k, x in enumerate((-10, 0, 10)): bpy.ops.mesh.primitive_cone_add(vertices=8, radius1=4, depth=4, location=(x, -10, 6)); o = bpy.context.object; o.data.materials.append(mat(["#e63946", "#4f7cff", "#ffb020"][k], .5)); o.parent = g; caja((7, 7, 4), (x, -10, 2), mat("#ffffff", .6), .1, g)
     if cosas == "luna":
+        luz_area((0, 9, 10), 1200, 10, (.9, .9, 1), g, (math.radians(-45), 0, 0))
         for k in range(8): cilindro(1 + rnd(k) * 2, .3, ((rnd(k) - .5) * 30, -4 - rnd(k + 2) * 16, .05), mat("#77797f", .9), .2, g)
         esfera(4, (14, -50, 18), mat("#3d8bfd", .5), g, 3)
     if cosas == "granja":
@@ -518,6 +520,7 @@ def L_naturaleza(g, sueloA, sueloB, cosas="arboles", noche=False):
         caja((90, 40, .2), (0, -30, .02), mat("#3c5a3a", .1), 0, g)
     if noche:
         esfera(2.5, (-14, -60, 26), mat("#fffbe6", .3, emis=8), g, 3)
+        luz_area((0, 9, 10), 1500, 10, (.7, .8, 1), g, (math.radians(-45), 0, 0)); luz_area((6, -2, 6), 500, 4, (1, .7, .4), g, (0, math.radians(70), 0))
     return "noche" if noche else "exterior"
 
 LUGARES = {
@@ -529,7 +532,7 @@ LUGARES = {
  "jardin": lambda g: L_naturaleza(g, "#59b94a", "#6fcf5a"), "granja": lambda g: L_naturaleza(g, "#59b94a", "#7fbf4a", "granja"), "campo_futbol": lambda g: L_naturaleza(g, "#59b94a", "#6fcf5a", "futbol"),
  "pantanal": lambda g: L_naturaleza(g, "#4a6b3a", "#5f7f45", "pantano"), "playa": lambda g: L_naturaleza(g, "#f0d9a0", "#e6c98a", "playa"), "desierto": lambda g: L_naturaleza(g, "#e8c07a", "#d9a95f", "desierto"),
  "bosque_noche": lambda g: L_naturaleza(g, "#2b4a2a", "#355a32", "pinos", True), "cima": lambda g: L_naturaleza(g, "#f2f5f8", "#dfe6ee", "cima"), "nieve_pueblo": lambda g: L_naturaleza(g, "#f2f5f8", "#e3eaf2", "nieve"),
- "castillo": lambda g: L_naturaleza(g, "#59b94a", "#6fcf5a", "castillo"), "luna": lambda g: L_naturaleza(g, "#a5a7ad", "#8e9096", "luna", True), "feria": lambda g: L_naturaleza(g, "#59b94a", "#6fcf5a", "feria"),
+ "castillo": lambda g: L_naturaleza(g, "#59b94a", "#6fcf5a", "castillo"), "luna": lambda g: (L_naturaleza(g, "#a5a7ad", "#8e9096", "luna"), "espacio")[1], "feria": lambda g: L_naturaleza(g, "#59b94a", "#6fcf5a", "feria"),
  "cubierta": lambda g: L_naturaleza(g, "#1d6fa5", "#1d6fa5", "cubierta"),
 }
 
@@ -569,7 +572,7 @@ def parse(spec):
 CAM = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); bpy.context.collection.objects.link(CAM); sc.camera = CAM
 CAM.data.lens = 28; CAM.data.sensor_fit = "VERTICAL"; CAM.data.clip_end = 400
 FOCO = vacio(nombre="foco"); c = CAM.constraints.new("TRACK_TO"); c.target = FOCO; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
-LUZ_TIPO = {"exterior": (4.2, .22, 0.0), "noche": (.5, .05, .85), "interior": (0.0, .12, .4)}
+LUZ_TIPO = {"exterior": (4.2, .22, 0.0), "noche": (1.3, .35, .7), "interior": (0.0, .12, .4), "espacio": (1.6, .03, 1.0)}
 
 escenas = [(f["e"], f["t0"], f["t0"] + f["d"] + .28) for f in PLAN["frases"]]
 escenas.append(("__final", PLAN["fin"], PLAN["dur"] + .1))
@@ -587,7 +590,7 @@ for i, (e, a, b) in enumerate(escenas):
     sol_e, bg, mixf = LUZ_TIPO[luzt]
     for prop, val in ((SOL.data, ("energy", sol_e)),):
         pass
-    SOL.data.energy = sol_e; SOL.data.keyframe_insert("energy", frame=F(a)); BG.default_value = bg; BG.keyframe_insert("default_value", frame=F(a)); MIXW.default_value = mixf; MIXW.keyframe_insert("default_value", frame=F(a))
+    SOL.data.energy = sol_e; SOL.data.keyframe_insert("energy", frame=F(a)); SOL.data.color = (.6, .7, 1) if luzt == "noche" else (1, .95, .88); SOL.data.keyframe_insert("color", frame=F(a)); BG.default_value = bg; BG.keyframe_insert("default_value", frame=F(a)); MIXW.default_value = mixf; MIXW.keyframe_insert("default_value", frame=F(a))
     personas = [it for it in items if it["n"] in TIPOS]; cosas = [it for it in items if it["n"] not in TIPOS and it["n"] not in ("dice", "piensa")]
     fijos = [it for it in items if it["n"] not in ("dice", "piensa")]
     nf = max(1, len(fijos)); sep = 3.0; xs = [(k - (nf - 1) / 2) * sep for k in range(nf)]
@@ -612,7 +615,7 @@ for i, (e, a, b) in enumerate(escenas):
             kf(o, "rotation_euler", [(a, (0, 0, math.radians(-8))), (b, (0, 0, math.radians(8)))])
     for it in items:
         if it["n"] in ("dice", "piensa"):
-            hx = primera[1] if primera else 0; hs = primera[0]["s"] if primera else 1
+            hx = primera[1] if primera else 0; hs = primera[0]["s"] if primera else .55
             b_ = plano(4.2, 2.43, (hx + (1.6 if hx <= 0 else -1.6), .3, 7.6 * hs), mat_img(TX.bocadillo(f"boca_{abs(hash(it['x']))}.png", it["x"].replace("_", " "), it["n"] == "piensa"), .5, alfa=True), g)
             kf(b_, "scale", [(a + .5, (.01, .01, .01)), (a + .75, (1.1, 1.1, 1.1)), (a + .9, (1, 1, 1))])
     if e == "__final":

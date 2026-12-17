@@ -1,0 +1,439 @@
+{
+ "id": "s4-10",
+ "gancho": "PULSA X PARA…",
+ "juegos": [
+  {
+   "titulo": "Heavy Rain",
+   "precio": "0,99 €",
+   "tienda": "Steam",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 22.9,
+ "fin": 20.977,
+ "semilla": 1936,
+ "frames": 687,
+ "frases": [
+  {
+   "e": "c:metro/hombre:miedo",
+   "f": "Heavy Rain es un thriller muy serio: un padre busca a su hijo desaparecido.",
+   "t0": 0.35,
+   "d": 4.551,
+   "w": [
+    [
+     "Heavy",
+     0,
+     0.302,
+     false
+    ],
+    [
+     "Rain",
+     0.372,
+     0.604,
+     false
+    ],
+    [
+     "es",
+     0.673,
+     0.731,
+     false
+    ],
+    [
+     "un",
+     0.824,
+     0.906,
+     false
+    ],
+    [
+     "thriller",
+     0.952,
+     1.289,
+     false
+    ],
+    [
+     "muy",
+     1.37,
+     1.66,
+     false
+    ],
+    [
+     "serio:",
+     1.73,
+     2.171,
+     false
+    ],
+    [
+     "un",
+     2.287,
+     2.392,
+     false
+    ],
+    [
+     "padre",
+     2.45,
+     2.705,
+     false
+    ],
+    [
+     "busca",
+     2.74,
+     3.053,
+     false
+    ],
+    [
+     "a",
+     3.088,
+     3.111,
+     false
+    ],
+    [
+     "su",
+     3.158,
+     3.251,
+     false
+    ],
+    [
+     "hijo",
+     3.274,
+     3.471,
+     false
+    ],
+    [
+     "desaparecido.",
+     3.518,
+     4.551,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/chico=JASON",
+   "f": "El hijo se llama *Jason*.",
+   "t0": 5.181,
+   "d": 1.625,
+   "w": [
+    [
+     "El",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "hijo",
+     0.209,
+     0.453,
+     false
+    ],
+    [
+     "se",
+     0.511,
+     0.604,
+     false
+    ],
+    [
+     "llama",
+     0.639,
+     0.871,
+     false
+    ],
+    [
+     "Jason.",
+     0.929,
+     1.625,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/consola:grande",
+   "f": "En una escena, pulsas un botón para llamarle, una y otra vez.",
+   "t0": 7.086,
+   "d": 3.576,
+   "w": [
+    [
+     "En",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "una",
+     0.209,
+     0.313,
+     false
+    ],
+    [
+     "escena,",
+     0.348,
+     0.755,
+     false
+    ],
+    [
+     "pulsas",
+     0.824,
+     1.196,
+     false
+    ],
+    [
+     "un",
+     1.277,
+     1.324,
+     false
+    ],
+    [
+     "botón",
+     1.37,
+     1.625,
+     false
+    ],
+    [
+     "para",
+     1.683,
+     1.823,
+     false
+    ],
+    [
+     "llamarle,",
+     1.858,
+     2.357,
+     false
+    ],
+    [
+     "una",
+     2.473,
+     2.694,
+     false
+    ],
+    [
+     "y",
+     2.763,
+     2.798,
+     false
+    ],
+    [
+     "otra",
+     2.844,
+     3.019,
+     false
+    ],
+    [
+     "vez.",
+     3.053,
+     3.576,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/telefono=X_X_X_X",
+   "f": "Y la gente lo convirtió en un meme: *«Press X to Jason»*.",
+   "t0": 10.942,
+   "d": 3.39,
+   "w": [
+    [
+     "Y",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "la",
+     0.174,
+     0.244,
+     false
+    ],
+    [
+     "gente",
+     0.279,
+     0.511,
+     false
+    ],
+    [
+     "lo",
+     0.557,
+     0.639,
+     false
+    ],
+    [
+     "convirtió",
+     0.685,
+     1.103,
+     false
+    ],
+    [
+     "en",
+     1.126,
+     1.173,
+     false
+    ],
+    [
+     "un",
+     1.254,
+     1.3,
+     false
+    ],
+    [
+     "meme:",
+     1.347,
+     1.73,
+     false
+    ],
+    [
+     "«Press",
+     1.939,
+     2.299,
+     true
+    ],
+    [
+     "X",
+     2.368,
+     2.496,
+     true
+    ],
+    [
+     "to",
+     2.554,
+     2.624,
+     true
+    ],
+    [
+     "Jason».",
+     2.694,
+     3.39,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "sofa",
+   "f": "Aun así, el juego vendió millones y emocionó a muchísima gente.",
+   "t0": 14.612,
+   "d": 3.39,
+   "w": [
+    [
+     "Aun",
+     0,
+     0.232,
+     false
+    ],
+    [
+     "así,",
+     0.279,
+     0.522,
+     false
+    ],
+    [
+     "el",
+     0.557,
+     0.615,
+     false
+    ],
+    [
+     "juego",
+     0.662,
+     0.859,
+     false
+    ],
+    [
+     "vendió",
+     0.906,
+     1.138,
+     false
+    ],
+    [
+     "millones",
+     1.184,
+     1.579,
+     false
+    ],
+    [
+     "y",
+     1.625,
+     1.649,
+     false
+    ],
+    [
+     "emocionó",
+     1.672,
+     2.043,
+     false
+    ],
+    [
+     "a",
+     2.078,
+     2.113,
+     false
+    ],
+    [
+     "muchísima",
+     2.159,
+     2.717,
+     false
+    ],
+    [
+     "gente.",
+     2.763,
+     3.39,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:pantanal/hombre:triste+nube_lluvia",
+   "f": "Un drama que internet recuerda por un botón.",
+   "t0": 18.282,
+   "d": 2.415,
+   "w": [
+    [
+     "Un",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "drama",
+     0.197,
+     0.476,
+     false
+    ],
+    [
+     "que",
+     0.534,
+     0.604,
+     false
+    ],
+    [
+     "internet",
+     0.627,
+     1.033,
+     false
+    ],
+    [
+     "recuerda",
+     1.103,
+     1.463,
+     false
+    ],
+    [
+     "por",
+     1.509,
+     1.614,
+     false
+    ],
+    [
+     "un",
+     1.672,
+     1.73,
+     false
+    ],
+    [
+     "botón.",
+     1.753,
+     2.415,
+     false
+    ]
+   ]
+  }
+ ]
+}

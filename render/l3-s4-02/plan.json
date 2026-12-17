@@ -1,0 +1,463 @@
+{
+ "id": "s4-02",
+ "gancho": "SE LLAMA COMO UN CASERO",
+ "juegos": [
+  {
+   "titulo": "Super Mario Odyssey",
+   "precio": "39,95 €",
+   "tienda": "Todo Consolas",
+   "plat": "Switch",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 25.433333333333334,
+ "fin": 23.532000000000004,
+ "semilla": 89,
+ "frames": 763,
+ "frases": [
+  {
+   "e": "consola_retro",
+   "f": "Al principio, el personaje de Donkey Kong ni siquiera se llamaba Mario: era *Jumpman*.",
+   "t0": 0.35,
+   "d": 4.644,
+   "w": [
+    [
+     "Al",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "principio,",
+     0.197,
+     0.731,
+     false
+    ],
+    [
+     "el",
+     0.755,
+     0.824,
+     false
+    ],
+    [
+     "personaje",
+     0.894,
+     1.324,
+     false
+    ],
+    [
+     "de",
+     1.358,
+     1.405,
+     false
+    ],
+    [
+     "Donkey",
+     1.44,
+     1.718,
+     false
+    ],
+    [
+     "Kong",
+     1.788,
+     2.032,
+     false
+    ],
+    [
+     "ni",
+     2.183,
+     2.31,
+     false
+    ],
+    [
+     "siquiera",
+     2.357,
+     2.67,
+     false
+    ],
+    [
+     "se",
+     2.717,
+     2.798,
+     false
+    ],
+    [
+     "llamaba",
+     2.821,
+     3.135,
+     false
+    ],
+    [
+     "Mario:",
+     3.181,
+     3.564,
+     false
+    ],
+    [
+     "era",
+     3.611,
+     3.785,
+     false
+    ],
+    [
+     "Jumpman.",
+     3.855,
+     4.644,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/cajas+abuelo",
+   "f": "En las oficinas de Nintendo en Estados Unidos, el casero del almacén se llamaba *Mario Segale*.",
+   "t0": 5.274,
+   "d": 5.341,
+   "w": [
+    [
+     "En",
+     0,
+     0.139,
+     false
+    ],
+    [
+     "las",
+     0.174,
+     0.267,
+     false
+    ],
+    [
+     "oficinas",
+     0.325,
+     0.708,
+     false
+    ],
+    [
+     "de",
+     0.755,
+     0.813,
+     false
+    ],
+    [
+     "Nintendo",
+     0.848,
+     1.44,
+     false
+    ],
+    [
+     "en",
+     1.486,
+     1.544,
+     false
+    ],
+    [
+     "Estados",
+     1.602,
+     1.892,
+     false
+    ],
+    [
+     "Unidos,",
+     1.962,
+     2.415,
+     false
+    ],
+    [
+     "el",
+     2.543,
+     2.682,
+     false
+    ],
+    [
+     "casero",
+     2.74,
+     3.053,
+     false
+    ],
+    [
+     "del",
+     3.088,
+     3.17,
+     false
+    ],
+    [
+     "almacén",
+     3.193,
+     3.541,
+     false
+    ],
+    [
+     "se",
+     3.587,
+     3.669,
+     false
+    ],
+    [
+     "llamaba",
+     3.692,
+     4.075,
+     false
+    ],
+    [
+     "Mario",
+     4.191,
+     4.516,
+     true
+    ],
+    [
+     "Segale.",
+     4.574,
+     5.341,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/abuelo+sobre=Alquiler",
+   "f": "Cuentan que fue a reclamarles el alquiler atrasado… y se parecía al personaje.",
+   "t0": 10.895,
+   "d": 4.551,
+   "w": [
+    [
+     "Cuentan",
+     0,
+     0.348,
+     false
+    ],
+    [
+     "que",
+     0.395,
+     0.464,
+     false
+    ],
+    [
+     "fue",
+     0.511,
+     0.662,
+     false
+    ],
+    [
+     "a",
+     0.685,
+     0.708,
+     false
+    ],
+    [
+     "reclamarles",
+     0.778,
+     1.358,
+     false
+    ],
+    [
+     "el",
+     1.416,
+     1.463,
+     false
+    ],
+    [
+     "alquiler",
+     1.498,
+     1.823,
+     false
+    ],
+    [
+     "atrasado…",
+     1.858,
+     2.496,
+     false
+    ],
+    [
+     "y",
+     2.821,
+     2.879,
+     false
+    ],
+    [
+     "se",
+     2.995,
+     3.088,
+     false
+    ],
+    [
+     "parecía",
+     3.135,
+     3.518,
+     false
+    ],
+    [
+     "al",
+     3.541,
+     3.611,
+     false
+    ],
+    [
+     "personaje.",
+     3.669,
+     4.551,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/sello=APROBADO",
+   "f": "Así que le pusieron su nombre.",
+   "t0": 15.725999999999999,
+   "d": 1.811,
+   "w": [
+    [
+     "Así",
+     0,
+     0.29,
+     false
+    ],
+    [
+     "que",
+     0.372,
+     0.453,
+     false
+    ],
+    [
+     "le",
+     0.499,
+     0.58,
+     false
+    ],
+    [
+     "pusieron",
+     0.627,
+     1.01,
+     false
+    ],
+    [
+     "su",
+     1.057,
+     1.138,
+     false
+    ],
+    [
+     "nombre.",
+     1.184,
+     1.811,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/estrella",
+   "f": "Hoy Mario es el personaje más famoso de los videojuegos.",
+   "t0": 17.817,
+   "d": 2.972,
+   "w": [
+    [
+     "Hoy",
+     0,
+     0.197,
+     false
+    ],
+    [
+     "Mario",
+     0.279,
+     0.58,
+     false
+    ],
+    [
+     "es",
+     0.615,
+     0.673,
+     false
+    ],
+    [
+     "el",
+     0.731,
+     0.778,
+     false
+    ],
+    [
+     "personaje",
+     0.824,
+     1.265,
+     false
+    ],
+    [
+     "más",
+     1.312,
+     1.451,
+     false
+    ],
+    [
+     "famoso",
+     1.498,
+     1.846,
+     false
+    ],
+    [
+     "de",
+     1.881,
+     1.927,
+     false
+    ],
+    [
+     "los",
+     1.962,
+     2.09,
+     false
+    ],
+    [
+     "videojuegos.",
+     2.125,
+     2.972,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/abuelo",
+   "f": "Y todo gracias a un casero enfadado.",
+   "t0": 21.069000000000003,
+   "d": 2.183,
+   "w": [
+    [
+     "Y",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "todo",
+     0.186,
+     0.395,
+     false
+    ],
+    [
+     "gracias",
+     0.43,
+     0.813,
+     false
+    ],
+    [
+     "a",
+     0.848,
+     0.871,
+     false
+    ],
+    [
+     "un",
+     0.917,
+     0.975,
+     false
+    ],
+    [
+     "casero",
+     1.033,
+     1.347,
+     false
+    ],
+    [
+     "enfadado.",
+     1.393,
+     2.183,
+     false
+    ]
+   ]
+  }
+ ]
+}

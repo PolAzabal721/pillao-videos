@@ -1,0 +1,403 @@
+{
+ "id": "s4-15",
+ "gancho": "EL NARRADOR SE ENFADA",
+ "juegos": [
+  {
+   "titulo": "The Stanley Parable: Ultra Deluxe",
+   "precio": "7,48 €",
+   "tienda": "Key4Games",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 20.9,
+ "fin": 18.980000000000004,
+ "semilla": 5223,
+ "frames": 627,
+ "frases": [
+  {
+   "e": "c:oficina_abierta/hombre",
+   "f": "Stanley trabaja en una oficina pulsando botones.",
+   "t0": 0.35,
+   "d": 2.786,
+   "w": [
+    [
+     "Stanley",
+     0,
+     0.441,
+     false
+    ],
+    [
+     "trabaja",
+     0.511,
+     0.882,
+     false
+    ],
+    [
+     "en",
+     0.906,
+     0.952,
+     false
+    ],
+    [
+     "una",
+     0.975,
+     1.057,
+     false
+    ],
+    [
+     "oficina",
+     1.08,
+     1.498,
+     false
+    ],
+    [
+     "pulsando",
+     1.544,
+     1.974,
+     false
+    ],
+    [
+     "botones.",
+     2.009,
+     2.786,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/microfono:grande",
+   "f": "Y una voz va narrando todo lo que haces.",
+   "t0": 3.4160000000000004,
+   "d": 2.229,
+   "w": [
+    [
+     "Y",
+     0,
+     0.081,
+     false
+    ],
+    [
+     "una",
+     0.163,
+     0.29,
+     false
+    ],
+    [
+     "voz",
+     0.325,
+     0.464,
+     false
+    ],
+    [
+     "va",
+     0.511,
+     0.58,
+     false
+    ],
+    [
+     "narrando",
+     0.615,
+     0.964,
+     false
+    ],
+    [
+     "todo",
+     1.057,
+     1.312,
+     false
+    ],
+    [
+     "lo",
+     1.347,
+     1.416,
+     false
+    ],
+    [
+     "que",
+     1.463,
+     1.533,
+     false
+    ],
+    [
+     "haces.",
+     1.567,
+     2.229,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/hombre+dice=Fue_por_la_izquierda",
+   "f": "El narrador dice que vas por la puerta de la izquierda… y tú puedes ir por la de la derecha.",
+   "t0": 5.925000000000001,
+   "d": 5.062,
+   "w": [
+    [
+     "El",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "narrador",
+     0.232,
+     0.557,
+     false
+    ],
+    [
+     "dice",
+     0.604,
+     0.824,
+     false
+    ],
+    [
+     "que",
+     0.871,
+     0.94,
+     false
+    ],
+    [
+     "vas",
+     0.987,
+     1.115,
+     false
+    ],
+    [
+     "por",
+     1.173,
+     1.289,
+     false
+    ],
+    [
+     "la",
+     1.335,
+     1.393,
+     false
+    ],
+    [
+     "puerta",
+     1.451,
+     1.718,
+     false
+    ],
+    [
+     "de",
+     1.765,
+     1.811,
+     false
+    ],
+    [
+     "la",
+     1.846,
+     1.892,
+     false
+    ],
+    [
+     "izquierda…",
+     1.916,
+     2.461,
+     false
+    ],
+    [
+     "y",
+     2.972,
+     3.065,
+     false
+    ],
+    [
+     "tú",
+     3.135,
+     3.251,
+     false
+    ],
+    [
+     "puedes",
+     3.309,
+     3.587,
+     false
+    ],
+    [
+     "ir",
+     3.646,
+     3.738,
+     false
+    ],
+    [
+     "por",
+     3.796,
+     3.924,
+     false
+    ],
+    [
+     "la",
+     3.971,
+     4.029,
+     false
+    ],
+    [
+     "de",
+     4.075,
+     4.133,
+     false
+    ],
+    [
+     "la",
+     4.168,
+     4.226,
+     false
+    ],
+    [
+     "derecha.",
+     4.272,
+     5.062,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/dice=¡Stanley!",
+   "f": "Y ahí el narrador se enfada contigo.",
+   "t0": 11.267000000000001,
+   "d": 2.043,
+   "w": [
+    [
+     "Y",
+     0,
+     0.104,
+     false
+    ],
+    [
+     "ahí",
+     0.186,
+     0.313,
+     false
+    ],
+    [
+     "el",
+     0.372,
+     0.441,
+     false
+    ],
+    [
+     "narrador",
+     0.499,
+     0.801,
+     false
+    ],
+    [
+     "se",
+     0.859,
+     0.929,
+     false
+    ],
+    [
+     "enfada",
+     0.952,
+     1.265,
+     false
+    ],
+    [
+     "contigo.",
+     1.312,
+     2.043,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/caja:grande",
+   "f": "Empezó como un mod gratuito para Half-Life 2.",
+   "t0": 13.590000000000002,
+   "d": 2.694,
+   "w": [
+    [
+     "Empezó",
+     0,
+     0.325,
+     false
+    ],
+    [
+     "como",
+     0.36,
+     0.546,
+     false
+    ],
+    [
+     "un",
+     0.592,
+     0.639,
+     false
+    ],
+    [
+     "mod",
+     0.697,
+     0.836,
+     false
+    ],
+    [
+     "gratuito",
+     0.871,
+     1.358,
+     false
+    ],
+    [
+     "para",
+     1.405,
+     1.556,
+     false
+    ],
+    [
+     "Half-Life",
+     1.602,
+     2.101,
+     false
+    ],
+    [
+     "2.",
+     2.136,
+     2.694,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/hombre:saluda",
+   "f": "Un juego entero sobre desobedecer.",
+   "t0": 16.564000000000004,
+   "d": 2.136,
+   "w": [
+    [
+     "Un",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "juego",
+     0.209,
+     0.453,
+     false
+    ],
+    [
+     "entero",
+     0.488,
+     0.848,
+     false
+    ],
+    [
+     "sobre",
+     0.906,
+     1.138,
+     false
+    ],
+    [
+     "desobedecer.",
+     1.184,
+     2.136,
+     false
+    ]
+   ]
+  }
+ ]
+}

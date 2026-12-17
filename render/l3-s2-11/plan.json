@@ -1,0 +1,463 @@
+{
+ "id": "s2-11",
+ "gancho": "TODO EMPEZÓ CON UNA FOTO",
+ "juegos": [
+  {
+   "titulo": "Untitled Goose Game",
+   "precio": "7,19 €",
+   "tienda": "Epic Games Store",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 23.133333333333333,
+ "fin": 21.21,
+ "semilla": 106,
+ "frames": 694,
+ "frases": [
+  {
+   "e": "c:plano_papel/camara+ganso",
+   "f": "Un estudio de Melbourne vio una foto de archivo de *un ganso*.",
+   "t0": 0.35,
+   "d": 3.437,
+   "w": [
+    [
+     "Un",
+     0,
+     0.163,
+     true
+    ],
+    [
+     "estudio",
+     0.197,
+     0.522,
+     false
+    ],
+    [
+     "de",
+     0.569,
+     0.639,
+     false
+    ],
+    [
+     "Melbourne",
+     0.708,
+     1.219,
+     false
+    ],
+    [
+     "vio",
+     1.463,
+     1.649,
+     false
+    ],
+    [
+     "una",
+     1.672,
+     1.8,
+     false
+    ],
+    [
+     "foto",
+     1.846,
+     2.055,
+     false
+    ],
+    [
+     "de",
+     2.101,
+     2.159,
+     false
+    ],
+    [
+     "archivo",
+     2.194,
+     2.531,
+     false
+    ],
+    [
+     "de",
+     2.577,
+     2.624,
+     false
+    ],
+    [
+     "un",
+     2.682,
+     2.74,
+     true
+    ],
+    [
+     "ganso.",
+     2.775,
+     3.437,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/ganso:grande+piensa=¿Y_si...?",
+   "f": "Y pensaron: ¿y si el juego fuera ser ese ganso… y molestar a todo el mundo?",
+   "t0": 4.067,
+   "d": 4.737,
+   "w": [
+    [
+     "Y",
+     0,
+     0.104,
+     false
+    ],
+    [
+     "pensaron:",
+     0.186,
+     0.859,
+     false
+    ],
+    [
+     "¿y",
+     1.01,
+     1.254,
+     false
+    ],
+    [
+     "si",
+     1.312,
+     1.382,
+     false
+    ],
+    [
+     "el",
+     1.416,
+     1.474,
+     false
+    ],
+    [
+     "juego",
+     1.533,
+     1.718,
+     false
+    ],
+    [
+     "fuera",
+     1.765,
+     1.985,
+     false
+    ],
+    [
+     "ser",
+     2.043,
+     2.183,
+     false
+    ],
+    [
+     "ese",
+     2.229,
+     2.357,
+     false
+    ],
+    [
+     "ganso…",
+     2.403,
+     2.902,
+     false
+    ],
+    [
+     "y",
+     3.181,
+     3.262,
+     false
+    ],
+    [
+     "molestar",
+     3.344,
+     3.704,
+     false
+    ],
+    [
+     "a",
+     3.75,
+     3.773,
+     false
+    ],
+    [
+     "todo",
+     3.808,
+     3.982,
+     false
+    ],
+    [
+     "el",
+     4.005,
+     4.052,
+     false
+    ],
+    [
+     "mundo?",
+     4.098,
+     4.737,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:jardin/abuelo:miedo+ganso",
+   "f": "Robas cosas, asustas a vecinos y les arruinas el día.",
+   "t0": 9.084,
+   "d": 2.879,
+   "w": [
+    [
+     "Robas",
+     0,
+     0.348,
+     false
+    ],
+    [
+     "cosas,",
+     0.395,
+     0.766,
+     false
+    ],
+    [
+     "asustas",
+     0.801,
+     1.161,
+     false
+    ],
+    [
+     "a",
+     1.207,
+     1.231,
+     false
+    ],
+    [
+     "vecinos",
+     1.265,
+     1.637,
+     false
+    ],
+    [
+     "y",
+     1.683,
+     1.707,
+     false
+    ],
+    [
+     "les",
+     1.741,
+     1.846,
+     false
+    ],
+    [
+     "arruinas",
+     1.892,
+     2.194,
+     false
+    ],
+    [
+     "el",
+     2.252,
+     2.299,
+     false
+    ],
+    [
+     "día.",
+     2.322,
+     2.879,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:escenario/ganso+trofeo",
+   "f": "Ganó el premio a *juego del año* en los DICE de 2020.",
+   "t0": 12.242999999999999,
+   "d": 3.158,
+   "w": [
+    [
+     "Ganó",
+     0,
+     0.279,
+     false
+    ],
+    [
+     "el",
+     0.302,
+     0.36,
+     false
+    ],
+    [
+     "premio",
+     0.406,
+     0.708,
+     false
+    ],
+    [
+     "a",
+     0.743,
+     0.778,
+     false
+    ],
+    [
+     "juego",
+     0.836,
+     1.068,
+     true
+    ],
+    [
+     "del",
+     1.115,
+     1.219,
+     true
+    ],
+    [
+     "año",
+     1.242,
+     1.416,
+     true
+    ],
+    [
+     "en",
+     1.44,
+     1.486,
+     false
+    ],
+    [
+     "los",
+     1.533,
+     1.683,
+     false
+    ],
+    [
+     "DICE",
+     1.73,
+     2.101,
+     false
+    ],
+    [
+     "de",
+     2.171,
+     2.218,
+     false
+    ],
+    [
+     "2020.",
+     2.241,
+     3.158,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "chat_movil",
+   "f": "Y se convirtió en un meme mundial.",
+   "t0": 15.680999999999997,
+   "d": 2.136,
+   "w": [
+    [
+     "Y",
+     0,
+     0.081,
+     false
+    ],
+    [
+     "se",
+     0.209,
+     0.302,
+     false
+    ],
+    [
+     "convirtió",
+     0.36,
+     0.859,
+     false
+    ],
+    [
+     "en",
+     0.882,
+     0.94,
+     false
+    ],
+    [
+     "un",
+     1.033,
+     1.091,
+     false
+    ],
+    [
+     "meme",
+     1.149,
+     1.37,
+     false
+    ],
+    [
+     "mundial.",
+     1.405,
+     2.136,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/ganso:grande=VILLANO",
+   "f": "El villano del juego eres tú. Y tienes plumas.",
+   "t0": 18.096999999999998,
+   "d": 2.833,
+   "w": [
+    [
+     "El",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "villano",
+     0.209,
+     0.464,
+     false
+    ],
+    [
+     "del",
+     0.511,
+     0.592,
+     false
+    ],
+    [
+     "juego",
+     0.627,
+     0.929,
+     false
+    ],
+    [
+     "eres",
+     0.975,
+     1.161,
+     false
+    ],
+    [
+     "tú.",
+     1.219,
+     1.521,
+     false
+    ],
+    [
+     "Y",
+     1.695,
+     1.765,
+     false
+    ],
+    [
+     "tienes",
+     1.834,
+     2.067,
+     false
+    ],
+    [
+     "plumas.",
+     2.113,
+     2.833,
+     false
+    ]
+   ]
+  }
+ ]
+}

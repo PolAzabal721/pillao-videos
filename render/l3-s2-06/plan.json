@@ -1,0 +1,409 @@
+{
+ "id": "s2-06",
+ "gancho": "6 MILLONES EN UN DÍA",
+ "juegos": [
+  {
+   "titulo": "Content Warning",
+   "precio": "3,43 €",
+   "tienda": "Green Man Gaming",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 21.3,
+ "fin": 19.399000000000004,
+ "semilla": 6521,
+ "frames": 639,
+ "frases": [
+  {
+   "e": "c:plano_rayas/interrogacion:grande",
+   "f": "Un estudio pequeño hizo algo muy raro con su juego.",
+   "t0": 0.35,
+   "d": 2.786,
+   "w": [
+    [
+     "Un",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "estudio",
+     0.209,
+     0.511,
+     false
+    ],
+    [
+     "pequeño",
+     0.557,
+     0.952,
+     false
+    ],
+    [
+     "hizo",
+     0.987,
+     1.173,
+     false
+    ],
+    [
+     "algo",
+     1.207,
+     1.382,
+     false
+    ],
+    [
+     "muy",
+     1.428,
+     1.579,
+     false
+    ],
+    [
+     "raro",
+     1.66,
+     1.846,
+     false
+    ],
+    [
+     "con",
+     1.881,
+     1.985,
+     false
+    ],
+    [
+     "su",
+     2.032,
+     2.125,
+     false
+    ],
+    [
+     "juego.",
+     2.171,
+     2.786,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/caja:grande=GRATIS",
+   "f": "Lo regaló en Steam durante *24 horas*.",
+   "t0": 3.4160000000000004,
+   "d": 2.508,
+   "w": [
+    [
+     "Lo",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "regaló",
+     0.209,
+     0.476,
+     false
+    ],
+    [
+     "en",
+     0.511,
+     0.569,
+     false
+    ],
+    [
+     "Steam",
+     0.662,
+     0.859,
+     false
+    ],
+    [
+     "durante",
+     0.906,
+     1.184,
+     false
+    ],
+    [
+     "24",
+     1.231,
+     1.765,
+     true
+    ],
+    [
+     "horas.",
+     1.846,
+     2.508,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:metro/hombre+mujer+chico",
+   "f": "En un día lo reclamaron *más de 6 millones* de personas.",
+   "t0": 6.204000000000001,
+   "d": 2.926,
+   "w": [
+    [
+     "En",
+     0,
+     0.139,
+     false
+    ],
+    [
+     "un",
+     0.209,
+     0.279,
+     false
+    ],
+    [
+     "día",
+     0.325,
+     0.476,
+     false
+    ],
+    [
+     "lo",
+     0.511,
+     0.58,
+     false
+    ],
+    [
+     "reclamaron",
+     0.65,
+     1.103,
+     false
+    ],
+    [
+     "más",
+     1.149,
+     1.265,
+     true
+    ],
+    [
+     "de",
+     1.312,
+     1.382,
+     true
+    ],
+    [
+     "6",
+     1.428,
+     1.602,
+     true
+    ],
+    [
+     "millones",
+     1.683,
+     2.009,
+     true
+    ],
+    [
+     "de",
+     2.043,
+     2.09,
+     true
+    ],
+    [
+     "personas.",
+     2.148,
+     2.926,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:bosque_noche/hombre:miedo+camara+fantasma",
+   "f": "Vas con tus amigos a grabar cosas paranormales para hacerte viral.",
+   "t0": 9.41,
+   "d": 3.483,
+   "w": [
+    [
+     "Vas",
+     0,
+     0.232,
+     false
+    ],
+    [
+     "con",
+     0.29,
+     0.406,
+     false
+    ],
+    [
+     "tus",
+     0.453,
+     0.592,
+     false
+    ],
+    [
+     "amigos",
+     0.639,
+     0.929,
+     false
+    ],
+    [
+     "a",
+     0.987,
+     1.01,
+     false
+    ],
+    [
+     "grabar",
+     1.033,
+     1.265,
+     false
+    ],
+    [
+     "cosas",
+     1.324,
+     1.591,
+     false
+    ],
+    [
+     "paranormales",
+     1.649,
+     2.229,
+     false
+    ],
+    [
+     "para",
+     2.276,
+     2.438,
+     false
+    ],
+    [
+     "hacerte",
+     2.461,
+     2.786,
+     false
+    ],
+    [
+     "viral.",
+     2.833,
+     3.483,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "grafica_sube",
+   "f": "Y en cuanto pasó a ser de pago, siguió vendiendo.",
+   "t0": 13.173,
+   "d": 2.601,
+   "w": [
+    [
+     "Y",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "en",
+     0.163,
+     0.221,
+     false
+    ],
+    [
+     "cuanto",
+     0.255,
+     0.488,
+     false
+    ],
+    [
+     "pasó",
+     0.534,
+     0.789,
+     false
+    ],
+    [
+     "a",
+     0.848,
+     0.871,
+     false
+    ],
+    [
+     "ser",
+     0.906,
+     1.033,
+     false
+    ],
+    [
+     "de",
+     1.08,
+     1.149,
+     false
+    ],
+    [
+     "pago,",
+     1.207,
+     1.498,
+     false
+    ],
+    [
+     "siguió",
+     1.544,
+     1.811,
+     false
+    ],
+    [
+     "vendiendo.",
+     1.846,
+     2.601,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plaza/hombre+cartel=GRATIS",
+   "f": "Regalarlo fue la mejor publicidad que podían pagar.",
+   "t0": 16.054000000000002,
+   "d": 3.065,
+   "w": [
+    [
+     "Regalarlo",
+     0,
+     0.673,
+     false
+    ],
+    [
+     "fue",
+     0.743,
+     0.882,
+     false
+    ],
+    [
+     "la",
+     0.906,
+     0.964,
+     false
+    ],
+    [
+     "mejor",
+     1.01,
+     1.312,
+     false
+    ],
+    [
+     "publicidad",
+     1.382,
+     1.881,
+     false
+    ],
+    [
+     "que",
+     1.927,
+     2.009,
+     false
+    ],
+    [
+     "podían",
+     2.055,
+     2.38,
+     false
+    ],
+    [
+     "pagar.",
+     2.426,
+     3.065,
+     false
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "id": "s2-20",
+ "gancho": "¿PERO CORRE EL CRYSIS?",
+ "juegos": [
+  {
+   "titulo": "Crysis Remastered",
+   "precio": "3,59 €",
+   "tienda": "Loaded",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 23.633333333333333,
+ "fin": 21.720000000000002,
+ "semilla": 3064,
+ "frames": 709,
+ "frases": [
+  {
+   "e": "c:plano_fuego/ordenador=CRYSIS",
+   "f": "2007. Sale Crysis, y casi ningún ordenador puede moverlo bien.",
+   "t0": 0.35,
+   "d": 4.272,
+   "w": [
+    [
+     "2007.",
+     0,
+     0.906,
+     false
+    ],
+    [
+     "Sale",
+     1.08,
+     1.335,
+     false
+    ],
+    [
+     "Crysis,",
+     1.382,
+     1.834,
+     false
+    ],
+    [
+     "y",
+     1.916,
+     2.009,
+     false
+    ],
+    [
+     "casi",
+     2.09,
+     2.287,
+     false
+    ],
+    [
+     "ningún",
+     2.334,
+     2.554,
+     false
+    ],
+    [
+     "ordenador",
+     2.601,
+     2.972,
+     false
+    ],
+    [
+     "puede",
+     3.042,
+     3.274,
+     false
+    ],
+    [
+     "moverlo",
+     3.32,
+     3.68,
+     false
+    ],
+    [
+     "bien.",
+     3.704,
+     4.272,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/ventana_error=Va_a_8_FPS",
+   "f": "Ni los más caros. Iba a tirones con todo al máximo.",
+   "t0": 4.902,
+   "d": 2.926,
+   "w": [
+    [
+     "Ni",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "los",
+     0.221,
+     0.348,
+     false
+    ],
+    [
+     "más",
+     0.406,
+     0.569,
+     false
+    ],
+    [
+     "caros.",
+     0.627,
+     1.033,
+     false
+    ],
+    [
+     "Iba",
+     1.091,
+     1.277,
+     false
+    ],
+    [
+     "a",
+     1.312,
+     1.335,
+     false
+    ],
+    [
+     "tirones",
+     1.382,
+     1.707,
+     false
+    ],
+    [
+     "con",
+     1.753,
+     1.869,
+     false
+    ],
+    [
+     "todo",
+     1.916,
+     2.09,
+     false
+    ],
+    [
+     "al",
+     2.113,
+     2.159,
+     false
+    ],
+    [
+     "máximo.",
+     2.206,
+     2.926,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/dice=¿Pero_corre_el_Crysis?",
+   "f": "Y nació un meme: cada vez que alguien enseñaba su ordenador nuevo, le preguntaban…",
+   "t0": 8.108,
+   "d": 4.551,
+   "w": [
+    [
+     "Y",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "nació",
+     0.209,
+     0.534,
+     false
+    ],
+    [
+     "un",
+     0.604,
+     0.65,
+     false
+    ],
+    [
+     "meme:",
+     0.697,
+     1.091,
+     false
+    ],
+    [
+     "cada",
+     1.335,
+     1.544,
+     false
+    ],
+    [
+     "vez",
+     1.579,
+     1.672,
+     false
+    ],
+    [
+     "que",
+     1.718,
+     1.788,
+     false
+    ],
+    [
+     "alguien",
+     1.811,
+     2.02,
+     false
+    ],
+    [
+     "enseñaba",
+     2.067,
+     2.485,
+     false
+    ],
+    [
+     "su",
+     2.531,
+     2.635,
+     false
+    ],
+    [
+     "ordenador",
+     2.682,
+     3.1,
+     false
+    ],
+    [
+     "nuevo,",
+     3.135,
+     3.413,
+     false
+    ],
+    [
+     "le",
+     3.448,
+     3.506,
+     false
+    ],
+    [
+     "preguntaban…",
+     3.553,
+     4.551,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/cartel=¿Corre_el_Crysis?",
+   "f": "*¿Pero corre el Crysis?*",
+   "t0": 12.939,
+   "d": 1.486,
+   "w": [
+    [
+     "¿Pero",
+     0,
+     0.279,
+     true
+    ],
+    [
+     "corre",
+     0.348,
+     0.615,
+     true
+    ],
+    [
+     "el",
+     0.639,
+     0.708,
+     true
+    ],
+    [
+     "Crysis?",
+     0.766,
+     1.486,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/grafica",
+   "f": "Durante años fue la prueba de fuego de cualquier ordenador.",
+   "t0": 14.705,
+   "d": 3.111,
+   "w": [
+    [
+     "Durante",
+     0,
+     0.406,
+     false
+    ],
+    [
+     "años",
+     0.441,
+     0.708,
+     false
+    ],
+    [
+     "fue",
+     0.766,
+     0.882,
+     false
+    ],
+    [
+     "la",
+     0.906,
+     0.975,
+     false
+    ],
+    [
+     "prueba",
+     1.033,
+     1.265,
+     false
+    ],
+    [
+     "de",
+     1.312,
+     1.37,
+     false
+    ],
+    [
+     "fuego",
+     1.416,
+     1.695,
+     false
+    ],
+    [
+     "de",
+     1.741,
+     1.8,
+     false
+    ],
+    [
+     "cualquier",
+     1.834,
+     2.241,
+     false
+    ],
+    [
+     "ordenador.",
+     2.287,
+     3.111,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/hombre:salta+ordenador",
+   "f": "Un juego que se adelantó tanto que tuvo que esperar a los ordenadores.",
+   "t0": 18.096,
+   "d": 3.344,
+   "w": [
+    [
+     "Un",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "juego",
+     0.209,
+     0.395,
+     false
+    ],
+    [
+     "que",
+     0.441,
+     0.522,
+     false
+    ],
+    [
+     "se",
+     0.569,
+     0.627,
+     false
+    ],
+    [
+     "adelantó",
+     0.662,
+     1.01,
+     false
+    ],
+    [
+     "tanto",
+     1.068,
+     1.37,
+     false
+    ],
+    [
+     "que",
+     1.416,
+     1.486,
+     false
+    ],
+    [
+     "tuvo",
+     1.533,
+     1.718,
+     false
+    ],
+    [
+     "que",
+     1.776,
+     1.858,
+     false
+    ],
+    [
+     "esperar",
+     1.881,
+     2.194,
+     false
+    ],
+    [
+     "a",
+     2.218,
+     2.241,
+     false
+    ],
+    [
+     "los",
+     2.276,
+     2.392,
+     false
+    ],
+    [
+     "ordenadores.",
+     2.45,
+     3.344,
+     false
+    ]
+   ]
+  }
+ ]
+}

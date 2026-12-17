@@ -1,0 +1,403 @@
+{
+ "id": "s2-19",
+ "gancho": "ERA UNA DEMO",
+ "juegos": [
+  {
+   "titulo": "Far Cry",
+   "precio": "2,16 €",
+   "tienda": "Kinguin",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 23.266666666666666,
+ "fin": 21.349,
+ "semilla": 9516,
+ "frames": 698,
+ "frases": [
+  {
+   "e": "c:plano_neon/ordenador=X-ISLE",
+   "f": "Crytek, un estudio alemán, hizo una demo para presumir de gráficos.",
+   "t0": 0.35,
+   "d": 4.272,
+   "w": [
+    [
+     "Crytek,",
+     0,
+     0.708,
+     false
+    ],
+    [
+     "un",
+     0.987,
+     1.103,
+     false
+    ],
+    [
+     "estudio",
+     1.149,
+     1.474,
+     false
+    ],
+    [
+     "alemán,",
+     1.498,
+     1.95,
+     false
+    ],
+    [
+     "hizo",
+     2.159,
+     2.403,
+     false
+    ],
+    [
+     "una",
+     2.426,
+     2.531,
+     false
+    ],
+    [
+     "demo",
+     2.577,
+     2.763,
+     false
+    ],
+    [
+     "para",
+     2.81,
+     2.961,
+     false
+    ],
+    [
+     "presumir",
+     2.995,
+     3.367,
+     false
+    ],
+    [
+     "de",
+     3.413,
+     3.46,
+     false
+    ],
+    [
+     "gráficos.",
+     3.483,
+     4.272,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:playa/turista+cartel=X-ISLE",
+   "f": "Una isla tropical llena de árboles, agua y luz, como nunca se había visto.",
+   "t0": 4.902,
+   "d": 4.551,
+   "w": [
+    [
+     "Una",
+     0,
+     0.221,
+     false
+    ],
+    [
+     "isla",
+     0.267,
+     0.476,
+     false
+    ],
+    [
+     "tropical",
+     0.522,
+     0.987,
+     false
+    ],
+    [
+     "llena",
+     1.045,
+     1.265,
+     false
+    ],
+    [
+     "de",
+     1.312,
+     1.37,
+     false
+    ],
+    [
+     "árboles,",
+     1.416,
+     2.009,
+     false
+    ],
+    [
+     "agua",
+     2.159,
+     2.543,
+     false
+    ],
+    [
+     "y",
+     2.577,
+     2.601,
+     false
+    ],
+    [
+     "luz,",
+     2.647,
+     2.972,
+     false
+    ],
+    [
+     "como",
+     3.065,
+     3.274,
+     false
+    ],
+    [
+     "nunca",
+     3.309,
+     3.518,
+     false
+    ],
+    [
+     "se",
+     3.564,
+     3.622,
+     false
+    ],
+    [
+     "había",
+     3.646,
+     3.843,
+     false
+    ],
+    [
+     "visto.",
+     3.878,
+     4.551,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/dinero:grande",
+   "f": "Ubisoft la vio y decidió convertirla en juego.",
+   "t0": 9.732999999999999,
+   "d": 2.694,
+   "w": [
+    [
+     "Ubisoft",
+     0,
+     0.453,
+     false
+    ],
+    [
+     "la",
+     0.511,
+     0.58,
+     false
+    ],
+    [
+     "vio",
+     0.627,
+     0.859,
+     false
+    ],
+    [
+     "y",
+     0.94,
+     1.01,
+     false
+    ],
+    [
+     "decidió",
+     1.091,
+     1.393,
+     false
+    ],
+    [
+     "convertirla",
+     1.451,
+     1.974,
+     false
+    ],
+    [
+     "en",
+     2.009,
+     2.067,
+     false
+    ],
+    [
+     "juego.",
+     2.113,
+     2.694,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/consola:grande",
+   "f": "Así nació Far Cry, en 2004.",
+   "t0": 12.706999999999999,
+   "d": 2.043,
+   "w": [
+    [
+     "Así",
+     0,
+     0.221,
+     false
+    ],
+    [
+     "nació",
+     0.279,
+     0.476,
+     false
+    ],
+    [
+     "Far",
+     0.534,
+     0.65,
+     false
+    ],
+    [
+     "Cry,",
+     0.708,
+     1.045,
+     false
+    ],
+    [
+     "en",
+     1.08,
+     1.184,
+     false
+    ],
+    [
+     "2004.",
+     1.265,
+     2.043,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:desierto/cowboy+coche",
+   "f": "Hoy es una saga de mundos abiertos con villanos inolvidables.",
+   "t0": 15.03,
+   "d": 3.251,
+   "w": [
+    [
+     "Hoy",
+     0,
+     0.244,
+     false
+    ],
+    [
+     "es",
+     0.302,
+     0.36,
+     false
+    ],
+    [
+     "una",
+     0.43,
+     0.546,
+     false
+    ],
+    [
+     "saga",
+     0.592,
+     0.813,
+     false
+    ],
+    [
+     "de",
+     0.859,
+     0.917,
+     false
+    ],
+    [
+     "mundos",
+     0.964,
+     1.219,
+     false
+    ],
+    [
+     "abiertos",
+     1.289,
+     1.66,
+     false
+    ],
+    [
+     "con",
+     1.707,
+     1.811,
+     false
+    ],
+    [
+     "villanos",
+     1.846,
+     2.194,
+     false
+    ],
+    [
+     "inolvidables.",
+     2.252,
+     3.251,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cielo/avion",
+   "f": "Empezó como un anuncio de tarjetas gráficas.",
+   "t0": 18.561,
+   "d": 2.508,
+   "w": [
+    [
+     "Empezó",
+     0,
+     0.372,
+     false
+    ],
+    [
+     "como",
+     0.418,
+     0.592,
+     false
+    ],
+    [
+     "un",
+     0.639,
+     0.697,
+     false
+    ],
+    [
+     "anuncio",
+     0.731,
+     1.08,
+     false
+    ],
+    [
+     "de",
+     1.115,
+     1.173,
+     false
+    ],
+    [
+     "tarjetas",
+     1.219,
+     1.649,
+     false
+    ],
+    [
+     "gráficas.",
+     1.672,
+     2.508,
+     false
+    ]
+   ]
+  }
+ ]
+}

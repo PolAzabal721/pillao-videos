@@ -1,0 +1,421 @@
+{
+ "id": "s2-16",
+ "gancho": "LO TIRARON CASI ACABADO",
+ "juegos": [
+  {
+   "titulo": "Resident Evil 2",
+   "precio": "4,73 €",
+   "tienda": "Gamesplanet",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 22.9,
+ "fin": 20.978,
+ "semilla": 3643,
+ "frames": 687,
+ "frases": [
+  {
+   "e": "c:carcel/policia:miedo",
+   "f": "Resident Evil 2 iba a ser muy distinto.",
+   "t0": 0.35,
+   "d": 2.368,
+   "w": [
+    [
+     "Resident",
+     0,
+     0.441,
+     false
+    ],
+    [
+     "Evil",
+     0.511,
+     0.662,
+     false
+    ],
+    [
+     "2",
+     0.743,
+     0.859,
+     false
+    ],
+    [
+     "iba",
+     0.975,
+     1.126,
+     false
+    ],
+    [
+     "a",
+     1.173,
+     1.196,
+     false
+    ],
+    [
+     "ser",
+     1.242,
+     1.37,
+     false
+    ],
+    [
+     "muy",
+     1.416,
+     1.544,
+     false
+    ],
+    [
+     "distinto.",
+     1.567,
+     2.368,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/cartel=CASI_ACABADO",
+   "f": "Capcom lo tenía muy avanzado, cuando decidió *tirarlo y empezar de nuevo*.",
+   "t0": 2.998,
+   "d": 3.855,
+   "w": [
+    [
+     "Capcom",
+     0,
+     0.43,
+     false
+    ],
+    [
+     "lo",
+     0.499,
+     0.569,
+     false
+    ],
+    [
+     "tenía",
+     0.604,
+     0.836,
+     false
+    ],
+    [
+     "muy",
+     0.894,
+     1.08,
+     false
+    ],
+    [
+     "avanzado,",
+     1.126,
+     1.66,
+     false
+    ],
+    [
+     "cuando",
+     1.683,
+     1.916,
+     false
+    ],
+    [
+     "decidió",
+     1.95,
+     2.229,
+     false
+    ],
+    [
+     "tirarlo",
+     2.276,
+     2.682,
+     true
+    ],
+    [
+     "y",
+     2.74,
+     2.763,
+     true
+    ],
+    [
+     "empezar",
+     2.798,
+     3.1,
+     true
+    ],
+    [
+     "de",
+     3.146,
+     3.204,
+     true
+    ],
+    [
+     "nuevo.",
+     3.239,
+     3.855,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/dice=No_da_miedo",
+   "f": "Sentían que era aburrido y que no daba miedo.",
+   "t0": 7.133,
+   "d": 2.554,
+   "w": [
+    [
+     "Sentían",
+     0,
+     0.476,
+     false
+    ],
+    [
+     "que",
+     0.534,
+     0.604,
+     false
+    ],
+    [
+     "era",
+     0.627,
+     0.755,
+     false
+    ],
+    [
+     "aburrido",
+     0.789,
+     1.3,
+     false
+    ],
+    [
+     "y",
+     1.358,
+     1.405,
+     false
+    ],
+    [
+     "que",
+     1.474,
+     1.544,
+     false
+    ],
+    [
+     "no",
+     1.591,
+     1.66,
+     false
+    ],
+    [
+     "daba",
+     1.695,
+     1.858,
+     false
+    ],
+    [
+     "miedo.",
+     1.904,
+     2.554,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/hombre=1.5",
+   "f": "Los fans llaman a esa versión perdida *Resident Evil 1.5*.",
+   "t0": 9.966999999999999,
+   "d": 3.576,
+   "w": [
+    [
+     "Los",
+     0,
+     0.209,
+     false
+    ],
+    [
+     "fans",
+     0.255,
+     0.499,
+     false
+    ],
+    [
+     "llaman",
+     0.522,
+     0.801,
+     false
+    ],
+    [
+     "a",
+     0.836,
+     0.859,
+     false
+    ],
+    [
+     "esa",
+     0.906,
+     1.057,
+     false
+    ],
+    [
+     "versión",
+     1.103,
+     1.382,
+     false
+    ],
+    [
+     "perdida",
+     1.428,
+     1.811,
+     false
+    ],
+    [
+     "Resident",
+     1.904,
+     2.299,
+     true
+    ],
+    [
+     "Evil",
+     2.357,
+     2.519,
+     true
+    ],
+    [
+     "1.5.",
+     2.577,
+     3.576,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:sotano/zombi+policia:miedo",
+   "f": "La nueva versión salió en 1998 y se convirtió en un clásico.",
+   "t0": 13.822999999999999,
+   "d": 4.18,
+   "w": [
+    [
+     "La",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "nueva",
+     0.197,
+     0.36,
+     false
+    ],
+    [
+     "versión",
+     0.395,
+     0.731,
+     false
+    ],
+    [
+     "salió",
+     0.778,
+     1.045,
+     false
+    ],
+    [
+     "en",
+     1.08,
+     1.126,
+     false
+    ],
+    [
+     "1998",
+     1.184,
+     2.496,
+     false
+    ],
+    [
+     "y",
+     2.612,
+     2.635,
+     false
+    ],
+    [
+     "se",
+     2.682,
+     2.763,
+     false
+    ],
+    [
+     "convirtió",
+     2.81,
+     3.193,
+     false
+    ],
+    [
+     "en",
+     3.216,
+     3.262,
+     false
+    ],
+    [
+     "un",
+     3.332,
+     3.39,
+     false
+    ],
+    [
+     "clásico.",
+     3.425,
+     4.18,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_fuego/calavera:grande",
+   "f": "A veces, tirar trabajo es la mejor decisión.",
+   "t0": 18.283,
+   "d": 2.415,
+   "w": [
+    [
+     "A",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "veces,",
+     0.163,
+     0.511,
+     false
+    ],
+    [
+     "tirar",
+     0.534,
+     0.755,
+     false
+    ],
+    [
+     "trabajo",
+     0.789,
+     1.149,
+     false
+    ],
+    [
+     "es",
+     1.184,
+     1.231,
+     false
+    ],
+    [
+     "la",
+     1.265,
+     1.312,
+     false
+    ],
+    [
+     "mejor",
+     1.347,
+     1.591,
+     false
+    ],
+    [
+     "decisión.",
+     1.625,
+     2.415,
+     false
+    ]
+   ]
+  }
+ ]
+}

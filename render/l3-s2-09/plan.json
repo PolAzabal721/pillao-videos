@@ -1,0 +1,439 @@
+{
+ "id": "s2-09",
+ "gancho": "TU TRABAJO: DECIR NO",
+ "juegos": [
+  {
+   "titulo": "Papers, Please",
+   "precio": "4,87 €",
+   "tienda": "Steam",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 24.133333333333333,
+ "fin": 22.232,
+ "semilla": 4606,
+ "frames": 724,
+ "frases": [
+  {
+   "e": "c:aduana/policia",
+   "f": "En este juego eres un funcionario de aduanas en un país inventado, Arstotzka.",
+   "t0": 0.35,
+   "d": 4.18,
+   "w": [
+    [
+     "En",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "este",
+     0.197,
+     0.36,
+     false
+    ],
+    [
+     "juego",
+     0.395,
+     0.627,
+     false
+    ],
+    [
+     "eres",
+     0.662,
+     0.824,
+     false
+    ],
+    [
+     "un",
+     0.906,
+     0.952,
+     false
+    ],
+    [
+     "funcionario",
+     0.998,
+     1.509,
+     false
+    ],
+    [
+     "de",
+     1.544,
+     1.602,
+     false
+    ],
+    [
+     "aduanas",
+     1.625,
+     2.02,
+     false
+    ],
+    [
+     "en",
+     2.09,
+     2.148,
+     false
+    ],
+    [
+     "un",
+     2.229,
+     2.287,
+     false
+    ],
+    [
+     "país",
+     2.334,
+     2.577,
+     false
+    ],
+    [
+     "inventado,",
+     2.659,
+     3.239,
+     false
+    ],
+    [
+     "Arstotzka.",
+     3.262,
+     4.18,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/pasaporte:grande",
+   "f": "Revisas pasaportes y decides quién entra y quién no.",
+   "t0": 4.81,
+   "d": 2.879,
+   "w": [
+    [
+     "Revisas",
+     0,
+     0.441,
+     false
+    ],
+    [
+     "pasaportes",
+     0.488,
+     1.045,
+     false
+    ],
+    [
+     "y",
+     1.103,
+     1.138,
+     false
+    ],
+    [
+     "decides",
+     1.173,
+     1.544,
+     false
+    ],
+    [
+     "quién",
+     1.602,
+     1.741,
+     false
+    ],
+    [
+     "entra",
+     1.8,
+     2.032,
+     false
+    ],
+    [
+     "y",
+     2.067,
+     2.09,
+     false
+    ],
+    [
+     "quién",
+     2.148,
+     2.334,
+     false
+    ],
+    [
+     "no.",
+     2.368,
+     2.879,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/sello=DENEGADO",
+   "f": "*Aprobado* o *denegado*.",
+   "t0": 7.969,
+   "d": 1.393,
+   "w": [
+    [
+     "Aprobado",
+     0,
+     0.511,
+     true
+    ],
+    [
+     "o",
+     0.546,
+     0.58,
+     false
+    ],
+    [
+     "denegado.",
+     0.627,
+     1.393,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "balanza",
+   "f": "Pero tu familia pasa hambre si fallas, y cada persona tiene su historia.",
+   "t0": 9.642,
+   "d": 4.226,
+   "w": [
+    [
+     "Pero",
+     0,
+     0.221,
+     false
+    ],
+    [
+     "tu",
+     0.255,
+     0.348,
+     false
+    ],
+    [
+     "familia",
+     0.406,
+     0.813,
+     false
+    ],
+    [
+     "pasa",
+     0.882,
+     1.207,
+     false
+    ],
+    [
+     "hambre",
+     1.231,
+     1.486,
+     false
+    ],
+    [
+     "si",
+     1.521,
+     1.614,
+     false
+    ],
+    [
+     "fallas,",
+     1.683,
+     2.101,
+     false
+    ],
+    [
+     "y",
+     2.218,
+     2.299,
+     false
+    ],
+    [
+     "cada",
+     2.415,
+     2.635,
+     false
+    ],
+    [
+     "persona",
+     2.694,
+     3.077,
+     false
+    ],
+    [
+     "tiene",
+     3.123,
+     3.332,
+     false
+    ],
+    [
+     "su",
+     3.367,
+     3.448,
+     false
+    ],
+    [
+     "historia.",
+     3.471,
+     4.226,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:aduana/turista+maleta",
+   "f": "Su creador, Lucas Pope, se inspiró en los controles de pasaporte de sus viajes.",
+   "t0": 14.147999999999998,
+   "d": 4.598,
+   "w": [
+    [
+     "Su",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "creador,",
+     0.221,
+     0.72,
+     false
+    ],
+    [
+     "Lucas",
+     0.836,
+     1.149,
+     false
+    ],
+    [
+     "Pope,",
+     1.207,
+     1.556,
+     false
+    ],
+    [
+     "se",
+     1.881,
+     1.962,
+     false
+    ],
+    [
+     "inspiró",
+     1.997,
+     2.345,
+     false
+    ],
+    [
+     "en",
+     2.38,
+     2.426,
+     false
+    ],
+    [
+     "los",
+     2.45,
+     2.566,
+     false
+    ],
+    [
+     "controles",
+     2.612,
+     2.972,
+     false
+    ],
+    [
+     "de",
+     3.007,
+     3.065,
+     false
+    ],
+    [
+     "pasaporte",
+     3.1,
+     3.611,
+     false
+    ],
+    [
+     "de",
+     3.646,
+     3.692,
+     false
+    ],
+    [
+     "sus",
+     3.727,
+     3.866,
+     false
+    ],
+    [
+     "viajes.",
+     3.901,
+     4.598,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/hombre:triste+sello",
+   "f": "Un juego de sellar papeles que te hace sentir culpable.",
+   "t0": 19.026,
+   "d": 2.926,
+   "w": [
+    [
+     "Un",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "juego",
+     0.197,
+     0.406,
+     false
+    ],
+    [
+     "de",
+     0.453,
+     0.511,
+     false
+    ],
+    [
+     "sellar",
+     0.557,
+     0.789,
+     false
+    ],
+    [
+     "papeles",
+     0.859,
+     1.242,
+     false
+    ],
+    [
+     "que",
+     1.3,
+     1.382,
+     false
+    ],
+    [
+     "te",
+     1.428,
+     1.474,
+     false
+    ],
+    [
+     "hace",
+     1.509,
+     1.649,
+     false
+    ],
+    [
+     "sentir",
+     1.695,
+     1.985,
+     false
+    ],
+    [
+     "culpable.",
+     2.02,
+     2.926,
+     false
+    ]
+   ]
+  }
+ ]
+}

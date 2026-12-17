@@ -1,0 +1,445 @@
+{
+ "id": "s2-03",
+ "gancho": "UN JUEGO SIN OBJETIVO",
+ "juegos": [
+  {
+   "titulo": "Garry's Mod",
+   "precio": "4,85 €",
+   "tienda": "Gamivo",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 22.833333333333332,
+ "fin": 20.931,
+ "semilla": 3389,
+ "frames": 685,
+ "frases": [
+  {
+   "e": "c:plano_puntos/ordenador=???",
+   "f": "Garry Newman hizo un mod para Half-Life 2 en el que no había que hacer *nada*.",
+   "t0": 0.35,
+   "d": 4.272,
+   "w": [
+    [
+     "Garry",
+     0,
+     0.313,
+     false
+    ],
+    [
+     "Newman",
+     0.372,
+     0.778,
+     false
+    ],
+    [
+     "hizo",
+     0.894,
+     1.161,
+     false
+    ],
+    [
+     "un",
+     1.219,
+     1.277,
+     false
+    ],
+    [
+     "mod",
+     1.324,
+     1.498,
+     false
+    ],
+    [
+     "para",
+     1.544,
+     1.707,
+     false
+    ],
+    [
+     "Half-Life",
+     1.765,
+     2.218,
+     false
+    ],
+    [
+     "2",
+     2.252,
+     2.403,
+     false
+    ],
+    [
+     "en",
+     2.531,
+     2.589,
+     false
+    ],
+    [
+     "el",
+     2.647,
+     2.694,
+     false
+    ],
+    [
+     "que",
+     2.728,
+     2.81,
+     false
+    ],
+    [
+     "no",
+     2.856,
+     2.949,
+     false
+    ],
+    [
+     "había",
+     2.995,
+     3.239,
+     false
+    ],
+    [
+     "que",
+     3.297,
+     3.379,
+     false
+    ],
+    [
+     "hacer",
+     3.402,
+     3.611,
+     false
+    ],
+    [
+     "nada.",
+     3.669,
+     4.272,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cielo/coche+cohete",
+   "f": "Solo coger objetos, pegarlos, ponerles cohetes y ver qué pasaba.",
+   "t0": 4.902,
+   "d": 3.715,
+   "w": [
+    [
+     "Solo",
+     0,
+     0.255,
+     false
+    ],
+    [
+     "coger",
+     0.29,
+     0.522,
+     false
+    ],
+    [
+     "objetos,",
+     0.569,
+     1.091,
+     false
+    ],
+    [
+     "pegarlos,",
+     1.115,
+     1.695,
+     false
+    ],
+    [
+     "ponerles",
+     1.718,
+     2.148,
+     false
+    ],
+    [
+     "cohetes",
+     2.194,
+     2.624,
+     false
+    ],
+    [
+     "y",
+     2.682,
+     2.717,
+     false
+    ],
+    [
+     "ver",
+     2.752,
+     2.856,
+     false
+    ],
+    [
+     "qué",
+     2.902,
+     2.984,
+     false
+    ],
+    [
+     "pasaba.",
+     3.019,
+     3.715,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/libro=Misiones:_0",
+   "f": "Sin misiones, sin enemigos, sin final.",
+   "t0": 8.897,
+   "d": 2.508,
+   "w": [
+    [
+     "Sin",
+     0,
+     0.221,
+     false
+    ],
+    [
+     "misiones,",
+     0.267,
+     0.836,
+     false
+    ],
+    [
+     "sin",
+     0.882,
+     1.057,
+     false
+    ],
+    [
+     "enemigos,",
+     1.103,
+     1.614,
+     false
+    ],
+    [
+     "sin",
+     1.637,
+     1.8,
+     false
+    ],
+    [
+     "final.",
+     1.846,
+     2.508,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "dibujo_infantil",
+   "f": "La gente se volvió loca creando cosas, y lo convirtió en un juego de pago.",
+   "t0": 11.685,
+   "d": 3.808,
+   "w": [
+    [
+     "La",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "gente",
+     0.209,
+     0.395,
+     false
+    ],
+    [
+     "se",
+     0.441,
+     0.511,
+     false
+    ],
+    [
+     "volvió",
+     0.546,
+     0.789,
+     false
+    ],
+    [
+     "loca",
+     0.836,
+     1.08,
+     false
+    ],
+    [
+     "creando",
+     1.115,
+     1.486,
+     false
+    ],
+    [
+     "cosas,",
+     1.544,
+     1.916,
+     false
+    ],
+    [
+     "y",
+     1.939,
+     1.974,
+     false
+    ],
+    [
+     "lo",
+     2.02,
+     2.078,
+     false
+    ],
+    [
+     "convirtió",
+     2.125,
+     2.543,
+     false
+    ],
+    [
+     "en",
+     2.577,
+     2.624,
+     false
+    ],
+    [
+     "un",
+     2.694,
+     2.763,
+     false
+    ],
+    [
+     "juego",
+     2.81,
+     3.03,
+     false
+    ],
+    [
+     "de",
+     3.077,
+     3.135,
+     false
+    ],
+    [
+     "pago.",
+     3.181,
+     3.808,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/pila_oro:grande",
+   "f": "Ha vendido *más de 20 millones* de copias.",
+   "t0": 15.773,
+   "d": 2.183,
+   "w": [
+    [
+     "Ha",
+     0,
+     0.116,
+     false
+    ],
+    [
+     "vendido",
+     0.151,
+     0.464,
+     false
+    ],
+    [
+     "más",
+     0.511,
+     0.627,
+     true
+    ],
+    [
+     "de",
+     0.662,
+     0.72,
+     true
+    ],
+    [
+     "20",
+     0.778,
+     0.964,
+     true
+    ],
+    [
+     "millones",
+     1.057,
+     1.358,
+     true
+    ],
+    [
+     "de",
+     1.393,
+     1.451,
+     true
+    ],
+    [
+     "copias.",
+     1.486,
+     2.183,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:bosque_noche/hombre+hacha",
+   "f": "Y con ese dinero, Garry hizo después Rust.",
+   "t0": 18.236,
+   "d": 2.415,
+   "w": [
+    [
+     "Y",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "con",
+     0.174,
+     0.29,
+     false
+    ],
+    [
+     "ese",
+     0.348,
+     0.476,
+     false
+    ],
+    [
+     "dinero,",
+     0.522,
+     0.848,
+     false
+    ],
+    [
+     "Garry",
+     0.882,
+     1.138,
+     false
+    ],
+    [
+     "hizo",
+     1.161,
+     1.37,
+     false
+    ],
+    [
+     "después",
+     1.416,
+     1.765,
+     false
+    ],
+    [
+     "Rust.",
+     1.834,
+     2.415,
+     false
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "id": "s4-17",
+ "gancho": "CAMBIA EL MANDO DE SITIO",
+ "juegos": [
+  {
+   "titulo": "METAL GEAR SOLID: MASTER COLLECTION Vol.1",
+   "precio": "21,18 €",
+   "tienda": "Gamivo",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 23.266666666666666,
+ "fin": 21.348000000000003,
+ "semilla": 235,
+ "frames": 698,
+ "frases": [
+  {
+   "e": "c:plano_neon/ninja",
+   "f": "1998. Metal Gear Solid tiene un jefe que lee la mente: *Psycho Mantis*.",
+   "t0": 0.35,
+   "d": 4.876,
+   "w": [
+    [
+     "1998.",
+     0,
+     1.277,
+     false
+    ],
+    [
+     "Metal",
+     1.451,
+     1.718,
+     false
+    ],
+    [
+     "Gear",
+     1.765,
+     1.939,
+     false
+    ],
+    [
+     "Solid",
+     1.997,
+     2.287,
+     false
+    ],
+    [
+     "tiene",
+     2.496,
+     2.717,
+     false
+    ],
+    [
+     "un",
+     2.752,
+     2.798,
+     false
+    ],
+    [
+     "jefe",
+     2.844,
+     3.065,
+     false
+    ],
+    [
+     "que",
+     3.111,
+     3.181,
+     false
+    ],
+    [
+     "lee",
+     3.228,
+     3.332,
+     false
+    ],
+    [
+     "la",
+     3.379,
+     3.448,
+     false
+    ],
+    [
+     "mente:",
+     3.495,
+     3.808,
+     false
+    ],
+    [
+     "Psycho",
+     3.843,
+     4.145,
+     true
+    ],
+    [
+     "Mantis.",
+     4.191,
+     4.876,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/consola:grande",
+   "f": "Te dice a qué otros juegos has jugado mirando tu tarjeta de memoria.",
+   "t0": 5.506,
+   "d": 3.808,
+   "w": [
+    [
+     "Te",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "dice",
+     0.197,
+     0.522,
+     false
+    ],
+    [
+     "a",
+     0.639,
+     0.72,
+     false
+    ],
+    [
+     "qué",
+     0.789,
+     0.882,
+     false
+    ],
+    [
+     "otros",
+     0.906,
+     1.149,
+     false
+    ],
+    [
+     "juegos",
+     1.196,
+     1.474,
+     false
+    ],
+    [
+     "has",
+     1.533,
+     1.625,
+     false
+    ],
+    [
+     "jugado",
+     1.683,
+     2.032,
+     false
+    ],
+    [
+     "mirando",
+     2.09,
+     2.415,
+     false
+    ],
+    [
+     "tu",
+     2.473,
+     2.577,
+     false
+    ],
+    [
+     "tarjeta",
+     2.635,
+     3.007,
+     false
+    ],
+    [
+     "de",
+     3.03,
+     3.088,
+     false
+    ],
+    [
+     "memoria.",
+     3.123,
+     3.808,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/dice=Sé_lo_que_piensas",
+   "f": "Y esquiva todos tus golpes, porque *sabe lo que vas a pulsar*.",
+   "t0": 9.594,
+   "d": 3.111,
+   "w": [
+    [
+     "Y",
+     0,
+     0.081,
+     false
+    ],
+    [
+     "esquiva",
+     0.197,
+     0.522,
+     false
+    ],
+    [
+     "todos",
+     0.58,
+     0.813,
+     false
+    ],
+    [
+     "tus",
+     0.859,
+     0.975,
+     false
+    ],
+    [
+     "golpes,",
+     0.998,
+     1.335,
+     false
+    ],
+    [
+     "porque",
+     1.37,
+     1.614,
+     false
+    ],
+    [
+     "sabe",
+     1.66,
+     1.881,
+     true
+    ],
+    [
+     "lo",
+     1.916,
+     1.997,
+     true
+    ],
+    [
+     "que",
+     2.032,
+     2.101,
+     true
+    ],
+    [
+     "vas",
+     2.136,
+     2.264,
+     true
+    ],
+    [
+     "a",
+     2.322,
+     2.345,
+     true
+    ],
+    [
+     "pulsar.",
+     2.38,
+     3.111,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:salon/chico:sorpresa+consola",
+   "f": "La solución: conectar el mando en el *segundo puerto* de la consola.",
+   "t0": 12.985,
+   "d": 3.947,
+   "w": [
+    [
+     "La",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "solución:",
+     0.221,
+     0.755,
+     false
+    ],
+    [
+     "conectar",
+     1.08,
+     1.474,
+     false
+    ],
+    [
+     "el",
+     1.521,
+     1.567,
+     false
+    ],
+    [
+     "mando",
+     1.625,
+     1.869,
+     false
+    ],
+    [
+     "en",
+     1.904,
+     1.95,
+     false
+    ],
+    [
+     "el",
+     2.009,
+     2.067,
+     false
+    ],
+    [
+     "segundo",
+     2.113,
+     2.485,
+     true
+    ],
+    [
+     "puerto",
+     2.554,
+     2.856,
+     true
+    ],
+    [
+     "de",
+     2.902,
+     2.961,
+     false
+    ],
+    [
+     "la",
+     2.995,
+     3.053,
+     false
+    ],
+    [
+     "consola.",
+     3.111,
+     3.947,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/bombilla:grande",
+   "f": "Así ya no puede leerte.",
+   "t0": 17.212,
+   "d": 1.579,
+   "w": [
+    [
+     "Así",
+     0,
+     0.29,
+     false
+    ],
+    [
+     "ya",
+     0.36,
+     0.43,
+     false
+    ],
+    [
+     "no",
+     0.476,
+     0.557,
+     false
+    ],
+    [
+     "puede",
+     0.604,
+     0.824,
+     false
+    ],
+    [
+     "leerte.",
+     0.871,
+     1.579,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/interrogacion",
+   "f": "Un jefe que rompía la cuarta pared.",
+   "t0": 19.071,
+   "d": 1.997,
+   "w": [
+    [
+     "Un",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "jefe",
+     0.232,
+     0.441,
+     false
+    ],
+    [
+     "que",
+     0.488,
+     0.557,
+     false
+    ],
+    [
+     "rompía",
+     0.615,
+     0.94,
+     false
+    ],
+    [
+     "la",
+     0.975,
+     1.045,
+     false
+    ],
+    [
+     "cuarta",
+     1.091,
+     1.358,
+     false
+    ],
+    [
+     "pared.",
+     1.405,
+     1.997,
+     false
+    ]
+   ]
+  }
+ ]
+}

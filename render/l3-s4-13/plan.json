@@ -1,0 +1,421 @@
+{
+ "id": "s4-13",
+ "gancho": "IBA A LLAMARSE PETE",
+ "juegos": [
+  {
+   "titulo": "Spyro Reignited Trilogy",
+   "precio": "27,90 €",
+   "tienda": "Kinguin",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 23.166666666666668,
+ "fin": 21.256000000000004,
+ "semilla": 5580,
+ "frames": 695,
+ "frases": [
+  {
+   "e": "c:desierto/fuego",
+   "f": "Un pequeño dragón morado que va rescatando a otros dragones.",
+   "t0": 0.35,
+   "d": 3.111,
+   "w": [
+    [
+     "Un",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "pequeño",
+     0.197,
+     0.499,
+     false
+    ],
+    [
+     "dragón",
+     0.534,
+     0.801,
+     false
+    ],
+    [
+     "morado",
+     0.859,
+     1.173,
+     false
+    ],
+    [
+     "que",
+     1.219,
+     1.3,
+     false
+    ],
+    [
+     "va",
+     1.335,
+     1.393,
+     false
+    ],
+    [
+     "rescatando",
+     1.463,
+     1.962,
+     false
+    ],
+    [
+     "a",
+     1.985,
+     2.009,
+     false
+    ],
+    [
+     "otros",
+     2.055,
+     2.31,
+     false
+    ],
+    [
+     "dragones.",
+     2.334,
+     3.111,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/cartel=PETE",
+   "f": "En el estudio, Insomniac, al principio se llamaba *Pete*.",
+   "t0": 3.7410000000000005,
+   "d": 3.111,
+   "w": [
+    [
+     "En",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "el",
+     0.197,
+     0.255,
+     false
+    ],
+    [
+     "estudio,",
+     0.313,
+     0.743,
+     false
+    ],
+    [
+     "Insomniac,",
+     0.766,
+     1.37,
+     false
+    ],
+    [
+     "al",
+     1.393,
+     1.44,
+     false
+    ],
+    [
+     "principio",
+     1.486,
+     1.974,
+     false
+    ],
+    [
+     "se",
+     2.02,
+     2.113,
+     false
+    ],
+    [
+     "llamaba",
+     2.136,
+     2.461,
+     false
+    ],
+    [
+     "Pete.",
+     2.531,
+     3.111,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/abogado+sobre=Aviso_legal",
+   "f": "Pero ya existía una película de Disney con un dragón llamado Pete, y temían problemas legales.",
+   "t0": 7.132000000000001,
+   "d": 5.666,
+   "w": [
+    [
+     "Pero",
+     0,
+     0.255,
+     false
+    ],
+    [
+     "ya",
+     0.313,
+     0.395,
+     false
+    ],
+    [
+     "existía",
+     0.418,
+     0.813,
+     false
+    ],
+    [
+     "una",
+     0.836,
+     0.94,
+     false
+    ],
+    [
+     "película",
+     0.987,
+     1.335,
+     false
+    ],
+    [
+     "de",
+     1.382,
+     1.44,
+     false
+    ],
+    [
+     "Disney",
+     1.474,
+     1.823,
+     false
+    ],
+    [
+     "con",
+     1.881,
+     1.997,
+     false
+    ],
+    [
+     "un",
+     2.055,
+     2.101,
+     false
+    ],
+    [
+     "dragón",
+     2.125,
+     2.45,
+     false
+    ],
+    [
+     "llamado",
+     2.473,
+     2.868,
+     false
+    ],
+    [
+     "Pete,",
+     3.077,
+     3.541,
+     false
+    ],
+    [
+     "y",
+     3.82,
+     3.901,
+     false
+    ],
+    [
+     "temían",
+     3.994,
+     4.342,
+     false
+    ],
+    [
+     "problemas",
+     4.389,
+     4.818,
+     false
+    ],
+    [
+     "legales.",
+     4.876,
+     5.666,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/sello=SPYRO",
+   "f": "Así que lo cambiaron por *Spyro*.",
+   "t0": 13.078000000000001,
+   "d": 1.858,
+   "w": [
+    [
+     "Así",
+     0,
+     0.267,
+     false
+    ],
+    [
+     "que",
+     0.325,
+     0.395,
+     false
+    ],
+    [
+     "lo",
+     0.441,
+     0.511,
+     false
+    ],
+    [
+     "cambiaron",
+     0.546,
+     0.929,
+     false
+    ],
+    [
+     "por",
+     0.987,
+     1.138,
+     false
+    ],
+    [
+     "Spyro.",
+     1.184,
+     1.858,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "calendario",
+   "f": "Y en 2018 los tres primeros juegos se rehicieron enteros.",
+   "t0": 15.216000000000001,
+   "d": 3.204,
+   "w": [
+    [
+     "Y",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "en",
+     0.151,
+     0.209,
+     false
+    ],
+    [
+     "2018",
+     0.255,
+     0.929,
+     false
+    ],
+    [
+     "los",
+     1.045,
+     1.161,
+     false
+    ],
+    [
+     "tres",
+     1.207,
+     1.347,
+     false
+    ],
+    [
+     "primeros",
+     1.382,
+     1.66,
+     false
+    ],
+    [
+     "juegos",
+     1.683,
+     1.916,
+     false
+    ],
+    [
+     "se",
+     1.939,
+     2.009,
+     false
+    ],
+    [
+     "rehicieron",
+     2.067,
+     2.426,
+     false
+    ],
+    [
+     "enteros.",
+     2.473,
+     3.204,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/huevo",
+   "f": "Un nombre cambiado por culpa de otro dragón.",
+   "t0": 18.700000000000003,
+   "d": 2.276,
+   "w": [
+    [
+     "Un",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "nombre",
+     0.197,
+     0.453,
+     false
+    ],
+    [
+     "cambiado",
+     0.476,
+     0.848,
+     false
+    ],
+    [
+     "por",
+     0.894,
+     1.01,
+     false
+    ],
+    [
+     "culpa",
+     1.045,
+     1.3,
+     false
+    ],
+    [
+     "de",
+     1.335,
+     1.382,
+     false
+    ],
+    [
+     "otro",
+     1.428,
+     1.602,
+     false
+    ],
+    [
+     "dragón.",
+     1.637,
+     2.276,
+     false
+    ]
+   ]
+  }
+ ]
+}

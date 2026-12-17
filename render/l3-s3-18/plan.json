@@ -1,0 +1,415 @@
+{
+ "id": "s3-18",
+ "gancho": "UN MATRIMONIO Y UN JUEGO",
+ "juegos": [
+  {
+   "titulo": "Mount & Blade: Warband",
+   "precio": "3,14 €",
+   "tienda": "Yuplay",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 24.2,
+ "fin": 22.279,
+ "semilla": 388,
+ "frames": 726,
+ "frases": [
+  {
+   "e": "c:salon/hombre+mujer",
+   "f": "Un matrimonio de Turquía decidió hacer un juego en casa.",
+   "t0": 0.35,
+   "d": 3.158,
+   "w": [
+    [
+     "Un",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "matrimonio",
+     0.209,
+     0.72,
+     false
+    ],
+    [
+     "de",
+     0.755,
+     0.824,
+     false
+    ],
+    [
+     "Turquía",
+     0.871,
+     1.358,
+     false
+    ],
+    [
+     "decidió",
+     1.44,
+     1.765,
+     false
+    ],
+    [
+     "hacer",
+     1.788,
+     1.985,
+     false
+    ],
+    [
+     "un",
+     2.043,
+     2.113,
+     false
+    ],
+    [
+     "juego",
+     2.159,
+     2.368,
+     false
+    ],
+    [
+     "en",
+     2.403,
+     2.461,
+     false
+    ],
+    [
+     "casa.",
+     2.508,
+     3.158,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/espada",
+   "f": "Batallas medievales a caballo, sin magia ni dragones.",
+   "t0": 3.7880000000000003,
+   "d": 3.019,
+   "w": [
+    [
+     "Batallas",
+     0,
+     0.441,
+     false
+    ],
+    [
+     "medievales",
+     0.499,
+     0.906,
+     false
+    ],
+    [
+     "a",
+     0.964,
+     0.987,
+     false
+    ],
+    [
+     "caballo,",
+     1.033,
+     1.498,
+     false
+    ],
+    [
+     "sin",
+     1.533,
+     1.73,
+     false
+    ],
+    [
+     "magia",
+     1.776,
+     2.09,
+     false
+    ],
+    [
+     "ni",
+     2.136,
+     2.206,
+     false
+    ],
+    [
+     "dragones.",
+     2.241,
+     3.019,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/cartel=Versión_de_prueba",
+   "f": "Lo vendían por internet *antes de terminarlo*, y con ese dinero seguían haciéndolo.",
+   "t0": 7.087000000000001,
+   "d": 4.18,
+   "w": [
+    [
+     "Lo",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "vendían",
+     0.197,
+     0.534,
+     false
+    ],
+    [
+     "por",
+     0.592,
+     0.697,
+     false
+    ],
+    [
+     "internet",
+     0.743,
+     1.242,
+     false
+    ],
+    [
+     "antes",
+     1.358,
+     1.637,
+     true
+    ],
+    [
+     "de",
+     1.66,
+     1.707,
+     true
+    ],
+    [
+     "terminarlo,",
+     1.753,
+     2.276,
+     true
+    ],
+    [
+     "y",
+     2.299,
+     2.322,
+     false
+    ],
+    [
+     "con",
+     2.368,
+     2.485,
+     false
+    ],
+    [
+     "ese",
+     2.531,
+     2.659,
+     false
+    ],
+    [
+     "dinero",
+     2.694,
+     2.972,
+     false
+    ],
+    [
+     "seguían",
+     3.03,
+     3.332,
+     false
+    ],
+    [
+     "haciéndolo.",
+     3.367,
+     4.18,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:castillo/rey+vikingo",
+   "f": "Así nació Mount & Blade, donde puedes ser soldado, mercenario o rey.",
+   "t0": 11.546999999999999,
+   "d": 5.108,
+   "w": [
+    [
+     "Así",
+     0,
+     0.209,
+     false
+    ],
+    [
+     "nació",
+     0.255,
+     0.592,
+     false
+    ],
+    [
+     "Mount",
+     0.743,
+     1.103,
+     false
+    ],
+    [
+     "&",
+     1.161,
+     1.207,
+     false
+    ],
+    [
+     "Blade,",
+     1.242,
+     1.649,
+     false
+    ],
+    [
+     "donde",
+     1.974,
+     2.206,
+     false
+    ],
+    [
+     "puedes",
+     2.252,
+     2.508,
+     false
+    ],
+    [
+     "ser",
+     2.531,
+     2.67,
+     false
+    ],
+    [
+     "soldado,",
+     2.74,
+     3.286,
+     false
+    ],
+    [
+     "mercenario",
+     3.402,
+     4.156,
+     false
+    ],
+    [
+     "o",
+     4.331,
+     4.423,
+     false
+    ],
+    [
+     "rey.",
+     4.493,
+     5.108,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/pila_oro",
+   "f": "Hoy su estudio tiene cientos de trabajadores.",
+   "t0": 16.935,
+   "d": 2.694,
+   "w": [
+    [
+     "Hoy",
+     0,
+     0.232,
+     false
+    ],
+    [
+     "su",
+     0.302,
+     0.406,
+     false
+    ],
+    [
+     "estudio",
+     0.476,
+     0.824,
+     false
+    ],
+    [
+     "tiene",
+     0.871,
+     1.115,
+     false
+    ],
+    [
+     "cientos",
+     1.149,
+     1.544,
+     false
+    ],
+    [
+     "de",
+     1.579,
+     1.625,
+     false
+    ],
+    [
+     "trabajadores.",
+     1.66,
+     2.694,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/corazon",
+   "f": "Todo empezó en el salón de una casa.",
+   "t0": 19.909,
+   "d": 2.09,
+   "w": [
+    [
+     "Todo",
+     0,
+     0.313,
+     false
+    ],
+    [
+     "empezó",
+     0.348,
+     0.662,
+     false
+    ],
+    [
+     "en",
+     0.697,
+     0.743,
+     false
+    ],
+    [
+     "el",
+     0.801,
+     0.848,
+     false
+    ],
+    [
+     "salón",
+     0.882,
+     1.126,
+     false
+    ],
+    [
+     "de",
+     1.173,
+     1.219,
+     false
+    ],
+    [
+     "una",
+     1.265,
+     1.393,
+     false
+    ],
+    [
+     "casa.",
+     1.44,
+     2.09,
+     false
+    ]
+   ]
+  }
+ ]
+}

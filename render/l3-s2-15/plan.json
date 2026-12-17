@@ -1,0 +1,403 @@
+{
+ "id": "s2-15",
+ "gancho": "IBA A SER OTRO JUEGO",
+ "juegos": [
+  {
+   "titulo": "Assassin's Creed: Director's Cut Edition",
+   "precio": "2,49 €",
+   "tienda": "Steam",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 21.4,
+ "fin": 19.491000000000003,
+ "semilla": 5058,
+ "frames": 642,
+ "frases": [
+  {
+   "e": "c:castillo/rey+ninja",
+   "f": "Al principio, Assassin's Creed no era Assassin's Creed.",
+   "t0": 0.35,
+   "d": 2.926,
+   "w": [
+    [
+     "Al",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "principio,",
+     0.197,
+     0.848,
+     false
+    ],
+    [
+     "Assassin's",
+     0.917,
+     1.335,
+     false
+    ],
+    [
+     "Creed",
+     1.358,
+     1.544,
+     false
+    ],
+    [
+     "no",
+     1.602,
+     1.683,
+     false
+    ],
+    [
+     "era",
+     1.73,
+     1.869,
+     false
+    ],
+    [
+     "Assassin's",
+     1.927,
+     2.345,
+     false
+    ],
+    [
+     "Creed.",
+     2.38,
+     2.926,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/libro=Prince_of_Persia",
+   "f": "Ubisoft lo empezó como un juego de *Prince of Persia*.",
+   "t0": 3.556,
+   "d": 2.926,
+   "w": [
+    [
+     "Ubisoft",
+     0,
+     0.569,
+     false
+    ],
+    [
+     "lo",
+     0.627,
+     0.697,
+     false
+    ],
+    [
+     "empezó",
+     0.72,
+     0.975,
+     false
+    ],
+    [
+     "como",
+     1.022,
+     1.231,
+     false
+    ],
+    [
+     "un",
+     1.289,
+     1.347,
+     false
+    ],
+    [
+     "juego",
+     1.382,
+     1.579,
+     false
+    ],
+    [
+     "de",
+     1.625,
+     1.695,
+     false
+    ],
+    [
+     "Prince",
+     1.753,
+     2.032,
+     true
+    ],
+    [
+     "of",
+     2.067,
+     2.125,
+     true
+    ],
+    [
+     "Persia.",
+     2.206,
+     2.926,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/ninja",
+   "f": "El protagonista iba a ser un asesino encargado de proteger al príncipe.",
+   "t0": 6.7620000000000005,
+   "d": 3.529,
+   "w": [
+    [
+     "El",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "protagonista",
+     0.197,
+     0.72,
+     false
+    ],
+    [
+     "iba",
+     0.778,
+     0.906,
+     false
+    ],
+    [
+     "a",
+     0.952,
+     0.975,
+     false
+    ],
+    [
+     "ser",
+     1.022,
+     1.161,
+     false
+    ],
+    [
+     "un",
+     1.207,
+     1.265,
+     false
+    ],
+    [
+     "asesino",
+     1.312,
+     1.683,
+     false
+    ],
+    [
+     "encargado",
+     1.707,
+     2.125,
+     false
+    ],
+    [
+     "de",
+     2.171,
+     2.229,
+     false
+    ],
+    [
+     "proteger",
+     2.264,
+     2.635,
+     false
+    ],
+    [
+     "al",
+     2.682,
+     2.728,
+     false
+    ],
+    [
+     "príncipe.",
+     2.775,
+     3.529,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:despacho/jefe+abogado",
+   "f": "Pero el asesino gustaba tanto que acabaron quitando al príncipe.",
+   "t0": 10.571,
+   "d": 3.297,
+   "w": [
+    [
+     "Pero",
+     0,
+     0.244,
+     false
+    ],
+    [
+     "el",
+     0.279,
+     0.337,
+     false
+    ],
+    [
+     "asesino",
+     0.383,
+     0.731,
+     false
+    ],
+    [
+     "gustaba",
+     0.766,
+     1.126,
+     false
+    ],
+    [
+     "tanto",
+     1.161,
+     1.428,
+     false
+    ],
+    [
+     "que",
+     1.486,
+     1.556,
+     false
+    ],
+    [
+     "acabaron",
+     1.579,
+     1.916,
+     false
+    ],
+    [
+     "quitando",
+     1.962,
+     2.299,
+     false
+    ],
+    [
+     "al",
+     2.334,
+     2.38,
+     false
+    ],
+    [
+     "príncipe.",
+     2.438,
+     3.297,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/espada:grande",
+   "f": "Y así nació una saga nueva.",
+   "t0": 14.148,
+   "d": 1.672,
+   "w": [
+    [
+     "Y",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "así",
+     0.163,
+     0.279,
+     false
+    ],
+    [
+     "nació",
+     0.337,
+     0.569,
+     false
+    ],
+    [
+     "una",
+     0.615,
+     0.731,
+     false
+    ],
+    [
+     "saga",
+     0.789,
+     0.987,
+     false
+    ],
+    [
+     "nueva.",
+     1.022,
+     1.672,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cielo/ninja:salta",
+   "f": "Un personaje secundario que se quedó con todo el juego.",
+   "t0": 16.1,
+   "d": 3.111,
+   "w": [
+    [
+     "Un",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "personaje",
+     0.197,
+     0.65,
+     false
+    ],
+    [
+     "secundario",
+     0.685,
+     1.324,
+     false
+    ],
+    [
+     "que",
+     1.44,
+     1.533,
+     false
+    ],
+    [
+     "se",
+     1.567,
+     1.649,
+     false
+    ],
+    [
+     "quedó",
+     1.695,
+     1.881,
+     false
+    ],
+    [
+     "con",
+     1.927,
+     2.055,
+     false
+    ],
+    [
+     "todo",
+     2.113,
+     2.31,
+     false
+    ],
+    [
+     "el",
+     2.345,
+     2.403,
+     false
+    ],
+    [
+     "juego.",
+     2.461,
+     3.111,
+     false
+    ]
+   ]
+  }
+ ]
+}

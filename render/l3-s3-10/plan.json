@@ -1,0 +1,463 @@
+{
+ "id": "s3-10",
+ "gancho": "NACIÓ DE UN INCENDIO",
+ "juegos": [
+  {
+   "titulo": "The Sims 3",
+   "precio": "1,15 €",
+   "tienda": "Key4Games",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 26.466666666666665,
+ "fin": 24.553,
+ "semilla": 2968,
+ "frames": 794,
+ "frases": [
+  {
+   "e": "llamas",
+   "f": "1991. Un incendio enorme arrasa barrios enteros en California.",
+   "t0": 0.35,
+   "d": 4.783,
+   "w": [
+    [
+     "1991.",
+     0,
+     1.567,
+     false
+    ],
+    [
+     "Un",
+     1.892,
+     2.043,
+     false
+    ],
+    [
+     "incendio",
+     2.09,
+     2.438,
+     false
+    ],
+    [
+     "enorme",
+     2.461,
+     2.798,
+     false
+    ],
+    [
+     "arrasa",
+     2.833,
+     3.146,
+     false
+    ],
+    [
+     "barrios",
+     3.193,
+     3.471,
+     false
+    ],
+    [
+     "enteros",
+     3.518,
+     3.808,
+     false
+    ],
+    [
+     "en",
+     3.855,
+     3.913,
+     false
+    ],
+    [
+     "California.",
+     3.947,
+     4.783,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_fuego/hombre:triste",
+   "f": "Will Wright, el creador de SimCity, pierde su casa.",
+   "t0": 5.413,
+   "d": 3.158,
+   "w": [
+    [
+     "Will",
+     0,
+     0.267,
+     false
+    ],
+    [
+     "Wright,",
+     0.325,
+     0.697,
+     false
+    ],
+    [
+     "el",
+     0.789,
+     0.94,
+     false
+    ],
+    [
+     "creador",
+     0.987,
+     1.289,
+     false
+    ],
+    [
+     "de",
+     1.335,
+     1.393,
+     false
+    ],
+    [
+     "SimCity,",
+     1.44,
+     1.962,
+     false
+    ],
+    [
+     "pierde",
+     2.009,
+     2.334,
+     false
+    ],
+    [
+     "su",
+     2.368,
+     2.461,
+     false
+    ],
+    [
+     "casa.",
+     2.519,
+     3.158,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/cajas+hombre",
+   "f": "Y mientras la reconstruía y compraba todo de nuevo, tuvo una idea.",
+   "t0": 8.850999999999999,
+   "d": 3.622,
+   "w": [
+    [
+     "Y",
+     0,
+     0.093,
+     false
+    ],
+    [
+     "mientras",
+     0.163,
+     0.499,
+     false
+    ],
+    [
+     "la",
+     0.546,
+     0.604,
+     false
+    ],
+    [
+     "reconstruía",
+     0.662,
+     1.347,
+     false
+    ],
+    [
+     "y",
+     1.393,
+     1.428,
+     false
+    ],
+    [
+     "compraba",
+     1.498,
+     1.869,
+     false
+    ],
+    [
+     "todo",
+     1.916,
+     2.09,
+     false
+    ],
+    [
+     "de",
+     2.136,
+     2.194,
+     false
+    ],
+    [
+     "nuevo,",
+     2.229,
+     2.485,
+     false
+    ],
+    [
+     "tuvo",
+     2.519,
+     2.752,
+     false
+    ],
+    [
+     "una",
+     2.798,
+     2.914,
+     false
+    ],
+    [
+     "idea.",
+     2.961,
+     3.622,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:jardin/hombre+planta",
+   "f": "Un juego sobre construir una casa y llenarla de cosas: *Los Sims*.",
+   "t0": 12.752999999999998,
+   "d": 3.529,
+   "w": [
+    [
+     "Un",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "juego",
+     0.197,
+     0.441,
+     false
+    ],
+    [
+     "sobre",
+     0.488,
+     0.697,
+     false
+    ],
+    [
+     "construir",
+     0.743,
+     1.173,
+     false
+    ],
+    [
+     "una",
+     1.207,
+     1.324,
+     false
+    ],
+    [
+     "casa",
+     1.382,
+     1.672,
+     false
+    ],
+    [
+     "y",
+     1.753,
+     1.776,
+     false
+    ],
+    [
+     "llenarla",
+     1.8,
+     2.171,
+     false
+    ],
+    [
+     "de",
+     2.206,
+     2.276,
+     false
+    ],
+    [
+     "cosas:",
+     2.322,
+     2.659,
+     false
+    ],
+    [
+     "Los",
+     2.694,
+     2.833,
+     true
+    ],
+    [
+     "Sims.",
+     2.856,
+     3.529,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:tienda/cajas+chico:salta",
+   "f": "Se convirtió en una de las sagas más vendidas para ordenador.",
+   "t0": 16.561999999999998,
+   "d": 2.926,
+   "w": [
+    [
+     "Se",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "convirtió",
+     0.197,
+     0.569,
+     false
+    ],
+    [
+     "en",
+     0.604,
+     0.65,
+     false
+    ],
+    [
+     "una",
+     0.685,
+     0.778,
+     false
+    ],
+    [
+     "de",
+     0.801,
+     0.848,
+     false
+    ],
+    [
+     "las",
+     0.882,
+     0.998,
+     false
+    ],
+    [
+     "sagas",
+     1.022,
+     1.3,
+     false
+    ],
+    [
+     "más",
+     1.37,
+     1.509,
+     false
+    ],
+    [
+     "vendidas",
+     1.556,
+     1.916,
+     false
+    ],
+    [
+     "para",
+     1.962,
+     2.113,
+     false
+    ],
+    [
+     "ordenador.",
+     2.148,
+     2.926,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/corazon",
+   "f": "De perderlo todo… a hacer que millones de personas construyeran su casa ideal.",
+   "t0": 19.768,
+   "d": 4.505,
+   "w": [
+    [
+     "De",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "perderlo",
+     0.221,
+     0.72,
+     false
+    ],
+    [
+     "todo…",
+     0.766,
+     1.173,
+     false
+    ],
+    [
+     "a",
+     1.416,
+     1.44,
+     false
+    ],
+    [
+     "hacer",
+     1.533,
+     1.73,
+     false
+    ],
+    [
+     "que",
+     1.788,
+     1.858,
+     false
+    ],
+    [
+     "millones",
+     1.904,
+     2.287,
+     false
+    ],
+    [
+     "de",
+     2.322,
+     2.38,
+     false
+    ],
+    [
+     "personas",
+     2.426,
+     2.775,
+     false
+    ],
+    [
+     "construyeran",
+     2.833,
+     3.332,
+     false
+    ],
+    [
+     "su",
+     3.39,
+     3.495,
+     false
+    ],
+    [
+     "casa",
+     3.553,
+     3.785,
+     false
+    ],
+    [
+     "ideal.",
+     3.831,
+     4.505,
+     false
+    ]
+   ]
+  }
+ ]
+}

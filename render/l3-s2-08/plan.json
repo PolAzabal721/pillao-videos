@@ -1,0 +1,367 @@
+{
+ "id": "s2-08",
+ "gancho": "5 PERSONAS CONTRA LA INDUSTRIA",
+ "juegos": [
+  {
+   "titulo": "Valheim",
+   "precio": "17,93 €",
+   "tienda": "Gamivo",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 20.4,
+ "fin": 18.47,
+ "semilla": 834,
+ "frames": 612,
+ "frases": [
+  {
+   "e": "c:nieve_pueblo/hombre+mujer+chico",
+   "f": "Valheim lo hizo un estudio sueco de *cinco personas*.",
+   "t0": 0.35,
+   "d": 2.972,
+   "w": [
+    [
+     "Valheim",
+     0,
+     0.546,
+     false
+    ],
+    [
+     "lo",
+     0.639,
+     0.743,
+     false
+    ],
+    [
+     "hizo",
+     0.766,
+     0.929,
+     false
+    ],
+    [
+     "un",
+     0.987,
+     1.045,
+     false
+    ],
+    [
+     "estudio",
+     1.091,
+     1.44,
+     false
+    ],
+    [
+     "sueco",
+     1.474,
+     1.753,
+     false
+    ],
+    [
+     "de",
+     1.788,
+     1.858,
+     false
+    ],
+    [
+     "cinco",
+     1.892,
+     2.148,
+     true
+    ],
+    [
+     "personas.",
+     2.194,
+     2.972,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:cima/vikingo:saluda+hacha",
+   "f": "Vikingos, construir casas y sobrevivir con amigos.",
+   "t0": 3.6020000000000003,
+   "d": 2.926,
+   "w": [
+    [
+     "Vikingos,",
+     0,
+     0.65,
+     false
+    ],
+    [
+     "construir",
+     0.685,
+     1.103,
+     false
+    ],
+    [
+     "casas",
+     1.149,
+     1.498,
+     false
+    ],
+    [
+     "y",
+     1.556,
+     1.591,
+     false
+    ],
+    [
+     "sobrevivir",
+     1.625,
+     2.067,
+     false
+    ],
+    [
+     "con",
+     2.101,
+     2.218,
+     false
+    ],
+    [
+     "amigos.",
+     2.264,
+     2.926,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/dinero:grande",
+   "f": "En su primer mes vendió *5 millones* de copias.",
+   "t0": 6.808000000000001,
+   "d": 2.601,
+   "w": [
+    [
+     "En",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "su",
+     0.197,
+     0.279,
+     false
+    ],
+    [
+     "primer",
+     0.337,
+     0.569,
+     false
+    ],
+    [
+     "mes",
+     0.639,
+     0.766,
+     false
+    ],
+    [
+     "vendió",
+     0.824,
+     1.103,
+     false
+    ],
+    [
+     "5",
+     1.196,
+     1.37,
+     true
+    ],
+    [
+     "millones",
+     1.486,
+     1.8,
+     true
+    ],
+    [
+     "de",
+     1.823,
+     1.881,
+     false
+    ],
+    [
+     "copias.",
+     1.927,
+     2.601,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "rascacielos",
+   "f": "Más de lo que muchos estudios enormes venden en años.",
+   "t0": 9.689,
+   "d": 2.786,
+   "w": [
+    [
+     "Más",
+     0,
+     0.232,
+     false
+    ],
+    [
+     "de",
+     0.255,
+     0.302,
+     false
+    ],
+    [
+     "lo",
+     0.337,
+     0.406,
+     false
+    ],
+    [
+     "que",
+     0.453,
+     0.522,
+     false
+    ],
+    [
+     "muchos",
+     0.569,
+     0.871,
+     false
+    ],
+    [
+     "estudios",
+     0.929,
+     1.289,
+     false
+    ],
+    [
+     "enormes",
+     1.347,
+     1.73,
+     false
+    ],
+    [
+     "venden",
+     1.776,
+     2.02,
+     false
+    ],
+    [
+     "en",
+     2.067,
+     2.125,
+     false
+    ],
+    [
+     "años.",
+     2.159,
+     2.786,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "herramientas",
+   "f": "Y eso que estaba en acceso anticipado, sin terminar.",
+   "t0": 12.754999999999999,
+   "d": 2.833,
+   "w": [
+    [
+     "Y",
+     0,
+     0.104,
+     false
+    ],
+    [
+     "eso",
+     0.174,
+     0.313,
+     false
+    ],
+    [
+     "que",
+     0.36,
+     0.43,
+     false
+    ],
+    [
+     "estaba",
+     0.453,
+     0.72,
+     false
+    ],
+    [
+     "en",
+     0.755,
+     0.813,
+     false
+    ],
+    [
+     "acceso",
+     0.871,
+     1.196,
+     false
+    ],
+    [
+     "anticipado,",
+     1.231,
+     1.846,
+     false
+    ],
+    [
+     "sin",
+     1.869,
+     1.997,
+     false
+    ],
+    [
+     "terminar.",
+     2.043,
+     2.833,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:castillo/vikingo:salta+escudo",
+   "f": "Cinco personas contra la industria entera.",
+   "t0": 15.867999999999999,
+   "d": 2.322,
+   "w": [
+    [
+     "Cinco",
+     0,
+     0.36,
+     false
+    ],
+    [
+     "personas",
+     0.406,
+     0.824,
+     false
+    ],
+    [
+     "contra",
+     0.871,
+     1.091,
+     false
+    ],
+    [
+     "la",
+     1.138,
+     1.184,
+     false
+    ],
+    [
+     "industria",
+     1.219,
+     1.591,
+     false
+    ],
+    [
+     "entera.",
+     1.614,
+     2.322,
+     false
+    ]
+   ]
+  }
+ ]
+}

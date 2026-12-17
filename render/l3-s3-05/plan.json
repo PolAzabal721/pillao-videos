@@ -1,0 +1,427 @@
+{
+ "id": "s3-05",
+ "gancho": "IBA A SER PARA MAC",
+ "juegos": [
+  {
+   "titulo": "Halo: The Master Chief Collection",
+   "precio": "8,78 €",
+   "tienda": "Gamivo",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 24.533333333333335,
+ "fin": 22.604,
+ "semilla": 2719,
+ "frames": 736,
+ "frases": [
+  {
+   "e": "c:plano_neon/hombre:saluda+microfono",
+   "f": "1999. En una presentación de Apple, Steve Jobs enseña un juego nuevo: *Halo*.",
+   "t0": 0.35,
+   "d": 5.248,
+   "w": [
+    [
+     "1999.",
+     0,
+     1.358,
+     false
+    ],
+    [
+     "En",
+     1.416,
+     1.521,
+     false
+    ],
+    [
+     "una",
+     1.556,
+     1.66,
+     false
+    ],
+    [
+     "presentación",
+     1.707,
+     2.218,
+     false
+    ],
+    [
+     "de",
+     2.276,
+     2.334,
+     false
+    ],
+    [
+     "Apple,",
+     2.392,
+     2.694,
+     false
+    ],
+    [
+     "Steve",
+     2.752,
+     3.007,
+     false
+    ],
+    [
+     "Jobs",
+     3.042,
+     3.32,
+     false
+    ],
+    [
+     "enseña",
+     3.413,
+     3.843,
+     false
+    ],
+    [
+     "un",
+     3.889,
+     3.947,
+     false
+    ],
+    [
+     "juego",
+     3.982,
+     4.214,
+     false
+    ],
+    [
+     "nuevo:",
+     4.249,
+     4.54,
+     false
+    ],
+    [
+     "Halo.",
+     4.586,
+     5.248,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/ordenador=MAC",
+   "f": "Al principio iba a ser de estrategia, y para ordenadores Mac.",
+   "t0": 5.878,
+   "d": 3.437,
+   "w": [
+    [
+     "Al",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "principio",
+     0.197,
+     0.743,
+     false
+    ],
+    [
+     "iba",
+     0.778,
+     0.929,
+     false
+    ],
+    [
+     "a",
+     0.964,
+     0.987,
+     false
+    ],
+    [
+     "ser",
+     1.033,
+     1.184,
+     false
+    ],
+    [
+     "de",
+     1.254,
+     1.3,
+     false
+    ],
+    [
+     "estrategia,",
+     1.324,
+     1.974,
+     false
+    ],
+    [
+     "y",
+     2.02,
+     2.101,
+     false
+    ],
+    [
+     "para",
+     2.183,
+     2.334,
+     false
+    ],
+    [
+     "ordenadores",
+     2.357,
+     2.844,
+     false
+    ],
+    [
+     "Mac.",
+     2.902,
+     3.437,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/dinero+sobre=Comprado",
+   "f": "Pero al año siguiente, Microsoft compró el estudio.",
+   "t0": 9.594999999999999,
+   "d": 2.833,
+   "w": [
+    [
+     "Pero",
+     0,
+     0.209,
+     false
+    ],
+    [
+     "al",
+     0.232,
+     0.279,
+     false
+    ],
+    [
+     "año",
+     0.313,
+     0.453,
+     false
+    ],
+    [
+     "siguiente,",
+     0.488,
+     0.987,
+     false
+    ],
+    [
+     "Microsoft",
+     1.057,
+     1.591,
+     false
+    ],
+    [
+     "compró",
+     1.614,
+     1.939,
+     false
+    ],
+    [
+     "el",
+     1.974,
+     2.032,
+     false
+    ],
+    [
+     "estudio.",
+     2.09,
+     2.833,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/consola:grande",
+   "f": "Y Halo salió como juego estrella de la primera Xbox.",
+   "t0": 12.707999999999998,
+   "d": 3.251,
+   "w": [
+    [
+     "Y",
+     0,
+     0.104,
+     false
+    ],
+    [
+     "Halo",
+     0.221,
+     0.604,
+     false
+    ],
+    [
+     "salió",
+     0.72,
+     1.033,
+     false
+    ],
+    [
+     "como",
+     1.103,
+     1.289,
+     false
+    ],
+    [
+     "juego",
+     1.347,
+     1.544,
+     false
+    ],
+    [
+     "estrella",
+     1.579,
+     1.927,
+     false
+    ],
+    [
+     "de",
+     1.974,
+     2.02,
+     false
+    ],
+    [
+     "la",
+     2.055,
+     2.113,
+     false
+    ],
+    [
+     "primera",
+     2.148,
+     2.496,
+     false
+    ],
+    [
+     "Xbox.",
+     2.554,
+     3.251,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "estadio",
+   "f": "Se convirtió en la saga más famosa de Microsoft.",
+   "t0": 16.238999999999997,
+   "d": 2.786,
+   "w": [
+    [
+     "Se",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "convirtió",
+     0.209,
+     0.627,
+     false
+    ],
+    [
+     "en",
+     0.662,
+     0.708,
+     false
+    ],
+    [
+     "la",
+     0.766,
+     0.848,
+     false
+    ],
+    [
+     "saga",
+     0.894,
+     1.149,
+     false
+    ],
+    [
+     "más",
+     1.207,
+     1.358,
+     false
+    ],
+    [
+     "famosa",
+     1.416,
+     1.776,
+     false
+    ],
+    [
+     "de",
+     1.823,
+     1.881,
+     false
+    ],
+    [
+     "Microsoft.",
+     1.939,
+     2.786,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/llave:grande",
+   "f": "El juego que Apple presentó y Microsoft se quedó.",
+   "t0": 19.305,
+   "d": 3.019,
+   "w": [
+    [
+     "El",
+     0,
+     0.174,
+     false
+    ],
+    [
+     "juego",
+     0.232,
+     0.406,
+     false
+    ],
+    [
+     "que",
+     0.488,
+     0.58,
+     false
+    ],
+    [
+     "Apple",
+     0.615,
+     0.859,
+     false
+    ],
+    [
+     "presentó",
+     0.894,
+     1.509,
+     false
+    ],
+    [
+     "y",
+     1.625,
+     1.718,
+     false
+    ],
+    [
+     "Microsoft",
+     1.8,
+     2.252,
+     false
+    ],
+    [
+     "se",
+     2.276,
+     2.345,
+     false
+    ],
+    [
+     "quedó.",
+     2.392,
+     3.019,
+     false
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "id": "s2-10",
+ "gancho": "EL JUEGO MÁS ODIADO",
+ "juegos": [
+  {
+   "titulo": "Getting Over It with Bennett Foddy",
+   "precio": "3,23 €",
+   "tienda": "Kinguin",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 24.2,
+ "fin": 22.276999999999997,
+ "semilla": 585,
+ "frames": 726,
+ "frases": [
+  {
+   "e": "c:plano_cielo/olla:grande",
+   "f": "Un hombre metido en una olla, con un martillo, tiene que subir una montaña.",
+   "t0": 0.35,
+   "d": 3.947,
+   "w": [
+    [
+     "Un",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "hombre",
+     0.197,
+     0.453,
+     false
+    ],
+    [
+     "metido",
+     0.499,
+     0.824,
+     false
+    ],
+    [
+     "en",
+     0.848,
+     0.894,
+     false
+    ],
+    [
+     "una",
+     0.917,
+     1.045,
+     false
+    ],
+    [
+     "olla,",
+     1.115,
+     1.451,
+     false
+    ],
+    [
+     "con",
+     1.498,
+     1.625,
+     false
+    ],
+    [
+     "un",
+     1.672,
+     1.718,
+     false
+    ],
+    [
+     "martillo,",
+     1.753,
+     2.322,
+     false
+    ],
+    [
+     "tiene",
+     2.403,
+     2.624,
+     false
+    ],
+    [
+     "que",
+     2.67,
+     2.74,
+     false
+    ],
+    [
+     "subir",
+     2.775,
+     2.995,
+     false
+    ],
+    [
+     "una",
+     3.03,
+     3.135,
+     false
+    ],
+    [
+     "montaña.",
+     3.181,
+     3.947,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:cima/olla:cae",
+   "f": "Si fallas un movimiento, puedes caer *hasta el principio*.",
+   "t0": 4.577,
+   "d": 3.019,
+   "w": [
+    [
+     "Si",
+     0,
+     0.163,
+     false
+    ],
+    [
+     "fallas",
+     0.209,
+     0.441,
+     false
+    ],
+    [
+     "un",
+     0.511,
+     0.557,
+     false
+    ],
+    [
+     "movimiento,",
+     0.592,
+     1.242,
+     false
+    ],
+    [
+     "puedes",
+     1.3,
+     1.567,
+     false
+    ],
+    [
+     "caer",
+     1.614,
+     1.788,
+     false
+    ],
+    [
+     "hasta",
+     1.823,
+     2.009,
+     true
+    ],
+    [
+     "el",
+     2.032,
+     2.078,
+     true
+    ],
+    [
+     "principio.",
+     2.136,
+     3.019,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "chat_radio",
+   "f": "Y mientras sufres, el propio creador, Bennett Foddy, te habla sobre el fracaso.",
+   "t0": 7.876,
+   "d": 4.551,
+   "w": [
+    [
+     "Y",
+     0,
+     0.081,
+     false
+    ],
+    [
+     "mientras",
+     0.151,
+     0.464,
+     false
+    ],
+    [
+     "sufres,",
+     0.488,
+     0.998,
+     false
+    ],
+    [
+     "el",
+     1.091,
+     1.242,
+     false
+    ],
+    [
+     "propio",
+     1.3,
+     1.567,
+     false
+    ],
+    [
+     "creador,",
+     1.602,
+     2.055,
+     false
+    ],
+    [
+     "Bennett",
+     2.113,
+     2.415,
+     false
+    ],
+    [
+     "Foddy,",
+     2.461,
+     2.844,
+     false
+    ],
+    [
+     "te",
+     3.053,
+     3.135,
+     false
+    ],
+    [
+     "habla",
+     3.17,
+     3.367,
+     false
+    ],
+    [
+     "sobre",
+     3.425,
+     3.622,
+     false
+    ],
+    [
+     "el",
+     3.646,
+     3.704,
+     false
+    ],
+    [
+     "fracaso.",
+     3.762,
+     4.551,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "reloj_arena",
+   "f": "Hay gente que ha perdido horas de progreso en un segundo.",
+   "t0": 12.706999999999999,
+   "d": 2.786,
+   "w": [
+    [
+     "Hay",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "gente",
+     0.174,
+     0.406,
+     false
+    ],
+    [
+     "que",
+     0.453,
+     0.522,
+     false
+    ],
+    [
+     "ha",
+     0.546,
+     0.592,
+     false
+    ],
+    [
+     "perdido",
+     0.627,
+     0.964,
+     false
+    ],
+    [
+     "horas",
+     0.998,
+     1.219,
+     false
+    ],
+    [
+     "de",
+     1.265,
+     1.324,
+     false
+    ],
+    [
+     "progreso",
+     1.37,
+     1.73,
+     false
+    ],
+    [
+     "en",
+     1.765,
+     1.811,
+     false
+    ],
+    [
+     "un",
+     1.892,
+     1.939,
+     false
+    ],
+    [
+     "segundo.",
+     1.997,
+     2.786,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/ordenador=2002",
+   "f": "Es un homenaje a un juego checo de 2002, Sexy Hiking.",
+   "t0": 15.772999999999998,
+   "d": 3.483,
+   "w": [
+    [
+     "Es",
+     0,
+     0.151,
+     false
+    ],
+    [
+     "un",
+     0.209,
+     0.255,
+     false
+    ],
+    [
+     "homenaje",
+     0.279,
+     0.639,
+     false
+    ],
+    [
+     "a",
+     0.662,
+     0.685,
+     false
+    ],
+    [
+     "un",
+     0.755,
+     0.813,
+     false
+    ],
+    [
+     "juego",
+     0.848,
+     1.068,
+     false
+    ],
+    [
+     "checo",
+     1.115,
+     1.382,
+     false
+    ],
+    [
+     "de",
+     1.428,
+     1.509,
+     false
+    ],
+    [
+     "2002,",
+     1.579,
+     2.252,
+     false
+    ],
+    [
+     "Sexy",
+     2.403,
+     2.717,
+     false
+    ],
+    [
+     "Hiking.",
+     2.786,
+     3.483,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayas/corazon:grande",
+   "f": "Lo odias, lo dejas… y vuelves.",
+   "t0": 19.535999999999998,
+   "d": 2.461,
+   "w": [
+    [
+     "Lo",
+     0,
+     0.255,
+     false
+    ],
+    [
+     "odias,",
+     0.29,
+     0.801,
+     false
+    ],
+    [
+     "lo",
+     0.894,
+     1.01,
+     false
+    ],
+    [
+     "dejas…",
+     1.057,
+     1.474,
+     false
+    ],
+    [
+     "y",
+     1.591,
+     1.683,
+     false
+    ],
+    [
+     "vuelves.",
+     1.753,
+     2.461,
+     false
+    ]
+   ]
+  }
+ ]
+}

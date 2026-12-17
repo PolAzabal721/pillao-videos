@@ -1,0 +1,433 @@
+{
+ "id": "s4-16",
+ "gancho": "NUNCA ES LA MISMA CUEVA",
+ "juegos": [
+  {
+   "titulo": "Spelunky 2",
+   "precio": "13,09 €",
+   "tienda": "Difmark",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 22.766666666666666,
+ "fin": 20.839,
+ "semilla": 4800,
+ "frames": 683,
+ "frases": [
+  {
+   "e": "c:plano_papel/portatil",
+   "f": "2008. Derek Yu saca gratis un juego de explorar cuevas.",
+   "t0": 0.35,
+   "d": 3.529,
+   "w": [
+    [
+     "2008.",
+     0,
+     0.813,
+     false
+    ],
+    [
+     "Derek",
+     0.929,
+     1.173,
+     false
+    ],
+    [
+     "Yu",
+     1.231,
+     1.347,
+     false
+    ],
+    [
+     "saca",
+     1.416,
+     1.625,
+     false
+    ],
+    [
+     "gratis",
+     1.66,
+     1.95,
+     false
+    ],
+    [
+     "un",
+     2.032,
+     2.101,
+     false
+    ],
+    [
+     "juego",
+     2.148,
+     2.357,
+     false
+    ],
+    [
+     "de",
+     2.403,
+     2.461,
+     false
+    ],
+    [
+     "explorar",
+     2.496,
+     2.833,
+     false
+    ],
+    [
+     "cuevas.",
+     2.868,
+     3.529,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_cuadros/pico",
+   "f": "Cada vez que entras, *la cueva cambia*: el juego la monta a piezas en el momento.",
+   "t0": 4.159,
+   "d": 4.412,
+   "w": [
+    [
+     "Cada",
+     0,
+     0.255,
+     false
+    ],
+    [
+     "vez",
+     0.29,
+     0.395,
+     false
+    ],
+    [
+     "que",
+     0.453,
+     0.546,
+     false
+    ],
+    [
+     "entras,",
+     0.592,
+     0.975,
+     false
+    ],
+    [
+     "la",
+     1.022,
+     1.091,
+     true
+    ],
+    [
+     "cueva",
+     1.138,
+     1.382,
+     true
+    ],
+    [
+     "cambia:",
+     1.416,
+     1.846,
+     true
+    ],
+    [
+     "el",
+     2.171,
+     2.287,
+     false
+    ],
+    [
+     "juego",
+     2.334,
+     2.554,
+     false
+    ],
+    [
+     "la",
+     2.589,
+     2.647,
+     true
+    ],
+    [
+     "monta",
+     2.694,
+     2.961,
+     false
+    ],
+    [
+     "a",
+     2.995,
+     3.019,
+     false
+    ],
+    [
+     "piezas",
+     3.065,
+     3.413,
+     false
+    ],
+    [
+     "en",
+     3.471,
+     3.518,
+     false
+    ],
+    [
+     "el",
+     3.564,
+     3.622,
+     false
+    ],
+    [
+     "momento.",
+     3.657,
+     4.412,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:sotano/esqueleto+hombre:miedo",
+   "f": "Y si mueres, vuelves al principio.",
+   "t0": 8.850999999999999,
+   "d": 2.183,
+   "w": [
+    [
+     "Y",
+     0,
+     0.104,
+     false
+    ],
+    [
+     "si",
+     0.232,
+     0.36,
+     false
+    ],
+    [
+     "mueres,",
+     0.406,
+     0.871,
+     false
+    ],
+    [
+     "vuelves",
+     0.929,
+     1.207,
+     false
+    ],
+    [
+     "al",
+     1.265,
+     1.312,
+     false
+    ],
+    [
+     "principio.",
+     1.347,
+     2.183,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_rayos/pila_oro",
+   "f": "Se hizo tan famoso que lo rehicieron para consolas y ordenador.",
+   "t0": 11.313999999999998,
+   "d": 3.483,
+   "w": [
+    [
+     "Se",
+     0,
+     0.186,
+     false
+    ],
+    [
+     "hizo",
+     0.209,
+     0.406,
+     false
+    ],
+    [
+     "tan",
+     0.499,
+     0.662,
+     false
+    ],
+    [
+     "famoso",
+     0.72,
+     1.115,
+     false
+    ],
+    [
+     "que",
+     1.161,
+     1.231,
+     false
+    ],
+    [
+     "lo",
+     1.265,
+     1.335,
+     false
+    ],
+    [
+     "rehicieron",
+     1.405,
+     1.834,
+     false
+    ],
+    [
+     "para",
+     1.881,
+     2.043,
+     false
+    ],
+    [
+     "consolas",
+     2.09,
+     2.554,
+     false
+    ],
+    [
+     "y",
+     2.635,
+     2.659,
+     false
+    ],
+    [
+     "ordenador.",
+     2.694,
+     3.483,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/gema:grande",
+   "f": "Muchos juegos de ahora que cambian en cada partida beben de él.",
+   "t0": 15.076999999999998,
+   "d": 3.019,
+   "w": [
+    [
+     "Muchos",
+     0,
+     0.36,
+     false
+    ],
+    [
+     "juegos",
+     0.406,
+     0.615,
+     false
+    ],
+    [
+     "de",
+     0.65,
+     0.708,
+     false
+    ],
+    [
+     "ahora",
+     0.755,
+     0.975,
+     false
+    ],
+    [
+     "que",
+     1.022,
+     1.091,
+     false
+    ],
+    [
+     "cambian",
+     1.138,
+     1.416,
+     false
+    ],
+    [
+     "en",
+     1.463,
+     1.521,
+     false
+    ],
+    [
+     "cada",
+     1.556,
+     1.741,
+     false
+    ],
+    [
+     "partida",
+     1.788,
+     2.148,
+     false
+    ],
+    [
+     "beben",
+     2.194,
+     2.392,
+     false
+    ],
+    [
+     "de",
+     2.438,
+     2.508,
+     false
+    ],
+    [
+     "él.",
+     2.543,
+     3.019,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_puntos/hombre+pico",
+   "f": "Una cueva distinta para cada intento.",
+   "t0": 18.375999999999998,
+   "d": 2.183,
+   "w": [
+    [
+     "Una",
+     0,
+     0.244,
+     false
+    ],
+    [
+     "cueva",
+     0.29,
+     0.534,
+     false
+    ],
+    [
+     "distinta",
+     0.58,
+     0.998,
+     false
+    ],
+    [
+     "para",
+     1.045,
+     1.196,
+     false
+    ],
+    [
+     "cada",
+     1.231,
+     1.405,
+     false
+    ],
+    [
+     "intento.",
+     1.44,
+     2.183,
+     false
+    ]
+   ]
+  }
+ ]
+}

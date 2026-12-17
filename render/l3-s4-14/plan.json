@@ -1,0 +1,439 @@
+{
+ "id": "s4-14",
+ "gancho": "ANUNCIADO Y A LA VENTA YA",
+ "juegos": [
+  {
+   "titulo": "Fallout 4",
+   "precio": "4,20 €",
+   "tienda": "Green Man Gaming",
+   "plat": "PC",
+   "img": "portada0.jpg"
+  }
+ ],
+ "dur": 22.6,
+ "fin": 20.699,
+ "semilla": 6681,
+ "frames": 678,
+ "frases": [
+  {
+   "e": "c:escenario/hombre:saluda+microfono",
+   "f": "Junio de 2015. Bethesda anuncia Fallout 4.",
+   "t0": 0.35,
+   "d": 3.204,
+   "w": [
+    [
+     "Junio",
+     0,
+     0.418,
+     false
+    ],
+    [
+     "de",
+     0.464,
+     0.534,
+     false
+    ],
+    [
+     "2015.",
+     0.615,
+     1.242,
+     false
+    ],
+    [
+     "Bethesda",
+     1.324,
+     1.718,
+     false
+    ],
+    [
+     "anuncia",
+     1.753,
+     2.113,
+     false
+    ],
+    [
+     "Fallout",
+     2.183,
+     2.519,
+     false
+    ],
+    [
+     "4.",
+     2.601,
+     3.204,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_papel/cartel=Noviembre",
+   "f": "Y en lugar de hacer esperar años, dice que sale *en noviembre de ese mismo año*.",
+   "t0": 3.8340000000000005,
+   "d": 3.994,
+   "w": [
+    [
+     "Y",
+     0,
+     0.081,
+     false
+    ],
+    [
+     "en",
+     0.163,
+     0.221,
+     true
+    ],
+    [
+     "lugar",
+     0.267,
+     0.488,
+     false
+    ],
+    [
+     "de",
+     0.534,
+     0.58,
+     true
+    ],
+    [
+     "hacer",
+     0.615,
+     0.813,
+     false
+    ],
+    [
+     "esperar",
+     0.859,
+     1.173,
+     false
+    ],
+    [
+     "años,",
+     1.207,
+     1.602,
+     false
+    ],
+    [
+     "dice",
+     1.672,
+     1.881,
+     false
+    ],
+    [
+     "que",
+     1.927,
+     2.009,
+     false
+    ],
+    [
+     "sale",
+     2.055,
+     2.241,
+     false
+    ],
+    [
+     "en",
+     2.276,
+     2.334,
+     true
+    ],
+    [
+     "noviembre",
+     2.38,
+     2.786,
+     true
+    ],
+    [
+     "de",
+     2.833,
+     2.891,
+     true
+    ],
+    [
+     "ese",
+     2.926,
+     3.077,
+     true
+    ],
+    [
+     "mismo",
+     3.123,
+     3.39,
+     true
+    ],
+    [
+     "año.",
+     3.437,
+     3.994,
+     true
+    ]
+   ]
+  },
+  {
+   "e": "reloj",
+   "f": "Solo unos meses de espera desde el anuncio.",
+   "t0": 8.108,
+   "d": 2.276,
+   "w": [
+    [
+     "Solo",
+     0,
+     0.267,
+     false
+    ],
+    [
+     "unos",
+     0.29,
+     0.488,
+     false
+    ],
+    [
+     "meses",
+     0.534,
+     0.801,
+     false
+    ],
+    [
+     "de",
+     0.836,
+     0.894,
+     false
+    ],
+    [
+     "espera",
+     0.929,
+     1.231,
+     false
+    ],
+    [
+     "desde",
+     1.265,
+     1.44,
+     false
+    ],
+    [
+     "el",
+     1.463,
+     1.509,
+     false
+    ],
+    [
+     "anuncio.",
+     1.556,
+     2.276,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/grafica",
+   "f": "Fue uno de los juegos más vendidos de ese año.",
+   "t0": 10.664,
+   "d": 2.461,
+   "w": [
+    [
+     "Fue",
+     0,
+     0.209,
+     false
+    ],
+    [
+     "uno",
+     0.267,
+     0.43,
+     false
+    ],
+    [
+     "de",
+     0.464,
+     0.511,
+     false
+    ],
+    [
+     "los",
+     0.546,
+     0.662,
+     false
+    ],
+    [
+     "juegos",
+     0.708,
+     0.94,
+     false
+    ],
+    [
+     "más",
+     0.998,
+     1.126,
+     false
+    ],
+    [
+     "vendidos",
+     1.161,
+     1.544,
+     false
+    ],
+    [
+     "de",
+     1.579,
+     1.637,
+     false
+    ],
+    [
+     "ese",
+     1.683,
+     1.834,
+     false
+    ],
+    [
+     "año.",
+     1.869,
+     2.461,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:desierto/hombre+perro",
+   "f": "Explorar Boston destruida, con tu perro, buscando a tu hijo.",
+   "t0": 13.405,
+   "d": 3.297,
+   "w": [
+    [
+     "Explorar",
+     0,
+     0.464,
+     false
+    ],
+    [
+     "Boston",
+     0.522,
+     0.824,
+     false
+    ],
+    [
+     "destruida,",
+     0.871,
+     1.44,
+     false
+    ],
+    [
+     "con",
+     1.474,
+     1.602,
+     false
+    ],
+    [
+     "tu",
+     1.66,
+     1.73,
+     false
+    ],
+    [
+     "perro,",
+     1.776,
+     2.101,
+     false
+    ],
+    [
+     "buscando",
+     2.125,
+     2.485,
+     false
+    ],
+    [
+     "a",
+     2.519,
+     2.543,
+     false
+    ],
+    [
+     "tu",
+     2.577,
+     2.659,
+     false
+    ],
+    [
+     "hijo.",
+     2.682,
+     3.297,
+     false
+    ]
+   ]
+  },
+  {
+   "e": "c:plano_neon/microfono:grande",
+   "f": "Una forma de anunciar juegos que muchos querrían que se copiara.",
+   "t0": 16.982,
+   "d": 3.437,
+   "w": [
+    [
+     "Una",
+     0,
+     0.232,
+     false
+    ],
+    [
+     "forma",
+     0.29,
+     0.557,
+     false
+    ],
+    [
+     "de",
+     0.604,
+     0.662,
+     false
+    ],
+    [
+     "anunciar",
+     0.697,
+     1.08,
+     false
+    ],
+    [
+     "juegos",
+     1.149,
+     1.498,
+     false
+    ],
+    [
+     "que",
+     1.556,
+     1.625,
+     false
+    ],
+    [
+     "muchos",
+     1.683,
+     2.009,
+     false
+    ],
+    [
+     "querrían",
+     2.067,
+     2.392,
+     false
+    ],
+    [
+     "que",
+     2.438,
+     2.508,
+     false
+    ],
+    [
+     "se",
+     2.554,
+     2.635,
+     false
+    ],
+    [
+     "copiara.",
+     2.682,
+     3.437,
+     false
+    ]
+   ]
+  }
+ ]
+}
