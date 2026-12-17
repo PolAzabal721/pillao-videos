@@ -20,7 +20,7 @@ sc.cycles.samples = int(os.environ.get("MUESTRAS", "14")); sc.cycles.use_denoisi
 sc.cycles.adaptive_threshold = .03
 sc.cycles.max_bounces = 4; sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 1; sc.cycles.transmission_bounces = 2; sc.cycles.transparent_max_bounces = 6
 sc.cycles.caustics_reflective = False; sc.cycles.caustics_refractive = False
-sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
+sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"
 sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 93
 sc.render.use_persistent_data = True
 
@@ -77,27 +77,46 @@ def mat_patron(tipo, c1, c2, escala=4, rough=.6, emis=0):
     if emis: nt.links.new(out, b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = emis
     return m
 
+MALLAS = {}
+def _nuevo(clave, crear, m, padre, pos, rot, esc=None):
+    """Crea la malla una sola vez (con el biselado ya aplicado) y la reutiliza en todos los objetos iguales."""
+    me = MALLAS.get(clave)
+    if me is None:
+        o = crear(); dg = bpy.context.evaluated_depsgraph_get()
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg)); me.materials.clear()
+        if m: me.materials.append(m)
+        bpy.data.objects.remove(o, do_unlink=True); MALLAS[clave] = me
+    o = bpy.data.objects.new("o", me); bpy.context.collection.objects.link(o)
+    o.parent = padre; o.location = pos; o.rotation_euler = rot
+    if esc: o.scale = esc
+    return o
 def _fin(o, m, bev, seg=3):
     if bev:
         md = o.modifiers.new("b", "BEVEL"); md.width = bev; md.segments = seg; md.limit_method = "NONE"
-    if m: o.data.materials.append(m)
     for p in o.data.polygons: p.use_smooth = True
     if bev: o.modifiers.new("wn", "WEIGHTED_NORMAL")
     return o
 def caja(dim, pos, m, bev=.05, padre=None, rot=(0, 0, 0), seg=3):
-    bpy.ops.mesh.primitive_cube_add(size=1); o = bpy.context.object; o.scale = dim
-    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); _fin(o, m, min(bev, min(dim) / 2 - .001) if bev else 0, seg)
-    o.parent = padre; o.location = pos; o.rotation_euler = rot; return o
+    dim = tuple(round(x, 3) for x in dim); bev = min(bev, min(dim) / 2 - .001) if bev else 0
+    def crear():
+        bpy.ops.mesh.primitive_cube_add(size=1); o = bpy.context.object; o.scale = dim
+        bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); return _fin(o, None, bev, seg)
+    return _nuevo(("caja", dim, round(bev, 3), seg, m.name if m else ""), crear, m, padre, pos, rot)
 def cilindro(r, h, pos, m, bev=.04, padre=None, rot=(0, 0, 0), v=40):
-    bpy.ops.mesh.primitive_cylinder_add(vertices=v, radius=r, depth=h); o = bpy.context.object
-    if bev: md = o.modifiers.new("b", "BEVEL"); md.width = bev; md.segments = 3; md.limit_method = "ANGLE"
-    o.data.materials.append(m); [setattr(p, "use_smooth", True) for p in o.data.polygons]; o.parent = padre; o.location = pos; o.rotation_euler = rot; return o
+    def crear():
+        bpy.ops.mesh.primitive_cylinder_add(vertices=v, radius=r, depth=h); o = bpy.context.object
+        if bev: md = o.modifiers.new("b", "BEVEL"); md.width = bev; md.segments = 3; md.limit_method = "ANGLE"
+        [setattr(p, "use_smooth", True) for p in o.data.polygons]; return o
+    return _nuevo(("cil", round(r, 3), round(h, 3), round(bev, 3), v, m.name), crear, m, padre, pos, rot)
 def esfera(r, pos, m, padre=None, sub=2, esc=(1, 1, 1)):
-    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=sub, radius=r); o = bpy.context.object; o.data.materials.append(m)
-    o.parent = padre; o.location = pos; o.scale = esc; return o
+    def crear():
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=sub, radius=r); return bpy.context.object
+    return _nuevo(("esf", round(r, 3), sub, m.name), crear, m, padre, pos, (0, 0, 0), esc)
 def plano(w, h, pos, m, padre=None, rot=(math.radians(90), 0, math.radians(180))):
-    bpy.ops.mesh.primitive_plane_add(size=1); o = bpy.context.object; o.scale = (w, h, 1)
-    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); o.data.materials.append(m); o.parent = padre; o.location = pos; o.rotation_euler = rot; return o
+    def crear():
+        bpy.ops.mesh.primitive_plane_add(size=1); o = bpy.context.object; o.scale = (w, h, 1)
+        bpy.ops.object.transform_apply(location=False, rotation=False, scale=True); return o
+    return _nuevo(("pla", round(w, 3), round(h, 3), m.name), crear, m, padre, pos, rot)
 def vacio(pos=(0, 0, 0), padre=None, nombre="g"):
     o = bpy.data.objects.new(nombre, None); bpy.context.collection.objects.link(o); o.parent = padre; o.location = pos; return o
 def luz_area(pos, energia, tam=6, color=(1, 1, 1), padre=None, rot=(0, 0, 0)):
@@ -141,13 +160,15 @@ PIEL = "#f5c936"
 CARAS = ["normal", "susto", "feliz", "chula", "triste", "ko", "seria"]
 
 def cara_curva(padre, k, z=.68, nombre_tex=None):
-    bpy.ops.mesh.primitive_plane_add(size=1); o = bpy.context.object
-    o.scale = (1.05, 1.05, 1); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
-    bpy.ops.object.mode_set(mode="EDIT"); bpy.ops.mesh.subdivide(number_cuts=10); bpy.ops.object.mode_set(mode="OBJECT")
-    for v in o.data.vertices:
-        x, y = v.co.x, v.co.y; a = x / .627; v.co.x = .627 * math.sin(a); v.co.z = y; v.co.y = .627 * math.cos(a)
-    [setattr(p, "use_smooth", True) for p in o.data.polygons]
-    o.data.materials.append(mat_img(T + f"cara_{nombre_tex or k}.png", .45, alfa=True)); o.parent = padre; o.location = (0, .002, z); return o
+    m = mat_img(T + f"cara_{nombre_tex or k}.png", .45, alfa=True)
+    def crear():
+        bpy.ops.mesh.primitive_plane_add(size=1); o = bpy.context.object
+        o.scale = (1.05, 1.05, 1); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+        bpy.ops.object.mode_set(mode="EDIT"); bpy.ops.mesh.subdivide(number_cuts=10); bpy.ops.object.mode_set(mode="OBJECT")
+        for v in o.data.vertices:
+            x, y = v.co.x, v.co.y; a = x / .627; v.co.x = .627 * math.sin(a); v.co.z = y; v.co.y = .627 * math.cos(a)
+        [setattr(p, "use_smooth", True) for p in o.data.polygons]; return o
+    return _nuevo(("cara", m.name), crear, m, padre, (0, .002, z), (0, 0, 0))
 
 def personaje(tipo, var=0):
     Tp = dict(TIPOS.get(tipo, TIPOS["hombre"]))
@@ -282,11 +303,18 @@ EMO = {"dinero": "💶", "pila_oro": "💰", "trofeo": "🏆", "dado": "🎲", "
  "grafica_sube": "📈", "burbuja": "🫧", "ordenador_viejo": "🖥️", "pantalla_error": "⚠️", "llamas": "🔥", "estudio_lejano": "🏢", "rascacielos": "🏙️", "ciudad_crece": "🏗️"}
 PEGA = []  # pegatinas que miran a la cámara
 
+def _lineas(s):
+    if len(s) <= 13 or " " not in s: return [s]
+    pal = s.split(); mejor = None
+    for k in range(1, len(pal)):
+        a_, b_ = " ".join(pal[:k]), " ".join(pal[k:]); d = max(len(a_), len(b_))
+        if mejor is None or d < mejor[0]: mejor = (d, [a_, b_])
+    return mejor[1]
 def cosa(n, x_txt, padre, grande=1.0):
     g = vacio(padre=padre); s = grande
     if n == "cartel":
         caja((3.6, .25, 2.2), (0, 0, 3.0), mat("#7a4a28", .7), .06, g); cilindro(.12, 2.0, (0, -.15, 1.0), mat("#5a3a1e", .7), .02, g)
-        plano(3.3, 1.9, (0, .14, 3.0), mat_img(TX.texto_img(f"cartel_{abs(hash(x_txt))}.png", (x_txt or "¡OJO!").replace("_", " "), 1024, 600, (255, 248, 230)), .6), g)
+        plano(3.3, 1.9, (0, .14, 3.0), mat_img(TX.texto_img(f"cartel_{abs(hash(x_txt))}.png", _lineas((x_txt or "¡OJO!").replace("_", " ")), 1024, 600, (255, 248, 230)), .6), g)
     elif n in ("ordenador", "portatil"):
         caja((2.2, 1.2, 1.0), (0, 0, .5), mat("#8a5a34", .6), .05, g)  # mesa
         caja((1.9, .14, 1.25), (0, -.1, 1.75), mat("#22252e", .3), .05, g)

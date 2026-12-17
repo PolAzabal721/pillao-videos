@@ -60,7 +60,7 @@ def quieto(p, a, b, mod="", mira=0, idx=0):
     anima_persona(p, a, b, mod if mod != "anda" else "", 0, idx, mira) if False else None
     _gestos(p, a, b, mod, mira, idx)
 
-def _gestos(p, a, b, mod, mira, idx):
+def _gestos(p, a, b, mod, mira=0, idx=0):
     R = p["raiz"]; L = R.location.copy()
     caramap = {"salta": "feliz", "baila": "feliz", "saluda": "feliz", "miedo": "susto", "sorpresa": "susto", "triste": "triste", "ko": "ko", "rie": "feliz", "chulo": "chula", "serio": "seria", "golpe": "chula", "señala": "chula"}
     if p["caras"]: cara(p, [(a, caramap.get(mod, "normal"))])
@@ -101,7 +101,7 @@ def anda(p, a, b, x0, x1, mira=0, idx=0):
 def pop(o, t, s=1.0, d=.3):
     kf(o, "scale", [(t - .01, (.001,) * 3), (t, (.001,) * 3), (t + d, (s * 1.12,) * 3), (t + d + .12, (s,) * 3)])
 def flash(pos, g, t, energia=4000, color=(.4, .9, 1), dur=.5):
-    l = luz_punto(pos, 0, color, g, .5); l.data.keyframe_insert("energy", frame=F(t) - 1); l.data.energy = energia; l.data.keyframe_insert("energy", frame=F(t) + 2)
+    l = luz_punto(pos, 0, color, g, .5); l.data.keyframe_insert("energy", frame=F(t) - 1); l.data.energy = energia * .3; l.data.keyframe_insert("energy", frame=F(t) + 2)
     l.data.energy = 0; l.data.keyframe_insert("energy", frame=F(t + dur))
     return l
 
@@ -161,7 +161,7 @@ def publico(g, n, centro, radio, ang0, ang1, filas=3, alto=0, mira=None):
 def publico_salta(g_obj, a, b): pass
 
 # ---------- decorados ----------
-def suelo_hierba(g, tam=120):
+def suelo_hierba(g, tam=160):
     caja((tam, tam, .4), (0, -20, -.2), mat_patron("ruido", "#4fae3f", "#69c64f", 6, .8), 0, g)
 def castillo(g, cx=0, cy=-30, s=1.0):
     gc = vacio((cx, cy, 0), g); gc.scale = (s, s, s)
@@ -177,7 +177,7 @@ def castillo(g, cx=0, cy=-30, s=1.0):
     esfera(5.0, (0, -4, 24), azul, gc, 3, (1, 1, .7))
 def ceremonia(g, gradas=True):
     """Salón redondo: suelo dorado con anillo que brilla, plataforma central, vidrieras y gradas con público."""
-    caja((70, 70, .4), (0, -10, -.2), mat_patron("papel", "#e9d3a0", "#c9a86a", .5, .45), 0, g)
+    caja((70, 70, .4), (0, -10, -.2), mat_patron("rayos", "#f3d27a", "#e2b65a", .9, .4), 0, g)
     cilindro(4.2, .8, (0, -2, .4), mat("#e8e2d2", .35), .1, g, v=64); cilindro(4.4, .12, (0, -2, .85), mat("#5ce1ff", .2, emis=4), .02, g, v=64)
     cilindro(1.0, 1.4, (0, -2, 1.5), mat("#ffc93c", .2, 1), .1, g, v=32)
     caja((60, 1, 22), (0, -22, 11), mat("#efe2c4", .6), 0, g)
@@ -186,8 +186,12 @@ def ceremonia(g, gradas=True):
         caja((3, .3, 6), (x + 4.5, -21.3, 6), mat("#b5302a" if k % 2 else "#25306b", .7), .05, g)
     for x in (-24, -13, 13, 24): cilindro(1.2, 22, (x, -18, 11), mat("#efe2c4", .5), .1, g, v=24)
     if gradas:
-        for f_ in range(4): cilindro(18 + f_ * 2.2, .8 + f_ * 1.3, (0, -2, (.8 + f_ * 1.3) / 2), mat("#8a5a34", .6), .1, g, v=64).scale = (1, 1, 1)
-        publico(g, 18, (0, -2), 17.5, 200, 340, 3, 1.0)
+        for f_ in range(3):
+            r = 11.2 + f_ * 2.2
+            for k in range(16):
+                an = math.radians(190 + 160 * (k + .5) / 16); x, y = math.cos(an) * r, -2 + math.sin(an) * r
+                caja((2 * math.pi * r * 160 / 360 / 16 + .2, 2.2, .8 + f_ * 1.3), (x, y, (.8 + f_ * 1.3) / 2), mat("#8a5a34", .6), .06, g, (0, 0, an + math.pi / 2))
+        publico(g, 16, (0, -2), 11.2, 190, 350, 3, .8)
     luz_area((0, 14, 18), 5000, 16, (1, .95, .85), g, (math.radians(-40), 0, 0)); luz_area((0, -2, 16), 1500, 6, (.6, .9, 1), g)
 def casa(g):
     caja((30, 22, .4), (0, -4, -.2), mat_patron("papel", "#a0703f", "#7a522c", .8, .6), 0, g)
@@ -221,10 +225,12 @@ def jaula(g):
     caja((50, .5, 20), (0, -20, 10), mat_patron("papel", "#3a2f2a", "#2a221e", .9, .8), 0, g)
     caja((14, 14, .6), (0, -4, .3), mat("#5a4a3a", .6), .05, g)
     for k in range(-7, 8):
-        for (x, y) in ((k, -11), (k, 3)): cilindro(.07, 7, (x, y, 3.5), mat("#8a8f96", .3, .9), 0, g, v=8)
-        for (x, y) in ((-7, k - 4), (7, k - 4)): cilindro(.07, 7, (x, y, 3.5), mat("#8a8f96", .3, .9), 0, g, v=8)
+        for (x, y) in ((k, -11),): cilindro(.07, 7, (x, y, 3.5), mat("#8a8f96", .3, .9), 0, g, v=8)
+        for (x, y) in ((-7, k - 4), (7, k - 4)):
+            if y > -1: continue
+            cilindro(.07, 7, (x, y, 3.5), mat("#8a8f96", .3, .9), 0, g, v=8)
     for z in (2.5, 5, 7):
-        for (x, y, r) in ((0, -11, 90), (0, 3, 90)): cilindro(.08, 14, (x, y, z), mat("#8a8f96", .3, .9), 0, g, rot=(0, math.radians(90), 0), v=8)
+        for (x, y, r) in ((0, -11, 90),): cilindro(.08, 14, (x, y, z), mat("#8a8f96", .3, .9), 0, g, rot=(0, math.radians(90), 0), v=8)
     for x in (-5, 0, 5):
         luz_punto((x, -4, 9), 700, (1, .35, .25), g); esfera(.3, (x, -4, 9.3), mat("#ff5a3a", .2, emis=12), g)
     luz_area((0, 10, 10), 1200, 8, (1, .85, .75), g, (math.radians(-45), 0, 0))
@@ -234,10 +240,10 @@ def V(x, y, z): return (x, y, z)
 
 # ---------- escenas ----------
 def e_aereo(g, a, b, i):
-    suelo_hierba(g, 200); castillo(g, 0, -20, 1.2)
+    suelo_hierba(g, 700); castillo(g, 0, -20, 1.2)
     publico(g, 22, (0, 14), 9, 0, 360, 2, 0)
     for k in range(18): arbol(g, (rnd(k) - .5) * 120, -60 - rnd(k + 4) * 40 + (60 if k % 3 == 0 else 0), 1.6 + rnd(k) * .8)
-    return dict(luz="exterior", p0=V(-40, 70, 55), p1=V(-18, 55, 30), f0=V(0, -5, 8), f1=V(0, 0, 6), lente=24)
+    return dict(luz="exterior", p0=V(-30, 55, 38), p1=V(-12, 42, 20), f0=V(0, -8, 10), f1=V(0, -4, 7), lente=24)
 
 def _ceremonia_base(g): ceremonia(g)
 def e_ceremonia_salen(g, a, b, i):
@@ -419,9 +425,9 @@ def e_brilla(g, a, b, i):
 def e_ab(g, a, b, i):
     jaula(g)
     bt = pj_("minero", g, (0, 1, .6), ("casco_minero", "pico"), 0); _gestos(bt, a, b, "", 0); cara(bt, [(a, "chula")])
-    for k, (letra, texto, col_, emo, x) in enumerate((("A", "FORTALEZA", (46, 160, 90), "🏰", -4.0), ("B", "TÚNEL Y A CORRER", (60, 110, 230), "💰", 4.0))):
+    for k, (letra, texto, col_, emo, x) in enumerate((("A", "FORTALEZA", (46, 160, 90), "🏰", 3.0), ("B", "TÚNEL Y A CORRER", (60, 110, 230), "💰", -3.0))):
         sg = vacio((x, 0, 0), g); ruta = TX.texto_img(f"ab_{letra}.png", [letra, texto], 700, 700, col_, (255, 255, 255), borde=(20, 14, 10), radio=70)
-        caja((3.3, .3, 3.3), (0, -.2, 5.2), mat("#1b1b1d", .3), .1, sg); plano(3.1, 3.1, (0, -.03, 5.2), mat_img(ruta, .4, emis=.5), sg)
+        caja((2.7, .3, 2.7), (0, -.2, 5.2), mat("#1b1b1d", .3), .1, sg); plano(2.5, 2.5, (0, -.03, 5.2), mat_img(ruta, .4, emis=.5), sg)
         cilindro(.15, 3.6, (0, -.2, 1.8), mat("#6b4423", .6), .02, sg); pop(sg, a + .2 + k * .6, 1.0)
         e_ = cosa("fortaleza_" if k == 0 else "pila_oro", "", g, .9); e_.location = (x, .8, 0); pop(e_, a + .5 + k * .6, .9)
     return dict(luz="noche", p0=V(0, 17, 4.6), p1=V(0, 15.5, 4.6), f0=V(0, 0, 4), f1=V(0, 0, 4.1))
@@ -433,7 +439,7 @@ def e_comenta(g, a, b, i):
     m = pj_("madre", g, (3.2, 2.5, 0), ("delantal",), -10); quieto(m, a, b, "saluda", -10, 2)
     s = pj_("simio", g, (5.6, 3.2, 0), ("diamante",), -20); quieto(s, a, b, "baila", -20, 3)
     for k, letra in enumerate(("A", "B")):
-        o = plano(2.4, 2.4, ((k - .5) * 4, 4, 8.5), mat_img(TX.texto_img(f"letra_{letra}.png", letra, 500, 500, (232, 48, 52) if k == 0 else (60, 110, 230), (255, 255, 255), borde=(20, 14, 10), radio=120), .4, alfa=True), g)
+        o = plano(2.4, 2.4, ((.5 - k) * 4, 4, 8.5), mat_img(TX.texto_img(f"letra_{letra}.png", letra, 500, 500, (232, 48, 52) if k == 0 else (60, 110, 230), (255, 255, 255), borde=(20, 14, 10), radio=120), .4, alfa=True), g)
         pop(o, a + .3 + k * .3, 1.0)
     return dict(luz="exterior", p0=V(1, 19, 5.5), p1=V(1, 17, 5.2), f0=V(1, 2, 4.2), f1=V(1, 2, 4.4))
 
