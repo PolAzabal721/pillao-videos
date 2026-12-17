@@ -119,7 +119,7 @@ jobs:
           python3 _bloques/capa.py "$P" ../fot ../fot2
           ffmpeg -loglevel error -y -framerate 30 -pattern_type glob -i '../fot2/*.jpg' -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p "$P/video.mp4"
           mkdir -p ../salida
-          python3 -c "import json;p=json.load(open('$P/plan.json'));json.dump([{'e':f['e'].split('/')[0].replace('c:',''),'t0':f['t0']} for f in p['frases']],open('$P/t0.json','w'))"
+          python3 -c "import json;p=json.load(open('$P/plan.json'));json.dump([{'e':f.get('sfx') or f['e'].split('/')[0].replace('c:',''),'t0':f['t0']} for f in p['frases']],open('$P/t0.json','w'))"
           (cd "$P" && python3 ../_lote3/mezclar.py video.mp4 "../../salida/$P.mp4")
           ls -la ../salida
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

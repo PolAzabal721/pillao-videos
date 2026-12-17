@@ -98,7 +98,7 @@ def icono(im, f, lt):
 
 def cierre(im, d, t):
     a = PL["fin"]
-    if t < a: return
+    if t < a or not PL.get("juegos"): return
     J = (PL.get("juegos") or [{}])[0]; u = t - a
     k = eob(u / .35); fn = fnt(70)
     if k > .05:
@@ -122,7 +122,7 @@ for nombre in arch:
     if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS)
     d = ImageDraw.Draw(im)
     for f in PL["frases"]:
-        if f["t0"] - .05 <= t < f["t0"] + f["d"] + .6 and t < PL["fin"]:
+        if f["t0"] - .05 <= t < f["t0"] + f["d"] + .6 and (t < PL["fin"] or not PL.get("juegos")):
             lt = t - f["t0"]; icono(im, f, lt); d = ImageDraw.Draw(im); subtitulos(im, d, f, lt)
     gancho(im, d, t); d = ImageDraw.Draw(im); cierre(im, d, t)
     im.convert("RGB").save(os.path.join(SAL, nombre), quality=92)

@@ -24,7 +24,7 @@ DUR = (int((t + 1.9) * 30) + 1) / 30
 FIN = t  # desde aquí, cierre con portada y precio
 semilla = int(hashlib.md5(D["id"].encode()).hexdigest(), 16) % 10007
 plan = {"id": D["id"], "gancho": D.get("gancho", ""), "juegos": D.get("juegos", []), "dur": DUR, "fin": FIN, "semilla": semilla,
-        "frames": int(round(DUR * FPS)), "frases": [{"e": f["e"], "f": f["f"], "t0": f["t0"], "d": f["d"], "w": f["w"]} for f in fr]}
+        "frames": int(round(DUR * FPS)), "frases": [{"e": f["e"], "f": f["f"], "t0": f["t0"], "d": f["d"], "w": f["w"], "sfx": f.get("sfx", "")} for f in fr]}
 json.dump(plan, open(os.path.join(P, "plan.json"), "w"), ensure_ascii=False, indent=1)
-json.dump([{"e": f["e"].split("/")[0].replace("c:", ""), "t0": f["t0"]} for f in fr], open(os.path.join(P, "t0.json"), "w"))
+json.dump([{"e": f.get("sfx") or f["e"].split("/")[0].replace("c:", ""), "t0": f["t0"]} for f in fr], open(os.path.join(P, "t0.json"), "w"))
 print(D["id"], "frases", len(fr), "duración", round(DUR, 2), "s", plan["frames"], "fotogramas")

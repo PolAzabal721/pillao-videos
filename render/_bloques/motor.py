@@ -575,12 +575,26 @@ FOCO = vacio(nombre="foco"); c = CAM.constraints.new("TRACK_TO"); c.target = FOC
 LUZ_TIPO = {"exterior": (4.2, .22, 0.0), "noche": (1.3, .35, .7), "interior": (0.0, .12, .4), "espacio": (1.6, .03, 1.0)}
 
 escenas = [(f["e"], f["t0"], f["t0"] + f["d"] + .28) for f in PLAN["frases"]]
-escenas.append(("__final", PLAN["fin"], PLAN["dur"] + .1))
+if PLAN.get("juegos"): escenas.append(("__final", PLAN["fin"], PLAN["dur"] + .1))
+else: escenas[-1] = (escenas[-1][0], escenas[-1][1], PLAN["dur"] + .1)
+# escenas propias del proyecto (render/<proyecto>/escenas.py): ESCENAS[nombre](g, a, b, i) → dict(luz, p0, p1, f0, f1)
+ESCENAS = {}
+if os.path.exists(os.path.join(P, "escenas.py")): exec(open(os.path.join(P, "escenas.py"), encoding="utf8").read())
 for i, (e, a, b) in enumerate(escenas):
     if i == 0: a = 0
     if i + 1 < len(escenas): b = escenas[i + 1][1]
     ox = i * 220
     g = vacio((ox, 0, 0), nombre=f"esc{i}")
+    if e in ESCENAS:
+        r = ESCENAS[e](g, a, b, i); sol_e, bg, mixf = LUZ_TIPO[r.get("luz", "exterior")]
+        SOL.data.energy = sol_e; SOL.data.keyframe_insert("energy", frame=F(a)); SOL.data.color = (.6, .7, 1) if r.get("luz") == "noche" else (1, .95, .88); SOL.data.keyframe_insert("color", frame=F(a))
+        BG.default_value = bg; BG.keyframe_insert("default_value", frame=F(a)); MIXW.default_value = mixf; MIXW.keyframe_insert("default_value", frame=F(a))
+        for o_, v0, v1 in ((CAM, r["p0"], r["p1"]), (FOCO, r["f0"], r["f1"])):
+            o_.location = Vector(v0) + Vector((ox, 0, 0)); o_.keyframe_insert("location", frame=F(a))
+            o_.location = Vector(v1) + Vector((ox, 0, 0)); o_.keyframe_insert("location", frame=max(F(a) + 1, F(b) - 1))
+        if r.get("lente"): CAM.data.lens = r["lente"]; CAM.data.keyframe_insert("lens", frame=F(a))
+        else: CAM.data.lens = 28; CAM.data.keyframe_insert("lens", frame=F(a))
+        continue
     if e == "__final":
         tipo = "rayos"; suelo_y_luces_estudio(g, "#ffd23f", "#ffb020", "rayos"); luzt = "interior"
         items = [dict(n="hombre", mod="saluda", x="")]; FINAL_X = -2.0
@@ -659,11 +673,11 @@ def curvas(idb):
             for strip in layer.strips:
                 for cb in strip.channelbags: out += list(cb.fcurves)
         return out
-for idb in list(bpy.data.objects) + [SOL.data, w.node_tree]:
+for idb in list(bpy.data.objects) + [SOL.data, w.node_tree, CAM.data]:
     for fc in curvas(idb):
         corte = idb in (CAM, FOCO, SOL.data, w.node_tree) or fc.data_path.startswith("hide")
         for k in fc.keyframe_points:
-            if fc.data_path.startswith("hide") or idb in (SOL.data, w.node_tree): k.interpolation = "CONSTANT"
+            if fc.data_path.startswith("hide") or idb in (SOL.data, w.node_tree, CAM.data): k.interpolation = "CONSTANT"
             elif idb in (CAM, FOCO): k.interpolation = "BEZIER"; k.easing = "AUTO"
             else: k.interpolation = "BEZIER"; k.handle_left_type = k.handle_right_type = "AUTO_CLAMPED"
 # cámara: que no se deslice entre escenas (clave constante en el último fotograma de cada escena)
