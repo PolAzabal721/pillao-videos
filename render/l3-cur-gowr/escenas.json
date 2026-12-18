@@ -1,0 +1,11 @@
+[
+ {"ante": "EXPLICANDO VIDEOJUEGOS", "ante2": "GOD OF WAR RAGNARÖK", "t1": "UN", "t2": "IMPOSTOR.", "clip": 4.0, "centro": [0.5, 0.42], "spoiler": true, "etiqueta": "GOD OF WAR RAGNARÖK · SANTA MONICA · 2022"},
+ {"ante": "EL GIRO", "t1": "NO ES", "t2": "TYR.", "spoiler": true, "vis": {"tipo": "giro", "a": "TYR", "sa": "EL DIOS DE LA GUERRA", "b": "ODÍN", "sb": "EL PADRE DE TODO", "sello": "DISFRAZADO"}},
+ {"ante": "LA PISTA", "ante2": "1", "t1": "LA LLAMA", "t2": "FRIGG.", "vis": {"tipo": "tacha", "arriba": "ASÍ LLAMA A FREYA… A VECES", "a": "FREYA", "b": "FRIGG"}},
+ {"ante": "LA PISTA", "ante2": "2", "t1": "LE FALTA", "t2": "UNA TILDE.", "vis": {"tipo": "tilde", "a": "TYR", "sa": "EL QUE RESCATAS", "b": "TÝR", "sb": "EL DE VERDAD"}},
+ {"ante": "LA ESPERA", "t1": "CUATRO", "t2": "AÑOS.", "vis": {"tipo": "linea", "a": "2018", "sa": "GOD OF WAR", "b": "2022", "sb": "RAGNARÖK", "medio": "4 AÑOS"}},
+ {"ante": "LAS VENTAS", "t1": "5,1", "t2": "MILLONES.", "vis": {"tipo": "contador", "hasta": 5.1, "dec": true, "sub": "MILLONES · PRIMERA SEMANA"}},
+ {"ante": "EL RÉCORD", "t1": "EL MÁS", "t2": "RÁPIDO.", "vis": {"tipo": "podio", "arriba": "VENTA MÁS RÁPIDA · EXCLUSIVOS PLAYSTATION", "filas": [["GOD OF WAR RAGNARÖK", 1.0, [232, 176, 74]], ["THE LAST OF US PARTE II", 0.86, [205, 195, 175]]]}},
+ {"ante": "THE GAME AWARDS", "ante2": "2022", "t1": "10", "t2": "NOMINACIONES.", "vis": {"tipo": "iconos", "n": 10, "arriba": "NOMINACIONES · EL QUE MÁS"}},
+ {"ante": "¿Y TÚ?", "t1": "¿TE DISTE", "t2": "CUENTA?", "clip": 54.0, "centro": [0.5, 0.42], "etiqueta": "GOD OF WAR RAGNARÖK · SANTA MONICA · 2022"}
+]

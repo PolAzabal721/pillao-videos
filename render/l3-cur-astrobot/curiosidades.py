@@ -61,6 +61,98 @@ def chip(dr, xy, texto, fn, fondo_=CREMA, tinta=TINTA, pad=(16, 8)):
     dr.rectangle([x, y, x + w + pad[0] * 2, y + fn.size + pad[1] * 2], fill=fondo_); dr.text((x + pad[0], y + pad[1] - 2), texto, font=fn, fill=tinta)
     return w + pad[0] * 2
 
+
+# ---------- visuales para explicar (en vez del clip, o encima) ----------
+ROJO = (226, 74, 58)
+def panel(im, cx, cy, w, h, fondo_=CREMA, rot=0, s=1.0):
+    pa = Image.new("RGBA", (w, h), fondo_ + (255,)); return pa
+def pegar(im, capa, cx, cy, rot=0, s=1.0):
+    if s != 1: capa = capa.resize((max(1, int(capa.width * s)), max(1, int(capa.height * s))), Image.BILINEAR)
+    if rot: capa = capa.rotate(rot, resample=Image.BICUBIC, expand=True)
+    sombra = Image.new("RGBA", capa.size, (0, 0, 0, 0)); sombra.putalpha(capa.getchannel("A").point(lambda v: v // 2)); sombra = sombra.filter(ImageFilter.GaussianBlur(16))
+    im.alpha_composite(sombra, (int(cx - capa.width / 2 + 10), int(cy - capa.height / 2 + 20))); im.alpha_composite(capa, (int(cx - capa.width / 2), int(cy - capa.height / 2)))
+def carta(txt, sub, colfondo, tinta, w=400, h=540):
+    c = Image.new("RGBA", (w, h), colfondo + (255,)); d = ImageDraw.Draw(c)
+    d.rectangle([14, 14, w - 15, h - 15], outline=tinta, width=3)
+    fn = SERIF(120 if len(txt) <= 4 else 96); d.text((w / 2, h / 2 - 20), txt, font=fn, fill=tinta, anchor="mm")
+    d.text((w / 2, h - 70), sub, font=MONO(24), fill=tinta, anchor="mm"); return c
+def vis_giro(im, v, lt, kt):
+    # dos cartas: la izquierda se da la vuelta y pasa de A a B en el momento de la palabra clave
+    u = (lt - kt + .2) / .5; e_ = max(0, min(1, u))
+    a = carta(v["a"], v.get("sa", ""), CREMA, TINTA); b = carta(v["b"], v.get("sb", ""), ORO, TINTA)
+    k = abs(math.cos(e_ * math.pi)); cara = a if e_ < .5 else b
+    cw = max(2, int(cara.width * k)); c = cara.resize((cw, cara.height), Image.BILINEAR)
+    ap = eob(lt / .4); pegar(im, c, W / 2, 830, -2 + 4 * e_, .6 + .4 * ap)
+    if e_ >= 1 and v.get("sello"):
+        se = Image.new("RGBA", (420, 120), (0, 0, 0, 0)); d = ImageDraw.Draw(se); d.rectangle([4, 4, 416, 116], outline=ROJO, width=8); d.text((210, 60), v["sello"], font=MONOB(52), fill=ROJO, anchor="mm")
+        pegar(im, se, W / 2 + 150, 1110, 12, eob((lt - kt - .35) / .25) * 1.0 + .001)
+def vis_tacha(im, v, lt, kt):
+    c = Image.new("RGBA", (900, 520), CREMA + (255,)); d = ImageDraw.Draw(c); d.rectangle([14, 14, 885, 505], outline=TINTA, width=3)
+    d.text((450, 60), v.get("arriba", ""), font=MONO(26), fill=TINTA, anchor="mm")
+    fn = SERIF(130); d.text((450, 200), v["a"], font=fn, fill=TINTA, anchor="mm")
+    u = max(0, min(1, (lt - kt + .1) / .35)); wa = d.textlength(v["a"], font=fn)
+    if u > 0: d.line([(450 - wa / 2 - 20, 205), (450 - wa / 2 - 20 + (wa + 40) * u, 195)], fill=ROJO, width=14)
+    if lt > kt + .25:
+        k = eob((lt - kt - .25) / .3); f2 = SERIF(int(150 * max(.2, k))); d.text((450, 390), v["b"], font=f2, fill=(190, 120, 20), anchor="mm")
+    pegar(im, c, W / 2, 830, 1.5, .6 + .4 * eob(lt / .4))
+def vis_tilde(im, v, lt, kt):
+    c = Image.new("RGBA", (920, 520), CREMA + (255,)); d = ImageDraw.Draw(c); d.rectangle([14, 14, 905, 505], outline=TINTA, width=3)
+    fn = SERIF(150)
+    d.text((225, 250), v["a"], font=fn, fill=TINTA, anchor="mm"); d.text((225, 420), v.get("sa", ""), font=MONO(24), fill=TINTA, anchor="mm")
+    k = eob((lt - kt + .3) / .35)
+    if k > 0:
+        d.text((695, 250), v["b"], font=fn, fill=(190, 120, 20), anchor="mm"); d.text((695, 420), v.get("sb", ""), font=MONO(24), fill=TINTA, anchor="mm")
+        u = max(0, min(1, (lt - kt) / .5))
+        if u > 0: d.arc([655, 95, 765, 185], -90, -90 + 360 * u, fill=ROJO, width=9)
+    d.text((460, 250), "VS", font=MONOB(60), fill=ROJO, anchor="mm")
+    pegar(im, c, W / 2, 830, -1.5, .6 + .4 * eob(lt / .4))
+def vis_linea(im, v, lt, kt):
+    c = Image.new("RGBA", (940, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+    u = max(0, min(1, (lt - .2) / 1.4)); x0, x1, y = 90, 850, 220
+    d.line([(x0, y), (x0 + (x1 - x0) * u, y)], fill=CREMA, width=8)
+    for k_, (x, lab, sub) in enumerate(((x0, v["a"], v.get("sa", "")), (x1, v["b"], v.get("sb", "")))):
+        if k_ == 1 and u < 1: continue
+        d.ellipse([x - 22, y - 22, x + 22, y + 22], fill=ORO if k_ else CREMA); d.text((x, y - 80), lab, font=SERIF(84), fill=ORO if k_ else CREMA, anchor="mm"); d.text((x, y + 70), sub, font=MONO(24), fill=CREMA, anchor="mm")
+    px = x0 + (x1 - x0) * u; d.ellipse([px - 14, y - 14, px + 14, y + 14], fill=ORO)
+    if lt > kt - .1:
+        k = eob((lt - kt + .1) / .3); f = MONOB(int(40 * max(.2, k))); w_ = d.textlength(v["medio"], font=f)
+        d.rectangle([470 - w_ / 2 - 16, y + 120, 470 + w_ / 2 + 16, y + 180], fill=ORO); d.text((470, y + 150), v["medio"], font=f, fill=TINTA, anchor="mm")
+    pegar(im, c, W / 2, 830)
+def vis_contador(im, v, lt, kt):
+    u = eo((lt - kt + .5) / 1.2); val = v["hasta"] * u
+    txt = (f"{val:.1f}".replace(".", ",")) if v.get("dec") else f"{int(round(val))}"
+    c = Image.new("RGBA", (940, 520), CREMA + (255,)); d = ImageDraw.Draw(c); d.rectangle([14, 14, 925, 505], outline=TINTA, width=3)
+    d.text((470, 230), txt, font=SERIF(250), fill=TINTA, anchor="mm"); d.text((470, 400), v["sub"], font=MONOB(34), fill=(190, 120, 20), anchor="mm")
+    pegar(im, c, W / 2, 830, 1.5, .6 + .4 * eob(lt / .4))
+def vis_podio(im, v, lt, kt):
+    c = Image.new("RGBA", (940, 520), CREMA + (255,)); d = ImageDraw.Draw(c); d.rectangle([14, 14, 925, 505], outline=TINTA, width=3)
+    d.text((470, 60), v.get("arriba", ""), font=MONO(24), fill=TINTA, anchor="mm")
+    for k_, (nom, largo, colr) in enumerate(v["filas"]):
+        u = eo((lt - .2 - k_ * .35) / .8); y = 150 + k_ * 160
+        d.text((50, y), f"{k_ + 1}º", font=SERIF(70), fill=TINTA, anchor="lm")
+        d.rectangle([150, y - 38, 150 + 720 * largo * u, y + 38], fill=tuple(colr))
+        if u > .6: d.text((170, y), nom, font=MONOB(28), fill=TINTA if k_ else TINTA, anchor="lm")
+    pegar(im, c, W / 2, 830, -1.2, .6 + .4 * eob(lt / .4))
+def vis_iconos(im, v, lt, kt):
+    c = Image.new("RGBA", (940, 520), CREMA + (255,)); d = ImageDraw.Draw(c); d.rectangle([14, 14, 925, 505], outline=TINTA, width=3)
+    n = v["n"]; d.text((470, 60), v.get("arriba", ""), font=MONO(24), fill=TINTA, anchor="mm")
+    for k_ in range(n):
+        x = 130 + (k_ % 5) * 170; y = 190 + (k_ // 5) * 170; on = lt >= kt - .6 + k_ * .12
+        d.rectangle([x - 60, y - 60, x + 60, y + 60], fill=ORO if on else (225, 212, 188), outline=TINTA, width=3)
+        if on: d.text((x, y), str(k_ + 1), font=SERIF(64), fill=TINTA, anchor="mm")
+    pegar(im, c, W / 2, 830, 1.2, .6 + .4 * eob(lt / .4))
+VIS = {"giro": vis_giro, "tacha": vis_tacha, "tilde": vis_tilde, "linea": vis_linea, "contador": vis_contador, "podio": vis_podio, "iconos": vis_iconos}
+def flecha(im, a, b, u):
+    dr = ImageDraw.Draw(im); x0, y0 = a; x1, y1 = b; x1_ = x0 + (x1 - x0) * u; y1_ = y0 + (y1 - y0) * u
+    for k in range(0, 40):
+        if k % 2 == 0: continue
+        t0, t1 = k / 40, (k + 1) / 40
+        if t0 > u: break
+        dr.line([(x0 + (x1 - x0) * t0, y0 + (y1 - y0) * t0), (x0 + (x1 - x0) * min(t1, u), y0 + (y1 - y0) * min(t1, u))], fill=ORO, width=7)
+    if u >= 1:
+        ang = math.atan2(y1 - y0, x1 - x0)
+        for s_ in (-1, 1): dr.line([(x1, y1), (x1 - 34 * math.cos(ang + s_ * .5), y1 - 34 * math.sin(ang + s_ * .5))], fill=ORO, width=8)
+
 def trozos(ws):
     out, cur = [], []
     for k, x in enumerate(ws):
@@ -76,6 +168,9 @@ def frame(n):
         if u > .3: dr.text((W / 2, 1120), "pillaojuegos.com", font=SANS(46), fill=CREMA, anchor="mm")
         return im
     i = max(k for k, f in enumerate(fr) if f["t0"] - .22 <= t or k == 0); f = fr[i]; e = ESC[i]; lt = t - f["t0"]
+    kt = next((w_[1] for w_ in f["w"] if w_[3]), f["d"] * .4)
+    if e.get("vis"):
+        VIS[e["vis"]["tipo"]](im, e["vis"], lt, kt); dr = ImageDraw.Draw(im); return titulo_y_subs(im, dr, f, e, lt, i)
     # clip
     a_ = eob((lt + .22) / .45); rot = e.get("giro", (-1.5 if i % 2 else 1.5)); cw = 960; chh = int(cw * 9 / 16)
     src = clip_frame(e["clip"] + max(0, lt + .22) * e.get("vel", 1.0))
@@ -97,6 +192,11 @@ def frame(n):
         w_ = max(dr.textlength(n1, font=fn1), dr.textlength(n2, font=fn2)) + 32
         dr.rectangle([x, y, x + w_, y + 80], fill=(28, 18, 13)); dr.rectangle([x, y, x + 5, y + 80], fill=(230, 90, 60))
         dr.text((x + 18, y + 8), n1, font=fn1, fill=(230, 90, 60)); dr.text((x + 18, y + 34), n2, font=fn2, fill=CREMA)
+    if e.get("flecha") and lt > e["flecha"][2]:
+        fa = e["flecha"]; flecha(im, (fa[0][0], fa[0][1]), (fa[1][0], fa[1][1]), min(1, (lt - fa[2]) / .5)); dr = ImageDraw.Draw(im)
+    return titulo_y_subs(im, dr, f, e, lt, i)
+
+def titulo_y_subs(im, dr, f, e, lt, i):
     # antetítulo y título
     fk = MONO(27); k1 = e.get("ante", "EXPLICANDO VIDEOJUEGOS"); dr.text((90, 168), k1, font=fk, fill=CREMA)
     if e.get("ante2"): dr.text((90 + dr.textlength(k1 + " · ", font=fk), 168), e["ante2"], font=fk, fill=ORO); dr.text((90 + dr.textlength(k1, font=fk), 168), " · ", font=fk, fill=CREMA)
@@ -120,6 +220,8 @@ def frame(n):
             dicho = lt >= w_[1] - .02; col_ = ORO if (w_[3] or (dicho and lt < w_[2] + .05 and False)) else CREMA if dicho else (150, 140, 125)
             if w_[3] and not dicho: col_ = (170, 130, 70)
             dr.text((x, y), w_[0], font=fn, fill=col_, stroke_width=6, stroke_fill=(8, 5, 4)); x += an[k] + esp
+    if e.get("spoiler") and lt < f["d"]:
+        chip(dr, (W - 90 - 230, 485), "¡SPOILER!", MONOB(30), ROJO, (255, 255, 255))
     return im
 
 for n in range(N):
