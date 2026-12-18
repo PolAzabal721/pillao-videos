@@ -15,6 +15,12 @@ jobs:
           [ -n "$K" ] || { echo "Falta ELEVENLABS_API_KEY"; exit 1; }
           c=$(curl -s -o r.json -w "%{http_code}" -H "xi-api-key: $K" https://api.elevenlabs.io/v1/user/subscription)
           echo "ElevenLabs: HTTP $c"; [ "$c" = 200 ] || head -c 400 r.json; echo; [ "$c" = 200 ] && jq -r '"Plan: \(.tier) · caracteres usados \(.character_count) de \(.character_limit)"' r.json; [ "$c" = 200 ]
+      - name: Voces de ElevenLabs (sin gastar)
+        if: always()
+        env: { K: "${{ secrets.ELEVENLABS_API_KEY }}" }
+        run: |
+          echo "== Voces de la cuenta"; curl -s -H "xi-api-key: $K" "https://api.elevenlabs.io/v2/voices?page_size=100" | jq -r '.voices[] | "\(.name) | \(.category) | \(.labels.gender // "") \(.labels.age // "") \(.labels.accent // "") \(.labels.language // "") | \(.voice_id)"'
+          echo "== Biblioteca en español (más usadas)"; curl -s -H "xi-api-key: $K" "https://api.elevenlabs.io/v1/shared-voices?language=es&page_size=40&sort=usage_character_count_1y" | jq -r '.voices[] | "\(.name) | \(.gender) \(.age) \(.accent) | \(.use_case // "") | \(.public_owner_id) \(.voice_id)"'
       - name: Kaggle
         if: always()
         env:
