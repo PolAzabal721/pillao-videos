@@ -6,14 +6,29 @@ const K = process.env.ELEVENLABS_API_KEY, NOM = (process.env.VOZ_NOMBRE || "Marc
 if (existsSync("voz.js") && /window\.VOZ/.test(readFileSync("voz.js", "utf8")) && process.env.REHACER !== "1") { console.log("ya tiene voz"); process.exit(0); }
 const window = {}; eval(readFileSync("datos.js", "utf8")); const D = window.DATOS;
 const j = async (u) => { const r = await fetch("https://api.elevenlabs.io" + u, { headers: H }); if (!r.ok) throw new Error(u + " " + r.status + " " + (await r.text()).slice(0, 200)); return r.json(); };
-let voz = null;
-try { const v = await j("/v2/voices?page_size=100&search=" + encodeURIComponent(NOM.split(" ")[0])); voz = (v.voices || []).find(x => x.name.toLowerCase().includes(NOM)) || (v.voices || [])[0]; } catch (e) { console.log("voces:", e.message); }
-if (!voz) throw new Error("No encuentro la voz " + NOM);
-console.log("voz:", voz.name);
+// Cada frase puede llevar su propia voz («voz»: nombre de la voz de la cuenta o id); si no, la de Marcos
+const VOCES = {};
+async function buscaVoz(nom) {
+  nom = (nom || NOM).toLowerCase(); if (VOCES[nom]) return VOCES[nom];
+  let v = null;
+  try { const r = await j("/v2/voices?page_size=100&search=" + encodeURIComponent(nom.split(" ")[0])); v = (r.voices || []).find(x => x.name.toLowerCase().includes(nom) || x.voice_id.toLowerCase() === nom) || null; } catch (e) { console.log("voces:", e.message); }
+  // «lib:<public_owner_id>:<voice_id>:<Nombre>» = voz de la biblioteca: se añade a la cuenta la primera vez
+  if (!v && nom.startsWith("lib:")) {
+    const p = nom.split(":"); const nombre = p.slice(3).join(":") || p[2];
+    const r = await j("/v2/voices?page_size=100&search=" + encodeURIComponent(nombre.split(" ")[0])).catch(() => ({}));
+    v = (r.voices || []).find(x => x.name.toLowerCase().includes(nombre.toLowerCase())) || null;
+    if (!v) { const rr = await fetch(`https://api.elevenlabs.io/v1/voices/add/${p[1]}/${p[2]}`, { method: "POST", headers: { ...H, "content-type": "application/json" }, body: JSON.stringify({ new_name: nombre }) });
+      const t = await rr.text(); console.log("añadir voz", nombre, rr.status, t.slice(0, 160)); const id = (JSON.parse(t || "{}").voice_id) || p[2]; v = { voice_id: id, name: nombre }; }
+  }
+  if (!v && /^[a-z0-9]{15,}$/i.test(nom)) v = { voice_id: nom, name: nom };
+  if (!v) throw new Error("No encuentro la voz " + nom);
+  console.log("voz:", v.name); VOCES[nom] = v; return v;
+}
+let voz = await buscaVoz(NOM);
 const modelos = [process.env.VOZ_MODELO || "eleven_multilingual_v2", "eleven_multilingual_v2"];
 mkdirSync("voz", { recursive: true }); const out = [];
 for (let i = 0; i < D.frases.length; i++) {
-  const texto = D.frases[i].f.replace(/\*/g, ""); let r, data = null;
+  const texto = D.frases[i].f.replace(/\*/g, ""); let r, data = null; voz = await buscaVoz(D.frases[i].voz || NOM);
   for (const modelo of modelos) {
     for (let n = 0; n < 30; n++) {
       r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voz.voice_id}/with-timestamps?output_format=mp3_44100_128`, { method: "POST", headers: { ...H, "content-type": "application/json" },
