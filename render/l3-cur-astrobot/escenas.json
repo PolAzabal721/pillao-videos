@@ -1,0 +1,11 @@
+[
+ {"ante": "EXPLICANDO VIDEOJUEGOS", "ante2": "ASTRO BOT", "t1": "NACIÓ COMO", "t2": "UNA DEMO.", "clip": 2.0},
+ {"ante": "EL ESTUDIO", "t1": "ASOBI", "t2": "= JUGAR.", "clip": 14.0, "nota": ["TEAM ASOBI", "TOKIO · JAPÓN"]},
+ {"ante": "EL ORIGEN", "ante2": "2013", "t1": "ROBOTS EN", "t2": "TU SALÓN.", "clip": 18.0, "nota": ["PRIMER JUEGO", "THE PLAYROOM · PS4"]},
+ {"ante": "PS5", "ante2": "2020", "t1": "GRATIS EN", "t2": "CADA PS5.", "clip": 49.0, "nota": ["ASTRO'S PLAYROOM", "PREINSTALADO"]},
+ {"ante": "LA NAVE", "t1": "ES UN", "t2": "MANDO.", "clip": 6.0, "centro": [0.5, 0.45], "nota": ["DUAL SPEEDER", "FORMA: DUALSENSE"]},
+ {"ante": "EL EQUIPO", "t1": "60 PERSONAS.", "t2": "3 AÑOS.", "clip": 56.0},
+ {"ante": "THE GAME AWARDS", "ante2": "2024", "t1": "JUEGO", "t2": "DEL AÑO.", "clip": 62.0},
+ {"ante": "LOS PREMIOS", "t1": "+100", "t2": "PREMIOS GOTY.", "clip": 76.0},
+ {"ante": "¿Y TÚ?", "t1": "¿LO HAS", "t2": "JUGADO?", "clip": 84.0}
+]
