@@ -9,12 +9,12 @@ const j = async (u) => { const r = await fetch("https://api.elevenlabs.io" + u, 
 // Cada frase puede llevar su propia voz («voz»: nombre de la voz de la cuenta o id); si no, la de Marcos
 const VOCES = {};
 async function buscaVoz(nom) {
-  nom = (nom || NOM).toLowerCase(); if (VOCES[nom]) return VOCES[nom];
+  const crudo = nom || NOM; nom = crudo.toLowerCase(); if (VOCES[nom]) return VOCES[nom];
   let v = null;
   try { const r = await j("/v2/voices?page_size=100&search=" + encodeURIComponent(nom.split(" ")[0])); v = (r.voices || []).find(x => x.name.toLowerCase().includes(nom) || x.voice_id.toLowerCase() === nom) || null; } catch (e) { console.log("voces:", e.message); }
   // «lib:<public_owner_id>:<voice_id>:<Nombre>» = voz de la biblioteca: se añade a la cuenta la primera vez
   if (!v && nom.startsWith("lib:")) {
-    const p = nom.split(":"); const nombre = p.slice(3).join(":") || p[2];
+    const p = crudo.split(":"); const nombre = p.slice(3).join(":") || p[2];
     const r = await j("/v2/voices?page_size=100&search=" + encodeURIComponent(nombre.split(" ")[0])).catch(() => ({}));
     v = (r.voices || []).find(x => x.name.toLowerCase().includes(nombre.toLowerCase())) || null;
     if (!v) { const rr = await fetch(`https://api.elevenlabs.io/v1/voices/add/${p[1]}/${p[2]}`, { method: "POST", headers: { ...H, "content-type": "application/json" }, body: JSON.stringify({ new_name: nombre }) });
