@@ -203,7 +203,9 @@ def titulo_y_subs(im, dr, f, e, lt, i):
     for li, (txt, colr) in enumerate(((e["t1"], CREMA), (e["t2"], ORO))):
         k = eo((lt + .1 - li * .12) / .35)
         if k <= 0: continue
-        fn = SERIF(118); y = 228 + li * 128 + (1 - k) * 40
+        tam = 118
+        while tam > 60 and ImageDraw.Draw(im).textlength(txt, font=SERIF(tam)) > W - 180: tam -= 6
+        fn = SERIF(tam); y = 228 + li * 128 + (1 - k) * 40
         capa = Image.new("RGBA", (W, 200), (0, 0, 0, 0)); dc = ImageDraw.Draw(capa)
         dc.text((94, 6), txt, font=fn, fill=(0, 0, 0, 170)); dc.text((88, 0), txt, font=fn, fill=colr + (255,))
         if k < 1: capa.putalpha(capa.getchannel("A").point(lambda v: int(v * k)))
