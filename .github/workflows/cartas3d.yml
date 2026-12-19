@@ -39,7 +39,7 @@ jobs:
           echo "m=$(echo "$L" | tr ',' '\n' | grep -E '^c3-[0-9]+$' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
           echo "$L"
       - name: Voces
-        if: inputs.voz != false
+        if: github.event_name == 'push' || inputs.voz
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           VOZ_NOMBRE: "Marcos The Agent"
@@ -50,7 +50,7 @@ jobs:
           for P in $(echo "$M" | jq -r '.[]'); do (cd "render/$P" && node ../_lote3/voces.mjs) || echo "::error::FALLA la voz de $P"; done
           curl -s -H "xi-api-key: $ELEVENLABS_API_KEY" https://api.elevenlabs.io/v1/user/subscription | jq -r '"Después: \(.character_count) de \(.character_limit)"' || true
       - name: Guardar las voces
-        if: inputs.voz != false
+        if: github.event_name == 'push' || inputs.voz
         run: |
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
           git add render/c3-*/voz render/c3-*/voz.js 2>/dev/null || true
