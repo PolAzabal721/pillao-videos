@@ -2,6 +2,8 @@ name: Cartas 3D - historias
 # Historias de Pillao Cartas en 3D (render/c3-*): voz de Marcos (ElevenLabs, solo las que no la tienen), grabación en paralelo
 # (una máquina por vídeo) y zip con los vídeos y sus textos en la publicación «cartas3d-historias».
 on:
+  push:
+    branches: [cartas3d-temporal]
   workflow_dispatch:
     inputs:
       proyectos:
@@ -31,13 +33,13 @@ jobs:
           node-version: 22
       - id: l
         env:
-          LISTA: ${{ inputs.proyectos }}
+          LISTA: ${{ inputs.proyectos || 'todos' }}
         run: |
           L="$LISTA"; [ "$L" = "todos" ] && L=$(ls -d render/c3-[0-9]* | xargs -n1 basename | tr '\n' ',')
           echo "m=$(echo "$L" | tr ',' '\n' | grep -E '^c3-[0-9]+$' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
           echo "$L"
       - name: Voces
-        if: inputs.voz
+        if: inputs.voz != false
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           VOZ_NOMBRE: "Marcos The Agent"
@@ -48,11 +50,11 @@ jobs:
           for P in $(echo "$M" | jq -r '.[]'); do (cd "render/$P" && node ../_lote3/voces.mjs) || echo "::error::FALLA la voz de $P"; done
           curl -s -H "xi-api-key: $ELEVENLABS_API_KEY" https://api.elevenlabs.io/v1/user/subscription | jq -r '"Después: \(.character_count) de \(.character_limit)"' || true
       - name: Guardar las voces
-        if: inputs.voz
+        if: inputs.voz != false
         run: |
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
           git add render/c3-*/voz render/c3-*/voz.js 2>/dev/null || true
-          git diff --cached --quiet || (git commit -qm "Cartas 3D: voces" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done)
+          git diff --cached --quiet || (git commit -qm "Cartas 3D: voces [skip ci]" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done)
   grabar:
     needs: voz
     runs-on: ubuntu-latest
