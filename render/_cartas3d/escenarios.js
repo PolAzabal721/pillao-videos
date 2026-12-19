@@ -8,8 +8,8 @@ function suelo(c, color, o = {}) { const p = c.plano(o.w || 30, o.d || 30, color
 function pared(c, color, x, z, w, h, ry = 0) { const p = c.caja(w, h, .2, color, { sombra: false }); c.en(p, x, h / 2, z, ry); return p; }
 function sala(c, o) {
   suelo(c, o.suelo, { w: o.w || 14, d: o.d || 14 });
-  pared(c, o.pared, 0, o.fondo ?? -3.2, o.w || 14, o.h || 6);
-  if (o.lados !== false) { pared(c, o.pared2 ?? o.pared, -(o.w || 14) / 2 + .3, 2, 12, o.h || 6, Math.PI / 2); pared(c, o.pared2 ?? o.pared, (o.w || 14) / 2 - .3, 2, 12, o.h || 6, Math.PI / 2); }
+  pared(c, o.pared, 0, o.fondo ?? -3.2, o.w || 14, o.h || 11);
+  if (o.lados !== false) { pared(c, o.pared2 ?? o.pared, -(o.w || 14) / 2 + .3, 2, 12, o.h || 11, Math.PI / 2); pared(c, o.pared2 ?? o.pared, (o.w || 14) / 2 - .3, 2, 12, o.h || 11, Math.PI / 2); }
   if (o.zocalo) { const z = c.caja(o.w || 14, .3, .25, o.zocalo, { sombra: false }); c.en(z, 0, .15, (o.fondo ?? -3.2) + .05); }
 }
 function mesa(c, x, z, w, d, h, color, o = {}) {
@@ -263,8 +263,8 @@ export const ESCENARIOS = {
     for (const z of [-2.8, -3.8]) { const v = c.caja(30, .1, .15, 0x6c757d); c.en(v, 0, .05, z); }
     const tren = new c.THREE.Group(); const cu = c.caja(12, 2.6, 2.6, 0xe63946, { r: .2, borde: .012 }); cu.position.y = 1.7; tren.add(cu); for (let i = 0; i < 6; i++) { const v = c.plano(1.2, .8, 0xcaf0f8, { emis: 0x90e0ef, ei: .5 }); v.position.set(-5 + i * 2, 2.2, 1.31); tren.add(v); } const fr = c.caja(12.02, .25, 2.62, 0xffffff); fr.position.y = 1.2; tren.add(fr); c.en(tren, -1.5, 0, -3.3);
     for (const s of [-1, 1]) { const col = c.cil(.15, .15, 4, 0x343a40); c.en(col, s * 3.4, 2.6, .2); }
-    const techo = c.caja(30, .2, 5, 0x343a40, { sombra: false }); c.en(techo, 0, 4.6, .5);
-    const reloj = c.cil(.4, .4, .1, 0xffffff, { borde: .02 }); reloj.rotation.x = Math.PI / 2; c.en(reloj, 0, 3.8, -.3);
+    const techo = c.caja(30, .2, 5, 0xced4da, { sombra: false }); c.en(techo, 0, 5.4, .5);
+    const reloj = c.cil(.4, .4, .1, 0xffffff, { borde: .02 }); reloj.rotation.x = Math.PI / 2; c.en(reloj, -3.4, 3.9, -1.2);
     const banco = c.caja(1.8, .45, .5, 0x2b2d42, { r: .05 }); c.en(banco, 2.4, .85, 1.6);
     return { prota: { x: -.3, y: .6, z: .7 }, npc: { x: 1.6, y: .6, z: .2, ry: -.5 }, mesa: { x: 2.4, y: 1.08, z: 1.6 }, luz: { cielo: 0xe0e1dd, suelo: 0x495057, hemi: 1.5, sol: 0xfff3e0, fuerza: 2.2, dir: [5, 10, 7], fondo: 0xa9d6e5 }, tick: (t, idx) => { tren.position.x = -1.5 + (idx === 0 ? 0 : 0); } };
   },
