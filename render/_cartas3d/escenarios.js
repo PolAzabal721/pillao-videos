@@ -226,12 +226,12 @@ export const ESCENARIOS = {
     suelo(c, 0xd4a373, { w: 20, d: 20 });
     for (let i = -3; i <= 3; i++) { const l = c.caja(.06, .01, 20, 0xffffff, { sombra: false }); c.en(l, i * 3, .006, 0); }
     const circ = new c.THREE.Mesh(new c.THREE.RingGeometry(1.6, 1.68, 48), c.mat(0xffffff)); circ.rotation.x = -Math.PI / 2; c.en(circ, 0, .008, .5);
-    pared(c, 0xcad2c5, 0, -4, 20, 7);
+    pared(c, 0xcad2c5, 0, -4, 20, 12);
     for (let f = 0; f < 4; f++) { const g = c.caja(14, .35, .7, 0x7f8c8d); c.en(g, 0, .2 + f * .45, -3.4 + f * -.0, 0); g.position.z = -3.6 + f * .0; g.position.y = .2 + f * .45; g.scale.z = 1; }
     const tablero = c.caja(1.8, 1.1, .08, 0xffffff, { borde: .015 }); c.en(tablero, 0, 4.2, -3.8); const aro = new c.THREE.Mesh(new c.THREE.TorusGeometry(.3, .03, 8, 24), c.mat(0xff6b35)); aro.rotation.x = Math.PI / 2; c.en(aro, 0, 3.75, -3.45);
     texto2(c, "TORNEO", -3.6, 3.2, -3.85, { w: 2.4, h: .6, fondo: "#ffbe0b", color: "#1a1222" });
     for (let i = 0; i < 3; i++) mesa(c, -3 + i * 3, -1.4, 1.6, .9, .8, 0x2b2d42, { mantel: 0x2d6a4f });
-    return { prota: { x: -.2, z: .4 }, npc: { x: 1.6, z: -.5, ry: -.5 }, mesa: { x: 0, y: .92, z: -1.4 }, luz: { cielo: 0xfff8e7, suelo: 0xd4a373, hemi: 1.6, sol: 0xffffff, fuerza: 2.0, dir: [2, 12, 4] } };
+    return { prota: { x: -.2, z: .4 }, npc: { x: 1.6, z: -.5, ry: -.5 }, mesa: { x: 0, y: .92, z: -1.4 }, luz: { cielo: 0xfff8e7, suelo: 0xd4a373, hemi: 1.6, sol: 0xffffff, fuerza: 2.0, dir: [2, 12, 4], fondo: 0xcad2c5 } };
   },
   // 18. Calle con camión de mudanza
   mudanza(c) {
