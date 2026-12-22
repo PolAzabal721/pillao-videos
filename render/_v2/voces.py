@@ -13,14 +13,15 @@ def pide(ruta, cuerpo):
             if e.code == 429 or e.code >= 500: time.sleep(6); continue
             return None
 os.makedirs(P + "/voz", exist_ok=True); os.makedirs(P + "/son", exist_ok=True)
-G = json.load(open(P + "/guion.json")); out = json.load(open(P + "/voz.json")) if os.path.exists(P + "/voz.json") else {}
+G = json.load(open(P + "/guion.json")); ID.update(G.get("voces", {}))   # "voces" del guion: otras voces para este vídeo
+out = json.load(open(P + "/voz.json")) if os.path.exists(P + "/voz.json") else {}
 for i, f in enumerate(G["frases"]):
     clave = f["v"] + "|" + f["tono"] + "|" + f["f"]; mp3 = f"{P}/voz/{i:02d}.mp3"
     if os.path.exists(mp3) and out.get(str(i), {}).get("clave") == clave: continue
     limpio = f["f"].replace("*", ""); d = None
     for m in ("eleven_v4", "eleven_v3", "eleven_multilingual_v2"):
         txt = (f["tono"] + " " + limpio).strip() if m != "eleven_multilingual_v2" else limpio
-        est, sty = AJ[f["v"]]; est = min((0, .5, 1), key=lambda x: abs(x - est)) if m == "eleven_v3" else est
+        est, sty = AJ.get(f["v"], (.4, .4)); est = min((0, .5, 1), key=lambda x: abs(x - est)) if m == "eleven_v3" else est
         r = pide(f"/v1/text-to-speech/{ID[f['v']]}/with-timestamps?output_format=mp3_44100_128", {"text": txt, "model_id": m, "language_code": "es", "voice_settings": {"stability": est, "similarity_boost": .8, "style": sty, "use_speaker_boost": True}})
         if r: d = json.loads(r); break
     if not d: raise SystemExit("sin voz en " + str(i))

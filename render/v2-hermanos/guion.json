@@ -1,0 +1,119 @@
+{
+ "id": "v2-hermanos",
+ "gancho": "DOS HERMANOS… Y UNA WEB",
+ "juego": {
+  "cierre": "pillaojuegos.com",
+  "titulo": "Pillao Juegos"
+ },
+ "voces": {
+  "N": "HMCmDsbKeaSZp5LMOYKR",
+  "P": "HMCmDsbKeaSZp5LMOYKR",
+  "J": "eEyWolF7iBpMA65GbtAm"
+ },
+ "ritmo": {
+  "N": 1.1,
+  "P": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "2": 0.2,
+  "8": 0.2,
+  "9": 0.3,
+  "10": 0.35,
+  "12": 0.3,
+  "14": 0.2
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Somos dos hermanos, una web de videojuegos… y casi *nadie* nos conoce.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "P",
+   "f": "Yo soy Pol. Y ese de ahí… es mi hermano Javi.",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "J",
+   "f": "¡Buenas!",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "N",
+   "f": "Desde pequeños, los videojuegos son *lo nuestro*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Pero siempre pasa lo mismo. Quieres un juego… y cuesta *un ojo de la cara*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Así que hicimos una web. Buscas un juego, y te dice dónde está *más barato*.",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "Mira en más de *cuarenta tiendas*. Nuevo, digital y de segunda mano.",
+   "tono": ""
+  },
+  {
+   "v": "P",
+   "f": "Yo hago la web, los precios, arreglo los fallos, que no se caiga…",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "Y yo, que se entere *todo el mundo*.",
+   "tono": "[mischievous]"
+  },
+  {
+   "v": "N",
+   "f": "Javi lleva el marketing y las redes. Yo… *todo lo demás*.",
+   "tono": ""
+  },
+  {
+   "v": "P",
+   "f": "Todo. Lo demás.",
+   "tono": "[tired]"
+  },
+  {
+   "v": "N",
+   "f": "No somos una gran empresa. Somos dos hermanos, haciendo *lo que podemos*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "P",
+   "f": "¿Nos haremos ricos? Pues… no creo.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Lo que queremos es ayudar a gente como nosotros. Que nadie pague *de más* por jugar.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "P",
+   "f": "Y para eso… nos vendría genial *tu ayuda*.",
+   "tono": "[sincere]"
+  },
+  {
+   "v": "J",
+   "f": "¡Un me gusta, un comentario, compartirlo… lo que sea!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "P",
+   "f": "De verdad. A ti te cuesta un segundo. A nosotros nos *cambia el día*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Somos Pol y Javi. Y esto… es *Pillao Juegos*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}
