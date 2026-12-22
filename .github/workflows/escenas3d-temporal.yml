@@ -10,6 +10,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
+      max-parallel: 8
       matrix:
         escena: [pulpo, carbon, fabada, desayuno, arroz, fideua, tapas, barbero, barra, pienso, seda, cocina, piso, mueble, terraza, mesa]
         parte: [0, 1, 2, 3]
@@ -23,7 +24,7 @@ jobs:
           VIRTUAL_ENV="$HOME/venv" uv pip install -q bpy==5.3.1 pillow
           echo "$HOME/venv/bin" >> "$GITHUB_PATH"
       - name: Render
-        env: { ANCHO: "1600", ALTO: "900", N: "90", DE: "4", MUESTRAS: "26", HILOS: "4", PARTE: "${{ matrix.parte }}", E: "${{ matrix.escena }}" }
+        env: { ANCHO: "1440", ALTO: "810", N: "90", DE: "4", MUESTRAS: "26", HILOS: "4", PARTE: "${{ matrix.parte }}", E: "${{ matrix.escena }}" }
         run: |
           cd render/escenas3d; S=$E; [ "$E" = fideua ] && { S=arroz; export MODO=fideua; }
           python3 esc/$S.py 2>&1 | grep -E "LISTO|Error|line" || true
