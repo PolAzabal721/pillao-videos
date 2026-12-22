@@ -1,0 +1,75 @@
+# Vídeos de bloques v2: guía completa (22-dic-2026)
+
+Estilo aprobado por Pol el 22-dic («quiero todos los vídeos con la misma animación, voces y formato»). **Vídeo de referencia: `render/v2-hl2`** (Half-Life 2,
+publicación `v2-piloto`). Todo vídeo nuevo se hace igual que ese. El estilo anterior (`render/_bloques` y `_lote3`) queda solo como archivo: no usarlo.
+
+## 1. Qué tiene que tener SIEMPRE un vídeo
+1. **Vertical 1080×1920, 30 fps, 45–65 s**, sonido estéreo a −14 LUFS que dura lo mismo que la imagen.
+2. **Gancho en los 2 primeros segundos**: imagen fuerte (el momento más loco de la historia, adelantado) y rótulo de dos líneas arriba (blanca y amarilla) hasta 2,7 s.
+3. **Historia real, comprobada en internet antes de grabar la voz** (2 fuentes). Muchos guiones de `_lote3` tienen errores: se reescriben, no se copian.
+   (Ej.: el de Half-Life 2 decía que lo detuvieron yendo al avión; fue en su casa. Y que lo colgó él; él siempre dijo que lo filtró otro.) Lo dudoso se quita o se dice «según él».
+4. **Orden**: gancho → contexto en una frase → algo pasa → se complica → diálogo con gracia → giro → consecuencia → «¿y el juego?» → precio.
+   Frases cortas habladas (6–16 palabras), 14–18 frases, unos 850–950 caracteres. **Al menos 3 frases las dicen los personajes**, no el narrador. Una broma final.
+5. **Sin personas reales con nombre** ni diálogos atribuidos a ellas: «un hacker», «el jefe», «el creador». Los diálogos son una dramatización evidente.
+6. **Personajes, carteles y juegos de fondo inventados.** Del juego real solo sale su carátula al final. Nada de imitar personajes ni logos de marcas.
+7. **Un plano distinto cada 1,5–4 s** (22–26 planos), mínimo **5 decorados** por vídeo y no repetir la misma escena estrella en dos vídeos seguidos.
+8. **Nunca**: plano vacío, personaje quieto, emoji pegado, bocadillos de texto, temblor de cámara, fondo liso, subtítulos que se pisan, abrir con un precio.
+9. **Final**: la caja del juego con su carátula girando, confeti, precio de HOY (mirar la ficha en pillaojuegos.com), «en <tienda> · visto el dd/mm» y pillaojuegos.com.
+   La última frase compara el precio con algo («menos que un café») y tiene que ser verdad.
+
+## 2. Voces (ElevenLabs)
+- Modelo **eleven_v4** (respaldo automático: eleven_v3 y eleven_multilingual_v2). `language_code: es`. Lo hace `voces.py`.
+- Voces peninsulares: **N** narrador = David Martin; **H** protagonista joven = Johnny; **J** jefe o persona mayor = Carmelo. Para una mujer: Lydia. Los identificadores están en `voces.py` (`ID`);
+  otra voz = otra letra en `ID` y en `AJ` (estabilidad y estilo).
+- Cada frase lleva su **tono** entre corchetes en inglés: `[whispers]`, `[shouting]`, `[nervous]`, `[friendly]`, `[scared]`, `[dramatic]`, `[mysterious]`, `[amused]`, `[warm]`, `[cheerful]`… No se lee en voz alta.
+- **Ritmo**: narrador ×1,15; personajes ×1,08 (`"ritmo"` del guion). `preparar.py` recorta los silencios.
+- Los años y números difíciles se escriben con letras («dos mil tres»). `*así*` marca la palabra clave (etiqueta roja en el subtítulo).
+- **Gasto**: ~930 caracteres por vídeo más los sonidos. El plan no permite pasarse. Mirar el cupo con el flujo «ElevenLabs: voces, modelos y cupo». Lo ya grabado no se vuelve a pagar.
+- Orden: primero el guion definitivo y comprobado; después la voz. No grabar pruebas.
+
+## 3. Sonido
+- `sonidos.json`: efectos propios del vídeo, creados con ElevenLabs («descripción en inglés», segundos). Unos 15. Los que valgan para otros vídeos se copian de `v2-hl2/son`.
+- `sonido.py`: `EFECTOS` (tiempo, archivo, volumen), `AMBIENTES` y `MUSICA` (desde, hasta, archivo, volumen). Los tiempos salen de la voz: `TT[i]` = inicio de la frase i; `pal(i, n)` = momento de la palabra n.
+- Reglas: ambiente en cada decorado (0,25–0,45), un efecto en cada corte y en cada acción, **música por tramos** (3–7 cambios según lo que se cuenta; volumen 0,22–0,34). La música y los efectos bajan solos al hablar.
+- Música en `render/_lote3/musica`; efectos comunes en `render/_comun/sfx2`.
+
+## 4. Archivos de un vídeo (`render/v2-<nombre>/`)
+| Archivo | Qué es |
+|---|---|
+| `guion.json` | id, gancho («PARTE 1… PARTE 2»), juego (titulo, id, img, precio, tienda, fecha), ritmo, pausas por frase, cola y frases {v, f, tono} |
+| `sonidos.json` / `sonido.py` | efectos que hay que crear / cuándo suena cada cosa |
+| `escenas.py` | decorados, personajes, qué hace cada uno y planos de cámara |
+| `render.json` | {"res", "muestras", "publicacion"}: al subirlo se lanza el render |
+| `voz/`, `voz.json`, `son/` | los crea el flujo de voces (se guardan en el repo) |
+
+## 5. Pasos
+1. Rama `bloques-v2`. Crear la carpeta con `guion.json` y `sonidos.json` y subirlos → el flujo «Bloques v2: voces y sonidos» graba y los guarda. `git pull`.
+2. `python3 render/_v2/preparar.py render/v2-X` → `plan.json` (tiempos, volumen de la voz por fotograma) y `tex/` (texturas, pantallas y carteles; los nuevos se añaden ahí).
+3. Escribir `escenas.py` (partir del de `v2-hl2`).
+4. **Ver un fotograma de cada plano antes de renderizar nada entero**: `RES=33 MUESTRAS=12 SALIDA=fot blender -b -P render/_v2/motor.py -- render/v2-X 20,85,140…` (~6 s por fotograma) y mirarlos todos juntos.
+5. Subir `render.json` con res 40 y muestras 10 → borrador completo en ~30 min. Mirar una hoja de fotogramas y comprobar que audio y vídeo duran igual.
+6. Corregir y subir `render.json` con **res 100 y muestras 16** → final. Sale en la publicación del repo. Máquinas de GitHub, gratis (repositorio público).
+7. Apuntarlo en BITACORA-VIDEOS.md (repo GameCheaper). **Buffer no se toca sin que Pol lo diga.**
+
+## 6. Motor (`motor.py`)
+- Blender 5.3 (bpy 5.3.1), Cycles, color «Khronos PBR Neutral», exposición 0, reducción de ruido OpenImageDenoise, desenfoque de fondo (f 1,6 en primeros planos; 3–5 en generales).
+- **Todo se calcula por fotograma con funciones del tiempo**, sin claves de Blender: por eso se puede partir en trozos.
+- Medidas: un personaje mide ~3,8 y mira hacia −Y; la cámara está en −Y y mira hacia +Y. Cada decorado va en su sitio (x = 0, 200, 400…).
+- `Pj(tipo, grupo, pos, giro, escala)`. Tipos en `TIPO` (ropa, pelo, piel, gorra, barba, gafas, cascos, capucha…); cortes: revuelto, lado, corto, melena, afro. Un personaje lleva la misma ropa todo el vídeo.
+- Qué hace, siempre como listas (tiempo, valor, duración): `.poses`, `.emos`, `.mira` (x, y de −1 a 1), `.sitio`, `.giros`; y `.anda` (desde, hasta, pasos/s), `.salta` (inicio, altura, duración), `.tiembla`. `.voz = "H"` hace que mueva la boca con esa voz.
+- Emociones (`EMO`): normal, feliz, susto, enfado, pillo, pena, serio, nervio, sueno. Poses (`POSE`): pie, manos_arriba, enfado, golpe_arriba, golpe, teclea, senala, movil, explica, ofrece, triunfo, sentado, sent_explica, sent_ofrece, vigila_i, vigila_d, triste, esposado, cruza, apunta, susurra, casco…
+- Solo: parpadeo, respiración, cabeza que acompaña al hablar, cejas con la voz, boca con 5 aberturas según el volumen, estirar y encoger al saltar.
+- `DECORADOS["X"] = (grupo, actualiza(t), (color ambiente, fuerza))` y `PLANOS = [(desde, hasta, decorado, cam(posición0, posición1, mira0, mira1, lente0, lente1, f))]`. La cámara se mueve siempre despacio (acercar, alejar o de lado).
+- Piezas: `caja`, `cil`, `bola`, `plano` (imagen), `luz`, `mat`, `matimg` (emis ≥ 0,7 = pantalla encendida; menos = cartel iluminado). Todo con bordes redondeados. En `escenas.py`: cuarto, ventana, monitor, teclado, telefono, auricular, disco, lampara, planta, libros, silla.
+- Luz de cada decorado: principal cálida grande delante a un lado, relleno de otro color al otro lado y contraluz detrás. De noche, tiras y pantallas encendidas; nunca gris.
+
+## 7. Acabado (`capa.py`) y mezcla (`mezcla.py`)
+- Brillo suave en las luces, viñeta, subtítulos de 1–3 palabras a y=1390 que saltan al ritmo de la voz (narrador amarillo, H verde, J azul; clave en etiqueta roja), letra Bricolage Grotesque con borde oscuro.
+- Zona segura: nada importante por debajo de y=1700 ni entre y=1320 y 1460 (subtítulos). Los carteles del decorado, por encima.
+
+## 8. Fallos ya vistos (no repetir)
+- Un personaje sentado necesita poses `sent…` o se pone de pie y la silla lo atraviesa. El respaldo de la silla va a su espalda (girarla si él se gira).
+- Los monitores y mesas tapan caras: comprobar cada primer plano. De espaldas al ordenador, usar vigila_i / vigila_d para que se le vea la cara.
+- El teléfono va colgado de la cabeza (`auricular`), no de la mano. Los papeles que vuelan se abren a los lados para no tapar la cara.
+- De día, no subir la luz ni la exposición: se quema al añadir el brillo.
+- Trabajar en la rama `bloques-v2`; antes de subir, `git branch --show-current`. No subir ramas temporales a `main`.
