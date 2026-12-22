@@ -1,4 +1,4 @@
-{"id":"v2-hl2","gancho":"ROBÓ EL JUEGO… Y PIDIÓ TRABAJO","juego":{"titulo":"Half-Life 2","id":"half-life-2"},
+{"id":"v2-hl2","gancho":"ROBÓ EL JUEGO… Y PIDIÓ TRABAJO","juego":{"titulo":"Half-Life 2","id":"half-life-2","img":"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/ac2f074d790656a06ef8305bd54a6f64e9a70082/library_600x900.jpg","precio":"1,47 €","tienda":"Difmark","fecha":"22/12"},
 "frases":[
 {"v":"N","f":"Este chaval robó el videojuego más esperado del mundo… y luego les pidió *trabajo*.","tono":"[intrigued]"},
 {"v":"N","f":"Año dos mil tres. Todo el mundo espera Half-Life 2.","tono":""},
@@ -16,5 +16,5 @@
 {"v":"H","f":"¿Esto es… por lo del trabajo?","tono":"[scared]"},
 {"v":"N","f":"Le cayeron dos años de *libertad condicional*. Y ningún trabajo.","tono":"[amused]"},
 {"v":"N","f":"¿Y el juego? Salió ese mismo año… y es una leyenda.","tono":"[warm]"},
-{"v":"N","f":"Hoy te cuesta menos que una pizza.","tono":"[cheerful]"}
+{"v":"N","f":"Y hoy te cuesta menos que un café.","tono":"[cheerful]"}
 ]}
