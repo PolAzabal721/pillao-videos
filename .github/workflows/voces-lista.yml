@@ -1,0 +1,17 @@
+name: "ElevenLabs: voces, modelos y cupo (solo leer)"
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mirar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          K: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          H="xi-api-key: $K"; B=https://api.elevenlabs.io
+          curl -s -H "$H" $B/v1/user/subscription | jq -r '"@@ usados \(.character_count) de \(.character_limit) · se renueva \(.next_character_count_reset_unix|todate) · plan \(.tier) · exceso permitido \(.can_extend_character_limit)"' || true
+          curl -s -H "$H" "$B/v2/voices?page_size=100" | jq -r '.voices[]? | "@@ voz \(.name) | \(.voice_id) | \(.category) | \(.labels.language // "") \(.labels.accent // "") \(.labels.gender // "") \(.labels.age // "") \(.labels.use_case // "")"'
+          curl -s -H "$H" $B/v1/models | jq -r '.[]? | "@@ modelo \(.model_id) tts=\(.can_do_text_to_speech) coste=\(.model_rates.character_cost_multiplier // "?")"'
