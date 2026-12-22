@@ -52,7 +52,7 @@ for i in range(1, PL["frames"] + 1):
     if not os.path.exists(r): raise SystemExit("falta " + r)
     im = cv2.imread(r)[:, :, ::-1]
     if im.shape[1] != W: im = cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4)
-    q = cv2.resize(im, (W // 4, H // 4), interpolation=cv2.INTER_AREA); q = cv2.subtract(q, (178, 178, 178, 0)); gl = cv2.add(cv2.GaussianBlur(q, (0, 0), 7), cv2.GaussianBlur(q, (0, 0), 24)); gl = cv2.resize(gl, (W, H), interpolation=cv2.INTER_LINEAR)
-    im = cv2.multiply(cv2.addWeighted(im, 1, gl, .95, 0), vin, dtype=cv2.CV_8U); I = Image.fromarray(im); d = ImageDraw.Draw(I); t = (i - 1) / FPS
+    q = cv2.resize(im, (W // 4, H // 4), interpolation=cv2.INTER_AREA); q = cv2.subtract(q, (205, 205, 205, 0)); gl = cv2.add(cv2.GaussianBlur(q, (0, 0), 7), cv2.GaussianBlur(q, (0, 0), 24)); gl = cv2.resize(gl, (W, H), interpolation=cv2.INTER_LINEAR)
+    im = cv2.multiply(cv2.addWeighted(im, 1, gl, .7, 0), vin, dtype=cv2.CV_8U); I = Image.fromarray(im); d = ImageDraw.Draw(I); t = (i - 1) / FPS
     gancho(d, t); subt(d, t); precio(d, t); ff.stdin.write(I.tobytes()); n += 1
 ff.stdin.close(); ff.wait(); print("capa", n, "fotogramas")

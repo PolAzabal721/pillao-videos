@@ -10,7 +10,7 @@ sc.render.engine = "CYCLES"; C.device = "CPU"; C.samples = int(os.environ.get("M
 C.use_denoising = True; C.denoiser = "OPENIMAGEDENOISE"; C.max_bounces = 4; C.diffuse_bounces = 2; C.glossy_bounces = 2; C.transparent_max_bounces = 6; C.caustics_reflective = C.caustics_refractive = False
 C.sample_clamp_indirect = 4
 sc.render.resolution_x = 1080; sc.render.resolution_y = 1920; sc.render.resolution_percentage = int(os.environ.get("RES", "100")); sc.render.use_persistent_data = True
-sc.view_settings.view_transform = "Khronos PBR Neutral"; sc.view_settings.exposure = .15; sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 95
+sc.view_settings.view_transform = "Khronos PBR Neutral"; sc.view_settings.exposure = 0; sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 95
 W = bpy.data.worlds.new("w"); sc.world = W; W.use_nodes = True; BG = W.node_tree.nodes["Background"].inputs
 
 # ---------- utilidades ----------
@@ -104,6 +104,7 @@ POSE = {  # brazo: (adelante, afuera, codo) izq/der · tronco (x,y,z) · cabeza 
  "golpe_arriba": dict(bi=(30, 140, 20), bd=(30, 140, 20), tr=(-12, 0, 0)), "golpe": dict(bi=(66, 6, 18), bd=(66, 6, 18), tr=(20, 0, 0), ca=(-14, 0, 0)),
  "teclea": dict(bi=(42, 4, 52), bd=(42, 4, 52), tr=(8, 0, 0), ca=(-2, 0, 0)), "senala": dict(bi=(6, 10, 20), bd=(88, 8, 4)), "movil": dict(bi=(8, 12, 40), bd=(24, 52, 138), ca=(0, 7, 0)), "vigila_i": dict(bi=(42, 4, 52), bd=(42, 4, 52), pi=(88, 86), pd=(88, 86), tr=(4, 0, 12), ca=(-2, 0, 52)), "vigila_d": dict(bi=(42, 4, 52), bd=(42, 4, 52), pi=(88, 86), pd=(88, 86), tr=(4, 0, -12), ca=(-2, 0, -50)),
  "explica": dict(bi=(38, 34, 66), bd=(46, 44, 128)), "ofrece": dict(bi=(8, 12, 30), bd=(62, 8, 34)), "triunfo": dict(bi=(16, 150, 6), bd=(16, 150, 6), tr=(-6, 0, 0)), "sentado": dict(bi=(42, 4, 52), bd=(42, 4, 52), pi=(88, 86), pd=(88, 86), tr=(6, 0, 0)),
+ "sent_explica": dict(bi=(38, 34, 66), bd=(46, 44, 128), pi=(88, 86), pd=(88, 86)), "sent_ofrece": dict(bi=(8, 12, 30), bd=(62, 8, 34), pi=(88, 86), pd=(88, 86)),
  "sent_movil": dict(bi=(38, 24, 70), bd=(46, 44, 128), pi=(88, 86), pd=(88, 86), ca=(0, 6, 0)), "triste": dict(bi=(10, 2, 6), bd=(10, 2, 6), tr=(12, 0, 0), ca=(20, 0, 0)), "esposado": dict(bi=(-38, -14, 20), bd=(-38, -14, 20), ca=(10, 0, 0), tr=(6, 0, 0)),
  "cruza": dict(bi=(48, -22, 98), bd=(40, -20, 104)), "apunta": dict(bi=(80, -14, 10), bd=(80, -14, 10), tr=(6, 0, 0)), "agarra": dict(bi=(60, 20, 30), bd=(20, 40, 60)), "susurra": dict(bi=(10, 6, 20), bd=(64, -8, 122), tr=(16, 0, 0), ca=(-10, 0, 0)), "casco": dict(bi=(46, 60, 128), bd=(30, 6, 50))}
 CERO = dict(bi=(4, 8, 14), bd=(4, 8, 14), tr=(0, 0, 0), ca=(0, 0, 0), pi=(0, 0), pd=(0, 0))
