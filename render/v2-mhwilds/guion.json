@@ -1,0 +1,105 @@
+{
+ "id": "v2-mhwilds",
+ "gancho": "EL MONSTRUO MÁS DURO… ERA TU PC",
+ "juego": {
+  "titulo": "Monster Hunter Wilds",
+  "id": "monster-hunter-wilds",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/e3fc16c6bc498891e952500eda05fe6462ceb9f0/library_600x900.jpg",
+  "precio": "19,90 €",
+  "tienda": "Todo Consolas, 2ª mano (Xbox)",
+  "fecha": "22/12"
+ },
+ "ritmo": {
+  "N": 1.15,
+  "H": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "3": 0.2,
+  "6": 0.3,
+  "13": 0.3
+ },
+ "cola": 2.0,
+ "frases": [
+  {
+   "v": "N",
+   "f": "El monstruo más duro de este juego… estaba *debajo de tu mesa*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Febrero de dos mil veinticinco. Sale Monster Hunter Wilds.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "*Ocho millones* de copias en tres días. Nada de Capcom había vendido tan rápido.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¡A brindar! ¿Qué puede salir mal?",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Más de un millón de cazadores a la vez, solo en Steam.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "Espada lista… armadura lista… ¡a por él!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Y entonces aparece la bestia más dura de todas. *Tu ordenador*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "H",
+   "f": "¿Por qué… va… a… tirones?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "Tirones, cierres, fallos por todas partes. Y las notas de los jugadores… *por los suelos*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¡Que echa humo!",
+   "tono": "[scared]"
+  },
+  {
+   "v": "N",
+   "f": "Capcom se pasó meses sacando parches para domarlo.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "J",
+   "f": "¿Ya va bien? ¿Y ahora? ¿Y ahora?",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "Mientras, la gente bajaba los gráficos, limpiaba el ventilador… y *rezaba*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "¡Se mueve! ¡Se mueve!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Y debajo de todo ese lío… había una cacería enorme.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Hoy cuesta mucho menos que el día que salió. *La gráfica no*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

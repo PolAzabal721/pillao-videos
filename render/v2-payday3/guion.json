@@ -1,0 +1,100 @@
+{
+ "id": "v2-payday3",
+ "gancho": "EL ATRACO PERFECTO… SE QUEDÓ FUERA",
+ "juego": {
+  "titulo": "Payday 3",
+  "id": "payday-3",
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/2ce51e2cf233af163f3af390f24465e4dd711a3e/library_capsule.jpg",
+  "precio": "4,99 €",
+  "tienda": "GAME (Xbox)",
+  "fecha": "22/12"
+ },
+ "ritmo": {
+  "N": 1.15,
+  "H": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "3": 0.25,
+  "4": 0.3,
+  "10": 0.25
+ },
+ "cola": 2.0,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Esta banda planeó el atraco perfecto… y se quedó *encerrada fuera*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Payday es el juego de atracar bancos con tus amigos.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Septiembre de dos mil veintitrés. Sale la tercera parte, y entra más de *un millón* de personas.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "H",
+   "f": "¿Listos? Entramos en tres… dos… uno…",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Y la puerta… no se abre.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "N",
+   "f": "Los servidores no aguantan. Y sin servidores no podías jugar… *ni tú solo*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¡Pero si he venido solo!",
+   "tono": "[frustrated]"
+  },
+  {
+   "v": "N",
+   "f": "Así durante días. Buscar partida… error. Buscar partida… *error*.",
+   "tono": "[tired]"
+  },
+  {
+   "v": "J",
+   "f": "Perdón. Esto… no tenía que pasar.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "Y la gente se volvió al juego anterior. El viejo, con *miles* de jugadores. El nuevo… con unos cientos.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "A los seis meses, el estudio echó a *su propio jefe*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "J",
+   "f": "¿Y mi parte del botín?",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "Al final pusieron un modo para jugar solo. Que al principio… también pedía *internet*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "¿Y hoy? Las puertas ya se abren.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Y entrar a robar te cuesta menos que una pizza.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

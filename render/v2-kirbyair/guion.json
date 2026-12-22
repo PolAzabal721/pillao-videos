@@ -1,0 +1,105 @@
+{
+ "id": "v2-kirbyair",
+ "gancho": "SUSPENDIÓ… Y LE PIDIERON QUE VOLVIERA",
+ "juego": {
+  "titulo": "Kirby Air Riders",
+  "id": "kirby-air-riders",
+  "img": "https://img.pillaojuegos.com/fecb8860bb8bb5a4.webp",
+  "precio": "45,90 €",
+  "tienda": "Todo Consolas, 2ª mano",
+  "fecha": "22/12"
+ },
+ "ritmo": {
+  "N": 1.15,
+  "H": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "2": 0.2,
+  "8": 0.25,
+  "13": 0.25
+ },
+ "cola": 2.0,
+ "frases": [
+  {
+   "v": "N",
+   "f": "A este juego le pusieron *un tres*… y veintidós años después le pidieron que volviera.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Años noventa. Nintendo prepara un juego de carreras con Kirby.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Se retrasa. Se cancela. Y acaba *en un cajón*.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "Años después lo rescatan… pero el equipo no avanza.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¿Alguien sabe arreglar esto?",
+   "tono": "[frustrated]"
+  },
+  {
+   "v": "H",
+   "f": "Dadme tres meses… y medio.",
+   "tono": "[confident]"
+  },
+  {
+   "v": "N",
+   "f": "Y lo acabó. En *tres meses y medio*.",
+   "tono": "[impressed]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil tres. Sale a la venta… y una revista lo destroza.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Un tres sobre diez. Siguiente.",
+   "tono": "[bored]"
+  },
+  {
+   "v": "N",
+   "f": "Pero pasó algo raro. Quien lo tenía… *no lo soltaba*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Pasaron veinte años. Y la gente seguía pidiendo otro.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Hasta que un día sonó el teléfono. Era *Nintendo*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "J",
+   "f": "Queremos otro. Y lo tienes que hacer tú.",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "H",
+   "f": "¿Seguro? ¡Si ya tenéis un Mario Kart!",
+   "tono": "[surprised]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil veinticinco. Kirby Air Riders. El suspenso *más querido* de Nintendo.",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "N",
+   "f": "Y de segunda mano ya baja de los cincuenta euros.",
+   "tono": ""
+  }
+ ]
+}

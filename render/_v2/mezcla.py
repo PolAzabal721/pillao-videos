@@ -3,7 +3,7 @@
 import json, os, sys, subprocess
 P, V, S = sys.argv[1:4]; PL = json.load(open(P + "/plan.json")); A = os.path.dirname(os.path.abspath(__file__)); TT = [f["t0"] for f in PL["frases"]]; D = PL["dur"]
 pal = lambda i, n: TT[i] + PL["frases"][i]["w"][n][1]; ns = dict(TT=TT, pal=pal, D=D, PL=PL); exec(open(P + "/sonido.py").read(), ns)
-def ruta(n): return next(q for q in (f"{P}/son/{n}.mp3", f"{A}/../_comun/sfx2/{n}.mp3", f"{A}/../_lote3/musica/{n}.mp3") if os.path.exists(q))
+def ruta(n): return next(q for q in (f"{P}/son/{n}.mp3", f"{A}/son/{n}.mp3", f"{A}/../_comun/sfx2/{n}.mp3", f"{A}/../_lote3/musica/{n}.mp3") if os.path.exists(q))
 arg, fil, voz, fx, mus = [], [], [], [], []; n = 0
 def mete(f, cad, l, *ex):
     global n

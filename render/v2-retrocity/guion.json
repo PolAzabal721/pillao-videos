@@ -1,0 +1,106 @@
+{
+ "id": "v2-retrocity",
+ "gancho": "METIÓ GTA… EN UNA CONSOLA DE LOS 80",
+ "juego": {
+  "titulo": "Retro City Rampage DX",
+  "id": "retro-city-rampage-dx",
+  "img": "https://www.nintendo.com/eu/media/images/11_square_images/games_18/nintendo_switch_download_software/SQ_NSwitchDS_RetroCityRampageDX_image500w.jpg",
+  "precio": "2,99 €",
+  "tienda": "Nintendo eShop",
+  "fecha": "22/12"
+ },
+ "ritmo": {
+  "N": 1.15,
+  "H": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "3": 0.2,
+  "4": 0.25,
+  "10": 0.2,
+  "13": 0.3
+ },
+ "cola": 2.0,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Este tío se empeñó en meter GTA… en una Nintendo de *los años ochenta*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil dos. Todo el mundo juega a GTA Tres: coches, ciudad enorme, caos total.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¿Y si lo meto en mi consola de pequeño?",
+   "tono": "[curious]"
+  },
+  {
+   "v": "J",
+   "f": "Eso es imposible.",
+   "tono": "[deadpan]"
+  },
+  {
+   "v": "H",
+   "f": "¡Perfecto!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "No existían las herramientas. Así que se fabricó *las suyas*, cacharro incluido.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Lo llamó *Grand Theftendo*. Una ciudad entera hecha de píxeles.",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "De día trabajaba en juegos de otros. De noche, en el suyo. Así… *durante años*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Y la broma se le fue de las manos. Acabó siendo un juego nuevo: Retro City Rampage.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "¿Contento? ¿Ya paras?",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "H",
+   "f": "Casi…",
+   "tono": "[mischievous]"
+  },
+  {
+   "v": "N",
+   "f": "Años después lo sacó también para ordenadores *de los noventa*. ¡En un disquete!",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "¿Y eso quién lo va a jugar?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "H",
+   "f": "¡Yo!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Empezó como un capricho… y se convirtió en su trabajo.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Y hoy te cuesta menos que un bocadillo.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

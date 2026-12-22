@@ -1,33 +1,38 @@
 name: "Bloques v2: render"
-# Renderiza un vídeo v2 por trozos (máquinas de GitHub, gratis) y lo monta. Se lanza al cambiar render/v2-*/render.json en la rama bloques-v2.
+# Renderiza por trozos (máquinas de GitHub, gratis) y monta los vídeos de render/_v2/cola.json: {"proyectos": ["v2-hl2"], "res": 100, "muestras": 16, "publicacion": "v2-lote1"}.
+# Se lanza al cambiar ese archivo en la rama bloques-v2. Hasta 12 vídeos por tanda; las tandas esperan en cola.
 on:
   push:
     branches: [bloques-v2]
-    paths: ["render/v2-*/render.json"]
+    paths: ["render/_v2/cola.json"]
 permissions:
   contents: write
 concurrency:
   group: v2-render
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: { trozos: "${{ steps.r.outputs.trozos }}", res: "${{ steps.r.outputs.res }}", mue: "${{ steps.r.outputs.mue }}", p: "${{ steps.r.outputs.p }}", pub: "${{ steps.r.outputs.pub }}" }
+    outputs: { trozos: "${{ steps.r.outputs.trozos }}", res: "${{ steps.r.outputs.res }}", mue: "${{ steps.r.outputs.mue }}", proyectos: "${{ steps.r.outputs.proyectos }}", pub: "${{ steps.r.outputs.pub }}" }
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with: { sparse-checkout: "render/_v2\nrender/v2-hl2\nrender/_bloques\nrender/_comun/sfx2" }
+        with: { sparse-checkout: "/render/_v2/\n/render/v2-*/\n/render/_bloques/\n/render/_comun/sfx2/", sparse-checkout-cone-mode: false }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q pillow numpy
-          python3 render/_v2/preparar.py render/v2-hl2
+          for p in $(python3 -c "import json;print(*json.load(open('render/_v2/cola.json'))['proyectos'])"); do python3 render/_v2/preparar.py "render/$p"; done
       - id: r
         run: |
           python3 - >> "$GITHUB_OUTPUT" <<'PY'
           import json
-          r = json.load(open("render/v2-hl2/render.json")); n = json.load(open("render/v2-hl2/plan.json"))["frames"]; k = 20; q = -(-n // k)
-          print("trozos=" + json.dumps([f"{a}-{min(n, a + q - 1)}" for a in range(1, n + 1, q)])); print("res=" + str(r["res"])); print("mue=" + str(r["muestras"])); print("p=v2-hl2"); print("pub=" + r["publicacion"])
+          import re
+          r = json.load(open("render/_v2/cola.json")); ps = r["proyectos"]; assert all(re.fullmatch(r"v2-[a-z0-9-]+", p) for p in ps) and len(ps) <= 12
+          k = 20 if len(ps) == 1 else 16; tr = []
+          for p in ps:
+              n = json.load(open(f"render/{p}/plan.json"))["frames"]; q = -(-n // k); tr += [{"p": p, "t": f"{a}-{min(n, a + q - 1)}"} for a in range(1, n + 1, q)]
+          print("trozos=" + json.dumps(tr)); print("proyectos=" + json.dumps(ps)); print("res=" + str(int(r["res"]))); print("mue=" + str(int(r["muestras"]))); assert re.fullmatch(r"[a-z0-9-]+", r["publicacion"]); print("pub=" + r["publicacion"])
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with: { name: prep, path: "render/v2-hl2/plan.json\nrender/v2-hl2/tex\nrender/v2-hl2/portada0.jpg", retention-days: 2 }
+        with: { name: prep, path: "render/v2-*/plan.json\nrender/v2-*/tex\nrender/v2-*/portada0.jpg", retention-days: 2 }
   render:
     needs: plan
     runs-on: ubuntu-latest
@@ -38,32 +43,34 @@ jobs:
       matrix: { t: "${{ fromJSON(needs.plan.outputs.trozos) }}" }
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with: { sparse-checkout: "render/_v2\nrender/v2-hl2" }
+        with: { sparse-checkout: "/render/_v2/\n/render/v2-*/", sparse-checkout-cone-mode: false }
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
-        with: { name: prep, path: render/v2-hl2 }
+        with: { name: prep, path: render }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libice6 >/dev/null
           pip install -q uv; uv venv -q --python 3.13 "$HOME/venv"; VIRTUAL_ENV="$HOME/venv" uv pip install -q bpy==5.3.1
           export SALIDA="$GITHUB_WORKSPACE/fot"; mkdir -p fot
-          "$HOME/venv/bin/python" render/_v2/motor.py -- render/v2-hl2 "$T" 2>&1 | grep -E 'FOTO|Error|Traceback|line ' | tail -5
+          "$HOME/venv/bin/python" render/_v2/motor.py -- "render/$P" "$T" 2>&1 | grep -E 'FOTO|Error|Traceback|line ' | tail -5
           a=${T%-*}; b=${T#*-}; test "$(ls fot | wc -l)" -eq $((b - a + 1))
-        env: { RES: "${{ needs.plan.outputs.res }}", MUESTRAS: "${{ needs.plan.outputs.mue }}", T: "${{ matrix.t }}" }
+        env: { RES: "${{ needs.plan.outputs.res }}", MUESTRAS: "${{ needs.plan.outputs.mue }}", T: "${{ matrix.t.t }}", P: "${{ matrix.t.p }}" }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with: { name: "fot-${{ matrix.t }}", path: fot/, retention-days: 2 }
+        with: { name: "fot-${{ matrix.t.p }}-${{ matrix.t.t }}", path: fot/, retention-days: 2 }
   montar:
     needs: [plan, render]
+    if: always() && needs.plan.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { p: "${{ fromJSON(needs.plan.outputs.proyectos) }}" } }
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with: { sparse-checkout: "render/_v2\nrender/v2-hl2\nrender/_bloques\nrender/_comun/sfx2\nrender/_lote3/musica" }
+        with: { sparse-checkout: "/render/_v2/\n/render/v2-*/\n/render/_bloques/\n/render/_comun/sfx2/\n/render/_lote3/musica/", sparse-checkout-cone-mode: false }
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
-        with: { name: prep, path: render/v2-hl2 }
+        with: { name: prep, path: render }
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
-        with: { pattern: "fot-*", merge-multiple: true, path: fot/ }
-      - env: { GH_TOKEN: "${{ github.token }}", PUB: "${{ needs.plan.outputs.pub }}" }
+        with: { pattern: "fot-${{ matrix.p }}-*", merge-multiple: true, path: fot/ }
+      - env: { GH_TOKEN: "${{ github.token }}", PUB: "${{ needs.plan.outputs.pub }}", P: "${{ matrix.p }}" }
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q pillow numpy opencv-python-headless
-          python3 render/_v2/capa.py render/v2-hl2 fot video.mp4 && python3 render/_v2/mezcla.py render/v2-hl2 video.mp4 v2-hl2.mp4; ls -la *.mp4
-          gh release view "$PUB" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$PUB" -R "$GITHUB_REPOSITORY" --target bloques-v2 --prerelease --title "$PUB" --notes "Piloto de bloques v2 (pendiente del OK de Pol)."
-          gh release upload "$PUB" v2-hl2.mp4 -R "$GITHUB_REPOSITORY" --clobber
+          python3 render/_v2/capa.py "render/$P" fot video.mp4 && python3 render/_v2/mezcla.py "render/$P" video.mp4 "$P.mp4"; ls -la *.mp4
+          gh release view "$PUB" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$PUB" -R "$GITHUB_REPOSITORY" --target bloques-v2 --prerelease --title "$PUB" --notes "Vídeos de bloques v2." || true
+          gh release upload "$PUB" "$P.mp4" -R "$GITHUB_REPOSITORY" --clobber
