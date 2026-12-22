@@ -38,7 +38,7 @@ def actV(t):
 DECORADOS["V"] = (V, actV, ("#36408a", .36))
 
 # ================= I. Dentro: la cámara del oro (contexto y final) =================
-I = vac((200, 0, 0)); cuarto(I, 12, 10, 11, mat("#5b647e", .22, .4), mat("#7b869f", .35, .5), zoc="#ffd23f"); [caja((1.36, .22, .86), (x * 1.5, 4.86, .9 + z * 1.02), mat("#a8b2c8", .3, .7), I, .05) for x in range(-3, 4) for z in range(7)]; [bola(.09, (x * 1.5 + .4, 4.7, .9 + z * 1.02), mat("#ffd23f", .25, .8), I) for x in range(-3, 4) for z in range(7)]
+I = vac((200, 0, 0)); cuarto(I, 12, 10, 17, mat("#5b647e", .22, .4), mat("#7b869f", .35, .5), zoc="#ffd23f"); [caja((1.36, .22, .86), (x * 1.5, 4.86, .9 + z * 1.02), mat("#a8b2c8", .3, .7), I, .05) for x in range(-3, 4) for z in range(7)]; [bola(.09, (x * 1.5 + .4, 4.7, .9 + z * 1.02), mat("#ffd23f", .25, .8), I) for x in range(-3, 4) for z in range(7)]
 for sx in (-1, 1):
     for z in range(5):
         for c in range(5 - z): oro(I, sx * 3.9 + (c - (4 - z) / 2) * .84, 2.6, .15 + z * .28); oro(I, sx * 3.9 + (c - (4 - z) / 2) * .84, 3.0, .15 + z * .28)

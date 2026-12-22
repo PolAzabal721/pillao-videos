@@ -92,6 +92,7 @@ def luz(tipo, pos, e, color="#ffffff", tam=2, p=None, a=None, cono=60, disp=0):
     else: d.shadow_soft_size = tam
     if tipo == "SPOT": d.spot_size = R(cono); d.spot_blend = .6
     o = enlaza(bpy.data.objects.new("z", d), p, pos, (0, 0, 0))
+    o.visible_camera = False   # que la lámpara no salga como una mancha
     if a: o.rotation_euler = (Vector(a) - Vector(pos)).to_track_quat("-Z", "Y").to_euler()
     return o
 
