@@ -78,3 +78,12 @@ publicación `v2-piloto`). Todo vídeo nuevo se hace igual que ese. El estilo an
 - La cola es `render/_v2/publicar.json` (rama bloques-v2): un bloque por vídeo con su enlace, su texto, y el título, texto y categoría de YouTube. Va junto para que un vídeo no salga nunca con la descripción de otro.
 - Al terminar cada vídeo: subirlo a su publicación, mirar fotogramas y sonido, comprobar que el enlace responde y poner `"listo": true`. Sin eso no se programa.
 - La tarea programada «Pillao Juegos: rellenar Buffer» (lun, jue y sáb) coge los listos en orden: TikTok e Instagram 8:30, 12:30 y 20:30; YouTube 8:30.
+
+## Novedades (22-dic, noche)
+- **`decorados.py`**: piezas comunes (cuarto, ventana, monitor, silla, planta, `cam`…). Cada `escenas.py` empieza cargándolo; ya no hace falta copiar el de `v2-hl2`.
+- **`texturas.py`** en la carpeta del vídeo: sus pantallas y carteles. Lo ejecuta `preparar.py` al final (usa `cartel`, `lienzo`, `centro`, `fn`).
+- **`"voces"`** en `guion.json`: cambia la voz de una letra o añade letras (ver `v2-hermanos`).
+- **Final sin juego**: `"juego": {"cierre": "pillaojuegos.com"}` quita precio y tienda (ver `v2-hermanos`).
+- **`cola.json`** lanza el render de uno o varios vídeos: {"proyectos", "res", "muestras", "publicacion"}. Las tandas esperan turno; subir otra cola sustituye a la que espera, no a la que está en marcha. `render.json` ya no se usa.
+- **Tiempo real**: un vídeo de 71 s a calidad final tarda unas 3 h con 20 máquinas. Las escenas con mucha gente son las más lentas.
+- Con poca altura de pared o de cielo sale una franja gris arriba: paredes de 17 y cielo de 110 en planos generales. Ceja: giro positivo = enfado en los personajes; en caras hechas a mano, comprobarlo.
