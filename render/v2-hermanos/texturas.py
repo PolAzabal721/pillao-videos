@@ -1,0 +1,16 @@
+# Pantallas y carteles del vídeo de los hermanos
+A1, OSC, BL = (255, 210, 63), (24, 18, 32), (255, 255, 255)
+im, d = lienzo(1200, 860, (250, 246, 236)); d.rectangle([0, 0, 1200, 130], fill=OSC); centro(d, 330, 66, "PILLAO", 92, A1)
+d.rounded_rectangle([90, 210, 1110, 370], 70, fill=BL, outline=OSC, width=10); d.ellipse([140, 250, 210, 320], outline=OSC, width=12); d.line([200, 312, 232, 344], fill=OSC, width=14); d.text((280, 290), "¿Qué juego buscas?", font=fn(76), fill=(110, 104, 120), anchor="lm")
+for k, (p, c) in enumerate((("59,99 €", (235, 230, 220)), ("41,50 €", (235, 230, 220)), ("12,99 €", (110, 225, 140)))): y = 430 + k * 138; d.rounded_rectangle([90, y, 1110, y + 118], 26, fill=c); d.rounded_rectangle([120, y + 20, 200, y + 98], 14, fill=[(232, 93, 74), (63, 167, 255), (255, 210, 63)][k]); d.rounded_rectangle([240, y + 44, 640, y + 74], 14, fill=(170, 164, 176)); d.text((1070, y + 58), p, font=fn(84), fill=OSC, anchor="rm")
+im.save(T + "/h_web.png")
+cartel("h_79", 720, 460, (226, 44, 56), ["79,99 €"], BL, 178); cartel("h_menos", 720, 460, (52, 190, 104), ["12,99 €"], BL, 178); cartel("h_error", 800, 560, (200, 26, 40), ["¡ERROR!"], BL, 176); cartel("h_caida", 800, 560, (255, 176, 32), ["¡CAÍDA!"], OSC, 176)
+cartel("h_banner", 1500, 330, OSC, ["PILLAO JUEGOS"], A1, 186); cartel("h_neon", 900, 260, OSC, ["PILLAO"], A1, 210); cartel("h_digital", 520, 700, (70, 110, 240), ["DIGITAL"], BL, 120); cartel("h_nuevo", 520, 700, (232, 93, 74), ["NUEVO"], BL, 140); cartel("h_segunda", 520, 700, (40, 160, 130), ["2ª MANO"], BL, 118)
+for k in range(8): cartel(f"h_p{k}", 420, 240, (236, 232, 222), [f"{[59, 64, 49, 70, 55, 45, 62, 52][k]} €"], (150, 40, 50), 130)
+im, d = lienzo(480, 860, (250, 246, 250)); d.rectangle([0, 0, 480, 96], fill=(232, 60, 120)); centro(d, 240, 50, "PILLAO", 60, BL); d.rounded_rectangle([30, 130, 450, 600], 30, fill=(255, 210, 63)); d.polygon([(190, 270), (190, 460), (340, 365)], fill=OSC); centro(d, 240, 710, "+1", 130, (232, 60, 120)); im.save(T + "/h_movil.png")
+def alfa(n, dib): im = Image.new("RGBA", (512, 512), (0, 0, 0, 0)); dib(ImageDraw.Draw(im)); im.save(f"{T}/{n}.png")
+def euro(D): D.text((256, 250), "€", font=fn(430), fill=OSC + (255,), anchor="mm")
+alfa("h_euro", euro)
+for k in range(6):   # portadas inventadas
+    c = [(94, 60, 190), (20, 120, 160), (220, 80, 60), (40, 140, 80), (210, 150, 30), (190, 50, 120)][k]; cartel(f"h_j{k}", 420, 560, c, [["LUNA", "RAYO", "DRACO", "SELVA", "OASIS", "TURBO"][k]], BL, 112, lambda d, k=k: (d.ellipse([90, 330, 330, 570], fill=(255, 210, 63)), d.polygon([(210, 40), (290, 190), (130, 190)], fill=(255, 255, 255))))
+alfa("h_cursor", lambda D: D.polygon([(120, 40), (120, 420), (212, 332), (272, 470), (344, 438), (284, 304), (410, 296)], fill=(255, 255, 255, 255), outline=OSC + (255,), width=22))

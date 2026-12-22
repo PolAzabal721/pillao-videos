@@ -123,8 +123,9 @@ for y in range(-1, 9):
 im.save(T + "/papel.png")
 import urllib.request
 por = P + "/portada0.jpg"
-if not os.path.exists(por):
+if G["juego"].get("img") and not os.path.exists(por):
     try:
         r = urllib.request.Request(G["juego"].get("img", ""), headers={"User-Agent": "Mozilla/5.0"}); open(por, "wb").write(urllib.request.urlopen(r, timeout=30).read())
     except Exception as e: print("portada:", e)
 print("texturas", len(os.listdir(T)))
+if os.path.exists(P + "/texturas.py"): exec(open(P + "/texturas.py", encoding="utf8").read())   # texturas propias del vídeo
