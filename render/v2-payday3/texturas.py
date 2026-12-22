@@ -1,0 +1,5 @@
+OSC, A1, BL, ROJ = (24, 18, 32), (255, 210, 63), (255, 255, 255), (214, 34, 46)
+cartel("y_banco", 1100, 240, (32, 40, 74), ["BANCO"], A1, 200); cartel("y_error", 960, 540, ROJ, ["ERROR"], BL, 230); cartel("y_sinser", 960, 540, (30, 34, 60), ["SIN CONEXIÓN"], (255, 120, 120), 128)
+for k in range(4): cartel(f"y_busca{k}", 960, 540, (18, 34, 70), ["BUSCANDO", "PARTIDA" + "." * k], (150, 210, 255), 150)
+cartel("y_viejo", 620, 300, (40, 150, 96), ["EL VIEJO"], BL, 130); cartel("y_nuevo", 620, 300, (90, 96, 120), ["EL NUEVO"], BL, 130); cartel("y_perdon", 900, 260, BL, ["PERDÓN"], ROJ, 190); cartel("y_fuera", 700, 260, ROJ, ["SALIDA"], BL, 170); cartel("y_solo", 960, 540, (28, 90, 70), ["JUGAR SOLO"], BL, 150); cartel("y_wifi", 960, 540, (236, 150, 30), ["¿INTERNET?"], OSC, 150)
+for k in range(1, 8): cartel(f"y_d{k}", 420, 420, BL, [f"DÍA {k}"], OSC, 120, lambda d: d.rectangle([0, 0, 420, 90], fill=ROJ))
