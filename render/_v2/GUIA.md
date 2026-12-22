@@ -73,3 +73,8 @@ publicación `v2-piloto`). Todo vídeo nuevo se hace igual que ese. El estilo an
 - El teléfono va colgado de la cabeza (`auricular`), no de la mano. Los papeles que vuelan se abren a los lados para no tapar la cara.
 - De día, no subir la luz ni la exposición: se quema al añadir el brillo.
 - Trabajar en la rama `bloques-v2`; antes de subir, `git branch --show-current`. No subir ramas temporales a `main`.
+
+## Publicar en Buffer (automático, 22-dic)
+- La cola es `render/_v2/publicar.json` (rama bloques-v2): un bloque por vídeo con su enlace, su texto, y el título, texto y categoría de YouTube. Va junto para que un vídeo no salga nunca con la descripción de otro.
+- Al terminar cada vídeo: subirlo a su publicación, mirar fotogramas y sonido, comprobar que el enlace responde y poner `"listo": true`. Sin eso no se programa.
+- La tarea programada «Pillao Juegos: rellenar Buffer» (lun, jue y sáb) coge los listos en orden: TikTok e Instagram 8:30, 12:30 y 20:30; YouTube 8:30.
