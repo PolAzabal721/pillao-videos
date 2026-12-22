@@ -33,7 +33,7 @@ def actZ(t):
     for q in pub: q.pon(t)
     if not fin:
         for q in pub: q.raiz.location.z = -60
-    k = t - LG; ver(bz, not (fin and k > -.25)); salaz.data.energy = 900 if fin else 60; focoz.data.energy = 900 if fin else 1700; [setattr(b, "scale", (1.25 if (i + int(t * 6)) % 3 == 0 else .8,) * 3) for i, b in enumerate(bomb)]
+    k = t - LG; ver(bz, not (fin and k > -.25) and t >= NAD); salaz.data.energy = 900 if fin else 60; focoz.data.energy = 900 if fin else 1700; [setattr(b, "scale", (1.25 if (i + int(t * 6)) % 3 == 0 else .8,) * 3) for i, b in enumerate(bomb)]
     if fin and k > -.25: u = out((k + .25) / .3); logo.location.z = 10.5 - 3.4 * u + .1 * math.sin(max(0, k) * 2.2); logo.scale = (1.0,) * 3; logo.rotation_euler = (0, R(-7), R(360 * (1 - out(k / 1.0)) + 12 * math.sin(k * 1.6)))
     else: logo.location.z = -60
     for o, x, y, q, v in confz:
@@ -46,7 +46,7 @@ DECORADOS["Z"] = (Z, actZ, ("#3a2f6a", .32))
 A = vac((200, 0, 0)); cuarto(A, 14, 10, 11, matimg("suelo_claro", .35, 0, False, (2, 2)), mat("#345a86", .8), zoc="#efe6d2"); ventana(A, 4.6, 4.9, 4.6, 2.6, 3.0, "noche", 1.1)
 nea = vac((-2.2, 4.8, 6.3), A); caja((4.0, .2, 1.3), (0, .08, 0), mat("#ffd23f", .3, 0, 1.2), nea, .1); plano(3.8, 1.1, (0, -.04, 0), matimg("h_neon", .3, 1.5), nea)
 caja((4.4, 1.7, .18), (-2.2, 1.2, 1.76), matimg("mesa", .3), A, .06); [caja((.18, 1.5, 1.7), (x, 1.2, .85), mat("#23252f", .4), A, .04) for x in (-4.2, -.2)]
-port = vac((-2.2, .95, 1.87), A); port.scale = (.82,) * 3; caja((1.5, 1.0, .07), (0, .3, 0), mat("#c9ced9", .3, .5), port, .03); tapa = vac((0, -.2, 0), port, (-14, 0, 0)); caja((1.5, .06, .74), (0, 0, .38), mat("#c9ced9", .3, .5), tapa, .03); cil(.1, .02, (0, -.04, .42), mat("#ffd23f", .3, 0, 2), tapa, (90, 0, 0)); luzp = luz("AREA", (-2.2, 1.35, 2.4), 12, "#bfe3ff", .8, A, (-2.2, 2.6, 3.0))
+port = vac((-2.2, .95, 1.87), A); port.scale = (.82,) * 3; caja((1.5, 1.0, .07), (0, .3, 0), mat("#c9ced9", .3, .5), port, .03); tapa = vac((0, -.2, 0), port, (-14, 0, 0)); caja((1.5, .06, .74), (0, 0, .38), mat("#c9ced9", .3, .5), tapa, .03); cil(.1, .02, (0, -.04, .42), mat("#ffd23f", .3, 0, 2), tapa, (90, 0, 0)); luzp = luz("AREA", (-2.2, 1.35, 2.4), 7, "#bfe3ff", .8, A, (-2.2, 2.6, 3.0))
 monitor(A, (-3.75, 1.5, 1.85), ["p_codigo"], 150, .72, False); taza = vac((-.75, 1.0, 1.86), A); cil(.16, .3, (0, 0, .15), mat("#e85d4a", .3), taza); lampara(A, (-.45, 1.65, 1.86), e=60); silA = silla(A, (-2.2, 2.75, 0), 0, "#5b6ee1")
 caja((2.6, .6, .1), (1.4, 4.65, 5.4), mat("#8a5534", .5), A, .03); [setattr(juego(A, k, .66), "location", (.45 + k * .5, 4.55, 5.9)) for k in range(5)]; planta(A, (6.0, 3.9, 0), 1.2); planta(A, (-6.1, 3.8, 0), 1.3)
 cil(2.4, .05, (2.7, .8, .03), mat("#e2574c", .95), A, v=64); cil(1.9, .06, (2.7, .8, .035), mat("#ffe6c4", .95), A, v=64)
@@ -97,7 +97,7 @@ DECORADOS["K"] = (Kz, actK, ("#38407c", .3))
 Tz = vac((600, 0, 0)); cuarto(Tz, 13, 9, 11, matimg("suelo_claro", .3, 0, False, (2, 2)), mat("#5b3f8c", .7), zoc="#ffd23f")
 for f in range(3):
     caja((11, .9, .14), (0, 3.9, 1.5 + f * 2.0), mat("#fff3da", .4), Tz, .04); caja((11, .06, .16), (0, 3.44, 1.5 + f * 2.0), mat("#ffd23f", .3, 0, 1.5), Tz, .02); [setattr(juego(Tz, (k * 2 + f) % 6, 1.0), "location", (-4.8 + k * 1.2, 3.8, 2.28 + f * 2.0)) for k in range(9)]
-ped = vac((1.2, .9, 0), Tz); cil(.85, 1.7, (0, 0, .85), mat("#fff3da", .35), ped, v=48); cil(.95, .14, (0, 0, 1.72), mat("#ffd23f", .3, .4), ped, v=48); jt = juego(Tz, 2, 1.25); et = globo(Tz, "h_79", 2.6, 1.66, "#ffffff"); tP = Pj("pol", Tz, (-1.35, .5, 0), 24); T4 = CORTE(4); OJ = pal(4, 8) - .1
+ped = vac((1.2, .9, 0), Tz); cil(.85, 1.7, (0, 0, .85), mat("#fff3da", .35), ped, v=48); cil(.95, .14, (0, 0, 1.72), mat("#ffd23f", .3, .4), ped, v=48); jt = juego(Tz, 2, 1.25); et = globo(Tz, "h_79", 2.6, 1.66, "#ffffff"); tP = Pj("pol", Tz, (-1.35, .5, 0), 24); T4 = CORTE(4); OJ = pal(4, 9) - .1
 luz("AREA", (-5, -5, 7.4), 640, "#ffe6c6", 4, Tz, (0, 1, 2.4)); luz("AREA", (5.5, -3.4, 6), 380, "#9fb6ff", 3, Tz, (0, 1, 2.4)); luz("SPOT", (1.5, -2.4, 7.8), 600, "#fff1d0", .4, Tz, (1.5, .9, 2.4), 40); rojoT = luz("AREA", (1.4, -2.0, 5.4), 0, "#ff3040", 2, Tz, (-1.2, .5, 2.8))
 QU = pal(4, 5) - .1; tP.sitio = [(-9, (-1.9, .1, 0), 0), (QU, (-1.2, .5, 0), .8)]; tP.giros = [(-9, 60, 0), (QU, 28, .8), (OJ + .1, 6, .3)]; tP.anda = [(QU, QU + .9, 3)]; tP.poses = [(-9, "manos_arriba", 0), (QU + .5, "ofrece", .3), (OJ, "manos_arriba", .12), (OJ + 1.3, "triste", .4)]; tP.emos = [(-9, "feliz", 0), (OJ, "susto", .1), (OJ + 1.3, "pena", .3)]; tP.mira = [(-9, (.6, .1), 0), (OJ + .5, (0, .05), .2)]; tP.salta = [(OJ + .02, .5, .36)]
 def actT(t):
@@ -115,7 +115,7 @@ for f in range(5):
         e = globo(v, f"h_p{(c + f * 3) % 8}", 1.35, .77); e.location = (0, -.4, 2.35); tien.append((v, e, c, f))
 GAN = next(q for q in tien if q[2] == 4 and q[3] == 0); ve = globo(GAN[0], "h_menos", 1.9, 1.2, "#ffd23f")
 wP = Pj("pol", Wz, (-1.6, -2.2, 0), 170, .9); wJ = Pj("javi", Wz, (1.4, -2.2, 0), 190, .9); pan = vac((0, -8, 0), Wz); caja((6.6, .4, 4.9), (0, .24, 4.6), mat("#15161c", .3), pan, .2); plano(6.2, 4.44, (0, 0, 4.6), matimg("h_web", .3, .85), pan); caja((.7, .4, 2.4), (0, .3, 1.2), mat("#23252f", .3), pan, .08); dedo = vac((1.6, -8.3, 3), Wz); plano(1.1, 1.1, (0, 0, 0), matimg("h_cursor", .4, .6, True), dedo)
-tres = [globo(Wz, n, 1.9, 2.55, "#ffffff") for n in ("h_nuevo", "h_digital", "h_segunda")]; T5b = pal(5, 5) - .1; BA = TT[5] + FR[5]["w"][-2][1] - .25; T6 = CORTE(6); NU = pal(6, 5) - .08; W6 = [pal(6, 5), pal(6, 6), pal(6, 8)]
+tres = [globo(Wz, n, 1.9, 2.55, "#ffffff") for n in ("h_nuevo", "h_digital", "h_segunda")]; T5b = pal(5, 5) - .1; BA = TT[5] + FR[5]["w"][-2][1] - .25; T6 = CORTE(6); NU = pal(6, 6) - .08; W6 = [pal(6, 6), pal(6, 7), pal(6, 10)]
 luz("AREA", (-10, -12, 16), 3300, "#fff0d2", 8, Wz, (0, 3, 0)); luz("AREA", (12, -6, 10), 1700, "#a9d0ff", 7, Wz, (0, 3, 1))
 wP.poses = [(-9, "pie", 0), (T6 + .3, "explica", .3), (T6 + 1.2, "manos_arriba", .3)]; wJ.poses = [(-9, "ofrece", 0), (T6 + .7, "triunfo", .3)]; wP.sitio = [(-9, (-1.6, -2.2, 0), 0), (NU, (-1.55, -3.6, 0), 0)]; wJ.sitio = [(-9, (1.4, -2.2, 0), 0), (NU, (1.55, -3.6, 0), 0)]; wP.giros = [(-9, 170, 0), (NU, 14, 0)]; wJ.giros = [(-9, 190, 0), (NU, -14, 0)]; wP.emos = wJ.emos = [(-9, "feliz", 0)]; wJ.salta = [(NU + .4 + k * .7, .4, .4) for k in range(5)]
 LU = pal(5, 9) - .2 if len(FR[5]["w"]) > 9 else BA

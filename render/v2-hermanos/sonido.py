@@ -1,6 +1,6 @@
 # Sonido del vídeo de los hermanos
-NAD = pal(0, 8) - .1; HER = pal(1, 5) - .1; OJ = pal(4, 8) - .1; GA = TT[3] + 1.64; FAL = pal(7, 6) - .1; CAI = TT[7] + PL["frases"][7]["w"][-3][1] - .1; YO = pal(9, 7) - .15; LG = pal(17, 6); NO = pal(12, 4) - .1
-W15 = [pal(15, 2) - .1, pal(15, 4) - .1, pal(15, 5) - .1]; W6 = [pal(6, 5), pal(6, 6), pal(6, 8)]; BA = TT[5] + PL["frases"][5]["w"][-2][1] - .25
+NAD = pal(0, 8) - .1; HER = pal(1, 5) - .1; OJ = pal(4, 9) - .1; GA = TT[3] + 1.64; FAL = pal(7, 6) - .1; CAI = TT[7] + PL["frases"][7]["w"][-3][1] - .1; YO = pal(9, 7) - .15; LG = pal(17, 6); NO = pal(12, 4) - .1
+W15 = [pal(15, 2) - .1, pal(15, 4) - .1, pal(15, 5) - .1]; W6 = [pal(6, 6), pal(6, 7), pal(6, 10)]; BA = TT[5] + PL["frases"][5]["w"][-2][1] - .25
 EFECTOS = [(0, "brillo", .5), (NAD - .1, "whoosh", .3), (NAD + .5, "triste", .4), (TT[1] - .1, "whoosh2", .3), (HER, "whoosh", .3), (HER + .1, "ding", .4), (TT[3] - .05, "consola", .55), (GA, "brillo", .5), (TT[4] - .1, "whoosh2", .3), (OJ - .02, "golpe", .8), (OJ + 1.2, "triste", .4),
  (TT[5] - .1, "whoosh", .3), (TT[5], "teclas", .4), (pal(5, 5) - .15, "whoosh2", .3), (pal(5, 5) + 1.0, "tecla", .6), (BA, "ding", .6), (BA + .05, "monedas", .4), (TT[6] - .1, "whoosh", .3)] + [(w - .1, "tecla", .7) for w in W6] + [(TT[7] - .05, "teclas", .45), (FAL, "fallos", .6), (CAI, "rotura", .4), (CAI + .1, "golpe", .5),
  (TT[8] - .1, "whoosh2", .3), (TT[9] - .1, "avisos", .55), (YO - .05, "whoosh", .3), (YO + .1, "cartas", .5), (TT[11] - .1, "whoosh2", .2), (NO + .45, "monedas", .4), (TT[15] - .1, "avisos", .5)] + [(w, "ding", .45) for w in W15] + [(TT[17] - .1, "whoosh", .3), (TT[17] + .1, "aplausos", .5), (LG - .25, "magia", .7), (LG + .1, "golpe", .5), (LG + 1.0, "aplausos", .4)]
