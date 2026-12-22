@@ -1,0 +1,48 @@
+name: Escenas 3D (temporal)
+on:
+  push:
+    branches: [escenas3d-temporal]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        escena: [pulpo, carbon, fabada, desayuno, arroz, fideua, tapas, barbero, barra, pienso, seda, cocina, piso, mueble, terraza, mesa]
+        parte: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { sparse-checkout: render/escenas3d }
+      - name: Blender
+        run: |
+          pip install -q uv
+          uv venv -q --python 3.13 "$HOME/venv"
+          VIRTUAL_ENV="$HOME/venv" uv pip install -q bpy==5.3.1 pillow
+          echo "$HOME/venv/bin" >> "$GITHUB_PATH"
+      - name: Render
+        env: { ANCHO: "1600", ALTO: "900", N: "90", DE: "4", MUESTRAS: "26", HILOS: "4", PARTE: "${{ matrix.parte }}", E: "${{ matrix.escena }}" }
+        run: |
+          cd render/escenas3d; S=$E; [ "$E" = fideua ] && { S=arroz; export MODO=fideua; }
+          python3 esc/$S.py 2>&1 | grep -E "LISTO|Error|line" || true
+          python3 - <<'P'
+          import glob; from PIL import Image
+          for f in glob.glob('out/*/*.png'): Image.open(f).convert('RGB').save(f[:-3]+'webp',quality=80,method=6)
+          P
+          ls out/*/*.webp | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ matrix.escena }}-${{ matrix.parte }}", path: "render/escenas3d/out/**/*.webp", retention-days: 3 }
+  juntar:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { sparse-checkout: .github }
+      - uses: actions/download-artifact@v4
+        with: { path: todo, merge-multiple: true }
+      - run: |
+          git config user.name pillao-bot; git config user.email bot@users.noreply.github.com
+          mv todo /tmp/todo; git checkout -q --orphan escenas3d-salida; git rm -rqf --cached . ; rm -rf ./* .github; cp -r /tmp/todo ./f; ls f | head -30; git add f; git commit -qm "Fotogramas"; git push -qf origin escenas3d-salida
