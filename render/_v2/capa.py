@@ -27,7 +27,7 @@ def subt(d, t):
         if cl and on: d.rounded_rectangle([x - 16, y - tam * .64 + dy, x + w + 16, y + tam * .6 + dy], 24, fill=(232, 40, 58), outline=K, width=6)
         d.text((x + w / 2, y + dy), s, font=F, anchor="mm", fill=(255, 255, 255) if (cl or not act) else COL[v], stroke_width=0 if cl and on else 12, stroke_fill=K); x += w + 26
 def gancho(d, t):
-    if t > 2.7: return
+    if t > 2.7 or not PL["gancho"]: return   # "gancho": "" en el guion = sin letrero al principio
     k = back((t + .1) / .3) if t < 2.4 else 1 - (t - 2.4) / .3
     if k <= .05: return
     for i, (s, c) in enumerate(zip([q.strip() for q in PL["gancho"].replace("…", "…|").split("|")], ((255, 255, 255), (255, 214, 64)))):
