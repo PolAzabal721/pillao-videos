@@ -10,14 +10,15 @@ PAUSA = {int(k): v for k, v in G.get("pausas", {}).items()}
 t = G.get("inicio", .15); fr = []
 for i, f in enumerate(G["frases"]):
     v = V[str(i)]; w0 = v["w"][0][1]; fin = v["w"][-1][2]; ini = max(0, w0 - .04)   # se recorta el silencio de los extremos
-    d = fin - ini + .1
-    raw = subprocess.check_output(["ffmpeg", "-v", "error", "-ss", f"{ini:.3f}", "-t", f"{d:.3f}", "-i", f"{P}/voz/{i:02d}.mp3", "-ac", "1", "-ar", "24000", "-f", "f32le", "-"])
+    k = G.get("ritmo", {}).get(f["v"], 1.0); d0 = fin - ini + .1; d = d0 / k; os.makedirs(P + "/tex/voz", exist_ok=True)   # ritmo: un poco más vivo sin cambiar el tono
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-ss", f"{ini:.3f}", "-t", f"{d0:.3f}", "-i", f"{P}/voz/{i:02d}.mp3", "-af", f"atempo={k},afade=t=in:d=0.015,afade=t=out:st={d - .05:.3f}:d=0.05", "-ar", "48000", f"{P}/tex/voz/{i:02d}.wav"])
+    raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", f"{P}/tex/voz/{i:02d}.wav", "-ac", "1", "-ar", "24000", "-f", "f32le", "-"])
     x = np.frombuffer(raw, np.float32); n = int(d * FPS) + 1
     e = np.array([np.sqrt(np.mean(x[int(k / FPS * 24000):int((k + 1.3) / FPS * 24000)] ** 2) + 1e-9) if int(k / FPS * 24000) < len(x) else 0 for k in range(n)])
     e = np.clip(e / (np.percentile(e, 92) + 1e-6), 0, 1)
     claves = set(q.lower().strip('.,:;!?¿¡…') for m in f["f"].split("*")[1::2] for q in m.split())
     fr.append({"i": i, "v": f["v"], "f": f["f"], "t0": round(t, 3), "ini": round(ini, 3), "d": round(d, 3), "env": [round(float(q), 2) for q in e],
-               "w": [[a, round(b - ini, 3), round(c - ini, 3), a.lower().strip('.,:;!?¿¡…') in claves] for a, b, c in v["w"]]})
+               "w": [[a, round((b - ini) / k, 3), round((c - ini) / k, 3), a.lower().strip('.,:;!?¿¡…') in claves] for a, b, c in v["w"]]})
     t += d + PAUSA.get(i, .16)
 dur = round(t + G.get("cola", 1.6), 2)
 json.dump({"id": G["id"], "gancho": G["gancho"], "juego": G["juego"], "dur": dur, "frames": int(dur * FPS), "frases": fr}, open(P + "/plan.json", "w"), ensure_ascii=False)
@@ -85,6 +86,7 @@ cartel("c_policia", 600, 200, (245, 245, 245), ["POLIZEI"], (20, 40, 110), 130)
 cartel("c_robo", 900, 520, (250, 247, 238), ["¡ROBO!"], (210, 30, 40), 220, lambda d: [d.rounded_rectangle([60, 420 + k * 34, 840, 434 + k * 34], 6, fill=(190, 186, 176)) for k in range(2)])
 cartel("c_se_busca", 560, 760, (243, 222, 176), ["¿QUIÉN", "HA SIDO?"], (70, 40, 20), 108, lambda d: (d.ellipse([190, 60, 370, 260], fill=(120, 100, 80)), d.pieslice([110, 210, 450, 560], 180, 360, fill=(120, 100, 80))) if False else None)
 cartel("c_2003", 700, 700, (255, 255, 255), ["2003"], (30, 34, 50), 250, lambda d: (d.rectangle([0, 0, 700, 150], fill=(224, 48, 56))))
+cartel("c_tienda", 1200, 260, (32, 37, 74), ["JUEGOS"], (255, 210, 63), 210)
 cartel("c_no", 700, 380, (196, 30, 40), ["NO"], (255, 255, 255), 280)
 # cielo nocturno, ciudad de día y de noche
 def ciudad(nombre, a, b, ed, luz, lun):

@@ -10,7 +10,7 @@ sc.render.engine = "CYCLES"; C.device = "CPU"; C.samples = int(os.environ.get("M
 C.use_denoising = True; C.denoiser = "OPENIMAGEDENOISE"; C.max_bounces = 4; C.diffuse_bounces = 2; C.glossy_bounces = 2; C.transparent_max_bounces = 6; C.caustics_reflective = C.caustics_refractive = False
 C.sample_clamp_indirect = 4
 sc.render.resolution_x = 1080; sc.render.resolution_y = 1920; sc.render.resolution_percentage = int(os.environ.get("RES", "100")); sc.render.use_persistent_data = True
-sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 95
+sc.view_settings.view_transform = "Khronos PBR Neutral"; sc.view_settings.exposure = .15; sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 95
 W = bpy.data.worlds.new("w"); sc.world = W; W.use_nodes = True; BG = W.node_tree.nodes["Background"].inputs
 
 # ---------- utilidades ----------
@@ -43,7 +43,8 @@ def matimg(f, rough=.5, emis=0, alfa=False, rep=None):
     if rep:
         c = nt.nodes.new("ShaderNodeTexCoord"); mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (rep[0], rep[1], 1); nt.links.new(c.outputs["UV"], mp.inputs["Vector"]); nt.links.new(mp.outputs["Vector"], i.inputs["Vector"])
     b.inputs["Roughness"].default_value = rough
-    if emis: b.inputs["Base Color"].default_value = (0, 0, 0, 1); nt.links.new(i.outputs["Color"], b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = emis
+    if emis: nt.links.new(i.outputs["Color"], b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = emis
+    if emis >= .7: b.inputs["Base Color"].default_value = (0, 0, 0, 1)
     else: nt.links.new(i.outputs["Color"], b.inputs["Base Color"])
     if alfa: nt.links.new(i.outputs["Alpha"], b.inputs["Alpha"])
     M[k] = m; return m
@@ -99,10 +100,10 @@ EMO = {  # altura de ceja, giro de ceja (+ enfado, - pena), apertura del ojo, ta
  "normal": (0, 0, 1, 1, "cerrada"), "feliz": (.06, -6, .92, 1.1, "risa"), "susto": (.17, -14, 1.28, .62, "o"), "enfado": (-.09, 24, .8, .85, "apretada"), "pillo": (-.03, 14, .62, 1, "cerrada"),
  "pena": (.05, -22, .9, 1.1, "triste"), "serio": (-.04, 8, .82, 1, "recta"), "nervio": (.11, -18, 1.1, .8, "apretada"), "sueno": (.02, -4, .5, 1, "recta")}
 POSE = {  # brazo: (adelante, afuera, codo) izq/der · tronco (x,y,z) · cabeza (x,y,z) · pierna (adelante, rodilla) izq/der · baja
- "pie": dict(bi=(4, 8, 14), bd=(4, 8, 14)), "manos_arriba": dict(bi=(12, 142, 34), bd=(12, 142, 34), tr=(-4, 0, 0), ca=(-4, 0, 0)), "enfado": dict(bi=(30, 26, 80), bd=(30, 26, 80), tr=(9, 0, 0), ca=(-4, 0, 0)),
- "golpe_arriba": dict(bi=(165, 12, 30), bd=(165, 12, 30), tr=(-12, 0, 0)), "golpe": dict(bi=(66, 6, 18), bd=(66, 6, 18), tr=(20, 0, 0), ca=(-14, 0, 0)),
- "teclea": dict(bi=(42, 4, 52), bd=(42, 4, 52), tr=(8, 0, 0), ca=(-2, 0, 0)), "senala": dict(bi=(6, 10, 20), bd=(88, 8, 4)), "movil": dict(bi=(8, 12, 40), bd=(46, 44, 128), ca=(0, 6, 0)),
- "explica": dict(bi=(38, 34, 66), bd=(46, 44, 128)), "ofrece": dict(bi=(8, 12, 30), bd=(62, 8, 34)), "triunfo": dict(bi=(150, 30, 10), bd=(150, 30, 10), tr=(-6, 0, 0)), "sentado": dict(bi=(42, 4, 52), bd=(42, 4, 52), pi=(88, 86), pd=(88, 86), tr=(6, 0, 0)),
+ "pie": dict(bi=(4, 8, 14), bd=(4, 8, 14)), "manos_arriba": dict(bi=(14, 118, 62), bd=(14, 118, 62), tr=(-4, 0, 0), ca=(-4, 0, 0)), "enfado": dict(bi=(30, 26, 80), bd=(30, 26, 80), tr=(9, 0, 0), ca=(-4, 0, 0)),
+ "golpe_arriba": dict(bi=(30, 140, 20), bd=(30, 140, 20), tr=(-12, 0, 0)), "golpe": dict(bi=(66, 6, 18), bd=(66, 6, 18), tr=(20, 0, 0), ca=(-14, 0, 0)),
+ "teclea": dict(bi=(42, 4, 52), bd=(42, 4, 52), tr=(8, 0, 0), ca=(-2, 0, 0)), "senala": dict(bi=(6, 10, 20), bd=(88, 8, 4)), "movil": dict(bi=(8, 12, 40), bd=(24, 52, 138), ca=(0, 7, 0)), "vigila_i": dict(bi=(42, 4, 52), bd=(42, 4, 52), pi=(88, 86), pd=(88, 86), tr=(4, 0, 12), ca=(-2, 0, 52)), "vigila_d": dict(bi=(42, 4, 52), bd=(42, 4, 52), pi=(88, 86), pd=(88, 86), tr=(4, 0, -12), ca=(-2, 0, -50)),
+ "explica": dict(bi=(38, 34, 66), bd=(46, 44, 128)), "ofrece": dict(bi=(8, 12, 30), bd=(62, 8, 34)), "triunfo": dict(bi=(16, 150, 6), bd=(16, 150, 6), tr=(-6, 0, 0)), "sentado": dict(bi=(42, 4, 52), bd=(42, 4, 52), pi=(88, 86), pd=(88, 86), tr=(6, 0, 0)),
  "sent_movil": dict(bi=(38, 24, 70), bd=(46, 44, 128), pi=(88, 86), pd=(88, 86), ca=(0, 6, 0)), "triste": dict(bi=(10, 2, 6), bd=(10, 2, 6), tr=(12, 0, 0), ca=(20, 0, 0)), "esposado": dict(bi=(-38, -14, 20), bd=(-38, -14, 20), ca=(10, 0, 0), tr=(6, 0, 0)),
  "cruza": dict(bi=(48, -22, 98), bd=(40, -20, 104)), "apunta": dict(bi=(80, -14, 10), bd=(80, -14, 10), tr=(6, 0, 0)), "agarra": dict(bi=(60, 20, 30), bd=(20, 40, 60)), "susurra": dict(bi=(10, 6, 20), bd=(64, -8, 122), tr=(16, 0, 0), ca=(-10, 0, 0)), "casco": dict(bi=(46, 60, 128), bd=(30, 6, 50))}
 CERO = dict(bi=(4, 8, 14), bd=(4, 8, 14), tr=(0, 0, 0), ca=(0, 0, 0), pi=(0, 0), pd=(0, 0))
@@ -152,8 +153,8 @@ class Pj:
             for a in range(-80, 81, 16): caja((.12, .16, .26), (math.sin(R(a)) * .8, 0, .72 + math.cos(R(a)) * .76), mat("#0c0d12", .3), s.cab, .04, (0, a + 90, 0))
         s.b = {}; s.pi = {}; s.mano = {}
         for l, x in (("i", -1), ("d", 1)):
-            h = vac((x * .72 * an, 0, 1.06), s.tr); caja((.42, .44, .66), (0, 0, -.24), ropa, h, .17); e = vac((0, 0, -.52), h); caja((.38, .4, .56), (0, 0, -.2), ropa if tipo != "jefe" else r2, e, .15)
-            ma = vac((0, 0, -.56), e); caja((.36, .4, .36), (0, 0, -.04), piel, ma, .15); caja((.13, .16, .24), (-x * .2, -.1, .02), piel, ma, .06, (0, x * 22, 0)); s.b[l] = (h, e, x); s.mano[l] = ma
+            h = vac((x * .72 * an, 0, 1.06), s.tr); caja((.42, .44, .74), (0, 0, -.27), ropa, h, .17); e = vac((0, 0, -.6), h); caja((.38, .4, .64), (0, 0, -.23), ropa if tipo != "jefe" else r2, e, .15)
+            ma = vac((0, 0, -.64), e); caja((.36, .4, .36), (0, 0, -.04), piel, ma, .15); caja((.13, .16, .24), (-x * .2, -.1, .02), piel, ma, .06, (0, x * 22, 0)); s.b[l] = (h, e, x); s.mano[l] = ma
             q = vac((x * .29 * an, 0, 0), s.cad); caja((.48, .52, .64), (0, 0, -.26), pan, q, .16); n = vac((0, 0, -.52), q); caja((.44, .48, .56), (0, 0, -.22), pan, n, .14); caja((.48, .78, .24), (0, -.13, -.48), zap, n, .11); s.pi[l] = (q, n)
         s.poses = [(-9, "pie", 0)]; s.emos = [(-9, "normal", 0)]; s.mira = [(-9, (0, 0), 0)]; s.sitio = [(-9, tuple(pos), 0)]; s.giros = [(-9, giro, 0)]; s.voz = None; s.anda = []; s.salta = []; s.tiembla = []; s.sem = len(COL.objects) * .37
     def pelo(s, c, m):
@@ -193,7 +194,7 @@ class Pj:
         for l, q in (("i", pi), ("d", pd)): s.pi[l][0].rotation_euler = (R(-q[0]), 0, 0); s.pi[l][1].rotation_euler = (R(q[1]), 0, 0)
         per = 2.6 + (f % 1.7); bt = (t + f) % per; pest = 1 - .94 * max(0, 1 - abs(bt - .08) / .075) if bt < .18 else 1
         for o, q in s.ojos: o.scale = (1, 1, max(.06, E[2] * pest)); q.location = (mx * .085, -.06, my * .08); q.scale = (E[3],) * 3
-        for c, sx in s.cej: c.location = (sx * .29, -.61, 1.12 + E[0] + (.05 * env if hab else 0)); c.rotation_euler = (0, R(E[1] * sx), 0)
+        for c, sx in s.cej: c.location = (sx * .29, -.61, 1.12 + E[0] + (.05 * env if hab else 0)); c.rotation_euler = (0, R(-E[1] * sx), 0)
         b = E[4]
         if hab: b = "a3" if env > .78 else "a2" if env > .46 else "a1" if env > .2 else ("o" if E[4] == "o" else "cerrada" if E[4] in ("risa", "cerrada") else "recta")
         for n, o in s.boc.items(): o.hide_render = n != b
