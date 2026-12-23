@@ -1,0 +1,5 @@
+exec(open(A + "/sonido_ab.py").read())
+GAN = kw(0, "ganas", -.45); OLV = kw(0, "olvidas", -.05); PU1 = kw(1, "pulsa", 0); NOS = kw(1, "sabe", -.3); DIEZ = kw(3, "diez", -.1); CIEN = kw(3, "cien", -.05); TRE = kw(3, "trescientas", -.05); ENT = kw(4, "entra", -.1)
+EFECTOS = FINAL + cortes(Z[2], Z[5], Z[6], Z[7]) + [(.05, "golpe", .35), (GAN, "boton", .7), (GAN + .15, "monedas", .4), (OLV, "fallo", .3), (PU1, "boton", .8), (PU1 + .15, "monedas", .35), (NOS, "borrar", .35)] + [(DIEZ + k * .2, "boton", .5) for k in range(int((Z[4] - DIEZ) / .2))] + [(CIEN, "monedas", .4), (TRE, "monedas", .5), (Z[4], "aplausos", .25), (ENT, "puerta", .35), (Z[6] + .1, "latido", .5), (kw(6, "quién"), "golpe", .5), (kw(6, "quién") + .1, "silencio", .4), (Z[7] + .1, "pagina", .5), (TA + .3, "boton", .6), (TB + .3, "brillo", .35)]
+AMBIENTES = []
+MUSICA = [(0, Z[4], "retro-1", .24), (Z[4], Z[6], "lofi-2", .24), (Z[6], TA, "calma-1", .24), (TA, TB, "tension-1", .28), (TB, TQ, "calma-1", .28), (TQ, D, "tension-1", .3)]

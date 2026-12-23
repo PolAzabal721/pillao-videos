@@ -12,7 +12,7 @@ qJ.poses = [(-9, "ofrece", 0), (kw(0, "pero", -.1), "explica", .25), (Z[7], "ofr
 qH.poses = [(-9, "manos_arriba", 0), (Z[1] + .15, "saluda", .2), (Z[6], "pie", 0), (Z[7], "manos_arriba", 0), (TQ, "explica", 0)]; qH.emos = [(-9, "feliz", 0), (Z[1], "fijo", 0), (Z[6], "susto", 0), (TQ, "nervio", 0)]; qH.sitio = [(-9, (0, -.9, 0), 0), (Z[6], (-1.2, -1.4, 0), 0), (TQ, (0, -.7, 0), 0)]; qH.giros = [(-9, 0, 0), (Z[6], 172, 0), (TQ, 0, 0)]; qH.salta = [(Z[1] + .1, .5, .4), (Z[1] + .6, .5, .4)]; duda(qH)
 def actQ(t):
     qJ.pon(t); qH.pon(t); a = t < Z[1]; b = Z[1] <= t < Z[2]; c = Z[6] <= t < TA; d = t >= TQ
-    pQ(96 * su((t - Z[6] - .5) / .5) if c and t < Z[7] else 96 if (a or c or d) else 0); mq(100 * su((t - .15) / .5) if a else 100 if b else 0 if c else 100); mq.v.location = (0, .25, 1.45) if a else (0, 0, -60) if b else (.9, .2, 1.2) if c and t >= Z[7] else (-1.35, -1.25, 1.35) if d else (0, 0, -60); mq.v.scale = (.95,) * 3 if not d else (.62,) * 3
+    pQ(96 * su((t - Z[6] - .5) / .5) if c and t < Z[7] else 96 if (a or c or d) else 0); mq(100 * su((t - .15) / .5) if a else 100 if b else 0 if c else 100); mq.v.location = (0, .25, 1.45 - .75 * su((t - kw(0, 'pero', -.35)) / .35)) if a else (0, 0, -60) if b else (.9, .2, 1.2) if c and t >= Z[7] else (-1.35, -1.25, 1.35) if d else (0, 0, -60); mq.v.scale = (.95,) * 3 if not d else (.62,) * 3
     if d: mq.v.location.z = 1.2; man.location = (1.35, -1.4, 1.75 + .1 * math.sin(t * 2.4)); man.rotation_euler = (R(0), R(10 * math.sin(t * 1.7)), R(14 * math.sin(t * 1.3)))
     else: man.location.z = -60
     ver(con, b); ver(bol, b); qJ.raiz.location = (0, 2.0, 0) if a else (0, 3.0, 0) if not d else (0, 3.0, -60)

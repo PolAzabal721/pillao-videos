@@ -1,0 +1,5 @@
+exec(open(A + "/sonido_ab.py").read())
+DEN = kw(0, "dentro", -.2); CAS = kw(3, "casa", -.35); CUA = kw(3, "cuarto", -.35); MUN = kw(5, "muñeco", -.35); ABR = kw(6, "abre", -.1); LEV = kw(5, "levanta")
+EFECTOS = FINAL + cortes(Z[2], Z[5]) + [(.75, "salto8", .4), (DEN, "consola", .45), (kw(0, "nombre"), "golpe", .4), (Z[1], "ochobits", .4), (Z[1] + .95, "latido", .5), (Z[3], "tecla", .5), (Z[3] + .15, "ochobits", .4), (CAS, "salto8", .4), (CUA, "salto8", .4), (CUA + .1, "golpe", .4), (Z[4], "silencio", .4), (LEV, "sobre", .3), (MUN, "golpe", .6), (MUN + .3, "latido", .5), (ABR, "crujido", .9), (Z[7], "crujido", .5), (Z[7] + .05, "golpe", .5), (TA + .5, "crujido", .3), (TA + 1.0, "latido", .7), (TB + .2, "encender", .5), (TB + .25, "silencio", .5)]
+AMBIENTES = [(0, DEN, "feria", .3), (Z[4], Z[7], "ventilador", .08)]
+MUSICA = [(0, DEN, "alegre-2", .22), (DEN, Z[2], "retro-2", .24), (Z[2], Z[4], "misterio-1", .24), (Z[4], Z[7], "misterio-2", .3), (Z[7], TB, "tension-1", .34), (TQ, D, "tension-1", .3)]

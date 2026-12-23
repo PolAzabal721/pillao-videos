@@ -1,0 +1,5 @@
+exec(open(A + "/sonido_ab.py").read())
+SAL = kw(0, "sale", -.12); PER = kw(0, "pero", -.12); SOL = kw(1, "solo", -.1); PAL = kw(4, "palmo", -.42); NAD = kw(6, "cuando", -.15); TUR = kw(7, "turno", -.1); ELI = kw(7, "tienes", -.12); VUE = kw(6, "mira", .02)
+EFECTOS = FINAL + cortes(Z[1], Z[2], Z[5], Z[6]) + [(.2, "brillo", .3), (SAL - .05, "genio", .9), (SAL + .05, "golpe", .4), (PER, "boing", .5), (SOL + .5, "boing", .5), (SOL + .55, "sello", .4), (Z[3], "tecla", .5), (Z[3] + .1, "magia", .55), (Z[4], "aire", .5), (PAL, "boing", .7), (PAL + .1, "fallo", .35), (NAD + .62, "genio", .4), (VUE + .18, "boing", .5), (TUR, "sello", .5), (TUR + .7, "genio", .5), (ELI, "latido", .5), (kw(7, "siempre"), "golpe", .5), (TA + .4, "maullido", .35), (TB + .1, "brillo", .3)]
+AMBIENTES = [(0, Z[1], "noche", .25)]
+MUSICA = [(0, SAL, "misterio-1", .26), (SAL, Z[4], "alegre-2", .24), (Z[4], PAL, "epica-1", .42), (PAL, Z[5], "lofi-2", .26), (Z[5], ELI, "alegre-2", .22), (ELI, TA, "tension-1", .26), (TA, TB, "alegre-1", .28), (TB, TQ, "retro-1", .4), (TQ, D, "tension-1", .28)]
