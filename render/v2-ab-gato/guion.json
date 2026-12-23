@@ -1,0 +1,101 @@
+{
+ "id": "v2-ab-gato",
+ "gancho": "SU GATO HABLÓ… Y LE AVISÓ DE ALGO",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Comerte las lentejas",
+  "b": "Hacer caso al gato"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "0": 0.3,
+  "1": 0.35,
+  "2": 0.35,
+  "3": 0.3,
+  "4": 0.2,
+  "6": 0.4,
+  "7": 0.4,
+  "8": 0.3
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "A las tres de la mañana, el gato de Leo le habló.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "G",
+   "f": "*No te comas las lentejas*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "H",
+   "f": "¿Q… qué?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "G",
+   "f": "Miau.",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "N",
+   "f": "Al día siguiente, comida en casa de la abuela. ¿Y qué hay?",
+   "tono": ""
+  },
+  {
+   "v": "M",
+   "f": "¡Lentejas! *Solo para ti*.",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "N",
+   "f": "Detrás de ella, el gato dice que *no* con la cabeza.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "La abuela sonríe. No parpadea. Y *no ha tocado las suyas*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "M",
+   "f": "¿No comes, cariño?",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: te las comes, por no hacerle el feo.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: haces caso al gato.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Tú qué harías? Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ],
+ "voces": {
+  "M": "SDVJaMLoJa7wc3s2sn7d",
+  "G": "5egO01tkUjEzu7xSSE8M"
+ },
+ "semitonos": {
+  "M": -1,
+  "G": 3
+ }
+}

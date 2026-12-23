@@ -1,0 +1,87 @@
+{
+ "id": "v2-ab-examen",
+ "gancho": "SU EXAMEN YA ESTABA HECHO… CON SU LETRA",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Entregarlo sin mirar",
+  "b": "Levantar la cabeza"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "1": 0.3,
+  "2": 0.4,
+  "3": 0.4,
+  "4": 0.4,
+  "5": 0.3,
+  "6": 0.5
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Reparten el examen. Y el de Sofía *ya está hecho*. Con su letra.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "L",
+   "f": "Pero si no he empezado…",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Todo bien. Un *diez*. Y en la última línea pone: *no levantes la cabeza*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "La clase está en silencio. No se oye ni un boli.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Mira de reojo. Las sillas están *vacías*. Todas.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "J",
+   "f": "Quedan dos minutos.",
+   "tono": "[calm]"
+  },
+  {
+   "v": "N",
+   "f": "Y unos zapatos se paran *delante de su mesa*.",
+   "tono": "[scared]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: lo entregas, sin mirar.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: levantas la cabeza.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Tú qué harías? Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ],
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "semitonos": {
+  "L": 2
+ }
+}

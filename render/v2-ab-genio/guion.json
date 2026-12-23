@@ -1,0 +1,92 @@
+{
+ "id": "v2-ab-genio",
+ "gancho": "UN GENIO EN PRÁCTICAS… Y MEDIO DESEO",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Volar a un palmo",
+  "b": "Invisible si nadie te ve"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "0": 0.2,
+  "2": 0.2,
+  "3": 0.4,
+  "4": 0.5,
+  "6": 0.4,
+  "7": 0.3
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Frota una lámpara de un euro, y sale *un genio*. Pero está en prácticas.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "G",
+   "f": "¡Hola! ¡Es mi primer día! Solo puedo darte *medio deseo*.",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "H",
+   "f": "¿Medio? Pues… quiero volar.",
+   "tono": "[confused]"
+  },
+  {
+   "v": "G",
+   "f": "¡Hecho!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Y vuela. *A un palmo* del suelo.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "¿Y ser invisible?",
+   "tono": "[annoyed]"
+  },
+  {
+   "v": "G",
+   "f": "¡También! Pero solo cuando *nadie te mira*.",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "Se le acaba el turno. Tienes que elegir uno… *para siempre*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: volar a un palmo del suelo.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: ser invisible cuando nadie te ve.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Con cuál te quedas? Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ],
+ "voces": {
+  "G": "eEyWolF7iBpMA65GbtAm"
+ },
+ "semitonos": {
+  "G": 2
+ }
+}

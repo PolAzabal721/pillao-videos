@@ -1,0 +1,91 @@
+{
+ "id": "v2-ab-papa",
+ "gancho": "UN NIÑO LE LLAMÓ PAPÁ… Y NO TIENE HIJOS",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Subir al autobús",
+  "b": "Quedarte en la parada"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "1": 0.25,
+  "3": 0.35,
+  "5": 0.5,
+  "6": 0.4,
+  "9": 0.3
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Marcos espera el autobús, y un niño le tira de la manga.",
+   "tono": ""
+  },
+  {
+   "v": "K",
+   "f": "*Papá*… no subas al siete.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "H",
+   "f": "Yo no tengo hijos.",
+   "tono": "[confused]"
+  },
+  {
+   "v": "K",
+   "f": "Todavía no.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "Le enseña una foto. Es él, más mayor, con *una chica*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Y llega el siete. Y la chica de la foto *va dentro*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "K",
+   "f": "Si subes, la conoces. Pero un día… *la pierdes*.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "Las puertas se cierran en tres segundos.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: subes, aunque un día duela.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: te quedas… y el niño *nunca existirá*.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "¿Tú qué harías? Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ],
+ "voces": {
+  "K": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "semitonos": {
+  "K": 4.5
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "id": "v2-ab-espejo",
+ "gancho": "SU REFLEJO PARPADEÓ… ANTES QUE ELLA",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Abrir a tu madre",
+  "b": "Fiarte del reflejo"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "1": 0.3,
+  "3": 0.5,
+  "5": 0.35,
+  "6": 0.3,
+  "8": 0.35
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Vera se lava los dientes… y su reflejo *para antes que ella*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Levanta la mano. El reflejo… *no*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "Vale. Sigo dormida.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "El reflejo echa vaho en el cristal, y escribe: *no salgas*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "M",
+   "f": "¡Vera! ¡A desayunar!",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "N",
+   "f": "Es su madre. Vera va a abrir… y el reflejo *golpea el espejo*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Escribe otra cosa: *esa no es mamá*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "M",
+   "f": "Vera, cariño… abre.",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "N",
+   "f": "Y el pomo *empieza a girar*.",
+   "tono": "[scared]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: abres a tu madre.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: te fías del reflejo.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿A quién crees? Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ],
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d",
+  "M": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "semitonos": {
+  "L": 2.5,
+  "M": -1.5
+ }
+}

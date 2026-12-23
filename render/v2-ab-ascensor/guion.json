@@ -1,0 +1,89 @@
+{
+ "id": "v2-ab-ascensor",
+ "gancho": "SU EDIFICIO TIENE 5 PLANTAS… ¿Y ESE BOTÓN?",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Salir y ver tu futuro",
+  "b": "Volver sin saber nada"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "1": 0.35,
+  "2": 0.45,
+  "4": 0.25,
+  "8": 0.3
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Su edificio tiene cinco plantas. Y esta noche, en el ascensor, hay un *botón nueve*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Hugo lo pulsa. Por curiosidad.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Seis… siete… ocho…",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Se abren las puertas. Es *su rellano*. Pero lleno de polvo.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Y delante hay un anciano con *su misma sudadera*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "J",
+   "f": "Has tardado *cuarenta años*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "H",
+   "f": "¿Quién… eres?",
+   "tono": "[scared]"
+  },
+  {
+   "v": "J",
+   "f": "Soy tú. Pasa. Te cuento cómo acaba todo.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Y las puertas *empiezan a cerrarse*.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: sales, y ves tu futuro.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: vuelves a casa, y no sabrás nada.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Tú qué harías? Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ]
+}

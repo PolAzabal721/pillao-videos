@@ -1,0 +1,87 @@
+{
+ "id": "v2-ab-boton",
+ "gancho": "MIL EUROS POR PULSAR… PERO OLVIDAS ALGO",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Pulsar una vez más",
+  "b": "Quedarte el dinero"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "1": 0.2,
+  "3": 0.4,
+  "5": 0.3,
+  "6": 0.7
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Cada vez que pulsas este botón ganas *mil euros*… y olvidas un recuerdo.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Bruno pulsa. Mil euros. Y ya no sabe qué cenó ayer.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¡Bah! ¡Ni falta que hace!",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Pulsa diez veces. Cien. *Trescientas*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "No cabe un billete más. Y entonces entra una chica.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "Cariño, ¿cenamos?",
+   "tono": "[warm]"
+  },
+  {
+   "v": "H",
+   "f": "Perdona… ¿*quién eres*?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "Debajo del botón hay una nota: la próxima *lo devuelve todo*… o borra lo que queda.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: pulsas una vez más.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: te quedas el dinero, y la conoces otra vez.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Tú qué harías? Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ],
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ }
+}

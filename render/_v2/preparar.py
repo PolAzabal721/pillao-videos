@@ -48,6 +48,7 @@ def dientes(D):
     D.rounded_rectangle([150, 206, 362, 312], 50, fill=(255, 255, 255, 255), outline=NEG, width=18); D.line([156, 260, 356, 260], fill=NEG, width=9)
     for x in (204, 256, 308): D.line([x, 214, x, 304], fill=NEG, width=8)
 boca("apretada", dientes)
+q = np.hypot(*np.mgrid[-1:1:256j, -1:1:256j]); a = (np.clip(1 - q, 0, 1) ** 1.3 * 120).astype(np.uint8); Image.merge("RGBA", [Image.new("L", (256, 256), c) for c in (255, 92, 96)] + [Image.fromarray(a)]).save(T + "/rubor.png")
 
 def lienzo(w, h, c): im = Image.new("RGB", (w, h), c); return im, ImageDraw.Draw(im)
 def centro(d, x, y, s, tam, col, **k): d.text((x, y), s, font=fn(tam), fill=col, anchor="mm", **k)

@@ -1,0 +1,86 @@
+{
+ "id": "v2-ab-consola",
+ "gancho": "UNA CONSOLA DE 10 €… CON SU PARTIDA DENTRO",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Darte la vuelta",
+  "b": "Darle a pausa"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "1": 0.25,
+  "3": 0.2,
+  "4": 0.25,
+  "5": 0.4,
+  "6": 0.4,
+  "7": 0.3
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Nico compró una consola usada por diez euros… y dentro había una partida *con su nombre*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Nueve mil horas jugadas.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "H",
+   "f": "Pero si yo no he jugado a esto en mi vida.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "Le da a continuar. En el juego sale su calle. Su casa. *Su cuarto*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Y en el sofá, de espaldas, hay un muñeco.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Nico levanta la mano. *El muñeco también*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Entonces, en la pantalla, se abre *la puerta de atrás*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "H",
+   "f": "No, no, no…",
+   "tono": "[scared]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: te das la vuelta.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: le das a pausa.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Tú qué harías? Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ]
+}

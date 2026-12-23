@@ -1,0 +1,92 @@
+{
+ "id": "v2-ab-nave",
+ "gancho": "SOLA EN EL ESPACIO… Y LLAMAN A LA PUERTA",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Abrir la escotilla",
+  "b": "Arrancar e irte"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "0": 0.9,
+  "3": 0.3,
+  "6": 0.4,
+  "7": 0.3
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Está sola en el espacio… y *llaman a la puerta*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Alba mira la cámara. Fuera hay alguien con *su traje*. Y su nombre.",
+   "tono": ""
+  },
+  {
+   "v": "R",
+   "f": "Abre, por favor. Me queda *un minuto* de aire.",
+   "tono": "[scared]"
+  },
+  {
+   "v": "L",
+   "f": "Esa… es mi voz.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Llama corriendo a la base.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "J",
+   "f": "Alba… no abras. Tú volviste a casa *hace tres días*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "L",
+   "f": "Entonces… ¿*quién soy yo*?",
+   "tono": "[scared]"
+  },
+  {
+   "v": "N",
+   "f": "Y fuera, el aire *se acaba*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: abres la escotilla.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: arrancas, y te vas.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Tú qué harías? Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ],
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d",
+  "R": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "filtro": {
+  "R": "highpass=f=420,lowpass=f=3200,acrusher=bits=9:mix=0.25,volume=1.3",
+  "J": "highpass=f=350,lowpass=f=3400,volume=1.2"
+ }
+}

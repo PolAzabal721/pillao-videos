@@ -51,7 +51,7 @@ jobs:
           pip install -q uv; uv venv -q --python 3.13 "$HOME/venv"; VIRTUAL_ENV="$HOME/venv" uv pip install -q bpy==5.3.1
           export SALIDA="$GITHUB_WORKSPACE/fot"; mkdir -p fot
           "$HOME/venv/bin/python" render/_v2/motor.py -- "render/$P" "$T" 2>&1 | grep -E 'FOTO|Error|Traceback|line ' | tail -5
-          a=${T%-*}; b=${T#*-}; test "$(ls fot | wc -l)" -eq $((b - a + 1))
+          a=${T%-*}; b=${T#*-}; test "$(ls fot/*.jpg | wc -l)" -eq $((b - a + 1))
         env: { RES: "${{ needs.plan.outputs.res }}", MUESTRAS: "${{ needs.plan.outputs.mue }}", T: "${{ matrix.t.t }}", P: "${{ matrix.t.p }}" }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with: { name: "fot-${{ matrix.t.p }}-${{ matrix.t.t }}", path: fot/, retention-days: 2 }

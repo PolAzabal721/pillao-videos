@@ -1,0 +1,86 @@
+{
+ "id": "v2-ab-millon",
+ "gancho": "UN MILLÓN DE EUROS… POR NO JUGAR NUNCA MÁS",
+ "juego": {
+  "cierre": "pillaojuegos.com"
+ },
+ "opciones": {
+  "a": "Quedarte el millón",
+  "b": "Devolverlo y jugar"
+ },
+ "ritmo": {
+  "N": 1.16,
+  "H": 1.08,
+  "J": 1.08,
+  "L": 1.08,
+  "M": 1.08,
+  "K": 1.05,
+  "G": 1.05
+ },
+ "pausas": {
+  "0": 0.2,
+  "1": 0.3,
+  "3": 0.35,
+  "5": 0.3,
+  "6": 0.35,
+  "7": 0.3
+ },
+ "cola": 2.6,
+ "frases": [
+  {
+   "v": "J",
+   "f": "*Un millón de euros*. Pero no vuelves a tocar un videojuego.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "H",
+   "f": "¿Dónde firmo?",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Semana uno: piscina, cochazo, y ni se acuerda.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Semana tres: le *tiemblan los pulgares*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Y el día cien sale el juego que llevaba *diez años* esperando.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Sus amigos ya están dentro. Solo falta él.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "Llaman a la puerta otra vez.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¿Qué? ¿Me devuelves *el maletín*?",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "*A*: te quedas el millón.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "*B*: lo devuelves, y coges el mando.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Sé sincero. Comenta *A o B*.",
+   "tono": "[intrigued]"
+  }
+ ]
+}
