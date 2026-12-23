@@ -52,7 +52,7 @@ def ficha(d, cx, cy, w, h, L, txt, col, k, tam):
         r = 84; x = cx - a + 118; d.ellipse([x - r, cy - r, x + r, cy + r], fill=col, outline=K, width=8); d.text((x, cy - 4), L, font=fn(118), anchor="mm", fill=(255, 255, 255)); F = fn(tam); ls = parte(d, txt, F, w - 290); x0 = x + r + 36
         for i, l in enumerate(ls): d.text((x0, cy + (i - (len(ls) - 1) / 2) * tam * 1.02 - 4), l, font=F, anchor="lm", fill=(26, 18, 34))
     else:
-        r = 66; y = cy - b + 22; d.ellipse([cx - r, y - r, cx + r, y + r], fill=col, outline=K, width=8); d.text((cx, y - 3), L, font=fn(92), anchor="mm", fill=(255, 255, 255)); F = fn(tam); ls = parte(d, txt, F, w - 56)
+        r = 66; y = cy - b + 22; d.ellipse([cx - r, y - r, cx + r, y + r], fill=col, outline=K, width=8); d.text((cx, y - 3), L, font=fn(92), anchor="mm", fill=(255, 255, 255)); F = fn(tam); ls = parte(d, txt, F, w - 96)
         for i, l in enumerate(ls): d.text((cx, cy + 34 + (i - (len(ls) - 1) / 2) * tam * 1.02), l, font=F, anchor="mm", fill=(26, 18, 34))
 def opciones(d, t):
     if TA <= t < TQ:
