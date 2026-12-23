@@ -1,0 +1,23 @@
+OSC, A1, BL = (24, 18, 32), (255, 210, 63), (255, 255, 255)
+cartel("x_pide", 960, 340, (34, 40, 84), ["10.000 $"], BL, 220)
+for k, s in enumerate(("10.000 $", "20.000 $", "50.000 $", "100.000 $", "150.000 $", "200.000 $")): cartel(f"x_n{k}", 1100, 340, (20, 110, 66) if k == 5 else (34, 40, 84), [s], A1 if k == 5 else BL, 220)
+cartel("x_1ano", 700, 700, BL, ["1 AÑO"], (30, 34, 50), 190, lambda d: d.rectangle([0, 0, 700, 150], fill=(224, 48, 56))); cartel("x_ideas", 700, 320, (40, 160, 110), ["¡LIBRES!"], BL, 160)
+cartel("x_alerta", 960, 300, (200, 20, 34), ["ALERTA"], BL, 220); cartel("x_2012", 700, 700, BL, ["2012"], (30, 34, 50), 250, lambda d: d.rectangle([0, 0, 700, 150], fill=(224, 48, 56)))
+cartel("x_abre", 420, 200, (30, 130, 90), ["ABRIR"], BL, 110)
+def panel(n, malo):
+    im, d = lienzo(960, 720, (8, 18, 44)); c = (255, 70, 70) if malo else (110, 230, 255)
+    for x, y, w, h in ((380, 60, 200, 130), (300, 210, 360, 150), (150, 270, 130, 220), (680, 270, 130, 220), (340, 380, 280, 170), (400, 570, 160, 90)): d.rounded_rectangle([x, y, x + w, y + h], 14, outline=c, width=9, fill=(90, 14, 24) if malo and (x, y) in ((340, 380), (400, 570)) else None)
+    for k in range(6): d.rectangle([40 + k * 24, 640, 56 + k * 24, 690], fill=(90, 240, 140) if k < (2 if malo else 6) else (60, 70, 90))
+    im.save(f"{T}/{n}.png")
+panel("x_mapa", False); panel("x_mapam", True)
+im, d = lienzo(960, 720, (245, 248, 252)); d.rectangle([0, 0, 960, 120], fill=(40, 170, 110)); centro(d, 480, 60, "AYÚDANOS", 84, BL); d.rounded_rectangle([90, 210, 870, 300], 40, fill=(210, 220, 226)); d.rounded_rectangle([90, 210, 230, 300], 40, fill=(40, 170, 110)); centro(d, 480, 460, "Meta: 10.000 $", 104, OSC); im.save(T + "/x_ayuda.png")
+random.seed(12); im, d = lienzo(1400, 1300, (10, 10, 38))
+for _ in range(60):
+    x, y, r = random.random() * 1400, 700 + random.gauss(0, 170), random.randint(60, 190); im2 = Image.new("RGB", im.size, random.choice([(90, 40, 150), (40, 70, 170), (170, 50, 120)])); m = Image.new("L", im.size, 0); ImageDraw.Draw(m).ellipse([x - r, y - r, x + r, y + r], fill=46); im.paste(im2, (0, 0), m.filter(ImageFilter.GaussianBlur(60)))
+d = ImageDraw.Draw(im)
+for _ in range(620): x, y, r = random.random() * 1400, random.random() * 1300, random.random() ** 3 * 4 + .7; d.ellipse([x - r, y - r, x + r, y + r], fill=random.choice([BL, (200, 220, 255), (255, 236, 200)]))
+im.save(T + "/x_esp.png")
+im, d = lienzo(1000, 1000, (30, 60, 110)); random.seed(4)
+for x in range(5):
+    for y in range(5): d.rounded_rectangle([30 + x * 190, 30 + y * 190, 200 + x * 190, 200 + y * 190], 24, fill=random.choice([(240, 120, 80), (250, 200, 80), (90, 190, 150), (120, 140, 240), (30, 46, 90)]))
+im.save(T + "/x_tab.png")

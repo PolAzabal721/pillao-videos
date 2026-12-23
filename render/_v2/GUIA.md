@@ -87,3 +87,10 @@ publicación `v2-piloto`). Todo vídeo nuevo se hace igual que ese. El estilo an
 - **`cola.json`** lanza el render de uno o varios vídeos: {"proyectos", "res", "muestras", "publicacion"}. Las tandas esperan turno; subir otra cola sustituye a la que espera, no a la que está en marcha. `render.json` ya no se usa.
 - **Tiempo real**: un vídeo de 71 s a calidad final tarda unas 3 h con 20 máquinas. Las escenas con mucha gente son las más lentas.
 - Con poca altura de pared o de cielo sale una franja gris arriba: paredes de 17 y cielo de 110 en planos generales. Ceja: giro positivo = enfado en los personajes; en caras hechas a mano, comprobarlo.
+
+## Novedades (23-dic)
+- **`sets.py`** (después de `decorados.py`): habitación completa `hab`, `mesa`, `letrero` + `pop` (cartel que aparece), `juego` (caja final con la carátula), `confeti`, `lluvia` (nieve, monedas), `humo`, `ojos` (cara para objetos), `fiesta`, `nave`, `kw(frase, "palabra")` = momento en que se dice una palabra. Ejemplos: v2-hades, v2-celeste, v2-ftl, v2-elite, v2-portal.
+- **Carátula**: usar la vertical de Steam `https://cdn.cloudflare.steamstatic.com/steam/apps/<id>/library_600x900.jpg`, no la apaisada.
+- **Contraplano** (cámara mirando hacia −Y): hace falta pared trasera y luz propia que solo existan en ese plano (ver `rw` y `lr` en v2-portal).
+- Letreros: que quepan enteros en el encuadre; la franja de arriba del primer plano, libre para el gancho.
+- Carpeta nueva: `git sparse-checkout add render/v2-X` antes de `git pull`, o no aparece lo que graba el flujo de voces.

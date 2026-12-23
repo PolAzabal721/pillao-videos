@@ -21,8 +21,7 @@ def pop(o, t, t0, t1, pos, s=1.0, giro=-5, golpe=False):
     if not t0 <= t < t1: o.location = (0, 0, -60); return
     k = t - t0; o.location = (pos[0], pos[1], pos[2] + .07 * math.sin(k * 3)); u = 2 - out(k / .16) if golpe else max(.01, back(k / .32)); o.scale = (s * u,) * 3; o.rotation_euler = (0, R(giro + 2 * math.sin(k * 2.2)), R(6 * math.sin(k * 1.7)))
 def juego(g, alto=3.2):   # caja del juego con su carátula real. Devuelve fun(t, t0, t1, pos, s)
-    from PIL import Image as _I
-    a, b = _I.open(P + "/portada0.jpg").size; h = alto if b >= a else alto * .8; w = h * a / b; v = vac((0, 0, -60), g); caja((w + .16, .4, h + .16), (0, 0, h / 2 + .1), mat("#16171d", .25), v, .08); plano(w, h, (0, -.206, h / 2 + .1), matimg(P + "/portada0.jpg", .3, .14), v)
+    a, b = bpy.data.images.load(P + "/portada0.jpg", check_existing=True).size; h = alto if b >= a else alto * .8; w = h * a / b; v = vac((0, 0, -60), g); caja((w + .16, .4, h + .16), (0, 0, h / 2 + .1), mat("#16171d", .25), v, .08); plano(w, h, (0, -.206, h / 2 + .1), matimg(P + "/portada0.jpg", .3, .14), v)
     def f(t, t0, t1, pos, s=1.0):
         if not t0 <= t < t1: v.location = (0, 0, -60); return
         k = t - t0; v.location = (pos[0], pos[1], pos[2] + .1 * math.sin(k * 2.4)); v.scale = (s * max(.001, back(k / .5)),) * 3; v.rotation_euler = (0, 0, R(360 * (1 - out(k / .9)) + 9 * math.sin(k * 1.7)))
@@ -65,6 +64,6 @@ def fiesta(qs, t0, t1, cada=.75, h=.5, poses=("triunfo", "manos_arriba")):   # q
     for i, q in enumerate(qs):
         n = int((t1 - t0) / cada) + 1; q.poses += [(t0 + i * .11 + k * cada, poses[(k + i) % 2], .25) for k in range(n)]; q.emos.append((t0, "feliz", .1)); q.salta += [(t0 + i * .17 + k * cada, h, .42) for k in range(n)]
 def nave(p, col="#e9e9ef", col2="#ff7a3c"):   # nave inventada, mira a -Y
-    v = vac((0, 0, 0), p); caja((1.1, 3.0, .7), (0, 0, 0), mat(col, .3, .2), v, .28); caja((.8, 1.2, .6), (0, -1.5, .02), mat(col2, .3), v, .26); bola(.42, (0, -.7, .34), mat("#7fd8ff", .08, .2, .5), v, (1, 1.5, .7)); [caja((1.7, 1.2, .16), (x * 1.2, .6, -.08), mat(col2, .35), v, .07, (0, x * 10, x * -18)) for x in (-1, 1)]; [caja((.34, 1.5, .34), (x * 1.95, .5, -.2), mat(col, .3, .3), v, .12) for x in (-1, 1)]; fu = [bola(.22, (x * 1.95, 1.4, -.2), mat("#7fe3ff", .2, 0, 12), v, (1, 2.4, 1)) for x in (-1, 1)] + [bola(.32, (0, 1.7, 0), mat("#7fe3ff", .2, 0, 12), v, (1, 2.6, 1))]
+    v = vac((0, 0, 0), p); caja((1.1, 3.0, .7), (0, 0, 0), mat(col, .3, .2), v, .28); caja((.8, 1.2, .6), (0, -1.5, .02), mat(col2, .3), v, .26); bola(.42, (0, -.7, .34), mat("#7fd8ff", .08, .2, .5), v, (1, 1.5, .7)); [caja((1.7, 1.2, .16), (x * 1.2, .6, -.08), mat(col2, .35), v, .07, (0, x * 10, x * -18)) for x in (-1, 1)]; [caja((.34, 1.5, .34), (x * 1.95, .5, -.2), mat(col, .3, .3), v, .12) for x in (-1, 1)]; fu = [bola(.22, (x * 1.95, 1.4, -.2), mat("#4fd0ff", .2, 0, 4), v, (1, 2.4, 1)) for x in (-1, 1)] + [bola(.32, (0, 1.7, 0), mat("#4fd0ff", .2, 0, 4), v, (1, 2.6, 1))]
     return v, fu
 def moneda(g): return cil(.3, .09, (0, 0, -60), mat("#ffcb2e", .18, .85), g, v=24)

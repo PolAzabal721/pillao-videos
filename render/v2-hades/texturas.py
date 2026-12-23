@@ -1,0 +1,12 @@
+OSC, A1, BL = (24, 18, 32), (255, 210, 63), (255, 255, 255)
+rojo = lambda d: d.rectangle([0, 0, 700, 150], fill=(224, 48, 56))
+cartel("x_1953", 700, 700, BL, ["1953"], (30, 34, 50), 250, rojo); cartel("x_2021", 700, 700, BL, ["2021"], (30, 34, 50), 250, rojo)
+cartel("x_nh", 900, 330, (214, 34, 46), ["NI HABLAR"], BL, 160); cartel("x_libros", 1100, 260, (92, 22, 40), ["PREMIO DE LIBROS"], A1, 116)
+cartel("x_juegos", 900, 260, (30, 120, 90), ["JUEGOS"], BL, 200); cartel("x_fija", 900, 360, (34, 160, 90), ["PARA SIEMPRE"], BL, 122)
+for k, s in enumerate(("INTENTO 1", "INTENTO 27", "INTENTO 114")): cartel(f"x_in{k}", 900, 240, (40, 14, 30), [s], (255, 150, 90), 140)
+def pag(n, tit, se):
+    im, d = lienzo(1000, 1300, (250, 240, 214)); centro(d, 500, 150, tit, 120, (120, 40, 40)); random.seed(se)
+    for k in range(15): d.rounded_rectangle([110, 280 + k * 62, 110 + random.randint(560, 780), 300 + k * 62], 9, fill=(176, 158, 130))
+    im.save(f"{T}/{n}.png")
+pag("x_p0", "CAPÍTULO 1", 1); pag("x_p1", "CAPÍTULO 2", 2); pag("x_p2", "CAPÍTULO 3", 3)
+cartel("x_gana", 900, 520, (250, 240, 214), ["GANADOR:", "HADES"], (150, 30, 40), 190)

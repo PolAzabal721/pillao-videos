@@ -1,0 +1,22 @@
+OSC, A1, BL, VE = (24, 18, 32), (255, 210, 63), (255, 255, 255), (90, 255, 150)
+rojo = lambda d: d.rectangle([0, 0, 700, 150], fill=(224, 48, 56))
+cartel("x_80", 700, 700, BL, ["AÑOS","80"], (30, 34, 50), 200, rojo); cartel("x_84", 700, 700, BL, ["1984"], (30, 34, 50), 250, rojo); cartel("x_14", 700, 700, BL, ["2014"], (30, 34, 50), 250, rojo)
+cartel("x_2048", 900, 330, (34, 40, 84), ["2.048"], A1, 240); cartel("x_foto", 900, 420, BL, ["TU FOTO", "3.000 KB"], OSC, 150); cartel("x_kb", 900, 420, (20, 60, 40), ["EL JUEGO", "22 KB"], VE, 150)
+cartel("x_palab", 900, 400, (214, 34, 46), ["$#@%&!"], BL, 185); cartel("x_no", 900, 380, (214, 34, 46), ["NO"], BL, 330); cartel("x_400", 1300, 330, (34, 40, 84), ["400.000.000.000"], A1, 150)
+cartel("x_lleno", 960, 720, (4, 16, 8), ["MEMORIA", "LLENA"], VE, 170); cartel("x_cia", 900, 240, (40, 52, 110), ["GRAN COMPAÑÍA"], BL, 100); cartel("x_noved", 1200, 260, (32, 37, 74), ["¡NOVEDAD!"], A1, 180)
+for k, s in enumerate(("ZORLA", "MIKO", "TARBÁN", "PELUX", "ONDARA")): cartel(f"x_pl{k}", 700, 230, (18, 30, 62), [s], (130, 230, 255), 140)
+im, d = lienzo(960, 720, (4, 12, 8)); c = VE   # nave de líneas inventada
+def L(*p): d.line(p, fill=c, width=8, joint="curve")
+L((200, 420), (480, 250), (760, 420), (480, 520), (200, 420)); L((480, 250), (480, 520)); L((330, 340), (630, 340)); L((200, 420), (120, 500), (480, 520)); L((760, 420), (840, 500), (480, 520)); random.seed(2); [d.ellipse([x, y, x + 6, y + 6], fill=BL) for x, y in [(random.randrange(950), random.randrange(230)) for _ in range(40)]]; d.ellipse([330, 570, 630, 700], outline=c, width=6); im.save(T + "/x_nave.png")
+im, d = lienzo(960, 720, (4, 12, 8))
+for k, s in enumerate(("A = 5A + 1", "B = A + C", "C = C + B", "PLANETA!")): d.text((90, 60 + k * 155), s, font=fn(118), fill=VE if k < 3 else A1)
+im.save(T + "/x_form.png")
+random.seed(21); im, d = lienzo(1400, 1300, (6, 8, 30))
+for _ in range(50):
+    x, y, r = random.random() * 1400, random.random() * 1300, random.randint(70, 200); m = Image.new("L", im.size, 0); ImageDraw.Draw(m).ellipse([x - r, y - r, x + r, y + r], fill=36); im.paste(Image.new("RGB", im.size, random.choice([(30, 90, 150), (70, 50, 170), (20, 120, 130)])), (0, 0), m.filter(ImageFilter.GaussianBlur(70)))
+d = ImageDraw.Draw(im)
+for _ in range(700): x, y, r = random.random() * 1400, random.random() * 1300, random.random() ** 3 * 4 + .7; d.ellipse([x - r, y - r, x + r, y + r], fill=random.choice([BL, (200, 220, 255), (255, 236, 200)]))
+im.save(T + "/x_esp.png")
+def plan(n, a, b, k):
+    im = ruido(n, 1024, 512, a, b, 300 if k else 1400, 60 if k else 130); im.save(f"{T}/{n}.png")
+plan("t_0", (220, 90, 60), (255, 200, 120), 0); plan("t_1", (30, 110, 200), (120, 230, 170), 1); plan("t_2", (110, 60, 190), (255, 150, 210), 0); plan("t_3", (30, 150, 140), (230, 250, 190), 1); plan("t_4", (190, 130, 40), (255, 236, 170), 0)
