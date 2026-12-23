@@ -1,0 +1,5 @@
+cartel("x_siete", 420, 300, (18, 16, 20), ["7"], (255, 178, 50), 270); cartel("x_ruta", 900, 200, (18, 16, 20), ["7  CENTRO"], (255, 178, 50), 140); cartel("x_parada", 700, 220, (32, 74, 170), ["PARADA"], (255, 255, 255), 150)
+im, d = lienzo(600, 840, (70, 40, 110)); d.ellipse([120, 90, 480, 450], fill=(255, 170, 90)); centro(d, 300, 560, "GRAN", 120, (255, 236, 200)); centro(d, 300, 690, "CIRCO", 130, (255, 236, 200)); im.save(T + "/x_circo.png")
+im, d = lienzo(1024, 1024, (40, 44, 66))
+for k in range(9): d.line([(0, k * 128), (1024, k * 128)], fill=(28, 30, 48), width=7); d.line([(k * 128, 0), (k * 128, 1024)], fill=(28, 30, 48), width=7)
+im.save(T + "/x_acera.png"); im, d = lienzo(64, 64, (120, 90, 80)); im.save(T + "/x_foto0.png")

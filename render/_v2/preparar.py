@@ -7,21 +7,25 @@ P = sys.argv[1]; AQ = os.path.dirname(os.path.abspath(__file__)); T = os.path.jo
 FB = os.path.join(AQ, "..", "_bloques", "bricolage.woff2"); FPS = 30
 G = json.load(open(P + "/guion.json")); V = json.load(open(P + "/voz.json"))
 PAUSA = {int(k): v for k, v in G.get("pausas", {}).items()}
+SEM, FIL = G.get("semitonos", {}), G.get("filtro", {})
+def TONO(v, k):   # "semitonos": {"G": 3} sube el tono de esa voz (niño, gato…); "filtro": {"R": "highpass=f=400,…"} la pasa por radio
+    r = 2 ** (SEM.get(v, 0) / 12); return (f"asetrate={44100 * r:.0f},aresample=48000,atempo={k / r:.5f}" if r != 1 else f"atempo={k}") + ("," + FIL[v] if v in FIL else "")
 t = G.get("inicio", .15); fr = []
 for i, f in enumerate(G["frases"]):
     v = V[str(i)]; w0 = v["w"][0][1]; fin = v["w"][-1][2]; ini = max(0, w0 - .04)   # se recorta el silencio de los extremos
     k = G.get("ritmo", {}).get(f["v"], 1.0); d0 = fin - ini + .1; d = d0 / k; os.makedirs(P + "/tex/voz", exist_ok=True)   # ritmo: un poco más vivo sin cambiar el tono
-    subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-ss", f"{ini:.3f}", "-t", f"{d0:.3f}", "-i", f"{P}/voz/{i:02d}.mp3", "-af", f"atempo={k},afade=t=in:d=0.015,afade=t=out:st={d - .05:.3f}:d=0.05", "-ar", "48000", f"{P}/tex/voz/{i:02d}.wav"])
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-ss", f"{ini:.3f}", "-t", f"{d0:.3f}", "-i", f"{P}/voz/{i:02d}.mp3", "-af", f"{TONO(f['v'], k)},afade=t=in:d=0.015,afade=t=out:st={d - .05:.3f}:d=0.05", "-ar", "48000", f"{P}/tex/voz/{i:02d}.wav"])
     raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", f"{P}/tex/voz/{i:02d}.wav", "-ac", "1", "-ar", "24000", "-f", "f32le", "-"])
     x = np.frombuffer(raw, np.float32); n = int(d * FPS) + 1
     e = np.array([np.sqrt(np.mean(x[int(k / FPS * 24000):int((k + 1.3) / FPS * 24000)] ** 2) + 1e-9) if int(k / FPS * 24000) < len(x) else 0 for k in range(n)])
     e = np.clip(e / (np.percentile(e, 92) + 1e-6), 0, 1)
-    claves = set(q.lower().strip('.,:;!?¿¡…') for m in f["f"].split("*")[1::2] for q in m.split())
+    claves, den = [], False   # palabra clave = la que va entre asteriscos, por posición (no por ser la misma palabra)
+    for q in f["f"].split(): ab = q.startswith("*") or q.lstrip("¿¡\"'").startswith("*"); den = den or ab; claves.append(den); den = den and q.count("*") == (1 if ab else 0)
     fr.append({"i": i, "v": f["v"], "f": f["f"], "t0": round(t, 3), "ini": round(ini, 3), "d": round(d, 3), "env": [round(float(q), 2) for q in e],
-               "w": [[a, round((b - ini) / k, 3), round((c - ini) / k, 3), a.lower().strip('.,:;!?¿¡…') in claves] for a, b, c in v["w"]]})
+               "w": [[a, round((b - ini) / k, 3), round((c - ini) / k, 3), claves[n_] if n_ < len(claves) else False] for n_, (a, b, c) in enumerate(v["w"])]})
     t += d + PAUSA.get(i, .16)
 dur = round(t + G.get("cola", 1.6), 2)
-json.dump({"id": G["id"], "gancho": G["gancho"], "juego": G["juego"], "dur": dur, "frames": int(dur * FPS), "frases": fr}, open(P + "/plan.json", "w"), ensure_ascii=False)
+json.dump({"id": G["id"], "gancho": G["gancho"], "juego": G["juego"], "opciones": G.get("opciones"), "dur": dur, "frames": int(dur * FPS), "frases": fr}, open(P + "/plan.json", "w"), ensure_ascii=False)
 print("duración", dur, "s;", " ".join(f"{q['i']}:{q['t0']}" for q in fr))
 
 def fn(s): return ImageFont.truetype(FB, s)
@@ -48,7 +52,8 @@ def dientes(D):
     D.rounded_rectangle([150, 206, 362, 312], 50, fill=(255, 255, 255, 255), outline=NEG, width=18); D.line([156, 260, 356, 260], fill=NEG, width=9)
     for x in (204, 256, 308): D.line([x, 214, x, 304], fill=NEG, width=8)
 boca("apretada", dientes)
-q = np.hypot(*np.mgrid[-1:1:256j, -1:1:256j]); a = (np.clip(1 - q, 0, 1) ** 1.3 * 120).astype(np.uint8); Image.merge("RGBA", [Image.new("L", (256, 256), c) for c in (255, 92, 96)] + [Image.fromarray(a)]).save(T + "/rubor.png")
+q = np.hypot(*np.mgrid[-1:1:256j, -1:1:256j]); a = (np.clip(1 - q, 0, 1) ** 1.3 * 120).astype(np.uint8); Image.merge("RGBA", [Image.new("L", (256, 256), c) for c in (255, 92, 96)] + [Image.fromarray((a * .8).astype(np.uint8))]).save(T + "/rubor.png")
+Image.merge("RGBA", [Image.new("L", (256, 256), 255)] * 3 + [Image.fromarray((np.clip(1 - q, 0, 1) ** 1.6 * 150).astype(np.uint8))]).save(T + "/nube.png")
 
 def lienzo(w, h, c): im = Image.new("RGB", (w, h), c); return im, ImageDraw.Draw(im)
 def centro(d, x, y, s, tam, col, **k): d.text((x, y), s, font=fn(tam), fill=col, anchor="mm", **k)

@@ -1,0 +1,7 @@
+for n in ("5", "6", "7", "8", "9"): cartel("x_d" + n, 420, 320, (22, 6, 8), [n], (255, 74, 54), 290)
+cartel("x_3b", 400, 260, (214, 176, 82), ["5º B"], (60, 36, 16), 150)
+im = ruido("polvo_pared", 1024, 1024, (104, 98, 88), (146, 138, 120), 340, 300, 4); d = ImageDraw.Draw(im)
+for k in range(46): x, y = random.random() * 1024, random.random() * 1024; w = 20 + random.random() * 120; d.ellipse([x, y, x + w, y + w * .7], fill=tuple(int(c * (.86 + .1 * random.random())) for c in (122, 114, 100)))
+im = im.filter(ImageFilter.GaussianBlur(9)); d = ImageDraw.Draw(im); [d.line([(x, 0), (x, 1024)], fill=(96, 88, 76), width=3) for x in range(0, 1024, 128)]; im.save(T + "/x_pared.png")
+im = ruido("suelo_polvo", 1024, 1024, (92, 84, 74), (140, 130, 114), 200, 200, 4); d = ImageDraw.Draw(im); [(d.line([(0, k * 170), (1024, k * 170)], fill=(70, 62, 54), width=6), d.line([(k * 170, 0), (k * 170, 1024)], fill=(70, 62, 54), width=6)) for k in range(7)]; im.save(T + "/x_suelo.png")
+im = ruido("metal_a", 512, 1024, (92, 102, 128), (128, 138, 164), 900, 8, 3); im.save(T + "/x_metal.png")

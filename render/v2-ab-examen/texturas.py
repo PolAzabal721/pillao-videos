@@ -1,0 +1,15 @@
+def garab(d, y, w, x0=70, c=(40, 70, 190), s=1):   # renglón escrito a mano (garabatos que parecen letras)
+    random.seed(y * s + 3); x = x0
+    while x < x0 + w:
+        n = random.randint(3, 7); pts = [(x + k * 7, y + 9 * math.sin(k * 1.9 + n) + random.uniform(-5, 5) - (12 if random.random() < .14 else 0)) for k in range(n * 3)]; d.line(pts, fill=c, width=5, joint="curve"); x += n * 21 + 20
+def examen(n, diez, aviso=True):
+    im, d = lienzo(760, 1040, (253, 251, 244)); d.rectangle([0, 0, 760, 120], fill=(226, 236, 250)); d.text((44, 26), "EXAMEN", font=fn(78), fill=(30, 40, 80)); d.text((44, 146), "Nombre:", font=fn(48), fill=(90, 90, 110)); d.text((250, 134), "Sofía", font=fn(66), fill=(40, 70, 190))
+    for k in range(4):
+        y = 262 + k * 158; d.text((44, y - 34), f"{k + 1}.", font=fn(50), fill=(30, 40, 80)); [garab(d, y + j * 48, (590, 500, 360)[j], 110, s=k + 1) for j in range(3 if k < 3 else 2)]; [d.line([110, y + 22 + j * 48, 716, y + 22 + j * 48], fill=(214, 220, 232), width=2) for j in range(3 if k < 3 else 2)]
+        if diez: d.line([(664, y + 6), (690, y + 34), (738, y - 34)], fill=(226, 40, 60), width=12, joint="curve")
+    if diez: d.ellipse([540, 14, 730, 204], outline=(226, 40, 60), width=14); centro(d, 636, 108, "10", 116, (226, 40, 60))
+    q = Image.new("RGBA", (740, 150), (0, 0, 0, 0)); e = ImageDraw.Draw(q); e.text((20, 14), "No levantes", font=fn(66), fill=(170, 16, 34)); e.text((20, 74), "la cabeza", font=fn(66), fill=(170, 16, 34)); q = q.transform(q.size, Image.AFFINE, (1, .22, -10, 0, 1, 0), Image.BICUBIC).rotate(2, Image.BICUBIC); (im.paste(q, (180, 872), q) if aviso else None); im.save(f"{T}/{n}.png")
+examen("x_ex", False, False); examen("x_ex10a", True, False); examen("x_ex10", True)
+im = ruido("pizv", 1500, 760, (30, 74, 62), (42, 94, 78), 300, 220, 3); d = ImageDraw.Draw(im); centro(d, 750, 200, "EXAMEN", 230, (236, 244, 238)); centro(d, 750, 420, "EN SILENCIO", 130, (255, 226, 130)); d.line([420, 510, 1080, 516], fill=(236, 244, 238), width=8); garab(d, 620, 700, 380, (200, 220, 210)); im.save(T + "/x_piz.png")
+im, d = lienzo(700, 700, (255, 255, 255)); d.ellipse([20, 20, 680, 680], fill=(252, 250, 242)); [centro(d, 350 + 268 * math.sin(k * math.pi / 6), 350 - 268 * math.cos(k * math.pi / 6), str(k), 74, (30, 32, 44)) for k in range(1, 13)]; [d.line([350 + a * math.sin(k * math.pi / 30), 350 - a * math.cos(k * math.pi / 30), 350 + 326 * math.sin(k * math.pi / 30), 350 - 326 * math.cos(k * math.pi / 30)], fill=(30, 32, 44), width=4) for k in range(60) for a in [312]]; al = Image.new("L", (700, 700), 0); ImageDraw.Draw(al).ellipse([22, 22, 678, 678], fill=255); im.putalpha(al); im.save(T + "/x_reloj.png")
+im, d = lienzo(900, 600, (150, 206, 240)); random.seed(5); [d.polygon([(random.randint(-60, 60) + cx + 130 * math.cos(a), cy + random.randint(80, 130) * math.sin(a)) for a in [k * .7 for k in range(9)]], fill=c) for cx, cy, c in ((210, 200, (240, 196, 90)), (290, 430, (120, 190, 110)), (520, 180, (232, 120, 96)), (560, 400, (170, 130, 210)), (740, 260, (110, 180, 150)))]; im.save(T + "/x_mapa.png")

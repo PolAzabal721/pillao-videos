@@ -7,7 +7,7 @@ P = os.path.abspath(ARG[0]); PLAN = json.load(open(P + "/plan.json", encoding="u
 R = math.radians
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; C = sc.cycles
 sc.render.engine = "CYCLES"; C.device = "CPU"; C.samples = int(os.environ.get("MUESTRAS", "10")); C.use_adaptive_sampling = True; C.adaptive_threshold = .04
-C.use_denoising = True; C.denoiser = "OPENIMAGEDENOISE"; C.use_light_tree = False; C.max_bounces = 3; C.diffuse_bounces = 1; C.glossy_bounces = 2; C.transparent_max_bounces = 6; C.caustics_reflective = C.caustics_refractive = False
+C.use_denoising = True; C.denoiser = "OPENIMAGEDENOISE"; C.use_light_tree = False; C.max_bounces = 3; C.diffuse_bounces = 1; C.glossy_bounces = 2; C.transparent_max_bounces = 16; C.caustics_reflective = C.caustics_refractive = False
 C.sample_clamp_indirect = 4
 sc.render.resolution_x = 1080; sc.render.resolution_y = 1920; sc.render.resolution_percentage = int(os.environ.get("RES", "75")); sc.render.use_persistent_data = True
 sc.view_settings.view_transform = "Khronos PBR Neutral"; sc.view_settings.exposure = 0; sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 95
@@ -122,8 +122,9 @@ def luz(tipo, pos, e, color="#ffffff", tam=2, p=None, a=None, cono=60, disp=0):
 # ---------- personajes ----------
 EMO = {  # altura de ceja, giro de ceja (+ enfado, - pena), apertura del ojo, tamaño de pupila, boca en reposo
  "normal": (0, 0, 1, 1, "cerrada"), "feliz": (.06, -6, .92, 1.1, "risa"), "susto": (.17, -14, 1.28, .62, "o"), "enfado": (-.09, 24, .8, .85, "apretada"), "pillo": (-.03, 14, .62, 1, "cerrada"),
- "pena": (.05, -22, .9, 1.1, "triste"), "serio": (-.04, 8, .82, 1, "recta"), "nervio": (.11, -18, 1.1, .8, "apretada"), "sueno": (.02, -4, .5, 1, "recta")}
-POSE = {  # brazo: (adelante, afuera, codo) izq/der · tronco (x,y,z) · cabeza (x,y,z) · pierna (adelante, rodilla) izq/der · baja
+ "pena": (.05, -22, .9, 1.1, "triste"), "serio": (-.04, 8, .82, 1, "recta"), "nervio": (.11, -18, 1.1, .8, "apretada"), "sueno": (.02, -4, .5, 1, "recta"), "dormido": (-.02, -6, -.2, 1, "cerrada"), "fijo": (.10, -4, 1.12, .72, "risa"), "triste": (.03, -20, .8, 1.15, "triste")}
+POSE = {
+ "come": dict(bi=(42, 4, 52), bd=(62, -14, 112), pi=(88, 86), pd=(88, 86), tr=(8, 0, 0), ca=(6, 0, 0)), "sent_arriba": dict(bi=(14, 118, 62), bd=(14, 118, 62), pi=(88, 86), pd=(88, 86), tr=(-4, 0, 0), ca=(-4, 0, 0)), "sent_mando": dict(bi=(38, -10, 66), bd=(38, -10, 66), pi=(88, 86), pd=(88, 86), tr=(6, 0, 0)), "mando": dict(bi=(38, -10, 66), bd=(38, -10, 66), tr=(6, 0, 0)), "corre": dict(bi=(20, 10, 80), bd=(20, 10, 80), tr=(14, 0, 0), ca=(-8, 0, 0)), "pulsa": dict(bi=(8, 12, 30), bd=(58, -4, 26), tr=(14, 0, 0), ca=(6, 0, 0)), "saluda": dict(bi=(8, 12, 20), bd=(10, 150, 30), ca=(0, 5, 0)), "cepillo": dict(bi=(8, 10, 20), bd=(52, -8, 122), ca=(0, 4, 0)), "super": dict(bi=(-16, 12, 12), bd=(168, 2, 4), pi=(-4, 8), pd=(-12, 18), ca=(-44, 0, 0)), "apenado": dict(bi=(8, 3, 6), bd=(8, 3, 6), tr=(4, 0, 0), ca=(5, 0, 0)), "toca_i": dict(bi=(86, -2, 8), bd=(6, 10, 16), ca=(-4, 0, 0)), "toca": dict(bi=(6, 10, 16), bd=(84, -4, 14), ca=(-4, 0, 0)), "vuela": dict(bi=(70, 6, 10), bd=(70, 6, 10), pi=(-24, 20), pd=(-34, 30), tr=(34, 0, 0), ca=(-34, 0, 0)), "escribe": dict(bi=(40, 10, 50), bd=(50, -6, 60), pi=(88, 86), pd=(88, 86), tr=(12, 0, 0), ca=(16, 0, 0)), "mano_i": dict(bi=(12, 150, 20), bd=(8, 10, 20)), "sent_mano": dict(bi=(38, -10, 66), bd=(12, 150, 20), pi=(88, 86), pd=(88, 86)), "tira": dict(bi=(8, 10, 20), bd=(60, 10, 20), ca=(-14, 0, 0)), "abraza": dict(bi=(56, -20, 60), bd=(56, -20, 60), tr=(6, 0, 0)), "flota": dict(bi=(20, 60, 40), bd=(26, 50, 50), pi=(20, 40), pd=(-6, 24)),  # brazo: (adelante, afuera, codo) izq/der · tronco (x,y,z) · cabeza (x,y,z) · pierna (adelante, rodilla) izq/der · baja
  "pie": dict(bi=(4, 8, 14), bd=(4, 8, 14)), "manos_arriba": dict(bi=(14, 118, 62), bd=(14, 118, 62), tr=(-4, 0, 0), ca=(-4, 0, 0)), "enfado": dict(bi=(30, 26, 80), bd=(30, 26, 80), tr=(9, 0, 0), ca=(-4, 0, 0)),
  "golpe_arriba": dict(bi=(30, 140, 20), bd=(30, 140, 20), tr=(-12, 0, 0)), "golpe": dict(bi=(66, 6, 18), bd=(66, 6, 18), tr=(20, 0, 0), ca=(-14, 0, 0)),
  "teclea": dict(bi=(42, 4, 52), bd=(42, 4, 52), tr=(8, 0, 0), ca=(-2, 0, 0)), "senala": dict(bi=(6, 10, 20), bd=(88, 8, 4)), "movil": dict(bi=(8, 12, 40), bd=(24, 52, 138), ca=(0, 7, 0)), "vigila_i": dict(bi=(42, 4, 52), bd=(42, 4, 52), pi=(88, 86), pd=(88, 86), tr=(4, 0, 12), ca=(-2, 0, 52)), "vigila_d": dict(bi=(42, 4, 52), bd=(42, 4, 52), pi=(88, 86), pd=(88, 86), tr=(4, 0, -12), ca=(-2, 0, -50)),
@@ -171,6 +172,7 @@ class Pj:
         if k.get("barba"): caja((.62, .14, .15), (0, -.6, .52), mat(k["barba"], .7), s.cab, .07)
         if k.get("gorra"): g = mat(k["gorra"], .55); caja((1.42, 1.28, .36), (0, .02, 1.3), g, s.cab, .16); caja((1.1, .5, .08), (0, -.74, 1.18), g, s.cab, .04, (10, 0, 0))
         if k.get("gorra") and "poli" in tipo: bola(.12, (0, -.63, 1.34), mat("#ffd23f", .25, 1), s.cab, (1, .3, 1.1))
+        if k.get("pest"): [caja((.11, .05, .035), (x * (.29 + d), -.66, .8 + h), mat("#1a0f12", .5), s.cab, .012, (0, x * g, 0)) for x in (-1, 1) for d, h, g in ((.19, .17, -34), (.22, .08, -14))]
         if k.get("gafas"): [caja((.5, .07, .34), (x * .29, -.72, .82), mat("#0b0b10", .08), s.cab, .1) for x in (-1, 1)]; caja((.2, .05, .06), (0, -.72, .88), mat("#0b0b10", .2), s.cab, .02)
         if k.get("gafas2"):
             for x in (-1, 1):
@@ -183,13 +185,17 @@ class Pj:
             h = vac((x * .72 * an, 0, 1.06), s.tr); caja((.42, .44, .74), (0, 0, -.27), ropa, h, .17); e = vac((0, 0, -.6), h); caja((.38, .4, .64), (0, 0, -.23), ropa if tipo != "jefe" else r2, e, .15); caja((.42, .44, .12), (0, 0, -.5), r2, e, .05)
             ma = vac((0, 0, -.64), e); caja((.36, .4, .36), (0, 0, -.04), piel, ma, .15); caja((.13, .16, .24), (-x * .2, -.1, .02), piel, ma, .06, (0, x * 22, 0)); s.b[l] = (h, e, x); s.mano[l] = ma
             q = vac((x * .29 * an, 0, 0), s.cad); caja((.48, .52, .64), (0, 0, -.26), pan, q, .16); n = vac((0, 0, -.52), q); caja((.44, .48, .56), (0, 0, -.22), pan, n, .14); caja((.48, .78, .24), (0, -.13, -.46), zap, n, .11); caja((.51, .82, .09), (0, -.13, -.575), mat("#f3f1ea" if k["zap"].lower() not in ("#ffffff", "#e9e9ee") else "#c9ccd6", .6), n, .035); s.pi[l] = (q, n)
-        s.poses = [(-9, "pie", 0)]; s.emos = [(-9, "normal", 0)]; s.mira = [(-9, (0, 0), 0)]; s.sitio = [(-9, tuple(pos), 0)]; s.giros = [(-9, giro, 0)]; s.voz = None; s.anda = []; s.salta = []; s.tiembla = []; s.sem = len(COL.objects) * .37
+        s.poses = [(-9, "pie", 0)]; s.emos = [(-9, "normal", 0)]; s.mira = [(-9, (0, 0), 0)]; s.sitio = [(-9, tuple(pos), 0)]; s.giros = [(-9, giro, 0)]; s.voz = None; s.anda = []; s.salta = []; s.tiembla = []; s.parpadea = True; s.sem = len(COL.objects) * .37
     def pelo(s, c, m):
         if c in ("revuelto", "lado", "corto", "melena"):
             caja((1.44, 1.2, .44), (0, .07, 1.22), m, s.pz, .2); caja((1.42, .5, .9), (0, .42, .86), m, s.pz, .2)
         if c == "revuelto": [caja((.4, .4, .34), (x, y, 1.42 + z), m, s.pz, .12, (a, b, g)) for x, y, z, a, b, g in ((-.46, -.3, 0, 20, -14, 20), (-.12, -.42, .06, 26, 6, -14), (.26, -.38, .02, 22, 16, 24), (.5, -.1, 0, 0, 26, 0), (-.2, .1, .1, -10, 0, 30), (.2, .3, .06, -20, 8, 0))]; [caja((.34, .22, .3), (x, -.56, 1.2), m, s.pz, .09, (12, b, 0)) for x, b in ((-.42, 14), (-.1, -8), (.24, 12))]
         if c == "lado": caja((1.3, .42, .3), (.04, -.44, 1.34), m, s.pz, .14, (8, 8, 0))
         if c == "melena": [s.pla.append((lambda v: (caja((.3, .8, 1.3), (0, 0, -.56), m, v, .14), v)[1])(vac((x * .68, .16, 1.12), s.pz))) for x in (-1, 1)]; caja((1.36, .3, .28), (0, -.5, 1.26), m, s.pz, .12, (10, 0, 0))
+        if c == "mono": caja((1.42, 1.2, .44), (0, .07, 1.22), m, s.pz, .2); caja((1.42, .5, .9), (0, .42, .86), m, s.pz, .2); bola(.42, (0, .22, 1.62), m, s.pz); caja((1.3, .34, .26), (0, -.46, 1.3), m, s.pz, .12, (12, 0, 0)); [bola(.2, (x * .66, -.28, 1.06), m, s.pz) for x in (-1, 1)]
+        if c in ("coleta", "coletas"):
+            caja((1.44, 1.2, .44), (0, .07, 1.22), m, s.pz, .2); caja((1.42, .5, .9), (0, .42, .86), m, s.pz, .2); [caja((.52, .3, .34), (x, -.52, 1.2 + z), m, s.pz, .12, (12, a, 0)) for x, z, a in ((-.46, -.03, 16), (-.05, .03, -6), (.38, 0, -14))]; [caja((.2, .5, .7), (x * .7, -.2, .82), m, s.pz, .09) for x in (-1, 1)]
+            for x, y, z in ((-.86, .15, 1.06), (.86, .15, 1.06)) if c == "coletas" else ((0, .66, 1.2),): v = vac((x, y, z), s.pz); s.pla.append(v); g_ = 1 if x > 0 else -1 if x < 0 else 0; caja((.4, .42, 1.15), (g_ * .16, .04, -.52), m, v, .17, (0, -g_ * 12, 0)); cil(.15, .16, (g_ * .02, 0, .02), mat(s.k.get("goma", "#ffd23f"), .4), v, (0, 70, 0) if g_ else (60, 0, 0))
         if c == "afro": [bola(.42, (math.sin(a) * .5, .12 + math.cos(a) * .38, 1.24 + .12 * (i % 2)), m, s.pz) for i, a in enumerate([k * .785 for k in range(8)])]; bola(.6, (0, .1, 1.42), m, s.pz)
     def _pose(s, t):
         P0 = {k: CERO[k] for k in CERO}
@@ -244,13 +250,14 @@ class Pj:
         # párpados: cierran de verdad (suben con la risa por abajo); parpadeo doble de vez en cuando
         per = 2.6 + (f % 1.7); n = int((t + f) // per); bt = (t + f) % per; cie = max(0, 1 - abs(bt - .09) / .085) if bt < .19 else 0
         if n % 4 == 2 and .24 < bt < .43: cie = max(0, 1 - abs(bt - .33) / .085)
-        ap = E[2]; L = max(cl((1 - ap) * .86), cie); B = max({"feliz": .3, "pillo": .2, "sueno": .12, "enfado": .16}.get(emo, 0), cie * .28)
+        cie *= s.parpadea; ap = E[2]; L = max(cl((1 - ap) * .86), cie); B = max({"feliz": .3, "pillo": .2, "sueno": .12, "enfado": .16}.get(emo, 0), cie * .28)
         # micromovimientos de los ojos
         mx, my = pista(s.mira, t, muelle); j = int((t + f) * 1.4); mx += .10 * (((j * 37) % 11) / 5 - 1); my += .06 * (((j * 53) % 7) / 3 - 1)
         for (o, q), (pa, pb) in zip(s.ojos, s.par):
             o.scale = (1, 1, max(1 - (1 - min(1, ap)) * .25, ap)); q.location = (cl(mx, -1.1, 1.1) * .085, -.06, cl(my, -1.1, 1.1) * .08); q.scale = (E[3],) * 3
             pa.rotation_euler = (R(-74 + 152 * L), 0, 0); pb.rotation_euler = (R(180 + 78 - 90 * B), 0, 0)
-        for c, sx in s.cej: c.location = (sx * .29, -.61, 1.13 + E[0] + (.05 * env if hab else 0) - .05 * cie); c.rotation_euler = (0, R(-E[1] * sx), 0)
+        tope = 1.07 if s.k.get("gorra") else 9   # con gorra, las cejas no se suben a la visera
+        for c, sx in s.cej: c.location = (sx * .29, -.61, min(tope, 1.13 + E[0] + (.05 * env if hab else 0) - .05 * cie)); c.rotation_euler = (0, R(-E[1] * sx), 0)
         b = E[4]
         if hab: b = "a3" if env > .78 else "a2" if env > .46 else "a1" if env > .2 else ("o" if E[4] == "o" else "cerrada" if E[4] in ("risa", "cerrada") else "recta")
         for n, o in s.boc.items(): o.hide_render = n != b
@@ -273,7 +280,9 @@ def monta(fr):
     g, act, amb = DECORADOS[pl[2]]; BG[0].default_value = lin(amb[0]); BG[1].default_value = amb[1]; act(t)
     u = (t - pl[0]) / max(.01, pl[1] - pl[0]); c = pl[3](u, t); CAM.location = g.location + Vector(c[0]); d = Vector(c[1]) - Vector(c[0]); CAM.rotation_euler = d.to_track_quat("-Z", "Y").to_euler(); CAM.data.lens = c[2]
     CAM.data.dof.focus_distance = c[3] if len(c) > 3 else d.length; CAM.data.dof.aperture_fstop = c[4] if len(c) > 4 else 2.0
-a = ARG[1]; frs = [int(x) for x in a.split(",")] if "," in a or "-" not in a else list(range(int(a.split("-")[0]), min(PLAN["frames"], int(a.split("-")[1])) + 1))
+a = ARG[1]
+if a == "planos": k_ = [float(q) for q in os.environ.get("EN", ".6").split(",")]; a = ",".join(str(int((p[0] + (min(p[1], PLAN["dur"]) - p[0]) * k) * FPS) + 1) for p in PLANOS for k in k_) + ","   # un fotograma (o varios) de cada plano, para revisar
+frs = [int(x) for x in a.split(",") if x] if "," in a or "-" not in a else list(range(int(a.split("-")[0]), min(PLAN["frames"], int(a.split("-")[1])) + 1))
 S = os.environ.get("SALIDA", P + "/fot"); os.makedirs(S, exist_ok=True); import time; json.dump([[p[0], p[1], p[2]] for p in PLANOS], open(S + "/cortes.json", "w"))
 for fr in frs:
     z = time.time(); monta(fr); sc.render.filepath = f"{S}/{fr:05d}.jpg"; bpy.ops.render.render(write_still=True); print("FOTO", fr, round(time.time() - z, 1), "s", flush=True)
