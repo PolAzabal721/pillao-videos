@@ -1,0 +1,108 @@
+{
+ "id": "v2-portal",
+ "gancho": "ERA UN TRABAJO DE CLASE… Y LOS FICHARON",
+ "juego": {
+  "titulo": "Portal",
+  "id": "portal",
+  "img": "https://img.pillaojuegos.com/0f33c1d577354c80.webp",
+  "precio": "1,93 €",
+  "tienda": "Steam (PC)",
+  "fecha": "23/12"
+ },
+ "ritmo": {
+  "N": 1.15,
+  "H": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "5": 0.2,
+  "8": 0.25,
+  "9": 0.3,
+  "10": 0.3,
+  "11": 0.25,
+  "14": 0.2
+ },
+ "cola": 2.0,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Fueron a enseñar un trabajo de clase… y salieron *contratados*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil cinco. Siete estudiantes hacen su proyecto de fin de carrera: un videojuego.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "La idea: dos agujeros en la pared. Entras por uno… y *sales por el otro*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "En la feria de empleo lo prueba alguien de Valve, los de Half-Life.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Venid a enseñarlo a la oficina.",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "N",
+   "f": "Llegan, y la sala se llena de gente. Entra hasta *el jefe*.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "H",
+   "f": "Es… un trabajo de clase.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "A los quince minutos, el jefe *los para*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "J",
+   "f": "¿Qué vais a hacer al acabar el curso?",
+   "tono": "[serious]"
+  },
+  {
+   "v": "H",
+   "f": "¿Buscar trabajo?",
+   "tono": "[scared]"
+  },
+  {
+   "v": "J",
+   "f": "*Ya no*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Contrató a los siete. Salieron al aparcamiento… y se quedaron allí, sin saber qué decir.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Dos años después, aquel trabajo de clase se llamaba *Portal*.",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "¿Y para la segunda parte? Ficharon a otro grupo *de la misma escuela*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "Oye… ¿y qué nota nos pusieron?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "Hoy, por menos de dos euros. Matrícula de honor.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

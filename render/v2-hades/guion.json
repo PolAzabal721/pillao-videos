@@ -1,0 +1,100 @@
+{
+ "id": "v2-hades",
+ "gancho": "UN JUEGO SE COLÓ… EN UN PREMIO DE LIBROS",
+ "juego": {
+  "titulo": "Hades",
+  "id": "hades",
+  "img": "https://img.pillaojuegos.com/9efee50cf1b7037a.webp",
+  "precio": "6,12 €",
+  "tienda": "Steam (PC)",
+  "fecha": "23/12"
+ },
+ "ritmo": {
+  "N": 1.15,
+  "H": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "3": 0.25,
+  "10": 0.3,
+  "11": 0.3
+ },
+ "cola": 2.0,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Este juego se coló en un premio de libros… y *lo ganó*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Los Hugo son los grandes premios de la fantasía y la ciencia ficción. Se dan desde los años cincuenta.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Novelas, cuentos, películas… ¿Videojuegos? *Ni hablar*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "Aquí se premian historias. No maquinitas.",
+   "tono": "[deadpan]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil veintiuno. Por primera vez, dejan competir a los juegos.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Se presentan auténticos gigantes. Y uno de un estudio pequeño.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Su truco: en este juego vas a morir. *Muchísimo*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "J",
+   "f": "¿Otra vez aquí?",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "No quiero hablar del tema.",
+   "tono": "[annoyed]"
+  },
+  {
+   "v": "N",
+   "f": "Cada vez que pierdes, vuelves a casa. Y todos tienen algo nuevo que contarte.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "O sea: perder es *pasar de página*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Llega la noche. Abren el sobre… ¡*Hades*!",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "J",
+   "f": "Vale… La maquinita cuenta bien las historias.",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "N",
+   "f": "El premio era solo para ese año. Hoy la categoría es *fija*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Y tú puedes morir mil veces por menos de lo que vale un libro.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

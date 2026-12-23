@@ -1,0 +1,107 @@
+{
+ "id": "v2-elite",
+ "gancho": "8 GALAXIAS… EN MENOS QUE UNA FOTO",
+ "juego": {
+  "titulo": "Elite Dangerous",
+  "id": "elite-dangerous",
+  "img": "https://img.pillaojuegos.com/2549e71ef2f47e8e.webp",
+  "precio": "3,51 €",
+  "tienda": "Yuplay (PC)",
+  "fecha": "23/12"
+ },
+ "ritmo": {
+  "N": 1.15,
+  "H": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "3": 0.2,
+  "4": 0.2,
+  "5": 0.3,
+  "9": 0.25,
+  "13": 0.2
+ },
+ "cola": 2.0,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Metieron *ocho galaxias*… en menos espacio que una foto de tu móvil.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Años ochenta. Dos estudiantes de Cambridge hacen un juego de naves en su cuarto.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Quieren un universo entero. Pero en su ordenador no cabe *casi nada*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "No caben los planetas.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "J",
+   "f": "¿Cuántos?",
+   "tono": "[curious]"
+  },
+  {
+   "v": "H",
+   "f": "Ninguno.",
+   "tono": "[deadpan]"
+  },
+  {
+   "v": "N",
+   "f": "La solución: no guardarlos. Una *fórmula* se inventa cada planeta justo cuando llegas.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Así salen más de dos mil. Con su nombre, su gente y su comercio.",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "El problema: la fórmula también inventa los nombres. Y a un planeta le puso… *una palabrota*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "Esa galaxia, *fuera*.",
+   "tono": "[deadpan]"
+  },
+  {
+   "v": "N",
+   "f": "Se lo enseñan a una gran compañía. Y les dice que no.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Otra dice que sí. Mil novecientos ochenta y cuatro: *bombazo*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Treinta años después llegó su nieto, con cuatrocientos *mil millones* de sistemas.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "H",
+   "f": "¿Alguno con palabrota?",
+   "tono": "[mischievous]"
+  },
+  {
+   "v": "J",
+   "f": "No los he mirado todos.",
+   "tono": "[deadpan]"
+  },
+  {
+   "v": "N",
+   "f": "Hoy, una galaxia entera por tres euros y medio.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

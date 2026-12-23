@@ -1,0 +1,111 @@
+{
+ "id": "v2-celeste",
+ "gancho": "TENÍAN 4 DÍAS… Y LES SALIÓ UNA MONTAÑA",
+ "juego": {
+  "titulo": "Celeste",
+  "id": "celeste",
+  "img": "https://img.pillaojuegos.com/ffd153230cc9b162.webp",
+  "precio": "2,50 €",
+  "tienda": "Yuplay (PC)",
+  "fecha": "23/12"
+ },
+ "ritmo": {
+  "N": 1.15,
+  "H": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "4": 0.2,
+  "5": 0.2,
+  "8": 0.25,
+  "14": 0.25
+ },
+ "cola": 2.0,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Tenían cuatro días… y les salió *una montaña*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil quince. Dos amigos se ponen un reto: hacer un juego entero en cuatro días.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Y para una consola que *ni existe*. Es de mentira, vive dentro del ordenador.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "¿Y de qué va?",
+   "tono": "[curious]"
+  },
+  {
+   "v": "J",
+   "f": "De subir.",
+   "tono": "[deadpan]"
+  },
+  {
+   "v": "H",
+   "f": "¿Ya está?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "J",
+   "f": "Es una montaña *muy alta*.",
+   "tono": "[deadpan]"
+  },
+  {
+   "v": "N",
+   "f": "Día uno: salta. Día dos: se cae. Día tres: se cae *mejor*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Día cuatro: terminado. Y lo cuelgan gratis en internet.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Ahí pudo acabar todo. Pero meses después lo vuelven a mirar…",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "H",
+   "f": "¿Y si la hacemos más grande?",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Los cuatro días se convirtieron en *dos años*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Y la montaña, en una historia sobre la ansiedad y no rendirse.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "En su primer año vendió más de medio millón de copias.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Y el juego de los cuatro días? Sigue ahí: *escondido* dentro del grande.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "J",
+   "f": "Yo sigo en el día dos.",
+   "tono": "[deadpan]"
+  },
+  {
+   "v": "N",
+   "f": "Hoy, menos que un café con cruasán.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "v2-ftl",
+ "gancho": "PIDIERON 10.000 $… Y LES CAYERON 200.000",
+ "juego": {
+  "titulo": "FTL: Faster Than Light",
+  "id": "ftl-faster-than-light",
+  "img": "https://img.pillaojuegos.com/e4fe960391842ba7.webp",
+  "precio": "1,81 €",
+  "tienda": "Key4Games (PC)",
+  "fecha": "23/12"
+ },
+ "ritmo": {
+  "N": 1.15,
+  "H": 1.08,
+  "J": 1.08
+ },
+ "pausas": {
+  "4": 0.2,
+  "5": 0.25,
+  "12": 0.2,
+  "14": 0.25
+ },
+ "cola": 2.0,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Pidieron diez mil dólares… y les cayeron *doscientos mil*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Dos amigos trabajan en un estudio enorme de videojuegos, en Shanghái.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "En sus ratos libres juegan a juegos de mesa. Y sueñan con hacer uno suyo.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¿Y si lo dejamos?",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "J",
+   "f": "¿La partida?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "H",
+   "f": "El *trabajo*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Y lo dejan. Se dan un año… o hasta que se acaben los ahorros.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Su idea: tú no pilotas la nave. Tú *mandas*. Y todo sale mal.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¡Capitán, fuego en los motores!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "H",
+   "f": "¡Abre las compuertas!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "J",
+   "f": "¡Pero se saldrá el aire!",
+   "tono": "[scared]"
+  },
+  {
+   "v": "H",
+   "f": "¡*Por eso*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "Ya casi acabado, piden diez mil dólares en internet para rematarlo.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Y empieza a llegar dinero. Veinte mil… cien mil… ¡*Doscientos mil*! De casi diez mil personas.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "J",
+   "f": "¿Y ahora qué hacemos?",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "H",
+   "f": "Acabarlo.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "Salió en dos mil doce y se convirtió en un clásico.",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "Hoy, una nave entera por menos de dos euros. El aire va aparte.",
+   "tono": "[cheerful]"
+  }
+ ]
+}
