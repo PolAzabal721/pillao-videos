@@ -39,8 +39,7 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      max-parallel: 15   # deja máquinas libres para las recogidas de precios
-      max-parallel: 20
+      max-parallel: 15
       matrix: { t: "${{ fromJSON(needs.plan.outputs.trozos) }}" }
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
