@@ -1,0 +1,84 @@
+{
+ "id": "v2-chapas",
+ "gancho": "PAGÓ UN VIDEOJUEGO… CON 2.000 CHAPAS",
+ "juego": {
+  "titulo": "Fallout 4",
+  "id": "fallout-4",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/377160/library_600x900.jpg",
+  "precio": "4,20 €",
+  "tienda": "Green Man Gaming (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "7": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Pagó un videojuego con dos mil *chapas* de botella.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "En Fallout no hay euros. El dinero *son chapas*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¿Y si… *cuela*?",
+   "tono": "[thoughtful]"
+  },
+  {
+   "v": "N",
+   "f": "Llevaba *años* guardándolas.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "¿Otro refresco? ¿Por *trabajo*?",
+   "tono": "[suspicious]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil quince. Anuncian Fallout cuatro. Las echa en una caja, las pesa y las manda *a la empresa*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "H",
+   "f": "Cinco kilos. *Quédense el cambio*.",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "En el estudio abren el paquete…",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "J",
+   "f": "¿Esto son… *chapas*?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "Y contestan: eres el primero que paga así. *Tu juego está en camino*.",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "N",
+   "f": "Tú, por si acaso… *con tarjeta*.",
+   "tono": "[amused]"
+  }
+ ]
+}

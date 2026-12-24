@@ -1,0 +1,81 @@
+{
+ "id": "v2-autobus",
+ "gancho": "EL JUEGO MÁS ABURRIDO DEL MUNDO",
+ "juego": {
+  "titulo": "Desert Bus",
+  "cierre": "pillaojuegos.com"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "5": 0.1,
+  "6": 0.35
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Hicieron el juego más aburrido del mundo. *A propósito*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Conduces un autobús hasta Las Vegas. Todo recto. Sin tráfico. *Ocho horas*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "¿Y no pasa… *nada*?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "No. Tampoco *se puede pausar*.",
+   "tono": "[flat]"
+  },
+  {
+   "v": "H",
+   "f": "Dejo el botón pulsado y *me duermo*.",
+   "tono": "[sly]"
+  },
+  {
+   "v": "N",
+   "f": "Ya lo pensaron: el autobús se tuerce *a la derecha*. Si te sales, una grúa te lleva al principio. *Despacito*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Y si llegas, después de ocho horas… te dan *un punto*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "J",
+   "f": "*Uno*.",
+   "tono": "[flat]"
+  },
+  {
+   "v": "N",
+   "f": "No llegó a salir. Pero en dos mil siete, unos cómicos lo encuentran y lo juegan sin parar… *para ayudar a niños en hospitales*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Lo repiten cada año. Ya van más de *doce millones de dólares*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Pues mira… *no era tan aburrido*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

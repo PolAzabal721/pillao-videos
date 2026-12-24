@@ -1,0 +1,93 @@
+{
+ "id": "v2-secreto",
+ "gancho": "ESCONDIÓ SU NOMBRE PARA QUE NO LO VIERA SU JEFE",
+ "juego": {
+  "titulo": "Atari 50",
+  "id": "atari-50-the-anniversary-celebration",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1919470/library_600x900.jpg",
+  "precio": "2,79 €",
+  "tienda": "WinGameStore (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "4": 0.2,
+  "8": 0.2
+ },
+ "cola": 1.4,
+ "semitonos": {
+  "L": 2
+ },
+ "frases": [
+  {
+   "v": "N",
+   "f": "Escondió su nombre en un juego… para que *no lo viera su jefe*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Finales de los setenta. En Atari, los que hacen los juegos *no pueden firmarlos*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¿Tu nombre? *No hace falta*.",
+   "tono": "[dismissive]"
+  },
+  {
+   "v": "N",
+   "f": "Así que uno hace un juego de castillos… con una habitación *secreta*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "H",
+   "f": "Un punto gris, sobre una pared gris. *Suerte*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "No se lo cuenta a nadie. El juego sale a la venta. Y él… *se va*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Hasta que llega la carta de un chico *de quince años*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "L",
+   "f": "¡Si llevas el punto hasta aquí… *se abre*!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Y dentro, brillando de arriba abajo: *su nombre*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "J",
+   "f": "¡*Quitadlo*!",
+   "tono": "[angry]"
+  },
+  {
+   "v": "N",
+   "f": "Salía carísimo. Así que lo dejan, y alguien dice que es como buscar *huevos de Pascua*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Por eso hoy, a los secretos de los juegos, se les llama… *easter eggs*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

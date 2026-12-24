@@ -1,0 +1,89 @@
+{
+ "id": "v2-policia",
+ "gancho": "GTA EXISTE POR UN FALLO",
+ "juego": {
+  "titulo": "Grand Theft Auto V",
+  "id": "grand-theft-auto-v-enhanced",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3240220/library_600x900.jpg",
+  "precio": "10,02 €",
+  "tienda": "Kinguin (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "9": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "GTA existe porque la policía… *se volvió loca*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Mil novecientos noventa y cinco. Un estudio de Escocia hace un juego de persecuciones en coche. Y es *un aburrimiento*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Otra semana así… *y se acabó*.",
+   "tono": "[tired]"
+  },
+  {
+   "v": "N",
+   "f": "Hasta que, un día, *algo se rompe*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "H",
+   "f": "¡Que me *embisten*! ¡Que vienen *a por mí*!",
+   "tono": "[panicked]"
+  },
+  {
+   "v": "N",
+   "f": "Los coches de policía ya no te paran. Te quieren *atravesar*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "L",
+   "f": "¡Quita, quita, *que me toca*!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "De repente, toda la oficina quiere lo mismo: *huir*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "J",
+   "f": "¿Lo arreglamos?",
+   "tono": "[thoughtful]"
+  },
+  {
+   "v": "H",
+   "f": "Ni *se te ocurra*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "N",
+   "f": "Así que se quedan con el fallo. Y al juego le cambian *el nombre*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Ahora se llama… *Grand Theft Auto*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

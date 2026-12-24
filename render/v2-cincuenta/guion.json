@@ -1,0 +1,80 @@
+{
+ "id": "v2-cincuenta",
+ "gancho": "FALLARON 51 VECES SEGUIDAS",
+ "juego": {
+  "titulo": "Angry Birds",
+  "cierre": "pillaojuegos.com"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "A": "eEyWolF7iBpMA65GbtAm"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "8": 0.25
+ },
+ "cola": 1.8,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Cincuenta y un juegos. Y *ninguno* los sacó del apuro.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Finlandia, dos mil nueve. Un estudio está casi en la ruina. De cincuenta personas, quedan *doce*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Uno más. Y si no… *cerramos*.",
+   "tono": "[determined]"
+  },
+  {
+   "v": "N",
+   "f": "Alguien enseña un dibujo: unos pájaros redondos, sin patas… y *con muy mala cara*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "H",
+   "f": "¿Y por qué están *enfadados*?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "J",
+   "f": "Ni idea. *Pero me gustan*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "En Navidad, uno de los jefes le deja el juego *a su madre*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "A",
+   "f": "Una más y *saco el pavo*.",
+   "tono": "[focused]"
+  },
+  {
+   "v": "N",
+   "f": "Se *le quema*.",
+   "tono": "[mischievous]"
+  },
+  {
+   "v": "H",
+   "f": "¡Mamá, el pavo! … Espera. *Funciona*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Era Angry Birds. Y se ha descargado más de *mil millones* de veces.",
+   "tono": "[triumphant]"
+  }
+ ]
+}

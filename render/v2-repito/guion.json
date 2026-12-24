@@ -1,0 +1,90 @@
+{
+ "id": "v2-repito",
+ "gancho": "SE EQUIVOCÓ GRABANDO… Y SE QUEDÓ EN EL JUEGO",
+ "juego": {
+  "titulo": "The Elder Scrolls IV: Oblivion Remastered",
+  "id": "the-elder-scrolls-iv-oblivion-remastered",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2623190/library_600x900.jpg",
+  "precio": "24,79 €",
+  "tienda": "Difmark (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "7": 0.15,
+  "8": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "En este juego se oye a una actriz *equivocarse*. Y ahí se quedó.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Oblivion, dos mil seis. Hay que grabar *miles* de frases.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Siguiente. *Por orden alfabético*.",
+   "tono": "[bored]"
+  },
+  {
+   "v": "L",
+   "f": "¿Pero con quién *estoy hablando*?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "J",
+   "f": "Ni idea. *Siguiente*.",
+   "tono": "[bored]"
+  },
+  {
+   "v": "N",
+   "f": "Y una le sale mal. *Pasa mucho*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "L",
+   "f": "Espera, que *la repito*.",
+   "tono": "[embarrassed]"
+  },
+  {
+   "v": "N",
+   "f": "Eso se corta. Siempre. Bueno… *casi siempre*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Entras en un templo. Una elfa te cuenta algo, se para… y dice:",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "L",
+   "f": "Un momento, *que la repito*.",
+   "tono": "[casual]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil veinticinco. Rehacen el juego entero. ¿Y la frase? *Ahí sigue*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Hay errores que… *no se tocan*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

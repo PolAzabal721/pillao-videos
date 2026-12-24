@@ -1,0 +1,85 @@
+{
+ "id": "v2-cerdo",
+ "gancho": "EL MONSTRUO DE MINECRAFT ERA UN CERDO",
+ "juego": {
+  "titulo": "Minecraft",
+  "id": "minecraft",
+  "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/minecraftns2/minecraft/1x1_Minecraft_image500w.jpg",
+  "precio": "8,38 €",
+  "tienda": "Kinguin (Xbox)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "4": 0.15,
+  "8": 0.25
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "El monstruo más famoso de Minecraft es… *un cerdo mal hecho*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Su creador quiere meter en el juego *un cerdo*. Normal y corriente.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "De largo, esto. De alto… *esto*.",
+   "tono": "[focused]"
+  },
+  {
+   "v": "N",
+   "f": "Pero se lía: pone el largo donde va *el alto*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "L",
+   "f": "¿Qué… *es eso*?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "Un cerdo de pie, con cuatro patitas. Y *sin brazos*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "H",
+   "f": "No sé qué es. Pero *da miedo*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "En vez de borrarlo, lo pinta de verde. Y le enseña *una sola cosa*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "H",
+   "f": "Te acercas por detrás, calladito… *y explotas*.",
+   "tono": "[mischievous]"
+  },
+  {
+   "v": "L",
+   "f": "¡Mi *casa*!",
+   "tono": "[screaming]"
+  },
+  {
+   "v": "N",
+   "f": "Así que, si algo te sale fatal… *píntalo de verde*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

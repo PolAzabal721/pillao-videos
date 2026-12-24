@@ -1,0 +1,90 @@
+{
+ "id": "v2-carga",
+ "gancho": "ARREGLÓ EN SU CASA LO QUE NADIE ARREGLÓ EN 7 AÑOS",
+ "juego": {
+  "titulo": "Grand Theft Auto V",
+  "id": "grand-theft-auto-v-enhanced",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3240220/library_600x900.jpg",
+  "precio": "10,02 €",
+  "tienda": "Kinguin (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "4": 0.15,
+  "8": 0.1
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Un jugador arregló en su casa lo que una empresa enorme no arregló *en siete años*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "GTA Online. Cada vez que entras, toca esperar. *Seis minutos*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "¿Me da tiempo a *ducharme*?",
+   "tono": "[bored]"
+  },
+  {
+   "v": "N",
+   "f": "Uno se harta y abre las tripas del juego. *A ver qué hace*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "J",
+   "f": "Uno, dos, tres… Uno, dos, tres, cuatro… *Uno*, dos…",
+   "tono": "[monotone]"
+  },
+  {
+   "v": "H",
+   "f": "¿Pero por qué empiezas *otra vez*?",
+   "tono": "[shocked]"
+  },
+  {
+   "v": "N",
+   "f": "Leía una lista de sesenta y tres mil cosas. Y con cada una, volvía *al principio*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Lo arregla él solo. De seis minutos… *a menos de dos*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Lo publica. La empresa lo mira y dice:",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Pues… *tiene razón*.",
+   "tono": "[surprised]"
+  },
+  {
+   "v": "N",
+   "f": "Lo meten en el juego. Y a él le pagan *diez mil dólares*.",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "N",
+   "f": "¿Y lo del coche en doble fila? Eso ya… *es cosa tuya*.",
+   "tono": "[amused]"
+  }
+ ]
+}

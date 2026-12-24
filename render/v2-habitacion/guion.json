@@ -1,0 +1,85 @@
+{
+ "id": "v2-habitacion",
+ "gancho": "ESCONDIERON UNA HABITACIÓN Y NADIE LA VIO",
+ "juego": {
+  "titulo": "Batman: Arkham Asylum",
+  "id": "batman-arkham-asylum-game-of-the-year-edition",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/35140/library_600x900.jpg",
+  "precio": "1,62 €",
+  "tienda": "Yuplay (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "4": 0.2,
+  "8": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Escondieron una habitación en su juego. Y *no la encontró nadie*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil nueve. Batman, Arkham Asylum. Lo juegan *millones* de personas.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¿Han visto *lo de la pared*?",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "H",
+   "f": "Nada. *Ni uno*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Un despacho normal. Pero si le pones explosivo a esa pared, una, dos y tres veces… *se rompe*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Y detrás están los planos… *del siguiente juego*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Llevaban ahí *desde el primer día*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "L",
+   "f": "¿Habrá *segunda parte*?",
+   "tono": "[curious]"
+  },
+  {
+   "v": "J",
+   "f": "Mmm… *mmm*…",
+   "tono": "[muffled]"
+  },
+  {
+   "v": "N",
+   "f": "Medio año callados. Y al final lo tienen que contar *ellos*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Y tú? ¿Cuántas paredes te has dejado *sin romper*?",
+   "tono": "[intrigued]"
+  }
+ ]
+}

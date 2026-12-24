@@ -1,0 +1,85 @@
+{
+ "id": "v2-fantasma",
+ "gancho": "SU PADRE NO ESTABA… PERO SEGUÍA GANÁNDOLE",
+ "juego": {
+  "titulo": "RalliSport Challenge",
+  "cierre": "pillaojuegos.com"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "4": 0.25,
+  "6": 0.2,
+  "8": 0.3
+ },
+ "cola": 2.2,
+ "semitonos": {
+  "L": 3
+ },
+ "frases": [
+  {
+   "v": "N",
+   "f": "Su padre ya no estaba… y seguía *ganándole* a las carreras.",
+   "tono": "[soft]"
+  },
+  {
+   "v": "N",
+   "f": "Lo contó un chico en internet. Con cuatro años, su padre trajo a casa *la primera Xbox*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¿Otra carrera, *campeón*?",
+   "tono": "[warm]"
+  },
+  {
+   "v": "L",
+   "f": "¡Esta *te gano*!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "A los seis, lo perdió. Y no volvió a tocar la consola… *en diez años*.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "Un día la enciende. Pone aquel juego. Y en la pista aparece *un coche fantasma*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "El juego guardaba la mejor vuelta. Y la mejor vuelta… *era la de su padre*.",
+   "tono": "[soft]"
+  },
+  {
+   "v": "N",
+   "f": "Corre contra él un día. Y otro. *Y otro*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Hasta que lo adelanta. Y justo antes de la meta… *frena*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "H",
+   "f": "Pasa tú, *papá*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Porque si le ganaba… el fantasma *se borraba*.",
+   "tono": "[soft]"
+  }
+ ]
+}

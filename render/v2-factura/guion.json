@@ -1,0 +1,80 @@
+{
+ "id": "v2-factura",
+ "gancho": "OLVIDARON UNA FACTURA… Y EMPEZÓ UNA GUERRA",
+ "juego": {
+  "titulo": "EVE Online",
+  "cierre": "pillaojuegos.com"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "2": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Falló un pago… y empezó una de las mayores batallas *de la historia de los videojuegos*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "EVE Online: miles de jugadores y naves que cuestan *meses* de trabajo.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Enero de dos mil catorce. Una alianza tiene que pagar por su trozo de espacio. Y el pago… *no sale*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "H",
+   "f": "¿Pero no estaba en *automático*?",
+   "tono": "[panicked]"
+  },
+  {
+   "v": "J",
+   "f": "¡Todos para allá! *¡Ya!*",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "Llegan más de siete mil jugadores. Son tantos que el juego frena el tiempo: *diez veces más lento*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Veintiuna horas de batalla. Caen setenta y cinco naves *gigantes*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "L",
+   "f": "¿Vienes *a cenar*?",
+   "tono": "[calling]"
+  },
+  {
+   "v": "H",
+   "f": "¡En *doce horas*!",
+   "tono": "[tense]"
+  },
+  {
+   "v": "N",
+   "f": "Lo que se rompió valía unos trescientos mil *dólares*. De los de verdad.",
+   "tono": "[shocked]"
+  },
+  {
+   "v": "N",
+   "f": "Oye… ¿tú has pagado *la luz*?",
+   "tono": "[amused]"
+  }
+ ]
+}

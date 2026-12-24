@@ -1,0 +1,85 @@
+{
+ "id": "v2-niebla",
+ "gancho": "ESTA NIEBLA NO ERA PARA DAR MIEDO",
+ "juego": {
+  "titulo": "SILENT HILL 2",
+  "id": "silent-hill-2",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/2124490/library_600x900.jpg",
+  "precio": "16,79 €",
+  "tienda": "Loaded (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "6": 0.3,
+  "7": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Esta niebla no la pusieron para darte miedo. La pusieron *para tapar*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Finales de los noventa. Un equipo pequeño hace un pueblo entero… *en la primera PlayStation*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "Si miro lejos… *no hay calle*.",
+   "tono": "[worried]"
+  },
+  {
+   "v": "N",
+   "f": "La consola no puede con tanto. Las casas aparecen *de golpe*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "¿Y si echamos… *niebla*?",
+   "tono": "[thoughtful]"
+  },
+  {
+   "v": "N",
+   "f": "Tapan lo que falta. Y pasa algo que *no esperaban*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "L",
+   "f": "¿Hola…? ¿Hay *alguien*?",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Como no ves nada… te lo imaginas *todo*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Silent Hill se hace leyenda. Años después sacan otra versión… y se dejan *casi toda la niebla*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "H",
+   "f": "¡Pero si *se ve el decorado*!",
+   "tono": "[angry]"
+  },
+  {
+   "v": "N",
+   "f": "Lo que más miedo da… es *lo que no se ve*.",
+   "tono": "[mysterious]"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "v2-marcianos",
+ "gancho": "NADIE PROGRAMÓ QUE CORRIERAN MÁS",
+ "juego": {
+  "titulo": "Space Invaders",
+  "id": "arcade-archives-space-invaders",
+  "img": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/arcadearchivesspaceinvaders/1x1_ArcadeArchivesSpaceInvaders_image500w.jpg",
+  "precio": "6,99 €",
+  "tienda": "Nintendo eShop (Switch)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "8": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Cuantos más marcianos matas, más corren. Y *nadie lo planeó*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Japón, mil novecientos setenta y ocho. Un hombre hace Space Invaders *él solo*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Quiero cincuenta y cinco marcianos. *A la vez*.",
+   "tono": "[confident]"
+  },
+  {
+   "v": "H",
+   "f": "Uf… es que… *no puedo* con todos.",
+   "tono": "[exhausted]"
+  },
+  {
+   "v": "N",
+   "f": "La máquina va ahogada. Los mueve uno a uno, *a pasitos*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Pero cada marciano que tumbas… es trabajo *que le quitas*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "H",
+   "f": "¡Ay, qué *ligera* voy ahora!",
+   "tono": "[relieved]"
+  },
+  {
+   "v": "N",
+   "f": "Quedan menos. Van más rápido. Y el último… *vuela*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "L",
+   "f": "¡Que *me pilla*!",
+   "tono": "[panicked]"
+  },
+  {
+   "v": "J",
+   "f": "Podría arreglarlo… No. *Así da más miedo*.",
+   "tono": "[thoughtful]"
+  },
+  {
+   "v": "N",
+   "f": "Y así, sin querer, los juegos aprendieron *a ponerse difíciles*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

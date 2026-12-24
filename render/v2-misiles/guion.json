@@ -1,0 +1,90 @@
+{
+ "id": "v2-misiles",
+ "gancho": "UN FINAL QUE SOLO SALE SI TODOS SE PONEN DE ACUERDO",
+ "juego": {
+  "titulo": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+  "id": "metal-gear-solid-v-the-phantom-pain",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/287700/library_600x900.jpg",
+  "precio": "12,90 €",
+  "tienda": "Yuplay (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "7": 0.15,
+  "9": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Este juego esconde un vídeo que solo sale… si *todo el mundo* se pone de acuerdo.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Metal Gear Solid cinco. Cada jugador puede fabricar *bombas nucleares*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Es para *defenderme*.",
+   "tono": "[defensive]"
+  },
+  {
+   "v": "N",
+   "f": "El vídeo sale cuando no queda ninguna. Ni una. *De nadie*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "H",
+   "f": "Vale. Desmonta la tuya *primero*.",
+   "tono": "[suspicious]"
+  },
+  {
+   "v": "J",
+   "f": "No, no. *Tú primero*.",
+   "tono": "[suspicious]"
+  },
+  {
+   "v": "N",
+   "f": "Unos cuantos lo hacen a mano: se cuelan, las roban y las desmontan. *Cinco años* así.",
+   "tono": "[determined]"
+  },
+  {
+   "v": "N",
+   "f": "Y en dos mil veinte, en la PlayStation tres, el contador llega… *a cero*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "L",
+   "f": "¡Lo hemos *conseguido*!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Fiesta. Abrazos. Noticias. Y a los pocos meses, la empresa avisa: *no era de verdad*. Alguien trampeó el contador.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "…¿Has sido *tú*?",
+   "tono": "[suspicious]"
+  },
+  {
+   "v": "N",
+   "f": "Así que, que se sepa… *no lo ha conseguido nadie*.",
+   "tono": "[amused]"
+  }
+ ]
+}

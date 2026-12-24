@@ -1,0 +1,86 @@
+{
+ "id": "v2-catedral",
+ "gancho": "TARDÓ DOS AÑOS EN CONSTRUIRLA",
+ "juego": {
+  "titulo": "Assassin's Creed Unity",
+  "id": "assassin-s-creed-unity",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/289650/library_600x900.jpg",
+  "precio": "5,39 €",
+  "tienda": "Instant Gaming (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "6": 0.15,
+  "7": 0.4,
+  "9": 0.2
+ },
+ "cola": 1.6,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Pasó dos años construyendo una catedral. *Dentro de un videojuego*.",
+   "tono": "[soft]"
+  },
+  {
+   "v": "N",
+   "f": "Assassin's Creed Unity. París. Y una artista, piedra a piedra, levantando *Notre Dame*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¿Todavía con *la iglesia*?",
+   "tono": "[impatient]"
+  },
+  {
+   "v": "L",
+   "f": "Me falta… *una piedra*.",
+   "tono": "[focused]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil catorce. El juego sale lleno de fallos, y la gente *se ríe*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "¿Y su *cara*?",
+   "tono": "[shocked]"
+  },
+  {
+   "v": "N",
+   "f": "Se olvidan de él. Hasta una tarde de abril de *dos mil diecinueve*.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "Notre Dame, la de verdad… *se quema*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "El estudio regala el juego una semana entera. Y da *medio millón de euros* para reconstruirla.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "H",
+   "f": "Está… *entera*.",
+   "tono": "[soft]"
+  },
+  {
+   "v": "N",
+   "f": "Se lo bajan más de *tres millones* de personas. Para subir a verla… *otra vez*.",
+   "tono": "[warm]"
+  }
+ ]
+}
