@@ -1,6 +1,6 @@
 # El cerdo mal hecho. Se ejecuta dentro de _v2/motor.py.
 for _f in ("decorados.py", "sets.py", "piezas_ab.py", "mundo.py", "lucha.py"): exec(open(os.path.join(P, "..", "_v2", _f), encoding="utf8").read())
-Z = [CORTE(i) for i in range(len(FR))]; CER = kw(0, "cerdo", -.35); MAL = kw(0, "mal", -.15); C1 = kw(1, "cerdo", -.3); LAR = kw(2, "largo", -.2); ALT = kw(2, "alto", -.2); LIA = kw(3, "lía", -.2); DON = kw(3, "donde", -.3); PAT = kw(5, "patitas", -.4); SBR = kw(5, "brazos", -.35); MIE = kw(6, "miedo", -.3); VER = kw(7, "pinta", -.1); ENS = kw(7, "enseña", -.3); EXP = kw(8, "explotas", .12); CAS = kw(9, "casa", -.1); FAT = kw(10, "fatal", -.2); PIN = kw(10, "píntalo", -.1)
+Z = [CORTE(i) for i in range(len(FR))]; CER = kw(0, "cerdo", -.35); MAL = kw(0, "mal", -.15); C1 = kw(1, "cerdo", -.3); LAR = kw(2, "largo", -.2); ALT = kw(2, "alto", -.2); LIA = kw(3, "lía", -.2); DON = kw(3, "donde", -.3); PAT = kw(5, "patitas", -.4); SBR = kw(5, "brazos", -.35); MIE = kw(6, "miedo", -.3); VER = kw(7, "pinta", -.1); ENS = kw(7, "enseña", -.3); EXP = kw(8, "explotas", .12); CAL = kw(8, "calladito", -.1); CAS = kw(9, "casa", -.1); FAT = kw(10, "fatal", -.2); PIN = kw(10, "píntalo", -.1)
 TIPO.update(cre=dict(ropa="#f2a03a", ropa2="#c9781c", pant="#3a4a6a", pelo="#4a2c1a", piel="#f4cfa8", zap="#2a1d18", corte="revuelto", gafas2=1, capucha=1), nin=dict(ropa="#5fc8d8", ropa2="#ffffff", pant="#7a4a9a", pelo="#d8923a", piel="#f6d2b0", zap="#ffffff", corte="coletas"), gra=dict(ropa="#e8574a", ropa2="#b83a30", pant="#3a5aa0", pelo="#2a1a12", piel="#c98a5e", zap="#2a1d18", corte="corto"))
 VC, VC2 = "#58c46a", "#2f9a52"
 def valla(g, x0, x1, y, col="#f4ead8"): [caja((.2, .16, 1.3), (x0 + .8 * k, y, .65), mat(col, .7), g, .04) for k in range(int((x1 - x0) / .8) + 1)]; [caja((x1 - x0 + .2, .1, .16), ((x0 + x1) / 2, y - .02, z), mat(col, .7), g, .03) for z in (.45, .95)]
@@ -101,7 +101,8 @@ PLANOS = [
  (Z[7], VER - .35, "F", cam((-1.0, -8.0, 2.6), (-.6, -7.6, 2.6), (-.6, 0, 3.0), (-.6, 0, 3.1), 27, 27, 5)),
  (VER - .35, ENS - .15, "F", cam((1.4, -8.4, 1.8), (.6, -8.0, 2.0), (0, 0, 3.5), (0, 0, 3.2), 23, 25, 6)),
  (ENS - .15, Z[8], "F", cam((-.4, -9.0, 3.4), (.1, -8.2, 3.3), (.2, .4, 3.5), (.3, .4, 3.5), 25, 26, 6)),
- (Z[8], EXP - .5, "G", cam((-1.2, -9.4, 2.4), (.2, -8.8, 2.4), (.3, 0, 2.7), (.3, 0, 2.7), 25, 26, 6)),
+ (Z[8], CAL, "G", cam((-1.2, -9.4, 2.4), (-.4, -9.0, 2.4), (.3, 0, 2.7), (.3, 0, 2.7), 25, 26, 6)),
+ (CAL, EXP - .5, "G", cam((-.9, -4.8, 2.5), (-.5, -4.2, 2.7), (1.1, .4, 2.9), (1.0, .4, 3.0), 25, 27, 4)),
  (EXP - .5, Z[9], "G", cam((1.2, -8.8, 1.8), (.8, -9.6, 2.2), (.4, 0, 2.6), (.3, 0, 3.0), 24, 23, 6)),
  (Z[9], Z[10], "H", cam((-.6, -7.6, 2.0), (-.3, -8.6, 2.4), (0, .8, 2.7), (0, .8, 3.0), 24, 24, 6)),
  (Z[10], FAT - .1, "K", cam((.5, -7.6, 3.0), (.2, -7.2, 3.0), (0, 0, 3.2), (0, 0, 3.3), 28, 29, 4)),
