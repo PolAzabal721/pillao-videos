@@ -10,11 +10,28 @@ PAUSA = {int(k): v for k, v in G.get("pausas", {}).items()}
 SEM, FIL = G.get("semitonos", {}), G.get("filtro", {})
 def TONO(v, k):   # "semitonos": {"G": 3} sube el tono de esa voz (niño, gato…); "filtro": {"R": "highpass=f=400,…"} la pasa por radio
     r = 2 ** (SEM.get(v, 0) / 12); return (f"asetrate={44100 * r:.0f},aresample=48000,atempo={k / r:.5f}" if r != 1 else f"atempo={k}") + ("," + FIL[v] if v in FIL else "")
+def sin_aire(i, v, mx):   # "aire": .22 en el guion = ningún silencio dentro de una frase dura más de eso (se corta el sobrante y se recolocan las palabras)
+    x = np.frombuffer(subprocess.check_output(["ffmpeg", "-v", "error", "-i", f"{P}/voz/{i:02d}.mp3", "-ac", "1", "-ar", "44100", "-f", "f32le", "-"]), np.float32); h = 441; n = len(x) // h; r = np.sqrt((x[:n * h].reshape(n, h) ** 2).mean(1)); ca = r < max(.0035, .035 * np.percentile(r, 95)); w0 = v["w"][0][1]; fin = v["w"][-1][2]; cor = []; k = 0
+    while k < n:
+        if not ca[k]: k += 1; continue
+        j = k
+        while j < n and ca[j]: j += 1
+        a, b = k * .01, j * .01
+        if a > w0 + .05 and b < fin and b - a > mx: cor.append((a + mx / 2, b - mx / 2))
+        k = j
+    if not cor: return f"{P}/voz/{i:02d}.mp3", v
+    y, u, m = [], 0, 220
+    for a, b in cor + [(len(x) / 44100, None)]:
+        q = x[int(u * 44100):int(a * 44100)].copy(); q[-m:] *= np.linspace(1, 0, m); q[:m] *= np.linspace(0, 1, m); y.append(q); u = b
+    os.makedirs(P + "/tex/voz", exist_ok=True); f_ = f"{P}/tex/voz/{i:02d}_c.wav"; import wave; o = wave.open(f_, "wb"); o.setnchannels(1); o.setsampwidth(2); o.setframerate(44100); o.writeframes((np.concatenate(y).clip(-1, 1) * 32767).astype(np.int16).tobytes()); o.close()
+    mv = lambda t: t - sum(min(max(0, t - a), b - a) for a, b in cor); return f_, dict(v, w=[[a, mv(b), mv(c)] for a, b, c in v["w"]])
 t = G.get("inicio", .15); fr = []
 for i, f in enumerate(G["frases"]):
-    v = V[str(i)]; w0 = v["w"][0][1]; fin = v["w"][-1][2]; ini = max(0, w0 - .04)   # se recorta el silencio de los extremos
+    v = V[str(i)]; mp3 = f"{P}/voz/{i:02d}.mp3"
+    if G.get("aire"): mp3, v = sin_aire(i, v, G["aire"])
+    w0 = v["w"][0][1]; fin = v["w"][-1][2]; ini = max(0, w0 - .04)   # se recorta el silencio de los extremos
     k = G.get("ritmo", {}).get(f["v"], 1.0); d0 = fin - ini + .1; d = d0 / k; os.makedirs(P + "/tex/voz", exist_ok=True)   # ritmo: un poco más vivo sin cambiar el tono
-    subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-ss", f"{ini:.3f}", "-t", f"{d0:.3f}", "-i", f"{P}/voz/{i:02d}.mp3", "-af", f"{TONO(f['v'], k)},afade=t=in:d=0.015,afade=t=out:st={d - .05:.3f}:d=0.05", "-ar", "48000", f"{P}/tex/voz/{i:02d}.wav"])
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-ss", f"{ini:.3f}", "-t", f"{d0:.3f}", "-i", mp3, "-af", f"{TONO(f['v'], k)},afade=t=in:d=0.015,afade=t=out:st={d - .05:.3f}:d=0.05", "-ar", "48000", f"{P}/tex/voz/{i:02d}.wav"])
     raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", f"{P}/tex/voz/{i:02d}.wav", "-ac", "1", "-ar", "24000", "-f", "f32le", "-"])
     x = np.frombuffer(raw, np.float32); n = int(d * FPS) + 1
     e = np.array([np.sqrt(np.mean(x[int(k / FPS * 24000):int((k + 1.3) / FPS * 24000)] ** 2) + 1e-9) if int(k / FPS * 24000) < len(x) else 0 for k in range(n)])

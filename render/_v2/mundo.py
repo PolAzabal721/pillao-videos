@@ -1,0 +1,115 @@
+# Piezas de exterior, vehículos y retro (24-dic). Se carga después de decorados.py y sets.py.
+def pixel(p, filas, pal, s=.2, d=.2, em=.9, pos=(0, 0, 0)):
+    """Dibujo de cubos: filas de texto (una letra = un color; '.' = vacío). Centrado en X, apoyado en Z=0, mira a −Y."""
+    v = vac(pos, p); n = len(filas)
+    for f, l in enumerate(filas):
+        c = 0
+        while c < len(l):
+            if l[c] in ". ": c += 1; continue
+            k = c
+            while k < len(l) and l[k] == l[c]: k += 1
+            caja(((k - c) * s, d, s), (((c + k) / 2 - len(l) / 2) * s, 0, (n - f - .5) * s), mat(pal[l[c]], .6, 0, em), v, 0, seg=1); c = k
+    return v
+def hoyo(g, x0, x1, y0, y1, m, m2, prof=3.2, a=60, f0=-14, f1=50, gr=.4):
+    """Suelo con un hoyo rectangular de verdad."""
+    for q in (((x0 + a) , f1 - f0, (x0 - a) / 2, (f0 + f1) / 2), ((a - x1), f1 - f0, (x1 + a) / 2, (f0 + f1) / 2), (x1 - x0, y0 - f0, (x0 + x1) / 2, (y0 + f0) / 2), (x1 - x0, f1 - y1, (x0 + x1) / 2, (f1 + y1) / 2)): caja((q[0], q[1], gr), (q[2], q[3], -gr / 2), m, g, 0)
+    cx, cy, w, h = (x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0; caja((w, .2, prof), (cx, y1 + .1, -prof / 2), m2, g, 0); caja((w, .2, prof), (cx, y0 - .1, -prof / 2), m2, g, 0); [caja((.2, h, prof), (x, cy, -prof / 2), m2, g, 0) for x in (x0 - .1, x1 + .1)]; caja((w, h, .2), (cx, cy, -prof), m2, g, 0)
+def cactus(g, x, y, s=1.0, col="#3f9a5c"):
+    v = vac((x, y, 0), g); v.scale = (s,) * 3; m = mat(col, .6); cil(.42, 3.4, (0, 0, 1.7), m, v, bev=.3)
+    for sx, z, h in ((-1, 1.5, 1.3), (1, 2.0, 1.0)): cil(.25, .9, (sx * .6, 0, z), m, v, (0, 90, 0), bev=.2); cil(.25, h, (sx * 1.0, 0, z + h / 2 - .1), m, v, bev=.2)
+    [bola(.12, (math.cos(k) * .3, -.3, 3.35), mat("#ff7ab0", .5), v) for k in (0, 1.6, 3)]; return v
+def roca(g, x, y, s=1.0, col="#b0704a", z=0):
+    v = vac((x, y, z), g, (0, 0, x * 47)); v.scale = (s,) * 3; caja((1.6, 1.3, 1.1), (0, 0, .4), mat(col, .85), v, .34, (6, -8, 0)); caja((1.0, .9, .8), (.7, -.3, .25), mat(col, .85), v, .26, (0, 14, 30)); return v
+def mesa_d(g, x, y, w, h, col="#c8643c", col2="#e08a54"):   # montaña plana del desierto
+    v = vac((x, y, 0), g); [caja((w * (1 - .1 * k), w * .5, h / 4), (0, 0, h / 8 + k * h / 4), mat(col if k % 2 else col2, .9), v, .3) for k in range(4)]; return v
+def montana(g, x, y, r, h, col="#5a6a9a", nieve="#f4f8ff", v=7):
+    q = vac((x, y, 0), g, (0, 0, x * 13)); cil(r, h, (0, 0, h / 2), mat(col, .9), q, r2=.05 * r, v=v, bev=0); nieve and cil(r * .36, h * .34, (0, 0, h * .835), mat(nieve, .7), q, r2=.05 * r, v=v, bev=0); return q
+def pino(g, x, y, s=1.0, col="#2f7a52", nieve=None):
+    v = vac((x, y, 0), g, (0, 0, x * 31)); v.scale = (s,) * 3; cil(.24, 1.2, (0, 0, .6), mat("#6b4530", .8), v)
+    for k in range(4): cil(1.5 - .32 * k, 1.35, (0, 0, 1.5 + .85 * k), mat(col, .8), v, r2=.2, v=10, bev=.05); nieve and cil(1.0 - .24 * k, .5, (0, 0, 1.95 + .85 * k), mat(nieve, .8), v, r2=.2, v=10, bev=.05)
+    return v
+def nubes(g, lista, col="#ffffff", em=.25):   # [(x, y, z, tamaño)]
+    o = []
+    for x, y, z, s in lista: v = vac((x, y, z), g); v.scale = (s,) * 3; [bola(r, (a, 0, b), mat(col, .9, 0, em), v, (1, .7, .8)) for a, b, r in ((0, .2, .9), (-1, 0, .7), (1, 0, .75), (.5, .5, .6), (-1.7, -.1, .45), (1.8, -.1, .5))]; o.append(v)
+    return o
+def chorro(g, hacer, n, p0, p1, alto, vel, disp=.5, giro=4):   # cosas que salen de p0 y caen en p1 sin parar
+    c = [(hacer(k), rn.random(), rn.uniform(-1, 1), rn.uniform(-1, 1), rn.uniform(.8, 1.2)) for k in range(n)]
+    def f(t, t0=-9, t1=1e9):
+        for o, q, a, b, v in c:
+            u = (t * vel * v + q) % 1; na = t - u / (vel * v)
+            if not (t0 <= na and t < t1): o.location = (0, 0, -60); continue
+            o.location = (p0[0] + (p1[0] - p0[0]) * u + a * disp * u, p0[1] + (p1[1] - p0[1]) * u + b * disp * u, p0[2] + (p1[2] - p0[2]) * u + alto * 4 * u * (1 - u)); o.rotation_euler = (t * giro * v + q * 6, t * giro * .6 + a * 3, b * 3)
+    return f
+def rueda(p, pos, r=.8, w=.5): v = vac(pos, p); cil(r, w, (0, 0, 0), mat("#1c1c22", .8), v, (0, 90, 0), bev=.1); cil(r * .5, w + .04, (0, 0, 0), mat("#d8dbe4", .3, .5), v, (0, 90, 0)); return v
+def volquete(g, pos, giro=0, col="#ffb52e", s=1.0):
+    """Camión volquete, mira a −Y. f(ang) levanta la caja."""
+    v = vac(pos, g, (0, 0, giro)); v.scale = (s,) * 3; caja((2.6, 6.4, .5), (0, 0, 1.1), mat("#2b2d3a", .5), v, .1); caja((2.8, 2.0, 2.4), (0, -2.4, 2.4), mat(col, .3), v, .25); caja((2.5, .1, 1.0), (0, -3.42, 2.8), mat("#8fd0f4", .08, .2, .2), v, .05); caja((2.9, .3, .4), (0, -3.5, 1.2), mat("#d8dbe4", .3, .6), v, .08); [bola(.22, (x, -3.55, 1.75), mat("#fff3c8", .2, 0, 4), v, (1, .4, 1)) for x in (-1, 1)]; [rueda(v, (x, y, .8)) for x in (-1.35, 1.35) for y in (-2.3, 1.0, 2.5)]
+    b = vac((0, 3.0, 1.45), v); mb = mat("#c8772a", .5); caja((2.9, 4.4, .2), (0, -2.2, .1), mb, b, .05); [caja((.2, 4.4, 1.5), (x, -2.2, .85), mb, b, .05) for x in (-1.4, 1.4)]; caja((2.9, .2, 1.7), (0, -4.3, .9), mb, b, .05)
+    def f(a): b.rotation_euler = (R(-a), 0, 0)
+    f.v = v; f.b = b; return f
+def excavadora(g, pos, giro=0, col="#ffc21f", s=1.0):
+    """Mira a −Y. f(gira, brazo, codo, cuchara) en grados. f.cuch = vacío de la cuchara."""
+    v = vac(pos, g, (0, 0, giro)); v.scale = (s,) * 3; n = mat("#1c1c22", .7); m = mat(col, .35); [caja((.8, 4.0, 1.0), (x, 0, .5), n, v, .4) for x in (-1.3, 1.3)]; [cil(.32, .86, (x, y, .5), mat("#6a6e7c", .4, .5), v, (0, 90, 0)) for x in (-1.3, 1.3) for y in (-1.4, -.5, .5, 1.4)]
+    q = vac((0, 0, 1.2), v); caja((2.8, 3.2, 1.3), (0, .5, .7), m, q, .2); caja((1.3, 1.5, 1.7), (-.7, -.4, 2.0), m, q, .15); caja((1.1, .08, 1.1), (-.7, -1.17, 2.15), mat("#8fd0f4", .08, .2, .2), q, .04); caja((.08, 1.1, 1.1), (-1.36, -.4, 2.15), mat("#8fd0f4", .08, .2, .2), q, .04); cil(.12, .8, (.9, 1.4, 1.7), n, q)
+    a = vac((.5, -.9, .9), q); caja((.5, 3.6, .6), (0, -1.7, 0), m, a, .1); c = vac((0, -3.4, 0), a); caja((.4, 2.6, .46), (0, -1.2, 0), m, c, .1); w = vac((0, -2.4, 0), c); mc = mat("#4a4e5c", .4, .5); caja((1.5, .16, 1.2), (0, .5, -.5), mc, w, .04); caja((1.5, 1.2, .16), (0, 0, -1.05), mc, w, .04); [caja((.12, 1.2, 1.2), (x, 0, -.5), mc, w, .04) for x in (-.72, .72)]; [caja((.18, .4, .14), (x, -.72, -1.02), mat("#d8dbe4", .3, .6), w, .03, (-14, 0, 0)) for x in (-.55, -.18, .18, .55)]
+    def f(g_, x, y, z): q.rotation_euler = (0, 0, R(g_)); a.rotation_euler = (R(-x), 0, 0); c.rotation_euler = (R(y), 0, 0); w.rotation_euler = (R(z), 0, 0)
+    f.v = v; f.cuch = w; return f
+def hoguera(g, pos, s=1.0, e=500):
+    v = vac(pos, g); v.scale = (s,) * 3; [cil(.13, 1.5, (0, 0, .2), mat("#5a3a28", .9), v, (76, 0, k * 60)) for k in range(3)]; [roca(v, math.cos(k * .785) * 1.05, math.sin(k * .785) * 1.05, .28, "#7a7486") for k in range(8)]
+    fl = [(cil(.36 - .05 * (k % 3), 1.1, (0, 0, 0), mat(("#ff6a1f", "#ffb52e", "#ffe27a")[k % 3], .5, 0, (5, 7, 9)[k % 3]), v, r2=.02, v=8, bev=0), k) for k in range(9)]; l = luz("POINT", (0, -.2, 1.5), e, "#ff9a4a", .5, v)
+    def f(t):
+        for o, k in fl: u = (t * 1.7 + k * .37) % 1; a = k * 2.4; q = 1 - u; o.location = (math.cos(a) * .3 * q + .08 * math.sin(t * 9 + k), math.sin(a) * .3 * q, .35 + 1.2 * u); o.scale = (q * 1.1 + .02,) * 2 + (q * 1.2 + .15,); o.rotation_euler = (R(9 * math.sin(t * 8 + k)), R(9 * math.cos(t * 7 + k)), 0)
+        l.data.energy = e * (1 + .16 * math.sin(t * 17) + .1 * math.sin(t * 29))
+    f.v = v; return f
+def arbolnav(g, pos, s=1.0, nieve=None):
+    v = vac(pos, g); v.scale = (s,) * 3; pino(v, 0, 0, 1.0, "#2f8a55", nieve); lu = []
+    for k in range(34): z = 1.0 + 3.5 * k / 34; r = 1.5 * (1 - (z - .9) / 4.3) + .08; a = k * 2.0; lu.append((bola(.1, (math.cos(a) * r, math.sin(a) * r, z), mat(COLC[k % 7], .2, 0, 3.4), v), k))
+    for k in range(5): caja((.3, .09, .72), (0, 0, 5.05), mat("#ffd23f", .2, .2, 2.2), v, .04, (0, k * 36, 0))
+    def f(t):
+        for o, k in lu: o.scale = (1.15 if int(t * 3 + k) % 3 else .55,) * 3
+    f.v = v; return f
+def camara_plana(z=4, d=20, f=35): return cam((0, -d, z), (0, -d, z), (0, 0, z), (0, 0, z), f, f, 16)
+def casita(g, x, y, s=1.0, col="#fff0d8", tej="#c4523c", giro=0, pisos=2):
+    v = vac((x, y, 0), g, (0, 0, giro)); v.scale = (s,) * 3; h = 1.5 * pisos; caja((3.0, 2.6, h), (0, 0, h / 2), mat(col, .7), v, .06)
+    for sx in (-1, 1): caja((2.0, 3.0, .16), (sx * .82, 0, h + .52), mat(tej, .6), v, .04, (0, sx * 32, 0))
+    caja((1.6, 2.5, .7), (0, 0, h + .2), mat(col, .7), v, .04); caja((.62, .1, 1.1), (0, -1.32, .56), mat("#4a6fae", .5), v, .04)
+    for p in range(pisos): [caja((.56, .08, .62), (a, -1.31, .85 + 1.5 * p), mat("#bfe6ff", .1, .1, .5), v, .03) for a in ((-.95, .95) if p == 0 else (-.95, 0, .95))]
+    return v
+def avioneta(g, pos=(0, 0, -60), col="#ff6a3d", col2="#ffffff", s=1.0):
+    """Avioneta de hélice, morro a −Y. f(t) gira la hélice."""
+    v = vac(pos, g); v.scale = (s,) * 3; a, b, n = mat(col, .3), mat(col2, .35), mat("#2b2d3a", .4); caja((1.1, 3.0, 1.1), (0, .2, 0), b, v, .4); caja((1.12, .9, 1.12), (0, -1.4, 0), a, v, .4); caja((.5, 1.8, .5), (0, 2.3, .15), b, v, .2); caja((.8, 1.0, .55), (0, -.3, .62), mat("#8fd0f4", .06, .2, .25), v, .2); caja((6.4, 1.1, .16), (0, -.2, .28), a, v, .07); caja((2.2, .7, .12), (0, 2.9, .3), a, v, .05); caja((.12, .8, 1.1), (0, 2.9, .8), a, v, .05)
+    [(cil(.26, .16, (x, -.5, -.95), n, v, (0, 90, 0)), caja((.08, .12, .6), (x * .8, -.5, -.6), n, v, .02)) for x in (-.7, .7)]; cil(.2, .3, (0, -1.95, 0), n, v, (90, 0, 0), r2=.05); h = vac((0, -2.0, 0), v); caja((2.3, .06, .2), (0, 0, 0), n, h, .03); caja((.2, .06, 2.3), (0, 0, 0), n, h, .03)
+    def f(t): h.rotation_euler = (0, t * 31, 0)
+    f.v = v; return f
+def arbol(g, x, y, s=1.0, col="#58b86c"):
+    v = vac((x, y, 0), g); v.scale = (s,) * 3; cil(.2, 1.4, (0, 0, .7), mat("#7a5236", .8), v); [bola(r, (a, b, c), mat(col, .8), v) for a, b, c, r in ((0, 0, 2.2, .95), (.6, .1, 1.8, .6), (-.6, 0, 1.85, .62), (.1, -.3, 2.7, .6))]; return v
+def agua(g, w, h, m, nx=46, ny=46, pos=(0, 0)):   # superficie con olas de verdad. f(t, z, alto, vel)
+    V = [(-w / 2 + w * i / nx, -h / 2 + h * j / ny, 0) for j in range(ny + 1) for i in range(nx + 1)]; F = [(j * (nx + 1) + i, j * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i) for j in range(ny) for i in range(nx)]
+    me = bpy.data.meshes.new("agua"); me.from_pydata(V, [], F); me.materials.append(m); o = enlaza(bpy.data.objects.new("agua", me), g, (pos[0], pos[1], -60), (0, 0, 0)); import numpy as _n; A = _n.array(V)
+    for q in me.polygons: q.use_smooth = True
+    def f(t, z, alto=.18, vel=2.4):
+        o.location.z = z
+        if z < -50: return
+        x, y = A[:, 0], A[:, 1]; A[:, 2] = alto * (_n.sin(x * .9 + t * vel) + .6 * _n.sin(y * 1.3 - t * vel * 1.2 + x * .4) + .4 * _n.sin(x * 2.3 + y * 1.7 + t * vel * 1.7)); me.vertices.foreach_set("co", A.ravel()); me.update()
+    f.o = o; f.z = lambda x, y, t, alto=.18, vel=2.4: alto * (math.sin(x * .9 + t * vel) + .6 * math.sin(y * 1.3 - t * vel * 1.2 + x * .4) + .4 * math.sin(x * 2.3 + y * 1.7 + t * vel * 1.7)); return f
+def barca(g, pos=(0, 0, 0), s=1.0, col="#e8604a"):   # barca de remos, proa a −Y
+    v = vac(pos, g); v.scale = (s,) * 3; m, m2 = mat(col, .5), mat("#fff0d8", .6); caja((2.6, 4.6, .24), (0, 0, .1), mat("#8a5a34", .7), v, .08); [caja((.22, 4.6, 1.0), (x * 1.32, 0, .5), m, v, .08, (0, x * 12, 0)) for x in (-1, 1)]; caja((2.7, .22, 1.0), (0, 2.3, .5), m, v, .08); [caja((1.7, .22, 1.05), (x * .68, -2.75, .55), m, v, .08, (0, 0, x * 34)) for x in (-1, 1)]; [caja((.26, 4.8, .14), (x * 1.44, 0, 1.0), m2, v, .05) for x in (-1, 1)]; [caja((2.6, .5, .14), (0, y, .62), mat("#8a5a34", .7), v, .04) for y in (-1.0, 1.0)]; return v
+def cascada(g, x, y0, z0, w, alc, m, nx=12, ny=26):   # agua que entra de golpe por un hueco y cae hacia −Y. f(t, u, zs): u 0..1 = cuánto ha salido, zs = altura donde cae
+    F = [(j * (nx + 1) + i, j * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i) for j in range(ny) for i in range(nx)]; me = bpy.data.meshes.new("cas"); me.from_pydata([(0, 0, 0)] * ((nx + 1) * (ny + 1)), [], F); me.materials.append(m); o = enlaza(bpy.data.objects.new("cas", me), g, (x, y0, 0), (0, 0, 0)); import numpy as _n
+    for q in me.polygons: q.use_smooth = True
+    i, j = _n.meshgrid(_n.arange(nx + 1) / nx, _n.arange(ny + 1) / ny)
+    def f(t, u, zs=0):
+        o.location.z = 0 if u > .01 else -60
+        if u <= .01: return
+        v = j * u; n = _n.sin(i * 9 + v * 8 - t * 19) * .13 + _n.sin(i * 17 - v * 13 + t * 27) * .08 + _n.sin(v * 21 - t * 31 + i * 4) * .09; X = (i - .5) * w * (1 + .55 * v) + n * .7; Y = -alc * v + n * .5; Z = z0 + 1.1 * _n.sin(i * math.pi) * (1 - .4 * v) - (z0 - zs + .3) * v ** 2.2 + n * 1.5 * (.3 + v)
+        me.vertices.foreach_set("co", _n.stack([X, Y, Z], -1).ravel()); me.update()
+    f.o = o; return f
+def casona(g, x, y, s=1.0, col="#f2e2c4", tej="#b0503a", giro=0, w=3.6, h=4.6, luz_=1.6):   # casa medieval con entramado de madera
+    v = vac((x, y, 0), g, (0, 0, giro)); v.scale = (s,) * 3; ma, vi = mat("#6a4026", .75), mat("#ffd98a", .4, 0, luz_); caja((w, 3.4, h), (0, 0, h / 2), mat(col, .85), v, .05); caja((w + .1, 3.5, 1.3), (0, 0, .65), mat("#9a8f9c", .9), v, .06)
+    [caja((.2, .1, h - 1.3), (a, -1.74, 1.3 + (h - 1.3) / 2), ma, v, .03) for a in (-w / 2 + .1, -.02, w / 2 - .1)]; [caja((w, .1, .2), (0, -1.75, z), ma, v, .03) for z in (1.35, 1.3 + (h - 1.3) * .52, h - .1)]; [caja((.16, .1, 1.6), (a, -1.74, h - .95), ma, v, .03, (0, b, 0)) for a, b in ((-w * .27, 42), (w * .27, -42))]
+    [caja((w * .66, 4.0, .22), (q * w * .29, 0, h + w * .27), mat(tej, .7), v, .06, (0, q * 47, 0)) for q in (-1, 1)]; [caja((w * k, 3.2, w * .14), (0, 0, h + w * (.07 + .13 * n)), mat(col, .85), v, .03) for n, k in enumerate((.86, .58, .3))]
+    caja((.95, .14, 1.9), (-w * .22, -1.76, .95), mat("#5a3420", .7), v, .08); [(caja((.7, .1, .8), (a, -1.78, z), vi, v, .04), caja((.07, .12, .8), (a, -1.8, z), ma, v, .01), caja((.7, .12, .07), (a, -1.8, z), ma, v, .01)) for a, z in ((w * .24, 2.05), (-w * .24, h - 1.0), (w * .24, h - 1.0))]; return v
+def esqueleto(g, s=1.0):   # montón de huesos con calavera, sentado en el suelo
+    v = vac((0, 0, -60), g); v.scale = (s,) * 3; b, n = mat("#f4efdf", .5), mat("#1a1420", .8); caja((1.1, 1.0, .95), (0, 0, 1.45), b, v, .26); caja((.7, .7, .3), (0, -.08, .95), b, v, .1); [bola(.19, (x, -.46, 1.5), n, v, (1, .5, 1.1)) for x in (-.25, .25)]; caja((.12, .1, .14), (0, -.5, 1.22), n, v, .03); [caja((.05, .06, .2), (x, -.44, .98), n, v, .01) for x in (-.16, 0, .16)]; [caja((.95 - .1 * k, .5, .11), (0, .1, .72 - .2 * k), b, v, .05) for k in range(3)]; cil(.08, .8, (0, .25, .45), b, v)
+    for x, r_ in ((-.8, 24), (.8, -30)): c = vac((x, -.3, .12), v, (90, 0, r_)); cil(.08, 1.0, (0, 0, 0), b, c); [bola(.13, (a, 0, z), b, c) for z in (-.5, .5) for a in (-.07, .07)]
+    return v

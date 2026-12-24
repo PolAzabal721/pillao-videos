@@ -6,15 +6,16 @@
   "cierre": "pillaojuegos.com"
  },
  "ritmo": {
-  "N": 1.22,
-  "H": 1.1,
-  "J": 1.08,
-  "L": 1.1,
-  "A": 1.08
+  "N": 1.33,
+  "H": 1.199,
+  "J": 1.177,
+  "L": 1.199,
+  "A": 1.177
  },
  "voces": {
   "L": "SDVJaMLoJa7wc3s2sn7d"
  },
+ "aire": 0.2,
  "pausas": {
   "2": 0.2
  },

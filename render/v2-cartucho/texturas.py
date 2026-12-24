@@ -1,0 +1,23 @@
+OSC, A1, BL = (28, 20, 34), (255, 210, 63), (255, 255, 255)
+def grad(n, cs, w=1200, h=1600, extra=None):
+    y = np.linspace(0, 1, h); im = np.stack([np.interp(y, [c[0] for c in cs], [c[1][k] for c in cs]) for k in range(3)], 1)[:, None, :].repeat(w, 1); im = Image.fromarray(im.astype(np.uint8)); d = ImageDraw.Draw(im); extra and extra(d); im.save(f"{T}/{n}.png")
+grad("x_tarde", [(0, (52, 60, 140)), (.42, (214, 104, 128)), (.62, (255, 164, 92)), (.72, (255, 214, 140)), (1, (255, 226, 160))], extra=lambda d: d.ellipse([780, 900, 1010, 1130], fill=(255, 246, 214)))
+rq = random.Random(3)
+def estr(d):
+    for _ in range(420): x, y, r = rq.random() * 1200, rq.random() * 1250, rq.random() * 2.4 + .6; d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 250, 230))
+    P_ = [(450, 760), (750, 760), (750, 945), (700, 945), (700, 1010), (500, 1010), (500, 945), (450, 945)]; d.line(P_ + [P_[0]], fill=(150, 190, 255), width=4); d.rectangle([515, 793, 685, 903], outline=(150, 190, 255), width=4)
+    for x, y in P_ + [(515, 793), (685, 903), (685, 793), (515, 903)]: d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=(255, 255, 255))
+grad("x_noche", [(0, (8, 10, 40)), (.6, (30, 34, 92)), (.78, (92, 58, 120)), (1, (120, 70, 120))], extra=estr)
+grad("x_dia", [(0, (58, 140, 236)), (.6, (160, 214, 250)), (1, (255, 236, 200))])
+im = ruido("x_arena", 1024, 1024, (214, 148, 92), (240, 184, 122), 300, 26, 4); im.save(T + "/x_arena.png"); ruido("x_tierra", 512, 512, (122, 72, 48), (160, 100, 66), 60, 40, 4).save(T + "/x_tierra.png")
+im, d = lienzo(600, 420, (246, 122, 44)); d.rectangle([0, 0, 600, 96], fill=(24, 20, 30)); centro(d, 300, 48, "AVENTURA", 84, BL); d.ellipse([190, 130, 410, 350], fill=(110, 214, 120)); [d.ellipse([x - 22, 200, x + 22, 256], fill=OSC) for x in (262, 338)]; d.arc([250, 240, 350, 316], 20, 160, fill=OSC, width=12); im.save(T + "/x_etiq.png")
+im2 = im.convert("L").convert("RGB"); im2 = Image.blend(im2, Image.new("RGB", im.size, (150, 110, 76)), .5); d = ImageDraw.Draw(im2)
+for _ in range(46): x, y = rq.random() * 600, rq.random() * 420; r = rq.random() * 26 + 4; d.ellipse([x - r, y - r * .6, x + r, y + r * .6], fill=(142 + int(rq.random() * 30), 98, 66))
+d.line([(80, 0), (190, 160), (150, 260), (260, 420)], fill=(60, 40, 34), width=8); im2.save(T + "/x_etiqv.png")
+im, d = lienzo(760, 900, (252, 248, 238)); d.rectangle([0, 0, 760, 200], fill=(196, 40, 52)); centro(d, 380, 104, "DICIEMBRE", 130, BL)
+for f in range(5):
+    for c in range(6): x, y = 50 + c * 112, 250 + f * 124; d.rounded_rectangle([x, y, x + 96, y + 104], 14, fill=(206, 196, 178))
+d.ellipse([486, 612, 640, 766], outline=(214, 30, 48), width=16); centro(d, 562, 690, "25", 84, (214, 30, 48)); im.save(T + "/x_cal.png")
+im, d = lienzo(960, 720, (60, 128, 60)); [d.ellipse([x, y, x + 150, y + 90], fill=(20, 50, 24)) for x, y in ((90, 120), (420, 80), (720, 210), (200, 420), (560, 460))]; d.rectangle([420, 300, 500, 400], fill=(190, 240, 120)); d.rectangle([0, 0, 960, 50], fill=(30, 40, 160)); im.save(T + "/x_juego.png")
+cartel("x_dev", 1100, 300, (255, 255, 255), ["DEVOLUCIONES"], (214, 30, 48), 150); cartel("x_1300", 900, 420, (255, 210, 63), ["1.300"], (30, 22, 40), 330); cartel("x_5sem", 900, 420, (255, 255, 255), ["5 SEMANAS"], (214, 30, 48), 176); cartel("x_dos", 700, 260, (255, 210, 63), ["2014"], (30, 22, 40), 220)
+im, d = lienzo(1024, 1024, (242, 224, 196)); [d.rectangle([x * 128, 0, x * 128 + 64, 1024], fill=(230, 196, 158)) for x in range(8)]; im.save(T + "/x_papel.png")
