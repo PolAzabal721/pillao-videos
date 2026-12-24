@@ -62,7 +62,7 @@ def actE(t):
     if k > 0: eG.raiz.location = (0, -2.4 - 1.6 * min(1, cae_), .3 + 4.4 * cae_ - 3.4 * cae_ * cae_); eG.raiz.rotation_euler = (R(-16 * min(1, cae_)), 0, R(12 * math.sin(t * 6)))
     for i, v in enumerate(nbE): v.location = (7.5 * math.sin(i * 2.4) + .5 * math.sin(t + i), 9 + 16 * ((i * .37) % 1), -6 + 6.5 * math.cos(i * 1.7) + (4.5 if i % 3 == 0 else 0)); v.scale = (.8 + .5 * ((i * .61) % 1),) * 3
     for i, o in enumerate(vnt): u = (t * 2.6 + i * .618) % 1; o.location = (3.4 * math.sin(i * 2.4), -3.4 + 1.6 * math.cos(i), -5 + 13 * u) if k > .3 else (0, 0, -60)
-    pop(sSI, t, QSI, 1e9, (0, -1.6, 6.2), .85, -5, True)
+    pop(sSI, t, QSI, 1e9, (0, -1.6, 7.3), .8, -5, True)
 DECORADOS["E"] = (E_, actE, ("#e8f4ff", .46)); luz("AREA", (-6, -9, 9), 1150, "#fff0d8", 5, E_, (0, -1, 2)); luz("AREA", (7, -7, 6), 480, "#a8c8ff", 5, E_, (0, -1, 2)); luz("AREA", (0, 9, 11), 800, "#ffffff", 5, E_, (0, -1, 2))
 
 # ================= F. La orquesta =================
