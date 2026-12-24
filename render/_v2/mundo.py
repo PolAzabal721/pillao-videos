@@ -352,3 +352,8 @@ def cartucho_g(g, s=1.0, col="#9aa0ae", img=None, pos=(0, 0, 0)):   # cartucho g
     v = vac(pos, g); v.scale = (s,) * 3; m, n = mat(col, .5), mat("#7a808e", .5); caja((4.6, .8, 5.0), (0, 0, 2.5), m, v, .16, seg=4); caja((3.4, .8, .5), (-.5, 0, 5.1), m, v, .1); [caja((4.7, .84, .07), (0, 0, 4.35 + .2 * k), n, v, .01) for k in range(3)]; caja((3.7, .06, 3.0), (0, -.41, 2.25), n, v, .06)
     if img: plano(3.5, 2.8, (0, -.46, 2.25), matimg(img, .5, .1), v)
     return v
+def fosil(p, r=1.0, col="#d8b070", pos=(0, 0, 0)):   # amonites de piedra, en espiral, mirando a −Y
+    v = vac(pos, p); m, n = mat(col, .8), mat("#a8804a", .85); N_ = 34
+    for i in range(N_): a = i * .42; k = i / N_; q = r * (1.0 - .86 * k); e = r * (.36 - .27 * k); bola(e, (q * .74 * math.cos(a), 0, q * .74 * math.sin(a)), m if i % 2 else n, v, (1, .8, 1))
+    bola(r * .07, (0, -.05, 0), n, v); return v
+def globo(p, col): v = vac((0, 0, -60), p); bola(.55, (0, 0, 0), mat(col, .15), v, (1, 1, 1.18)); cil(.1, .14, (0, 0, -.68), mat(col, .3), v, r2=.02); cil(.012, 1.9, (0, 0, -1.65), mat("#ffffff", .6), v, v=5, bev=0); return v
