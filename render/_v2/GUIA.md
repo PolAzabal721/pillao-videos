@@ -151,5 +151,5 @@ Pidieron 10.000 dólares… y les cayeron 200.000 🤯
 - **Últimas 5 (25-dic)**: `v2-codigo` (código Konami), `v2-bar` (Pong), `v2-polizon` (la criatura colada en Pokémon), `v2-multitud` (Twitch Plays Pokémon) y `v2-solitario` (el Solitario enseñaba a usar el ratón; le faltan 6 frases de voz: se acabaron los créditos, se renuevan el 25-dic a las 15:31).
 - Más piezas de `mundo.py`: `carta`, `raton`, `flecha` (puntero gigante), `birrete`, `tecla`/`hunde` (botones de mando gigantes), `Mini` (muñequito de 6 piezas para multitudes de más de 100), `Bicho` (criaturas inventadas, 6 tipos), `Colado`, `cartucho_g`, `fosil`, `globo`. En `v2-bar`: `Cabina` (recreativa que se hincha), `palmera`; en `v2-codigo`: `Avispa` (nave), `roca_e`; en `v2-solitario`: `Profe` (carta con cara), `pc90`.
 - **Volumen**: `mezcla.py` hace una segunda pasada: si el vídeo queda por debajo de -14,6 LUFS, lo sube con limitador hasta unos -14,2.
-- **Calidad**: desde el 24-dic a las 23:45, `res` 75 (Pol: «bájala un poco»). Tarda un tercio menos (medido: 77 → 48 s y 56 → 36 s por fotograma) y se amplía a 1080 × 1920 al montar.
+- **Calidad**: SIEMPRE la máxima, `res` 100 y `muestras` 16 (Pol, 25-dic 0:13: «no bajes la calidad»). El `res` 75 que se puso el 24-dic a las 23:45 no llegó a usarse.
 - Hasta 36 vídeos por tanda: el flujo reparte los 256 trozos entre todos.
