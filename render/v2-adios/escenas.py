@@ -37,7 +37,7 @@ def actB(t):
     for i, v in enumerate(amg): a = i / 8 * math.pi * 1.0; q = back((t - LLE - .09 * i) / .4); tx, tz2 = 2.9 * math.cos(a) * .95, 1.9 + 1.25 * math.sin(a); sx = 7 * (1 if i % 2 else -1); v.location = (sx + (tx + .2 * math.sin(t * 4 + i) - sx) * q, -.05, -1 + (tz2 + .12 * math.sin(t * 5 + i) + 1) * q + (14 * (t - gana - .1) ** 2 if t > gana + .1 else 0)) if q > 0 and not solo else (0, 0, -60); v.rotation_euler = (0, R(12 * math.sin(t * 4 + i)), 0)
     for i, o in enumerate(tiB): u = (t * 2.4 + i * .1) % 1; e = i % 9; bx = x if e == 8 else amg[e].location.x; bz = 1.6 if e == 8 else amg[e].location.z + .5; o.location = (bx, 0, bz + 8 * u) if ((not solo and t > LLE + .8) or (e == 8 and viva and (t > CRD or not solo))) and not fin and bz > 0 else (0, 0, -60)
     for j, f_ in enumerate(exL): f_(t, gana + .12 * j, ((-2, 1.6, -.6, 2.4)[j], 0, (6.4, 5.2, 7.4, 7.0)[j]), 2.4, .7)
-    stB(t); pop(scr, t, Z[1] + .1, DIS - .1, (0, -.4, 7.2), .95, -4, True); pop(smu, t, MU2 - .1, Z[3], (0, -.8, 4.4), .95, -5, True); aro.location = (0, 0, -60)
+    stB(t); vic(t, gana + .1); pop(scr, t, Z[1] + .1, DIS - .1, (0, -.4, 7.2), .95, -4, True); pop(smu, t, MU2 - .1, Z[3], (0, -.8, 4.4), .95, -5, True); aro.location = (0, 0, -60)
 DECORADOS["B"] = (B_, actB, ("#a0a0d8", .34)); luz("AREA", (-5, -9, 8), 780, "#fff0e0", 5, B_, (0, 0, 4)); luz("AREA", (6, -7, 3), 380, "#a0a8ff", 5, B_, (0, 0, 4))
 
 # ================= C. El mensaje, y la gente del mundo =================
