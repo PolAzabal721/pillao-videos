@@ -65,6 +65,7 @@ for k in range(70): v = vac((0, 0, -60), E_); c = mat(("#ff7ab0", "#ffd23f", "#f
 arE = [vac((0, 0, -60), E_) for _ in range(5)]; [(cil(.24, 1.9, (0, 0, .95), mat("#8a5a34", .8), v), bola(1.2, (0, 0, 2.6), mat(("#58c86c", "#7ad07a")[k % 2], .8), v), bola(.8, (.7, 0, 2.1), mat("#6fd07a", .8), v)) for k, v in enumerate(arE)]; cst_ = vac((0, 0, -60), E_); [(cil(r_, h, (x, 0, h / 2), mat("#ffffff", .5), cst_, v=18), cil(r_ * 1.4, 1.6, (x, 0, h + .7), mat("#4f8ae8", .4), cst_, r2=.03, v=18)) for x, r_, h in ((-2.4, .7, 5), (0, 1.0, 7.6), (2.4, .7, 5.6))]; caja((6.4, 1.4, 3.2), (0, 0, 1.6), mat("#f4f0ff", .5), cst_, .1); s12 = letrero(E_, "x_2012", 4.0, 1.09, "#161828"); srn = letrero(E_, "x_ren", 3.8, 1.25, "#ffffff"); sol_ = bola(1.6, (-5, 46, 22), mat("#fff0b0", .5, 0, 3), E_); mari = [vac((0, 0, -60), E_) for _ in range(8)]; [[caja((.16, .02, .22), (x * .09, 0, 0), mat(COLC[k % 7], .5, 0, .4), v, .02, (0, x * 14, 0)) for x in (-1, 1)] for k, v in enumerate(mari)]
 cn_ = confeti(E_, n=70)
 for i, q in enumerate(aE): q.poses = [(-9, "pie", 0), (Z[7] - .02, "ofrece", 0), (DESP + .06 * i, "saluda", .2), (Z[8] - .02, "ofrece", 0), (Z[8] + .5, "manos_arriba", .1), (QUE, "caida", .1), (REN + .1 * i, "triunfo", .2), (MAR, "manos_arriba", .2)]; q.emos = [(-9, "serio", 0), (Z[7] - .02, "pena", 0), (Z[8] + .4, "susto", .1), (REN, "feliz", .1)]; q.giros = [(-9, 180, 0), (Z[7] - .02, -q.base.x * 12, 0), (Z[8] - .02, 180, 0), (QUE - .05, 0, .15), (Z[10] - .02, -q.base.x * 8, 0)]; q.salta = [(REN + .1 * i + .55 * k, .5, .42) for k in range(6)]; q.mira = [(-9, (0, .6), 0), (Z[7] - .02, (0, 0), 0), (Z[8] - .02, (0, .7), 0), (Z[10] - .02, (0, .1), 0)]
+APA = kw(6, "aparece", -.05)
 def actE(t):
     f6, f7, f8, f10 = Z[6] - .02 <= t < Z[7] - .02, Z[7] - .02 <= t < Z[8] - .02, Z[8] - .02 <= t < Z[9] - .02, t >= Z[10] - .02; gr = f10 and t > REN - .1
     ci = "x_nuevo" if gr else "x_rojo" if (f8 and t > Z[8] + .5) or (f10 and not gr) else "x_noche"; [setattr(o.location, "z", 48 if n == ci else -400) for n, o in fE.items()]; ceni = (f8 and t > QUE + .3) or (f10 and not gr); suE["x_ceniza"].location.z = -.2 if ceni else -60; suE["x_hierba"].location.z = -.2 if not ceni else -60; mth[0].location.z = 0 if not gr else -90; mth[1].location.z = 0 if gr else -90; sol_.location.z = 22 if gr else -90
@@ -72,7 +73,7 @@ def actE(t):
     for i, q in enumerate(aE):
         if not vis(i) or (f8 and t > QUE + .4) or (f10 and not gr): q.raiz.location.z = -60
     [setattr(o, "scale", ((1 if f7 or (f8 and t < Z[8] + .6) else .001),) * 3) for o in ldE]
-    if f6: k = t - ROJ; e = .28 * back(k / .4) + 1.5 * cl((t - GRA + .3) / max(.4, Z[7] - GRA)) ** 1.4 if k > 0 else 0; luE.pon(t, (0, 26, 11.5 - 1.2 * cl((t - GRA) / 1.5)), max(.01, e), 0)
+    if f6: k = t - APA; e = .6 * back(k / .4) + .15 * cl(k) + 1.1 * cl((t - GRA + .3) / max(.4, Z[7] - GRA)) ** 1.4 if k > 0 else 0; luE.pon(t, (0, 26, 13.0 + 2.6 * cl((t - GRA) / 1.5)), max(.01, e), 0)
     elif f7: luE.pon(t, (0, 26, 11), 1.9 + .1 * (t - Z[7]), 1)
     elif f8: u = (t - Z[8]) / .75; luE.pon(t, (.2 * math.sin(t * 40), 24, 10.4), 2.2, 1, min(1, u * 1.2)) if u < 1 else luE.pon(t, (0, 0, -90))
     else: luE.pon(t, (0, 0, -90))
@@ -119,7 +120,8 @@ PLANOS = [
  (Z[4], MIE - .05, "D", cam((.5, -5.8, 3.3), (.2, -5.2, 3.3), (0, .4, 4.2), (0, .4, 4.2), 28, 29, 3)),
  (MIE - .05, Z[5], "D", cam((-.6, -7.0, 2.8), (-.2, -6.4, 2.8), (0, .4, 4.2), (0, .4, 4.2), 28, 29, 4)),
  (Z[5], Z[6], "D", cam((-1.6, -4.6, 3.3), (-1.7, -3.6, 3.3), (-2.2, .1, 3.0), (-2.2, .1, 3.0), 29, 32, 2.6)),
- (Z[6], GRA - .1, "E", cam((.8, -7.2, 1.8), (.4, -7.0, 1.8), (0, 4, 4.6), (0, 4, 4.8), 26, 26, 6)),
+ (Z[6], APA - .08, "E", cam((-2.6, -5.0, 1.4), (-1.8, -4.8, 1.5), (0, 3, 4.2), (0, 3, 4.6), 26, 27, 4)),
+ (APA - .08, GRA - .1, "E", cam((.8, -7.2, 1.8), (.4, -7.0, 1.8), (0, 4, 4.8), (0, 4, 5.0), 26, 26, 6)),
  (GRA - .1, Z[7], "E", cam((-.8, -5.6, 1.4), (-.3, -5.8, 1.4), (0, 6, 5.0), (0, 6, 5.4), 24, 24, 7)),
  (Z[7], DESP - .1, "E", cam((1.2, -7.6, 2.8), (.5, -7.0, 2.8), (0, 2, 3.7), (0, 2, 3.8), 27, 28, 5)),
  (DESP - .1, Z[8], "E", cam((-.5, -4.8, 2.6), (-.2, -4.0, 2.6), (0, 0, 3.0), (0, 0, 3.1), 27, 28, 3)),
