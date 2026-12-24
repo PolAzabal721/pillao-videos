@@ -1,0 +1,10 @@
+OSC, A1, BL, RO, VE = (22, 24, 40), (255, 210, 63), (255, 255, 255), (214, 40, 54), (60, 176, 96)
+def grad(n, cs, w=1200, h=1600, extra=None):
+    y = np.linspace(0, 1, h); im = np.stack([np.interp(y, [c[0] for c in cs], [c[1][k] for c in cs]) for k in range(3)], 1)[:, None, :].repeat(w, 1); im = Image.fromarray(im.astype(np.uint8)); d = ImageDraw.Draw(im); extra and extra(d); im.save(f"{T}/{n}.png")
+rq = random.Random(4)
+est = lambda n: lambda d: [d.ellipse([x, y, x + s, y + s], fill=BL) for x, y, s in ((rq.random() * 1200, rq.random() * 1500, rq.choice((3, 4, 7))) for _ in range(n))]
+grad("x_noche", [(0, (14, 16, 54)), (.6, (50, 44, 110)), (1, (150, 90, 130))], extra=est(160)); grad("x_gris", [(0, (196, 188, 172)), (1, (232, 226, 212))]); grad("x_osc", [(0, (16, 18, 34)), (1, (44, 40, 66))])
+cartel("x_borrar", 1000, 330, RO, ["¿BORRAR TODO?"], BL, 140); cartel("x_cred", 900, 300, BL, ["CRÉDITOS"], OSC, 170); cartel("x_muere", 900, 330, RO, ["OTRA VEZ"], BL, 180); cartel("x_ayuda", 1100, 420, (60, 90, 190), ["ALGUIEN QUIERE", "AYUDARTE"], BL, 130); cartel("x_todo", 800, 330, A1, ["¿TODO?"], OSC, 210); cartel("x_si", 460, 360, VE, ["SÍ"], BL, 270); cartel("x_nob", 460, 360, RO, ["NO"], BL, 270); cartel("x_guard", 760, 240, (40, 46, 84), ["PARTIDA"], A1, 130); cartel("x_dono", 1000, 330, (60, 90, 190), ["LA BORRÓ POR TI"], BL, 116)
+for k, t in enumerate(("120 HORAS", "NIVEL 99", "JEFES", "TESOROS", "MASCOTA", "CASA")): c = ((255, 122, 176), (79, 195, 255), (255, 210, 63), (125, 224, 122), (164, 88, 255), (255, 138, 47))[k]; cartel(f"x_g{k}", 500, 220, c, [t], OSC, 80)
+im, d = lienzo(960, 720, (10, 10, 18)); centro(d, 480, 360, "SIN DATOS", 110, (150, 156, 180)); im.save(T + "/x_vacia.png")
+im, d = lienzo(960, 720, (30, 40, 100)); d.ellipse([360, 240, 600, 480], fill=(120, 230, 255)); d.polygon([(480, 200), (560, 400), (480, 350), (400, 400)], fill=BL); centro(d, 480, 580, "¡AYUDA!", 120, A1); im.save(T + "/x_ayu.png"); ruido("x_suelo", 1024, 1024, (186, 178, 162), (206, 198, 182), 24, 24, 4).save(T + "/x_suelo.png")
