@@ -328,3 +328,27 @@ class Mini:   # muñequito sencillo para multitudes (6 piezas). pon(t, pos, giro
         for x in (-1, 1): q = vac((x * .32, 0, .74), s.c); caja((.14, .16, .42), (0, 0, -.18), m, q, .05, seg=1); s.a.append((q, x))
     def pon(s, t, pos, giro=0, paso=0.0, k=1.0, br=0, fase=0, roll=0, incl=0, vel=10):
         w = t * vel + fase; s.v.location = pos; s.v.scale = (max(.001, s.e * k),) * 3; s.v.rotation_euler = (R(incl), R(roll), R(giro)); s.c.location.z = .09 * paso * abs(math.sin(w)); s.c.rotation_euler = (0, R(6 * paso * math.sin(w)), 0); [setattr(o.location, "y", sg * .16 * paso * math.sin(w)) for o, sg in zip(s.p, (1, -1))]; [setattr(q, "rotation_euler", (R(x * 30 * paso * math.sin(w)), R(-x * br), 0)) for q, x in s.a]
+class Bicho:   # criaturita inventada (tipo 0-5: orejas, cuernos, antenas, cresta, púas, hoja). pon(t, pos, giro, bote, k, fase, roll, aplasta)
+    def __init__(s, g, col="#ff8a5a", tipo=0, esc=1.0, c2="#ffffff"):
+        s.e = esc; s.v = vac((0, 0, -60), g); s.c = vac((0, 0, .62), s.v); m, n = mat(col, .55), mat(c2, .55); bola(.6, (0, 0, 0), m, s.c, (1, .92, 1)); bola(.42, (0, -.24, -.12), n, s.c, (.95, .85, 1)); s.oj = []
+        for x in (-1, 1): o = vac((x * .22, -.5, .14), s.c); bola(.15, (0, 0, 0), mat("#ffffff", .12), o, (.9, .5, 1.1)); u = bola(.08, (0, -.06, 0), mat("#14101a", .1), o, (1, .5, 1.1)); s.oj.append((o, u)); bola(.17, (x * .28, -.12, -.6), m, s.c, (1, 1.4, .6)); bola(.13, (x * .6, -.12, -.1), m, s.c, (.7, .8, 1.3))
+        s.bo = caja((.2, .05, .06), (0, -.58, -.12), mat("#3a1a24", .5), s.c, .02, seg=2)
+        if tipo == 0: [cil(.17, .5, (x * .34, 0, .62), m, s.c, (0, x * 22, 0), r2=.03) for x in (-1, 1)]
+        elif tipo == 1: [cil(.1, .42, (x * .3, -.05, .62), n, s.c, (0, x * 30, 0), r2=.01) for x in (-1, 1)]
+        elif tipo == 2: [(cil(.03, .45, (x * .2, 0, .72), m, s.c, (0, x * 20, 0), bev=0), bola(.1, (x * .28, 0, .95), n, s.c)) for x in (-1, 1)]
+        elif tipo == 3: [cil(.16, .4, (0, -.1 + .18 * k, .66 - .08 * k), n, s.c, (-14 * k, 0, 0), r2=.02) for k in range(3)]
+        elif tipo == 4: [cil(.12, .34, (.5 * math.sin(a), .1, .5 * math.cos(a) + .1), n, s.c, (0, math.degrees(a), 0), r2=.01) for a in (-1.2, -.6, 0, .6, 1.2)]
+        else: [caja((.24, .06, .5), (x * .12, 0, .8), mat("#4ab05a", .6), s.c, .06, (0, x * 26, 0), seg=2) for x in (-1, 1)]
+    def pon(s, t, pos, giro=0, bote=0.0, k=1.0, fase=0, roll=0, aplasta=1.0, mx=0, my=0, incl=0, vel=8):
+        w = abs(math.sin(t * vel + fase)) * bote; s.v.location = pos; s.v.scale = (max(.001, s.e * k),) * 3; s.v.rotation_euler = (0, 0, R(giro)); s.c.location.z = .62 * aplasta + .4 * w; s.c.rotation_euler = (R(incl), R(roll), 0); s.c.scale = (2 - aplasta, 1, aplasta); ab = .12 if (t + fase) % 2.7 < .12 else 1
+        for o, u in s.oj: o.scale = (1, 1, ab); u.location.x, u.location.z = .05 * mx, .05 * my
+class Colado(Bicho):   # el polizón: verde lima, orejas caídas enormes, cola a rayas y un diente
+    def __init__(s, g, esc=1.0):
+        Bicho.__init__(s, g, "#b8e04a", 9, esc, "#f6f8d0"); m, n = mat("#b8e04a", .55), mat("#2a8a7a", .55); s.or_ = []
+        for x in (-1, 1): q = vac((x * .42, 0, .42), s.c); bola(.24, (x * .3, 0, .02), m, q, (1.5, .5, .8)); bola(.26, (x * .72, 0, -.2), n, q, (.9, .5, 1.4)); s.or_.append((q, x))
+        s.co = vac((0, .5, -.3), s.c); [bola(.2 - .012 * k, (.1 * k, .16 * k, .02 * k * k), n if k % 2 else m, s.co) for k in range(7)]; caja((.09, .04, .11), (.05, -.6, -.19), mat("#ffffff", .3), s.c, .02, seg=2); bola(.07, (0, -.6, .02), n, s.c)
+    def pon(s, t, *a, **kw): Bicho.pon(s, t, *a, **kw); [setattr(q, "rotation_euler", (0, R(x * (8 + 16 * math.sin(t * 6))), 0)) for q, x in s.or_]; s.co.rotation_euler = (0, 0, R(24 * math.sin(t * 7)))
+def cartucho_g(g, s=1.0, col="#9aa0ae", img=None, pos=(0, 0, 0)):   # cartucho gigante de pie, mira a −Y (4,6 x 5,2)
+    v = vac(pos, g); v.scale = (s,) * 3; m, n = mat(col, .5), mat("#7a808e", .5); caja((4.6, .8, 5.0), (0, 0, 2.5), m, v, .16, seg=4); caja((3.4, .8, .5), (-.5, 0, 5.1), m, v, .1); [caja((4.7, .84, .07), (0, 0, 4.35 + .2 * k), n, v, .01) for k in range(3)]; caja((3.7, .06, 3.0), (0, -.41, 2.25), n, v, .06)
+    if img: plano(3.5, 2.8, (0, -.46, 2.25), matimg(img, .5, .1), v)
+    return v
