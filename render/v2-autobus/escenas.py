@@ -12,9 +12,9 @@ pzA.poses = [(-9, "manos_arriba", 0), (ABU - .3, "senala", .12), (PRO, "explica"
 for i, q in enumerate(puA): T0 = ABU + .15 + .13 * i; q.poses = [(-9, "sent_arriba", 0), (T0, "sent_z", .18)]; q.emos = [(-9, "feliz", 0), (T0, "dormido", .1)]; q.giros = [(-9, 180, 0), (T0, 180 + (16, -14, 18, -16)[i], .2)]
 POSE["sent_z"] = dict(bi=(10, 6, 10), bd=(10, 6, 10), pi=(88, 86), pd=(88, 86), tr=(16, 10, 0), ca=(34, 16, 0))
 def actA(t):
-    pzA.pon(t); [q.pon(t) for q in puA]; [setattr(q.raiz.location, "z", .12 + .25 * abs(math.sin(t * 9 + i)) * (t < ABU + .1)) for i, q in enumerate(puA)]; buA.location = (1.1, 2.9, 1.42); buA.rotation_euler = (0, 0, R(30 + 40 * t)); cfA(t, .02, ABU + .5); pop(sA, t, ABU, 1e9, (0, 3.6, 6.2), .95, -3, True)
+    pzA.pon(t); [q.pon(t) for q in puA]; [setattr(q.raiz.location, "z", .12 + .25 * abs(math.sin(t * 9 + i)) * (t < ABU + .1)) for i, q in enumerate(puA)]; buA.location = (1.1, 2.9, 1.42); buA.rotation_euler = (0, 0, R(30 + 40 * t)); cfA(t, .02, ABU + .5); pop(sA, t, ABU, PRO - .09, (0, 3.6, 6.2), .95, -3, True)
     for o, k in fzA: g_ = k // 12; T0 = .02 + .35 * g_; u = ((t - T0) % 1.4) / .8; a = k * .5236; cx, cz = ((-2.6, 6.6), (2.7, 7.4), (-.6, 8.2), (2.2, 5.4))[g_]; o.location = (cx + 1.8 * out(u) * math.cos(a), 5.4, cz + 1.8 * out(u) * math.sin(a) - .5 * u * u) if 0 < u < 1 and t > T0 and t < ABU + .3 else (0, 0, -60); o.scale = (max(.05, 1 - u),) * 3 if 0 < u < 1 else (.01,) * 3
-    for i, o in enumerate(zzA): u = ((t - ABU) * .8 + i * .37) % 1; x = (-2.5, -.85, .85, 2.5)[i % 4]; o.location = (x + .3 * math.sin(u * 6 + i), -1.7, 3.1 + 1.9 * u) if t > ABU + .5 else (0, 0, -60); o.scale = (.4 + .8 * u,) * 3
+    for i, o in enumerate(zzA): u = ((t - ABU) * .8 + i * .37) % 1; x = (-2.5, -.85, .85, 2.5)[i % 4]; o.location = (x + .3 * math.sin(u * 6 + i), -1.7, 3.1 + 1.9 * u) if ABU + .5 < t < PRO - .1 else (0, 0, -60); o.scale = (.4 + .8 * u,) * 3
 DECORADOS["A"] = (A_, actA, ("#a070d0", .3))
 
 # ================= B. La recta infinita =================
@@ -34,7 +34,7 @@ nC.poses = [(-9, "sent_mano2", 0), (NAD, "sent_explica", .15), (PAU - .1, "sent_
 def actC(t):
     nC.pon(t); oC.pon(t); i3 = t >= Z[3] - .02; bt = .04 * abs(math.sin(t * 13)); nC.raiz.location.z = .42 + bt; oC.raiz.location.z = .32 + bt; [setattr(v.location, "x", 16 - ((t * 7 + 8 * i) % 32)) for i, v in enumerate(caxC)]; k = t - PAU; ex = k > .05; boC.v.location.z = 1.2 if i3 and not ex else -60; [setattr(o, "location", (3.4 * math.sin(i * 2.4) * k, -.9 - 2.6 * abs(math.cos(i * 1.3)) * k, max(.1, 1.8 + (3 + 3 * abs(math.sin(i))) * k - 7 * k * k)) if ex and k < 2 else (0, 0, -60)) for i, o in enumerate(trC)]; [setattr(o, "rotation_euler", (k * 9 + i, k * 7, i)) for i, o in enumerate(trC)]
     for o in cajC: o.location.z = .55 if i3 else -60
-    muC.location = (0, -.9, max(2.25, 9 - 70 * (k + .25) ** 2)) if -.25 < k < .1 else (0, -.9 , 2.25 + 5 * (k - .1)) if .1 <= k < 1.2 else (0, 0, -60); pop(sNa, t, NAD, Z[3] - .03, (0, .6, 5.6), .95, -4, True); pop(sNp, t, PAU, 1e9, (0, .6, 5.7), .95, 4, True)
+    muC.location = (0, -.9, max(2.25, 9 - 70 * (k + .25) ** 2)) if -.25 < k < .1 else (0, -.9 , 2.25 + 5 * (k - .1)) if .1 <= k < 1.2 else (0, 0, -60); pop(sNa, t, NAD, Z[3] - .03, (-.75, .6, 5.6), .74, -4, True); pop(sNp, t, PAU, 1e9, (0, .6, 5.7), .95, 4, True)
 cajC = [o for o in C_.children if o.type == "MESH" and abs(o.location.y + .9) < .01 and abs(o.location.z - .55) < .01]
 DECORADOS["C"] = (C_, actC, ("#f0ecd8", .34))
 

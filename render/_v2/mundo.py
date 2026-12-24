@@ -231,3 +231,14 @@ class Maquina:   # ordenador recreativo inventado con cara, brazos y piernas. po
         for k, o in s.b.items(): o.location.y = -.76 if k == b else .2
         for l, A in (("i", bi), ("d", bd)): h, e, x = s.a[l]; h.rotation_euler = (R(-A[0]), R(-A[1] * x), 0); e.rotation_euler = (R(-A[2]), 0, 0)
         s.p["i"].rotation_euler = (R(32 * paso * math.sin(w)), 0, 0); s.p["d"].rotation_euler = (R(-32 * paso * math.sin(w)), 0, 0)
+def trozos(g, w, h, nx, nz, m, gr=.45, sem=5):   # pared de trozos irregulares que se cae. f(t, T0, fuerza). En vertical, apoyada en z=0, centrada en x
+    q = random.Random(sem); v = vac((0, 0, 0), g); X = [[(i / nx - .5) * w + (q.uniform(-.3, .3) * w / nx if 0 < i < nx else 0) for i in range(nx + 1)] for _ in range(nz + 1)]; Zs = [[j / nz * h + (q.uniform(-.28, .28) * h / nz if 0 < j < nz else 0) for i in range(nx + 1)] for j in range(nz + 1)]; L = []
+    for j in range(nz):
+        for i in range(nx):
+            P4 = [(X[a][b], Zs[a][b]) for a, b in ((j, i), (j, i + 1), (j + 1, i + 1), (j + 1, i))]; cx, cz = sum(p[0] for p in P4) / 4, sum(p[1] for p in P4) / 4; vs = [(p[0] - cx, y, p[1] - cz) for y in (-gr / 2, gr / 2) for p in P4]; me = bpy.data.meshes.new("tr"); me.from_pydata(vs, [], [(0, 1, 2, 3), (7, 6, 5, 4), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3), (3, 7, 4, 0)]); me.materials.append(m); u = me.uv_layers.new(); [setattr(u.data[l], "uv", ((me.vertices[me.loops[l].vertex_index].co.x + cx) / w + .5, (me.vertices[me.loops[l].vertex_index].co.z + cz) / h)) for l in range(len(me.loops))]; o = bpy.data.objects.new("tr", me); COL.objects.link(o); o.parent = v; o.location = (cx, 0, cz); L.append((o, cx, cz, q.uniform(-1, 1), q.uniform(-1, 1), q.random()))
+    def f(t, T0, fz=1.0, hueco=0):
+        for o, cx, cz, a, b, c in L:
+            k = t - T0 - .12 * abs(cx) / w - .05 * c
+            if k <= 0: o.location = (cx, 0, cz); o.rotation_euler = (0, 0, 0); continue
+            vx, vy, vz = cx * 1.6 * fz + a, (-2.6 - 2.4 * c) * fz, (2.2 + 2.6 * b) * fz; te = (vz + math.sqrt(max(0, vz * vz + 2 * 14 * max(0, cz - .25)))) / 14; u = min(k, te); o.location = (cx + vx * u, vy * u, cz + vz * u - 7 * u * u); o.rotation_euler = (a * 4.5 * u, b * 3 * u, a * b * 4 * u)
+    f.v = v; f.L = L; return f
