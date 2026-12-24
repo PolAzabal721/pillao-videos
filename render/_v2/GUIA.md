@@ -135,3 +135,12 @@ Pidieron 10.000 dólares… y les cayeron 200.000 🤯
 - Más o menos blando: `Gelatina(wg=…)` (más bajo = más deformación y temblor), `ze` (cuánto tarda en parar), `wl` (lo suave que es el hundimiento), `kp` (volumen).
 - Dibujo: `Palo(g, sim, True)`; ojos, cejas, boca y colorete se deforman con la piel (`Blanda.afin`, `Blanda.campo`). La cámara lenta va en `sim.npz` (`ls`, `lv`).
 - La caída depende muchísimo de la velocidad inicial: buscar una buena probando muchas con `PRUEBA=1 VG=(…) VB=(…)`.
+
+## Historias de 40 s (24-dic, visto bueno de Pol a «La olla»: «está muy chulo, haz todos los que puedas»)
+- 21 vídeos: `v2-olla`, `v2-cartucho`, `v2-torre`, `v2-abeja`, `v2-riada`, `v2-plaga`, `v2-minas`, `v2-mister`, `v2-pirata`, `v2-boicot`, `v2-gusanos`, `v2-quince`, `v2-nivel157`, `v2-bolsa`, `v2-ultimos`, `v2-tren`, `v2-magdalenas`, `v2-espera`, `v2-adios`, `v2-luna`, `v2-cancion`. Publicación `v2-historias`. Ninguna historia, escenario ni movimiento se repite entre ellos: antes de hacer otro, mirar esta lista y el catálogo.
+- **Máximo unos 40 s**. En `guion.json`, `"aire": 0.2` recorta los silencios dentro de cada frase y `ritmo` acelera la voz (1,08–1,29); cambiarlos no gasta créditos. Las voces salen un 10–15 % más largas de lo que se calcula.
+- **Gancho**: algo fuerte tiene que pasar antes de 0,5 s (explosión, golpe, algo que cae, algo que no debería estar ahí). Cortes de 1,5 a 3 s; ningún plano quieto de más de 3 s.
+- `lucha.py`: posturas de espada, `jarras`, `pecho`, `caida`, `volando`, estelas, vuelos por los aires. `mundo.py`: exteriores y objetos (montaña, pino, agua con olas, barca, cascada, casona, hoguera, avioneta, coche, volquete, excavadora, esqueleto), `Gusano`, `bazuca`, `cohete`, `boom` (explosión), `pieza` (cubos de gominola), `tarta`, `saquito`, `Vagon` (con piernas), `magdalena`. En `v2-luna`: `Luna` y `Dragon`; en `v2-espera`: `Heli` y `Oso`; en `v2-cancion`: `guitarra` y `nota`.
+- **Nombres**: no llamar a una variable igual que una función del motor (`lin`, `co`, `luna`, `mando`, `tela`…): rompe el render. `mat()` reutiliza el material si los datos son iguales: para encender o apagar luces por separado, darles un valor un poco distinto (`.2 + .002 * k`).
+- `ojos()` ya trae su tamaño en `v.scale`: no ponerle otra escala encima. Carteles: escala 0,95 como mucho a 8 m de la cámara y sin nada delante.
+- **Montaje suelto**: cada vídeo de la tanda se monta y se sube en cuanto acaba su último trozo; ya no espera al resto.
