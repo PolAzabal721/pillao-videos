@@ -135,3 +135,14 @@ def pieza(p, forma, col, s=.8, pos=(0, 0, 0), cara=False, em=.08):   # pieza de 
     for a, b in c: caja((s * .96, s * .96, s * .96), ((a - cx) * s, 0, (b - cz) * s), m, v, s * .16, seg=4)
     if cara: o = ojos(v, s * .9, "#1a1c30", 14); o.v.location = (0, -s * .52, 0); v["cara"] = 1
     return v
+def tarta(p, pos=(0, 0, 0), r=1.0, trozo=(0, 55), col="#ffb0c8", col2="#7a4a2a", solo=False):   # tarta con velas de nata a la que le falta un trozo (o solo el trozo). Ángulos en grados
+    v = vac(pos, p); a0, a1 = trozo if solo else (trozo[1], trozo[0] + 360); n = max(3, int((a1 - a0) / 12)); h = r * .62
+    for z0, z1, c, k in ((0, h * .45, col2, 1.0), (h * .45, h * .58, "#fff4e0", 1.01), (h * .58, h, col2, 1.0), (h, h * 1.16, col, 1.05)):
+        V = [(0, 0, z0), (0, 0, z1)]; F = []
+        for i in range(n + 1): a = math.radians(a0 + (a1 - a0) * i / n); V += [(k * r * math.cos(a), k * r * math.sin(a), z0), (k * r * math.cos(a), k * r * math.sin(a), z1)]
+        for i in range(n): b = 2 + 2 * i; F += [(b, b + 2, b + 3, b + 1), (0, b + 2, b), (1, b + 1, b + 3)]
+        F += [(0, 2, 3, 1), (1, 3 + 2 * n, 2 + 2 * n, 0)]; me = bpy.data.meshes.new("tarta"); me.from_pydata(V, [], F); me.materials.append(mat(c, .6)); enlaza(bpy.data.objects.new("tarta", me), v, (0, 0, 0), (0, 0, 0))
+    m = max(1, int((a1 - a0) / 40)); [bola(r * .12, (r * .78 * math.cos(math.radians(a0 + (a1 - a0) * (i + .5) / m)), r * .78 * math.sin(math.radians(a0 + (a1 - a0) * (i + .5) / m)), h * 1.24), mat("#ffffff" if i % 2 else "#e23b45", .4), v) for i in range(m)]
+    return v
+def saquito(p, pos=(0, 0, 0), s=1.0, col="#a5643a"):   # bolsa de monedas atada con cuerda
+    v = vac(pos, p); v.scale = (s,) * 3; m = tela(col, .9, 10); bola(.46, (0, 0, .4), m, v, (1, .9, .9)); cil(.2, .22, (0, 0, .84), m, v, r2=.32); cil(.21, .08, (0, 0, .74), mat("#ffd23f", .5), v); [cil(.13, .03, (.12 * x, -.02, .98), mat("#ffcb2e", .18, .85), v, (70, 20 * x, 0)) for x in (-1, 0, 1)]; return v
