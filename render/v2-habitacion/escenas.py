@@ -64,10 +64,10 @@ DECORADOS["E"] = (E_, actE, ("#ffc8e0", .34))
 K_ = vac((1000, 0, 0)); fon(K_, None, "#2f7a8a", .8, y=30, w=150, h=120, z=30); caja((60, 40, .4), (0, 10, -.2), mat("#3a8a9a", .6), K_, 0); LK = [trozos(K_, 2.6, 4.6, 3, 5, m, .4, 3 + i) for i, m in enumerate((matimg("x_lad", .7), mat("#e8a040", .6), mat("#8a6ad0", .6), matimg("x_desp", .7)))]; POSK = ((-4.6, 4.6), (-1.6, 5.4), (1.6, 5.4), (4.6, 4.6))
 for f_, p in zip(LK, POSK): f_.v.location = (p[0], p[1], 0)
 orK = [vac((p[0], p[1] + 1.0, 0), K_) for p in POSK]; caja((1.2, .9, .8), (0, 0, .4), mat("#8a5534", .5), orK[0], .06); [bola(.2, (-.4 + .27 * k, 0, .9), mat("#ffd23f", .2, .8), orK[0]) for k in range(4)]; corazon(orK[1], .9, "#ff4a6a").v if False else bola(.7, (0, 0, 1.6), mat("#5fe0ff", .1, 0, 1.6), orK[1]); plano(2.2, 1.6, (0, 0, 2.2), matimg("x_plano2", .5, .9), orK[2]); letra("?", 2.6, mat("#ffd23f", .3, 0, 1.4), orK[3], (0, 0, 1.9)); hK = Pj("her", K_, (-2.15, -.1, 0), 14, .92); hK.voz = None; maK = vac((0, 0, 0), hK.mano["d"]); cil(.08, 1.9, (0, 0, -.5), mat("#a5643a", .6), maK); caja((1.0, .5, .55), (0, 0, .5), mat("#8a8f9e", .3, .6), maK, .08); dK = Pj("de2", K_, (2.2, -.1, 0), -14, .9); dK.voz = None; jK = juego(K_, 3.2); sCu = letrero(K_, "x_cuant", 4.6, 1.52, "#161828"); hmK = [humo(K_, 12, "#e8e0d0", .28) for _ in range(4)]; tres(K_, e=(900, 460, 420), c=("#fff4e0", "#a0e0ff", "#ffc0d0"))
-hK.poses = [(-9, "saluda", 0), (CUA, "golpe_arriba", .12), (CUA + .3, "golpe", .1), (CUA + .7, "triunfo", .2)]; hK.emos = [(-9, "pillo", 0), (CUA + .3, "feliz", .1)]; dK.poses = [(-9, "susurra", 0), (CUA + .4, "manos_arriba", .15)]; dK.emos = [(-9, "pillo", 0), (CUA + .4, "feliz", .1)]
+hK.poses = [(-9, "saluda", 0), (CUA, "golpe_arriba", .12)] + [(CUA + .3 + .39 * k, ("golpe", "golpe_arriba")[k % 2], .12) for k in range(7)] + [(CUA + 3.1, "triunfo", .2)]; hK.emos = [(-9, "pillo", 0), (CUA + .3, "feliz", .1)]; dK.poses = [(-9, "susurra", 0), (CUA + .4, "manos_arriba", .15)]; dK.emos = [(-9, "pillo", 0), (CUA + .4, "feliz", .1)]
 def actK(t):
     hK.pon(t); dK.pon(t); jK(t, Z[10] + .12, 1e9, (0, .3, .2), .9)
-    for i, (f_, h, p) in enumerate(zip(LK, hmK, POSK)): T = CUA + .35 + .32 * i; f_(t, T, .55); h(t, T, (p[0], p[1] - .4, 1.6), 1.6, .5)
+    for i, (f_, h, p) in enumerate(zip(LK, hmK, POSK)): T = CUA + .35 + .78 * i; f_(t, T, .55); h(t, T, (p[0], p[1] - .4, 1.6), 1.6, .5)
     pop(sCu, t, CUA, 1e9, (0, 1.6, 6.9), .95, -4, True)
 DECORADOS["K"] = (K_, actK, ("#c0e8f0", .36))
 
