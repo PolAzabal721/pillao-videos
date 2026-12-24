@@ -162,3 +162,34 @@ def magdalena(p, col="#e23b45", s=1.0, pos=(0, 0, 0), papel="#f3ead8", cara=Fals
     v = vac(pos, p); v.scale = (s,) * 3; cil(.3, .42, (0, 0, .21), mat(papel, .7), v, r2=.42, v=18, bev=.02); m = mat(col, .45); [bola(r_, (.03 * math.sin(k * 2), .03 * math.cos(k * 2), z), m, v, (1, 1, .62)) for k, (r_, z) in enumerate(((.47, .5), (.37, .68), (.25, .84)))]; bola(.1, (0, 0, 1.02), mat("#ffffff", .3), v)
     if cara: o = ojos(v, .55, "#1a1c30", 10); o.v.location = (0, -.4, .3)
     return v
+def muro(g, pos, nx, nz, m, b=(.92, .42, .46)):   # muro de ladrillos que se puede reventar. f(t, t0, dir, v)
+    L = [(caja((b[0] - .04, b[1], b[2] - .04), (0, 0, -60), m if not isinstance(m, (list, tuple)) else m[(i + j) % len(m)], g, .04, seg=2), pos[0] + (i - (nx - 1) / 2 + (.25 if j % 2 else -.25)) * b[0], pos[2] + (j + .5) * b[2], rn.uniform(-1, 1), rn.uniform(.5, 1.3), rn.uniform(-1, 1)) for j in range(nz) for i in range(nx)]
+    zc = pos[2] + nz * b[2] * .4
+    def f(t, t0=1e9, d=(0, -1), v=7.0, suelo=.2, si=True):
+        k = t - t0
+        for o, x, z, a, w, c in L:
+            if not si: o.location = (0, 0, -60); continue
+            if k <= 0: o.location = (x, pos[1], z); o.rotation_euler = (0, 0, 0); continue
+            h = z + (2.2 + 4.0 * w + .8 * (z - zc)) * k - 9.8 * k * k; par = min(k, 1.1); o.location = (x + ((x - pos[0]) * 1.1 + 2.0 * a + d[0] * v * w) * par, pos[1] + (d[1] * v * w + 1.5 * c) * par, max(suelo, h)); r = min(k, 1.0); o.rotation_euler = (9 * a * r, 8 * c * r, 7 * w * r)
+    f.L = L; return f
+class Patrulla:   # coche de policía inventado con cara. pon(t, pos, giro, bote, loca)
+    def __init__(s, g, esc=1.0, col="#2d56c8", emo=16):
+        s.v = vac((0, 0, -60), g); s.v.scale = (esc,) * 3; s.c = vac((0, 0, 0), s.v); coche(s.c, (0, 0, 0), "#f4f6fa"); [caja((.06, 1.9, .52), (x * 1.1, .2, .86), mat(col, .3, .1), s.c, .02) for x in (-1, 1)]; caja((2.0, 1.1, .06), (0, -1.55, 1.26), mat(col, .3, .1), s.c, .03)
+        s.o = ojos(s.c, 1.75, "#1a2036", emo); s.o.v.location = (0, -.78, 1.58); caja((1.3, .34, .1), (0, .4, 2.04), mat("#1c1f2b", .3), s.c, .03); s.r = [caja((.52, .3, .24), (x * .32, .4, 2.2), mat(c, .2, 0, 7), s.c, .09) for x, c in ((-1, "#ff2f3f"), (1, "#2f6fff"))]; s.l = luz("POINT", (0, .2, 2.9), 90, "#ff5060", .3, s.c); s.l2 = luz("POINT", (0, .2, 2.9), 0, "#4f80ff", .3, s.c)
+        [caja((.2, .1, .22), (-.63 + .21 * k, -2.36, .62 + .03 * (k % 2)), mat("#ffffff", .3), s.c, .04, (0, 45, 0)) for k in range(7)]
+    def pon(s, t, pos, giro=0, bote=1.0, incl=(0, 0), mx=0, my=0):
+        q = int(t * 7) % 2; s.v.location = pos; s.v.rotation_euler = (R(incl[0]), R(incl[1]), R(giro)); s.c.location.z = .12 * bote * abs(math.sin(t * 17 + pos[0])); s.c.rotation_euler = (R(2.5 * bote * math.sin(t * 13)), R(3 * bote * math.sin(t * 11 + 1)), 0); s.o(t, mx, my, pos[0]); s.l.data.energy = 90 * q; s.l2.data.energy = 110 * (1 - q); s.r[0].scale = (1, 1, 1.15 if q else .8); s.r[1].scale = (1, 1, .8 if q else 1.15)
+def descap(p, col="#ff7a2e", pj=None, esc=.92):   # descapotable mirando a −Y con su conductor (Pj ya creado o tipo). Devuelve (v, pj)
+    v = vac((0, 0, -60), p); b = vac((0, 0, 0), v); m = mat(col, .16, .2); caja((2.3, 1.75, .82), (0, -1.62, .9), m, b, .24, seg=5); caja((2.3, 1.2, .82), (0, 1.75, .9), m, b, .24, seg=5); [caja((.26, 3.4, .8), (x * 1.02, .1, .9), m, b, .1) for x in (-1, 1)]; caja((1.9, 2.4, .2), (0, .2, .5), mat("#2a1c18", .6), b, .05); caja((1.7, .3, 1.0), (0, 1.0, 1.4), mat("#f0e2c8", .6), b, .12); caja((1.8, .05, .56), (0, -.86, 1.52), mat("#bfe8ff", .05, .3), b, .02, (-24, 0, 0)); caja((2.34, .2, .24), (0, -2.5, .66), mat("#d9dce6", .15, .9), b, .06); [caja((.46, .12, .22), (a, -2.5, 1.0), mat("#fff6d8", .2, 0, 3), b, .05) for a in (-.75, .75)]
+    [(cil(.46, .3, (a, c, .46), mat("#12131a", .7), v, (0, 90, 0)), cil(.24, .32, (a, c, .46), mat("#d9dce6", .15, .9), v, (0, 90, 0))) for a in (-1.08, 1.08) for c in (-1.55, 1.6)]
+    if isinstance(pj, str): pj = Pj(pj, b, (0, .55, -.42), 0, esc); pj.poses = [(-9, "sent_mando", 0)]
+    return v, b, pj
+def caracol(p, s=1.0, col="#e0a050", col2="#f3d9a8"):   # caracol inventado, mira a +X. f(t)
+    v = vac((0, 0, -60), p); v.scale = (s,) * 3; caja((1.7, .5, .3), (0, 0, .16), mat(col2, .5), v, .14); bola(.3, (.8, 0, .5), mat(col2, .5), v, (1, .9, 1)); [(cil(.04, .4, (.86, y, .86), mat(col2, .5), v, (0, 12, 0)), bola(.1, (.92, y, 1.08), mat("#ffffff", .15), v), bola(.055, (1.0, y - .02, 1.08), mat("#0c0a0c", .1), v)) for y in (-.13, .13)]; [cil(.62 - .13 * k, .5 + .06 * k, (-.18, 0, .82), mat(col if k % 2 == 0 else "#c07a34", .4), v, (90, 0, 0), bev=.08) for k in range(4)]; return v
+class Cerdo:   # cerdo inventado. pie=True: el mal hecho, de pie, con cuatro patitas y sin brazos. pon(t, pos, giro, paso, incl)
+    def __init__(s, g, esc=1.0, pie=False, col="#ff9fb4", col2="#f47f98"):
+        m, n = mat(col, .55), mat(col2, .5); s.pie = pie; s.v = vac((0, 0, -60), g); s.v.scale = (esc,) * 3; s.c = vac((0, 0, 0), s.v); A, L, H = (1.25, 1.05, 2.3) if pie else (1.35, 2.2, 1.2); caja((A, L, H), (0, 0, .62 + H / 2), m, s.c, .34, seg=6)
+        s.h = vac((0, -.1 if pie else -1.15, .62 + H + (.45 if pie else -.25)), s.c); caja((1.25, 1.05, 1.1), (0, 0, .1), m, s.h, .32, seg=6); caja((.56, .3, .4), (0, -.6, -.08), n, s.h, .14); [bola(.06, (x, -.76, -.06), mat("#8a3a50", .6), s.h, (.8, .4, 1.3)) for x in (-.12, .12)]; [caja((.34, .14, .42), (x * .46, -.1, .72), n, s.h, .1, (-24, x * 16, 0)) for x in (-1, 1)]
+        s.o = ojos(s.h, .95, col2); s.o.v.location = (0, -.54, .3); s.p = [vac((x * A * .28, y * L * .3, .66), s.c) for y in (-1, 1) for x in (-1, 1)]; [(caja((.36, .36, .62), (0, 0, -.32), m, v, .1), caja((.38, .38, .16), (0, 0, -.58), mat("#8a3a50", .5), v, .05)) for v in s.p]; [bola(.09, (.1 * math.cos(k * 1.3), L / 2 + .06 + .07 * k, .62 + H * (.3 if pie else .7) + .1 * math.sin(k * 1.3)), n, s.c) for k in range(5)]
+    def pon(s, t, pos, giro=0, paso=0.0, incl=0, mx=0, my=0, vel=12, cab=0, inf=1.0):
+        s.v.location = pos; s.v.rotation_euler = (R(incl), 0, R(giro)); w = t * vel; s.c.location.z = .09 * paso * abs(math.sin(w)); s.c.rotation_euler = (0, R(4 * paso * math.sin(w)), 0); s.c.scale = (inf * (1 + .012 * math.sin(t * 3)),) * 2 + (2 - inf if inf < 1 else 1 + (inf - 1) * .5,); [setattr(v, "rotation_euler", (R(30 * paso * math.sin(w + (0, math.pi, math.pi, 0)[i])), 0, 0)) for i, v in enumerate(s.p)]; s.h.rotation_euler = (R(3 * math.sin(t * 2.3)), R(4 * math.sin(t * 1.7)), R(cab)); s.o(t, mx, my, pos[0])
