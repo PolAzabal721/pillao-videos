@@ -1,0 +1,86 @@
+{
+ "id": "v2-tren",
+ "gancho": "ESTE TREN NO EXISTE… ERES TÚ",
+ "juego": {
+  "titulo": "Fallout 3",
+  "id": "fallout-3-game-of-the-year-edition",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/22370/library_600x900.jpg",
+  "precio": "3,59 €",
+  "tienda": "Loaded (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "2": 0.2,
+  "3": 0.15,
+  "5": 0.3,
+  "8": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "En Fallout tres te subes a un tren. Pero el tren *no existe*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "El juego no sabe mover coches. Ni trenes. *Nada con ruedas*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Pues quiero *un tren*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "H",
+   "f": "¿Cómo hago un tren, si *no sabe mover trenes*?",
+   "tono": "[desperate]"
+  },
+  {
+   "v": "N",
+   "f": "Entonces cae en algo: lo que sí sabe mover es *gente*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "H",
+   "f": "¿Y si el tren… *se lo pone alguien*?",
+   "tono": "[mischievous]"
+  },
+  {
+   "v": "N",
+   "f": "Te subes, la pantalla parpadea, y el juego te pone un vagón *en el brazo*. Como un guante.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "No vas en el tren. El tren *eres tú*, deslizándote por la vía.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "L",
+   "f": "Qué suave va *este metro*.",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "N",
+   "f": "Nadie se dio cuenta en *seis años*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Si algo funciona… *no mires debajo*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

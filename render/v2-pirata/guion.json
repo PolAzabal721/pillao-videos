@@ -1,0 +1,85 @@
+{
+ "id": "v2-pirata",
+ "gancho": "PIRATEARON SU JUEGO… Y EL JUEGO SE VENGÓ",
+ "juego": {
+  "titulo": "Game Dev Tycoon",
+  "id": "game-dev-tycoon",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/239820/library_600x900.jpg",
+  "precio": "3,79 €",
+  "tienda": "Steam (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "3": 0.15,
+  "5": 0.2,
+  "8": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Los piratas se bajaron su juego. Y el juego *se vengó*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Dos hermanos crean Game Dev Tycoon: montas un estudio y *vendes juegos*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Saben que lo van a piratear. Así que lo suben ellos mismos. *Con trampa*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "H",
+   "f": "¡Gratis! ¡*Toma ya*!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Unas horas, todo perfecto. Hasta que llega *un aviso*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "Jefe, todos juegan a nuestro juego… pero *nadie lo compra*.",
+   "tono": "[worried]"
+  },
+  {
+   "v": "N",
+   "f": "Caen las ventas. Baja el dinero. Hagas lo que hagas, *te arruinas*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Y los piratas se van al foro *a quejarse*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "¡No es justo! ¿Por qué *me piratean tanto*?",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "El primer día lo compraron doscientos catorce. Lo piratearon *más de tres mil*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Cómpralo. *Que el juego se entera*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

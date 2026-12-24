@@ -1,0 +1,93 @@
+{
+ "id": "v2-adios",
+ "gancho": "TE PIDE BORRAR TU PARTIDA… ENTERA",
+ "juego": {
+  "titulo": "NieR:Automata",
+  "id": "nier-automata",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/524220/library_600x900.jpg",
+  "precio": "11,95 €",
+  "tienda": "TodoConsolas (PS4)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d",
+  "A": "eEyWolF7iBpMA65GbtAm"
+ },
+ "pausas": {
+  "2": 0.15,
+  "7": 0.15,
+  "8": 0.3,
+  "9": 0.3,
+  "10": 0.35
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Este juego, al final, te pide que borres *tu partida entera*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "NieR Automata. Decenas de horas. Y al acabar, los créditos… *te disparan*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Es imposible. Mueres. Y *vuelves a morir*.",
+   "tono": "[tense]"
+  },
+  {
+   "v": "N",
+   "f": "Entonces sale un mensaje: *alguien quiere ayudarte*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "L",
+   "f": "¡No te rindas! *Estamos contigo*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Y llegan otros jugadores, de todo el mundo, a *parar las balas por ti*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Ganas. Y el juego te hace *una pregunta*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "A",
+   "f": "¿Ayudarías a un desconocido? Te costará *todo lo guardado*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "H",
+   "f": "¿*Todo*?",
+   "tono": "[shocked]"
+  },
+  {
+   "v": "N",
+   "f": "Es lo que hicieron ellos. Cada nave era alguien que *borró su partida*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "H",
+   "f": "…Venga. *Sí*.",
+   "tono": "[moved]"
+  },
+  {
+   "v": "N",
+   "f": "Pantalla vacía. Y en algún lugar, alguien *deja de estar solo*.",
+   "tono": "[warm]"
+  }
+ ]
+}

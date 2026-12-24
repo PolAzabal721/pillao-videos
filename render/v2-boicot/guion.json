@@ -1,0 +1,85 @@
+{
+ "id": "v2-boicot",
+ "gancho": "JURARON NO JUGARLO… Y LOS PILLARON",
+ "juego": {
+  "titulo": "Call of Duty: Modern Warfare 2",
+  "id": "call-of-duty-modern-warfare-2-2009",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/10180/library_600x900.jpg",
+  "precio": "9,99 €",
+  "tienda": "Microsoft Store (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "4": 0.2,
+  "5": 0.5,
+  "7": 0.25
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Juraron que no iban a jugar. Y los pillaron *jugando*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil nueve. El nuevo Call of Duty de ordenador llega *sin servidores propios*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¡Es una vergüenza! ¡*Boicot*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "Montan un grupo para no comprarlo. Se apuntan *miles*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "L",
+   "f": "Yo, *ni regalado*.",
+   "tono": "[determined]"
+  },
+  {
+   "v": "N",
+   "f": "Llega el día del estreno. En el grupo, *silencio*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Y a alguien se le ocurre mirar a qué están jugando *los del boicot*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "J",
+   "f": "Modern Warfare dos. Modern Warfare dos. *Modern Warfare dos*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "N",
+   "f": "Casi todos. La captura dio la vuelta *a internet*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "Estoy… *vigilando al enemigo*.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "Diecisiete años después, siguen cayendo. *Disimula*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

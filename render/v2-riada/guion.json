@@ -1,0 +1,85 @@
+{
+ "id": "v2-riada",
+ "gancho": "NOCHEBUENA… Y UN RÍO ENTRÓ EN LA OFICINA",
+ "juego": {
+  "titulo": "No Man's Sky",
+  "id": "no-man-s-sky",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/275850/library_600x900.jpg",
+  "precio": "13,79 €",
+  "tienda": "Loaded (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "2": 0.3,
+  "4": 0.15,
+  "6": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "En Nochebuena, un río entró en su oficina y *se lo llevó todo*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil trece. Son cuatro, y acaban de enseñar un juego con *un universo entero*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¡Feliz Navidad! *Nos vemos en enero*.",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "N",
+   "f": "Pero esa noche hay tormenta. Y el río *se desborda*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "L",
+   "f": "¡Los ordenadores! ¡*Arriba, arriba*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "El agua entra hasta por las ventanas. Adiós muebles, adiós *trabajo*.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "J",
+   "f": "El seguro… *no lo cubre*.",
+   "tono": "[embarrassed]"
+  },
+  {
+   "v": "N",
+   "f": "Todos preguntan si el juego se retrasa. Y ellos contestan: *ni hablar*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Salió, le llovieron palos, y siguieron años *arreglándolo gratis*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Hoy No Man's Sky tiene dieciocho trillones *de planetas*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Y todos estuvieron a punto de *mojarse*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

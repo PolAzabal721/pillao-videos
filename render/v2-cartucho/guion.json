@@ -1,0 +1,92 @@
+{
+ "id": "v2-cartucho",
+ "gancho": "ENTERRARON SU VIDEOJUEGO… EN EL DESIERTO",
+ "juego": {
+  "titulo": "Atari 50",
+  "id": "atari-50-the-anniversary-celebration",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1919470/library_600x900.jpg",
+  "precio": "2,79 €",
+  "tienda": "WinGameStore (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "4": 0.2,
+  "9": 0.2
+ },
+ "cola": 1.4,
+ "semitonos": {
+  "L": 3
+ },
+ "frases": [
+  {
+   "v": "N",
+   "f": "Una empresa enterró su videojuego *en el desierto*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Mil novecientos ochenta y dos. Atari quiere el juego de E.T. *para Navidad*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Tienes cinco *semanas*.",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "H",
+   "f": "¿Semanas? ¿No serán *meses*?",
+   "tono": "[shocked]"
+  },
+  {
+   "v": "N",
+   "f": "Lo hace. Y sale lo que sale: te caes en un pozo, subes… *y te vuelves a caer*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "L",
+   "f": "Mamá, ¿lo podemos *devolver*?",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "Sobran tantos que llenan camiones, los tiran a un vertedero y les echan *cemento*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Durante treinta años, todo el mundo cree que es *una leyenda*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Hasta que en dos mil catorce, alguien lleva *una excavadora*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "H",
+   "f": "No puede ser… *Están aquí*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Mil trescientos cartuchos. Aplastados, sucios… y *reales*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Hoy sus juegos se compran *sin pala*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

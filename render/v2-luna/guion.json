@@ -1,0 +1,90 @@
+{
+ "id": "v2-luna",
+ "gancho": "SU JUEGO ERA TAN MALO… QUE LE TIRARON LA LUNA",
+ "juego": {
+  "titulo": "Final Fantasy XIV",
+  "id": "final-fantasy-xiv-online",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/39210/library_600x900.jpg",
+  "precio": "9,99 €",
+  "tienda": "Steam (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "2": 0.15,
+  "8": 0.2,
+  "9": 0.35
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Su juego salió tan mal que le tiraron *la luna* encima.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Dos mil diez. Se estrena Final Fantasy catorce… y es *un desastre*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "¿Esto va… *siempre así*?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "Lo normal es cerrarlo. Pero llega un jefe nuevo y dice *algo raro*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "J",
+   "f": "Hacemos otro. Entero. *Mientras arreglamos este*.",
+   "tono": "[confident]"
+  },
+  {
+   "v": "H",
+   "f": "¿Los dos *a la vez*?",
+   "tono": "[shocked]"
+  },
+  {
+   "v": "N",
+   "f": "Y en el cielo del juego aparece una luna roja. Cada vez *más grande*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Noviembre de dos mil doce. Los jugadores se juntan en el campo para *despedirse*.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "La luna se rompe, sale un dragón y lo quema *todo*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Servidores *apagados*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Nueve meses después, el mundo *renace*. Y esta vez… es una maravilla.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Sigue abierto, y lleno de gente. *Mira al cielo*, por si acaso.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "v2-torre",
+ "gancho": "ESCRIBIÓ MAL UN NÚMERO… Y CREÓ UN RASCACIELOS",
+ "juego": {
+  "titulo": "Microsoft Flight Simulator",
+  "id": "microsoft-flight-simulator-2020-40th-anniversary-edition",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1250410/library_600x900.jpg",
+  "precio": "24,49 €",
+  "tienda": "Steam (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "2": 0.3,
+  "3": 0.2,
+  "5": 0.15,
+  "8": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Se equivocó al escribir un número. Y creó *un rascacielos*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Australia. Un estudiante tiene que apuntar casas en un mapa *de internet*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "Casa de dos pisos. Dos… *Enviar*.",
+   "tono": "[bored]"
+  },
+  {
+   "v": "N",
+   "f": "Pero ha escrito *doscientos doce*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Un año después sale el nuevo Flight Simulator, con *el planeta entero* dentro.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "¿Y de dónde saca los edificios? *De ese mapa*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "Torre de control… ¿*qué es eso*?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "En un barrio de casitas, la que sería la segunda torre más alta *del mundo*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Los jugadores van de excursión. Y algunos *aterrizan encima*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "H",
+   "f": "Ay, madre. *Eso fui yo*.",
+   "tono": "[embarrassed]"
+  },
+  {
+   "v": "N",
+   "f": "Doscientos diez pisos de más. *Revisa antes de enviar*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

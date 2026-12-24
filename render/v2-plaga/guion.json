@@ -1,0 +1,84 @@
+{
+ "id": "v2-plaga",
+ "gancho": "UNA MASCOTA CONTAGIÓ… A MILES DE JUGADORES",
+ "juego": {
+  "titulo": "World of Warcraft",
+  "cierre": "pillaojuegos.com"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "2": 0.2
+ },
+ "cola": 2.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Una mascota provocó una epidemia… *en un videojuego*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "World of Warcraft, dos mil cinco. Un jefe nuevo echa una maldición que quita vida *y se pega*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Solo funciona dentro de su templo. O eso *creían*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "Ven aquí, *bonito*. Luego te saco.",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "N",
+   "f": "La mascota se guarda enferma. Y la saca *en plena ciudad*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "L",
+   "f": "Oye… ¿por qué está *verde*?",
+   "tono": "[worried]"
+  },
+  {
+   "v": "N",
+   "f": "En unas horas, las plazas se llenan *de esqueletos*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Unos curan. Otros huyen al campo. Y algunos contagian *a propósito*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¡*Cuarentena*! ¡De aquí no sale nadie!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "No hace caso nadie. Tienen que *reiniciar el mundo*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Años después, científicos de verdad lo estudian para entender *epidemias reales*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "¿Y tú? ¿Curas, huyes… o *contagias*?",
+   "tono": "[intrigued]"
+  }
+ ]
+}

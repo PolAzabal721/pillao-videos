@@ -1,0 +1,86 @@
+{
+ "id": "v2-gusanos",
+ "gancho": "SE LO PROHIBIERON EN CLASE… Y VENDIÓ MILLONES",
+ "juego": {
+  "titulo": "Worms Armageddon",
+  "id": "worms-armageddon",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/217200/library_600x900.jpg",
+  "precio": "1,99 €",
+  "tienda": "Loaded (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d",
+  "A": "eEyWolF7iBpMA65GbtAm"
+ },
+ "pausas": {
+  "3": 0.15,
+  "5": 0.25,
+  "8": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Le prohibieron el juego en clase. Y acabó vendiendo *millones*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Empieza en una *calculadora*, por pasar el rato.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Luego le pone gusanos y bazucas, y engancha a *todo el instituto*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "A",
+   "f": "Esto queda *prohibido*.",
+   "tono": "[angry]"
+  },
+  {
+   "v": "N",
+   "f": "Así que lo manda al concurso de una revista. Y ni siquiera *lo nombran*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¿Ni *el décimo*?",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "Varias empresas le dicen que no. Coge el disquete y se planta en una feria *en Londres*.",
+   "tono": "[determined]"
+  },
+  {
+   "v": "L",
+   "f": "¿Qué es esto? Vale. Otra. *Otra más*.",
+   "tono": "[curious]"
+  },
+  {
+   "v": "N",
+   "f": "¡Fichado! Y entonces la empresa… *pierde su teléfono*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Se lo tienen que pedir a la revista *que pasó de él*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Se llamó Worms. Y en clase sigue siendo *mala idea*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

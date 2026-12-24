@@ -1,0 +1,86 @@
+{
+ "id": "v2-magdalenas",
+ "gancho": "ODIABAN EL FINAL… Y MANDARON 402 MAGDALENAS",
+ "juego": {
+  "titulo": "Mass Effect Legendary Edition",
+  "id": "mass-effect-legendary-edition",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1328670/library_600x900.jpg",
+  "precio": "5,99 €",
+  "tienda": "Steam (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "2": 0.2,
+  "4": 0.2,
+  "6": 0.2,
+  "7": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Odiaban el final del juego. Y mandaron *cuatrocientas dos magdalenas*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Mass Effect tres. Tres juegos tomando decisiones… y al final, *tres colores*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "Rojo, verde o azul. ¿*Y ya está*?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "La gente se enfada. Mucho. Pero alguien tiene *una idea mejor*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "H",
+   "f": "¿Y si se lo decimos… *con azúcar*?",
+   "tono": "[mischievous]"
+  },
+  {
+   "v": "N",
+   "f": "Juntan mil dólares y encargan magdalenas rojas, verdes y azules. Para *el estudio*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "¿El mensaje? Elijas la que elijas… *saben todas igual*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "Vale. *Lo hemos pillado*.",
+   "tono": "[embarrassed]"
+  },
+  {
+   "v": "N",
+   "f": "No se las comen: las regalan a un *albergue de jóvenes*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Y ese verano sacan, gratis, un final *más largo*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Protestar con magdalenas *funciona*. Apunta la receta.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

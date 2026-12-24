@@ -1,0 +1,89 @@
+{
+ "id": "v2-nivel157",
+ "gancho": "34 AÑOS IMPOSIBLE… HASTA QUE LLEGÓ UN CHICO DE 13",
+ "juego": {
+  "titulo": "Tetris Forever",
+  "id": "tetris-forever",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/3180240/library_600x900.jpg",
+  "precio": "2,39 €",
+  "tienda": "Loaded (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "H": "HMCmDsbKeaSZp5LMOYKR"
+ },
+ "pausas": {
+  "2": 0.15,
+  "5": 0.2,
+  "6": 0.2,
+  "7": 0.45
+ },
+ "cola": 1.4,
+ "semitonos": {
+  "H": 2
+ },
+ "frases": [
+  {
+   "v": "N",
+   "f": "Durante treinta y cuatro años, nadie le ganó *al Tetris*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Es que no tiene final: las piezas caen cada vez *más rápido*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "En el nivel veintinueve, *se acabó*. Es imposible.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "N",
+   "f": "Hasta que alguien descubre un truco: golpear el mando *por detrás*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Diciembre de dos mil veintitrés. Un chico de *trece años*, en su cuarto.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Nivel cien. Ciento veinte. *Ciento cincuenta*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "H",
+   "f": "Por favor… *cuélgate*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Nivel ciento cincuenta y siete. Encaja una línea, y la pantalla… *se congela*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "H",
+   "f": "¡No me siento *los dedos*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "El juego no puede más. *Ha ganado él*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Menos de cuarenta minutos. Lo que tardas tú en *elegir una peli*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

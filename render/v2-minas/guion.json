@@ -1,0 +1,82 @@
+{
+ "id": "v2-minas",
+ "gancho": "¿UN ARMA NUEVA… O 4.311 NIÑOS?",
+ "juego": {
+  "titulo": "Helldivers 2",
+  "id": "helldivers-2",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/553850/library_600x900.jpg",
+  "precio": "19,48 €",
+  "tienda": "CJS (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {},
+ "pausas": {
+  "2": 0.2,
+  "3": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Un juego te da a elegir: un arma nueva… o *salvar a unos niños*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Junio de dos mil veinticuatro. Helldivers dos. Una galaxia y *dos planetas*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "En uno, minas para todos. En el otro, un hospital infantil. *Y sin premio*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Van a ir a por las minas. *Fijo*.",
+   "tono": "[confident]"
+  },
+  {
+   "v": "N",
+   "f": "Eso creían en el estudio. Hasta que miran *el mapa*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "H",
+   "f": "¡Al hospital! ¡*Todos al hospital*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "Miles de soldados caen del cielo, y el planeta *es libre*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Niños salvados: cuatro mil trescientos *once*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "J",
+   "f": "Vale. Pues ahora *nos toca a nosotros*.",
+   "tono": "[moved]"
+  },
+  {
+   "v": "N",
+   "f": "Y el estudio dona cuatro mil trescientos once dólares… a niños *de verdad*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "¿Y las minas? Se quedaron sin ellas. *Y tan contentos*.",
+   "tono": "[amused]"
+  }
+ ]
+}

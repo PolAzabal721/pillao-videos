@@ -1,0 +1,83 @@
+{
+ "id": "v2-mister",
+ "gancho": "JUGABA AL FOOTBALL MANAGER… Y LE DIERON UN EQUIPO",
+ "juego": {
+  "titulo": "Football Manager 27",
+  "id": "football-manager-27",
+  "img": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4530370/7ed4ea902189db0f278ae069ff5bfde4f601de93/library_capsule.jpg",
+  "precio": "32,28 €",
+  "tienda": "G2A (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {},
+ "pausas": {
+  "1": 0.2,
+  "2": 0.15,
+  "7": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Jugaba al Football Manager en su cuarto. Y le dieron *un equipo de verdad*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Tiene veintiún años y lleva diez entrenando… *a jugadores que no existen*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¿*Experiencia*?",
+   "tono": "[serious]"
+  },
+  {
+   "v": "H",
+   "f": "Muchísima. *En casa*.",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "Un club de Bakú, en Azerbaiyán, ve lo que sabe y lo ficha *de asesor*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Meses después, el filial busca entrenador. Y suena hasta *un Balón de Oro*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "J",
+   "f": "Nos quedamos *con el chaval*.",
+   "tono": "[confident]"
+  },
+  {
+   "v": "N",
+   "f": "Primer día. Banquillo de verdad, lluvia de verdad, jugadores *más grandes que él*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "H",
+   "f": "Vale… ¿y dónde está *el botón de pausa*?",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "De la silla del ordenador *al banquillo*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Si te dicen que eso no sirve para nada, *enséñales este vídeo*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

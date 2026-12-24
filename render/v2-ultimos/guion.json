@@ -1,0 +1,91 @@
+{
+ "id": "v2-ultimos",
+ "gancho": "APAGARON EL JUEGO… Y 14 SE NEGARON A IRSE",
+ "juego": {
+  "titulo": "Halo: The Master Chief Collection",
+  "id": "halo-the-master-chief-collection",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/976730/library_600x900.jpg",
+  "precio": "8,86 €",
+  "tienda": "Yuplay (Xbox)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "5": 0.2,
+  "6": 0.2,
+  "9": 0.2,
+  "10": 0.35
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Apagaron el juego. Y catorce jugadores se negaron *a irse*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Abril de dos mil diez. Cierran el online de la primera Xbox, y con él, *Halo dos*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Señores, *vamos cerrando*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "N",
+   "f": "Pero hay un truco: si no apagas la consola, la partida *no se corta*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "H",
+   "f": "Pues yo no la apago *nunca*.",
+   "tono": "[determined]"
+  },
+  {
+   "v": "N",
+   "f": "Quedan catorce. Solos, en un juego *vacío*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Pasa un día. Una semana. *Dos*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "Mamá, la aspiradora en ese enchufe *no*.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "Las consolas se cuelgan. Van cayendo, *uno a uno*.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "N",
+   "f": "El diez de mayo, casi un mes después, queda *uno solo*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "Bueno… *ha sido un honor*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Hoy se puede volver a jugar. Y ya puedes *apagar la consola*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

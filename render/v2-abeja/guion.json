@@ -1,0 +1,86 @@
+{
+ "id": "v2-abeja",
+ "gancho": "UNA ABEJA CASI SE CARGA… SKYRIM",
+ "juego": {
+  "titulo": "The Elder Scrolls V: Skyrim",
+  "id": "the-elder-scrolls-v-skyrim-special-edition",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/library_600x900.jpg",
+  "precio": "7,19 €",
+  "tienda": "Fanatical (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "2": 0.25,
+  "4": 0.2,
+  "6": 0.25,
+  "8": 0.15
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Una sola abeja estuvo a punto de cargarse *Skyrim*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "El principio lo conoces: vas preso, en un carro, *por el bosque*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Pero en las pruebas, el carro tiembla… y sale disparado *al cielo*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "H",
+   "f": "¿Otra vez? ¡Si *no he tocado nada*!",
+   "tono": "[desperate]"
+  },
+  {
+   "v": "N",
+   "f": "Miran las ruedas. Miran las piedras. *Nada*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Lo repiten cientos de veces. Hasta que alguien ve *un puntito amarillo*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "L",
+   "f": "¿Eso es… *una abeja*?",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "No se podían coger para hacer pociones. Alguien lo arregló y las volvió *indestructibles*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "El carro quiere pasar. La abeja no se aparta. *Gana la abeja*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "Arreglad la abeja. *Con respeto*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "N",
+   "f": "Hoy el carro llega entero. *De nada*, dice la abeja.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

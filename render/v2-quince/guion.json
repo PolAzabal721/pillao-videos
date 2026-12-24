@@ -1,0 +1,91 @@
+{
+ "id": "v2-quince",
+ "gancho": "LE QUEDABA UN PÍXEL DE VIDA… Y PASÓ ESTO",
+ "juego": {
+  "titulo": "Street Fighter 30th Anniversary Collection",
+  "id": "street-fighter-30th-anniversary-collection",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/586200/library_600x900.jpg",
+  "precio": "3,48 €",
+  "tienda": "Yuplay (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "3": 0.15,
+  "6": 0.3,
+  "7": 0.25,
+  "8": 0.3
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Le quedaba un píxel de vida. Y venían *quince golpes*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "California, dos mil cuatro. Torneo de Street Fighter, y una sala *a reventar*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Uno va ganando de sobra. El otro, si lo rozan, *está muerto*.",
+   "tono": "[tense]"
+  },
+  {
+   "v": "L",
+   "f": "¡Dale ya! ¡*Acábalo*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "El rival suelta su ataque especial: quince patadas *seguidas*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "N",
+   "f": "Cubrirse no vale: cubriéndote también *pierdes vida*.",
+   "tono": "[tense]"
+  },
+  {
+   "v": "N",
+   "f": "Solo queda empujar la palanca hacia cada golpe, *en el momento justo*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Una. Dos. Cinco. Diez… Trece. Catorce. *¡Quince!*",
+   "tono": "[excited]"
+  },
+  {
+   "v": "H",
+   "f": "*Me toca*.",
+   "tono": "[confident]"
+  },
+  {
+   "v": "N",
+   "f": "Salta, golpea, ¡*y gana*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "Más de veinte años después, sigue siendo *la jugada más famosa*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Tú, con un píxel de vida, *sueltas el mando*.",
+   "tono": "[amused]"
+  }
+ ]
+}

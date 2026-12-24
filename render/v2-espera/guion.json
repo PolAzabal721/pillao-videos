@@ -1,0 +1,91 @@
+{
+ "id": "v2-espera",
+ "gancho": "ESTE JUEGO TE LO PASAS… SIN HACER NADA",
+ "juego": {
+  "titulo": "Far Cry 4",
+  "id": "far-cry-4",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/298110/library_600x900.jpg",
+  "precio": "4,35 €",
+  "tienda": "Yuplay (Xbox)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "A": "eEyWolF7iBpMA65GbtAm"
+ },
+ "pausas": {
+  "2": 0.3,
+  "5": 0.2,
+  "7": 0.4,
+  "9": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Hay un juego que te pasas *sin hacer nada*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Far Cry cuatro. Llegas a un país en guerra y el malo te sienta *a su mesa*.",
+   "tono": ""
+  },
+  {
+   "v": "A",
+   "f": "Espérame aquí. *Vuelvo enseguida*.",
+   "tono": "[polite]"
+  },
+  {
+   "v": "N",
+   "f": "Y claro, todos hacemos lo mismo: *salir corriendo*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Horas y horas de tiros, osos y *helicópteros*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Pero… ¿y si le haces *caso*?",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "N",
+   "f": "Un minuto. Cinco. Diez. *Te comes la cena*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¿Hola? ¿*Hay alguien*?",
+   "tono": "[bored]"
+  },
+  {
+   "v": "N",
+   "f": "A los trece minutos, vuelve. Y te da las gracias *por esperar*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "A",
+   "f": "Perdona. ¿*Nos vamos*?",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "N",
+   "f": "Te lleva a hacer lo que habías venido a hacer. Y salen *los créditos*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "El final secreto era… *tener educación*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

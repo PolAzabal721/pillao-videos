@@ -1,0 +1,85 @@
+{
+ "id": "v2-cancion",
+ "gancho": "DABA CLASES DE GUITARRA… HASTA QUE LLEGÓ UN MENSAJE",
+ "juego": {
+  "titulo": "Clair Obscur: Expedition 33",
+  "id": "clair-obscur-expedition-33",
+  "img": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900.jpg",
+  "precio": "22,00 €",
+  "tienda": "CJS (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "pausas": {
+  "2": 0.15,
+  "4": 0.25,
+  "8": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Daba clases de guitarra. Hasta que le llegó *un mensaje*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Cada semana compone una canción y la sube *a internet*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Una. Diez. Cincuenta. *Un año entero*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "¿Y para qué las subes, si *no las oye nadie*?",
+   "tono": "[curious]"
+  },
+  {
+   "v": "H",
+   "f": "Por si *alguien escucha*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Un día cuelga una en un foro de juegos pequeños. Y alguien *le da al play*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "J",
+   "f": "Estoy haciendo un juego. ¿Le pones *la música*?",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "N",
+   "f": "Él no ha hecho un juego en su vida. Y dice *que sí*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Cinco años. *Ocho horas* de música.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "El juego es Clair Obscur, Expedition treinta y tres. Juego del año. Y él, *mejor música*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Así que sube tu canción. No sabes *quién hay al otro lado*.",
+   "tono": "[warm]"
+  }
+ ]
+}

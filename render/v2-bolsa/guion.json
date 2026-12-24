@@ -1,0 +1,85 @@
+{
+ "id": "v2-bolsa",
+ "gancho": "PUDO COBRAR MILLONES… Y ELIGIÓ UNA BOLSA",
+ "juego": {
+  "titulo": "The Witcher 3",
+  "id": "the-witcher-3-wild-hunt",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_600x900.jpg",
+  "precio": "7,15 €",
+  "tienda": "Yuplay (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "A": "eEyWolF7iBpMA65GbtAm"
+ },
+ "pausas": {
+  "3": 0.2,
+  "6": 0.2,
+  "7": 0.3
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Le ofrecieron una parte de los beneficios. Y dijo *que no*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Un estudio de Polonia quiere convertir sus libros en *un videojuego*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "Le damos un *porcentaje* de lo que ganemos.",
+   "tono": "[friendly]"
+  },
+  {
+   "v": "A",
+   "f": "¿De un videojuego? Quita, quita. El dinero, *ahora*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Se lleva unos nueve mil dólares y se va *tan contento*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "El juego se llama The Witcher. Y gusta. El segundo, *más*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Y el tercero vende más de *cincuenta millones*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "A",
+   "f": "¿Cuánto era… *el porcentaje*?",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "Él mismo lo reconoció después: había sido *una tontería*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "En dos mil diecinueve firmaron un trato nuevo. *Y en paz*.",
+   "tono": "[warm]"
+  },
+  {
+   "v": "N",
+   "f": "Si te ofrecen un porcentaje… *piénsatelo*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}
