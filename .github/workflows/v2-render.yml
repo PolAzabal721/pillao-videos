@@ -1,6 +1,6 @@
 name: "Bloques v2: render"
 # Renderiza por trozos (máquinas de GitHub, gratis) y monta los vídeos de render/_v2/cola.json: {"proyectos": ["v2-hl2"], "res": 100, "muestras": 16, "publicacion": "v2-lote1"}.
-# Se lanza al cambiar ese archivo en la rama bloques-v2. Hasta 36 vídeos por tanda (256 trozos entre todos). Solo puede esperar UNA tanda: si se sube otra, sustituye a la que espera (no a la que está en marcha).
+# Se lanza al cambiar ese archivo en la rama bloques-v2. Hasta 40 vídeos por tanda, repartidos en dos listas de trozos (GitHub admite 256 por lista): trozos cortos, de una hora más o menos. Solo puede esperar UNA tanda: si se sube otra, sustituye a la que espera (no a la que está en marcha).
 on:
   push:
     branches: [bloques-v2]
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: { trozos: "${{ steps.r.outputs.trozos }}", res: "${{ steps.r.outputs.res }}", mue: "${{ steps.r.outputs.mue }}", proyectos: "${{ steps.r.outputs.proyectos }}", pub: "${{ steps.r.outputs.pub }}" }
+    outputs: { trozos: "${{ steps.r.outputs.trozos }}", tb: "${{ steps.r.outputs.tb }}", hayb: "${{ steps.r.outputs.hayb }}", ta: "${{ steps.r.outputs.ta }}", res: "${{ steps.r.outputs.res }}", mue: "${{ steps.r.outputs.mue }}", proyectos: "${{ steps.r.outputs.proyectos }}", pub: "${{ steps.r.outputs.pub }}" }
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { sparse-checkout: "/render/_v2/\n/render/v2-*/\n/render/_bloques/\n/render/_comun/sfx2/", sparse-checkout-cone-mode: false }
@@ -36,11 +36,12 @@ jobs:
           python3 - >> "$GITHUB_OUTPUT" <<'PY'
           import json
           import re
-          r = json.load(open("render/_v2/cola.json")); ps = r["proyectos"]; assert all(re.fullmatch(r"v2-[a-z0-9-]+", p) for p in ps) and len(ps) <= 36   # 256 trozos en total, el tope de GitHub
-          k = 20 if len(ps) == 1 else min(16, 256 // len(ps)); tr = []
+          r = json.load(open("render/_v2/cola.json")); ps = r["proyectos"]; assert all(re.fullmatch(r"v2-[a-z0-9-]+", p) for p in ps) and len(ps) <= 40   # 256 trozos por lista, el tope de GitHub
+          k = 20 if len(ps) == 1 else min(16, 250 // -(-len(ps) // 2)); tr = []
           for p in ps:
               n = json.load(open(f"render/{p}/plan.json"))["frames"]; q = -(-n // k); tr += [{"p": p, "t": f"{a}-{min(n, a + q - 1)}"} for a in range(1, n + 1, q)]
-          print("trozos=" + json.dumps(tr)); print("proyectos=" + json.dumps(ps)); print("res=" + str(int(r["res"]))); print("mue=" + str(int(r["muestras"]))); assert re.fullmatch(r"[a-z0-9-]+", r["publicacion"]); print("pub=" + r["publicacion"])
+          m = set(ps[:-(-len(ps) // 2)]); ta = [x for x in tr if x["p"] in m]; tb = [x for x in tr if x["p"] not in m]; assert max(len(ta), len(tb)) <= 256
+          print("ta=" + json.dumps(ta)); print("tb=" + json.dumps(tb)); print("hayb=" + str(int(bool(tb)))); print("trozos=" + json.dumps(tr)); print("proyectos=" + json.dumps(ps)); print("res=" + str(int(r["res"]))); print("mue=" + str(int(r["muestras"]))); assert re.fullmatch(r"[a-z0-9-]+", r["publicacion"]); print("pub=" + r["publicacion"])
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with: { name: prep, path: "render/v2-*/plan.json\nrender/v2-*/tex\nrender/v2-*/portada0.jpg", retention-days: 6 }
@@ -51,8 +52,8 @@ jobs:
     strategy:
       fail-fast: false
       max-parallel: 20
-      matrix: { t: "${{ fromJSON(needs.plan.outputs.trozos) }}" }
-    steps:
+      matrix: { t: "${{ fromJSON(needs.plan.outputs.ta) }}" }
+    steps: &pasos
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { sparse-checkout: "/render/_v2/\n/render/v2-*/", sparse-checkout-cone-mode: false }
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
@@ -95,8 +96,18 @@ jobs:
           gh release view "$PUB" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$PUB" -R "$GITHUB_REPOSITORY" --target bloques-v2 --prerelease --title "$PUB" --notes "Vídeos de bloques v2." || true
           gh release upload "$PUB" "$P.mp4" -R "$GITHUB_REPOSITORY" --clobber
           if [ -f "render/$P/$P.txt" ]; then gh release upload "$PUB" "render/$P/$P.txt" -R "$GITHUB_REPOSITORY" --clobber; fi
+  render2:
+    needs: plan
+    if: needs.plan.outputs.hayb == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: { t: "${{ fromJSON(needs.plan.outputs.tb) }}" }
+    steps: *pasos
   montar:
-    needs: [plan, render]
+    needs: [plan, render, render2]
     if: always() && needs.plan.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 60
