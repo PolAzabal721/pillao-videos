@@ -13,7 +13,7 @@ def tubo(g, pos, imgs, w):   # tele antigua de tubo sobre un mueble alto, con la
 # ================= M. El mercadillo =================
 M_ = vac((0, 0, 0)); fon(M_, "dia", em=1.0, y=34, w=66, h=86, z=26); caja((60, 44, .3), (0, 8, -.15), mat("#c9b79a", .85), M_, 0); pu = vac((0, 2.2, 0), M_); caja((6.6, 1.9, .16), (0, 0, 1.86), tela("#d64a5a", .8, 14), pu, .05); caja((6.6, .08, 1.5), (0, -.93, 1.14), tela("#d64a5a", .8, 14), pu, .03); [cil(.08, 6.6, (x, y, 3.3), mat("#e9e4d6", .5), pu) for x in (-3.2, 3.2) for y in (-.8, 1.0)]
 for k in range(10): caja((.68, 2.9, .12), (-3.06 + k * .68, -.1, 6.7), tela("#ffffff" if k % 2 else "#e8504a", .8, 14), pu, .04, (12, 0, 0)); caja((.68, .1, .5), (-3.06 + k * .68, -1.52, 6.2), tela("#ffffff" if k % 2 else "#e8504a", .8, 14), pu, .04)
-caja((3.9, .1, 1.05), (0, .95, 5.5), mat("#ffffff", .5), pu, .04); plano(3.7, .95, (0, .88, 5.5), matimg("x_usado", .5, .35), pu)
+# sin cartel «TODO USADO»: el título del principio lo pisaba (24-dic)
 monitor(pu, (-2.4, .3, 1.94), ["p_codigo"], 12, .7); lampara(pu, (2.7, .4, 1.94), e=0); libros(pu, (1.3, .4, 1.94), 6, .15); disco(pu, (-1.35, -.2, 2.36), (80, 0, 0), .42); disco(pu, (-1.1, .1, 2.36), (80, 0, 10), .42); telefono(pu, (2.0, -.45, 1.94)); planta(pu, (-3.0, -.4, 1.94), .5); [caja((.5, .5, .5), (x, -.3, 2.2), mat(c, .5), pu, .08, (0, 0, g)) for x, c, g in ((-1.9, "#4fc3ff", 12),)]
 for j, y in enumerate((9, 12)):
     for k in range(-1, 2): q = vac((k * 7 + 3 * j, y, 0), M_); caja((4, 2, 2), (0, 0, 1), mat(("#4fa8d8", "#58b86c", "#f2b43c")[(k + j) % 3], .7), q, .06); caja((4.6, 2.6, .3), (0, 0, 5.2), mat(("#ffffff", "#ffd23f", "#ff7ab0")[(k + j) % 3], .7), q, .06, (8, 0, 0)); [cil(.07, 5, (x, 0, 2.6), mat("#e9e4d6", .5), q, bev=0) for x in (-2, 2)]
