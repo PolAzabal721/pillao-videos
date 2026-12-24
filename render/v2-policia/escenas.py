@@ -73,7 +73,7 @@ def actF(t):
     [q.pon(t) for q in gF]; i7 = t >= Z[7] - .02; k = t - Z[6]
     if not i7:
         for i, q in enumerate(gF): b = ((0, -.7), (1.5, -.3), (-1.5, -.2), (1.9, .9), (-1.9, 1.0))[i]; q.raiz.location = (b[0] - .16 * b[0] * abs(math.sin(k * 6 + i)), b[1], .22 * abs(math.sin(k * 7 + i * 1.3)))
-        mdF.location = (.45 * math.sin(k * 7), -1.35, 2.55 + .3 * abs(math.sin(k * 9))); mdF.rotation_euler = (0, R(24 * math.sin(k * 8)), 0); pF.pon(t, (0, 0, -60)); pF2.pon(t, (0, 0, -60)); sH.location.z = -60
+        mdF.location = (.45 * math.sin(k * 7), -1.35, 2.0 + .3 * abs(math.sin(k * 9))); mdF.rotation_euler = (0, R(24 * math.sin(k * 8)), 0); pF.pon(t, (0, 0, -60)); pF2.pon(t, (0, 0, -60)); sH.location.z = -60
     else:
         mdF.location = (0, 0, -60); s_ = (t - Z[7]) * 2.1
         for i, q in enumerate(gF): a = s_ - .62 * i - .5; q.raiz.location = (4.0 * math.cos(a), .2 + 2.5 * math.sin(a), .1 * abs(math.sin(t * 20 + i))); q.raiz.rotation_euler = (0, 0, math.atan2(2.5 * math.cos(a), -4.0 * math.sin(a)) + math.pi / 2)
