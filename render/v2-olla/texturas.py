@@ -21,3 +21,23 @@ def piedra(n, a, b, j, nx, ny, desf):
     im.save(f"{T}/{n}.png")
 piedra("x_suelo", (74, 88, 112), (112, 128, 150), (40, 48, 70), 4, 4, False); piedra("x_muro", (52, 62, 92), (84, 96, 128), (28, 34, 58), 4, 8, True); ruido("x_marmol", 512, 512, (128, 112, 150), (186, 168, 196), 60, 200, 4).save(T + "/x_marmol.png")
 for n in ("10", "100", "200", "242"): im, d = lienzo(900, 640, (255, 210, 63) if n == "242" else (252, 248, 238)); d.rectangle([0, 0, 900, 190], fill=(30, 22, 40)); centro(d, 450, 92, "INTENTO", 150, (255, 255, 255)); centro(d, 450, 404, n, 440, (30, 22, 40) if n == "242" else (214, 30, 48)); im.save(f"{T}/x_i{n}.png")
+
+# segunda mitad: pueblo, cielo, adoquines, cuadro, cocina
+def cielo(n, a, b, nub):
+    im = Image.fromarray((np.array(a) * (1 - np.linspace(0, 1, 1400)[:, None, None]) + np.array(b) * np.linspace(0, 1, 1400)[:, None, None]).repeat(1400, 1).astype(np.uint8)); d = ImageDraw.Draw(im); q = np.random.RandomState(8)
+    for _ in range(nub):
+        x, y_ = q.uniform(0, 1400), q.uniform(250, 1000)
+        for _ in range(9): r_ = q.uniform(20, 58); a_, b_ = x + q.uniform(-120, 120), y_ + q.uniform(-18, 18); d.ellipse([a_ - r_ * 1.5, b_ - r_, a_ + r_ * 1.5, b_ + r_], fill=(255, 255, 255))
+    im.filter(ImageFilter.GaussianBlur(5)).save(f"{T}/{n}.png")
+cielo("x_pueblo", (92, 150, 238), (255, 214, 170), 9); cielo("x_cielo", (72, 158, 246), (206, 236, 255), 8)
+im = ruido("x_adoq", 1024, 1024, (176, 160, 160), (206, 190, 182), 60, 60, 3); d = ImageDraw.Draw(im)
+for f in range(16):
+    for k in range(-1, 9): x = k * 128 + (64 if f % 2 else 0); d.rounded_rectangle([x + 3, f * 64 + 3, x + 125, f * 64 + 61], 18, outline=(132, 116, 126), width=7)
+im.save(T + "/x_adoq.png")
+im, d = lienzo(700, 800, (120, 205, 235)); d.rectangle([0, 600, 700, 800], fill=(110, 190, 110)); d.rounded_rectangle([210, 300, 490, 560], 60, fill=(242, 199, 155)); d.rounded_rectangle([170, 130, 530, 330], 30, fill=(255, 106, 61)); d.rectangle([150, 310, 550, 345], fill=(35, 28, 48)); [d.ellipse([x - 34, 380, x + 34, 460], fill=BL) for x in (290, 410)]; [d.ellipse([x - 14, 405, x + 14, 440], fill=OSC) for x in (290, 410)]; d.arc([300, 440, 400, 520], 20, 160, fill=OSC, width=10); d.rectangle([260, 560, 440, 700], fill=(242, 199, 155)); im.save(T + "/x_cuadro.png")
+im, d = lienzo(1200, 520, A1); centro(d, 600, 190, "1.000", 330, (30, 22, 40)); centro(d, 600, 430, "VICTORIAS", 130, (214, 30, 48)); im.save(T + "/x_mil.png")
+im, d = lienzo(1024, 1024, (250, 240, 222)); [d.rectangle([x * 256, y_ * 256, x * 256 + 256, y_ * 256 + 256], fill=(226, 128, 92)) for x in range(4) for y_ in range(4) if (x + y_) % 2]; im.save(T + "/x_baldosa.png")
+im, d = lienzo(1024, 512, (214, 224, 226))
+for x in range(8):
+    for y_ in range(4): d.rounded_rectangle([x * 128 + 4, y_ * 128 + 4, x * 128 + 124, y_ * 128 + 124], 10, fill=(244, 250, 250) if (x + y_) % 2 else (150, 214, 216)); (x + y_) % 2 and d.regular_polygon((x * 128 + 64, y_ * 128 + 64, 30), 4, 45, fill=(255, 170, 90))
+im.save(T + "/x_azulejo.png")
