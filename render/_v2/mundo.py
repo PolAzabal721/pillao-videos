@@ -129,3 +129,9 @@ def boom(g, n=22, r=.3):   # explosión de bolas. f(t, t0, pos, tam)
         k = (t - t0) / dur
         for o, d, v in c: q = out(k); o.location = tuple(Vector(pos) + d * v * tam * q) if 0 <= k < 1 else (0, 0, -60); o.scale = (max(.01, 1.7 * (1 - k)),) * 3
     return f
+FORMAS = {"L": ((0, 0), (0, 1), (0, 2), (1, 0)), "U": ((0, 0), (0, 1), (1, 0), (2, 0), (2, 1)), "P": ((0, 0), (0, 1), (1, 0), (1, 1), (0, 2)), "+": ((1, 0), (0, 1), (1, 1), (2, 1), (1, 2)), "I": ((0, 0), (1, 0), (2, 0)), "o": ((0, 0), (1, 0), (0, 1)), "W": ((0, 0), (1, 0), (1, 1), (2, 1), (2, 2))}
+def pieza(p, forma, col, s=.8, pos=(0, 0, 0), cara=False, em=.08):   # pieza de cubos de gominola (formas propias), centrada
+    v = vac(pos, p); c = FORMAS[forma]; cx, cz = sum(a for a, _ in c) / len(c), sum(b for _, b in c) / len(c); m = mat(col, .25, 0, em)
+    for a, b in c: caja((s * .96, s * .96, s * .96), ((a - cx) * s, 0, (b - cz) * s), m, v, s * .16, seg=4)
+    if cara: o = ojos(v, s * .9, "#1a1c30", 14); o.v.location = (0, -s * .52, 0); v["cara"] = 1
+    return v
