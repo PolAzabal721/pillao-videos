@@ -193,3 +193,12 @@ class Cerdo:   # cerdo inventado. pie=True: el mal hecho, de pie, con cuatro pat
         s.o = ojos(s.h, .95, col2); s.o.v.location = (0, -.54, .3); s.p = [vac((x * A * .28, y * L * .3, .66), s.c) for y in (-1, 1) for x in (-1, 1)]; [(caja((.36, .36, .62), (0, 0, -.32), m, v, .1), caja((.38, .38, .16), (0, 0, -.58), mat("#8a3a50", .5), v, .05)) for v in s.p]; [bola(.09, (.1 * math.cos(k * 1.3), L / 2 + .06 + .07 * k, .62 + H * (.3 if pie else .7) + .1 * math.sin(k * 1.3)), n, s.c) for k in range(5)]
     def pon(s, t, pos, giro=0, paso=0.0, incl=0, mx=0, my=0, vel=12, cab=0, inf=1.0):
         s.v.location = pos; s.v.rotation_euler = (R(incl), 0, R(giro)); w = t * vel; s.c.location.z = .09 * paso * abs(math.sin(w)); s.c.rotation_euler = (0, R(4 * paso * math.sin(w)), 0); s.c.scale = (inf * (1 + .012 * math.sin(t * 3)),) * 2 + (2 - inf if inf < 1 else 1 + (inf - 1) * .5,); [setattr(v, "rotation_euler", (R(30 * paso * math.sin(w + (0, math.pi, math.pi, 0)[i])), 0, 0)) for i, v in enumerate(s.p)]; s.h.rotation_euler = (R(3 * math.sin(t * 2.3)), R(4 * math.sin(t * 1.7)), R(cab)); s.o(t, mx, my, pos[0])
+def hijos(o): return [o] + [y for h in o.children for y in hijos(h)]
+def mfant(col="#8fd8ff", a=.32, em=1.1):   # material de fantasma: se ve a través
+    n = f"fant{col}{a}{em}"; m = bpy.data.materials.get(n)
+    if m: return m
+    m = bpy.data.materials.new(n); m.use_nodes = True; T_ = m.node_tree; T_.nodes.clear(); s = T_.nodes.new("ShaderNodeOutputMaterial"); x = T_.nodes.new("ShaderNodeMixShader"); tr = T_.nodes.new("ShaderNodeBsdfTransparent"); e = T_.nodes.new("ShaderNodeEmission"); e.inputs[0].default_value = lin(col); e.inputs[1].default_value = em; lw = T_.nodes.new("ShaderNodeLayerWeight"); lw.inputs[0].default_value = .42; mr = T_.nodes.new("ShaderNodeMapRange"); mr.inputs[3].default_value = a * .55; mr.inputs[4].default_value = min(1, a * 2.6)
+    T_.links.new(lw.outputs[1], mr.inputs[0]); T_.links.new(mr.outputs[0], x.inputs[0]); T_.links.new(tr.outputs[0], x.inputs[1]); T_.links.new(e.outputs[0], x.inputs[2]); T_.links.new(x.outputs[0], s.inputs[0]); return m
+def hazfant(v, m, menos=()):   # vuelve fantasma todo lo que cuelga de v (menos los materiales cuyo nombre empiece por…)
+    for o in hijos(v):
+        if o.type == "MESH" and not any((o.data.materials and o.data.materials[0] and o.data.materials[0].name.startswith(q)) for q in menos): o.data = o.data.copy(); o.data.materials.clear(); o.data.materials.append(m)
