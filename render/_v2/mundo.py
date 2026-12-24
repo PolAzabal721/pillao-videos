@@ -127,7 +127,7 @@ def boom(g, n=22, r=.3):   # explosión de bolas. f(t, t0, pos, tam)
     c = [(bola(rn.uniform(.5, 1.3) * r, (0, 0, -60), mat(("#ffd23f", "#ff8a2f", "#ffffff", "#ff5a3a", "#6a6270")[k % 5], .5, 0, (5, 4, 6, 3, 0)[k % 5]), g), Vector((rn.gauss(0, 1), rn.gauss(0, 1), rn.gauss(0, 1) + .3)).normalized(), rn.uniform(.4, 1)) for k in range(n)]
     def f(t, t0, pos, tam=2.0, dur=.6):
         k = (t - t0) / dur
-        for o, d, v in c: q = out(k); o.location = tuple(Vector(pos) + d * v * tam * q) if 0 <= k < 1 else (0, 0, -60); o.scale = (max(.01, 1.7 * (1 - k)),) * 3
+        for o, d, v in c: q = out(k); o.location = tuple(Vector(pos) + d * v * tam * q) if 0 <= k < 1 else (0, 0, -60); o.scale = (max(.01, 1.7 * (1 - k)) if 0 <= k < 1 else .01,) * 3
     return f
 FORMAS = {"L": ((0, 0), (0, 1), (0, 2), (1, 0)), "U": ((0, 0), (0, 1), (1, 0), (2, 0), (2, 1)), "P": ((0, 0), (0, 1), (1, 0), (1, 1), (0, 2)), "+": ((1, 0), (0, 1), (1, 1), (2, 1), (1, 2)), "I": ((0, 0), (1, 0), (2, 0)), "o": ((0, 0), (1, 0), (0, 1)), "W": ((0, 0), (1, 0), (1, 1), (2, 1), (2, 2))}
 def pieza(p, forma, col, s=.8, pos=(0, 0, 0), cara=False, em=.08):   # pieza de cubos de gominola (formas propias), centrada

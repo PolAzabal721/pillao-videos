@@ -1,0 +1,15 @@
+OSC, A1, BL, RO, VE, AZ = (22, 24, 40), (255, 210, 63), (255, 255, 255), (214, 40, 54), (60, 176, 96), (44, 96, 220)
+def grad(n, cs, w=1200, h=1600, extra=None):
+    y = np.linspace(0, 1, h); im = np.stack([np.interp(y, [c[0] for c in cs], [c[1][k] for c in cs]) for k in range(3)], 1)[:, None, :].repeat(w, 1); im = Image.fromarray(im.astype(np.uint8)); d = ImageDraw.Draw(im); extra and extra(d); im.save(f"{T}/{n}.png")
+def nebu(n, a, b, c, s):
+    q = np.zeros((900, 900)); r = np.random.RandomState(s)
+    for o in range(5): m = 3 * 2 ** o; q += np.asarray(Image.fromarray((r.rand(m, m) * 255).astype(np.uint8)).resize((900, 900), Image.BICUBIC)) / 255 / 1.7 ** o
+    q = (q - q.min()) / np.ptp(q); u = np.clip((q - .42) * 2.4, 0, 1)[..., None]; v = np.clip((q - .68) * 3.4, 0, 1)[..., None]; im = np.array(a) * (1 - u) + np.array(b) * u; im = im * (1 - v) + np.array(c) * v; im = Image.fromarray(im.astype(np.uint8)).resize((1600, 1600), Image.BICUBIC); d = ImageDraw.Draw(im)
+    for _ in range(420): x, y, z = r.randint(0, 1600), r.randint(0, 1600), r.choice((1, 1, 2, 3)); d.ellipse([x, y, x + z, y + z], fill=(255, 255, 255))
+    im.save(f"{T}/{n}.png")
+nebu("x_neb1", (8, 8, 30), (110, 34, 110), (255, 140, 90), 3); nebu("x_neb2", (6, 14, 34), (24, 90, 130), (150, 240, 230), 8)
+grad("x_salon", [(0, (60, 40, 90)), (1, (90, 60, 120))])
+im, d = lienzo(1000, 1300, (252, 250, 240)); d.rectangle([0, 0, 1000, 170], fill=(40, 70, 150)); centro(d, 500, 85, "FACTURA", 120, BL); [d.rounded_rectangle([80, 260 + 90 * k, 80 + w, 296 + 90 * k], 14, fill=(200, 204, 216)) for k, w in enumerate((700, 540, 820, 460, 640))]; d.rounded_rectangle([80, 780, 920, 960], 24, outline=(40, 70, 150), width=10); centro(d, 500, 870, "ALQUILER DEL ESPACIO", 62, (40, 70, 150)); im.save(T + "/x_factura.png"); im2 = im.copy(); q = Image.new("RGBA", (900, 300), (0, 0, 0, 0)); e = ImageDraw.Draw(q); e.rounded_rectangle([10, 10, 890, 290], 40, outline=RO, width=26); centro(e, 450, 150, "SIN PAGAR", 140, RO); q = q.rotate(18, expand=True); im2.paste(q, (20, 860), q); im2.save(T + "/x_sinpagar.png")
+im, d = lienzo(1200, 760, (30, 16, 30)); d.rounded_rectangle([16, 16, 1184, 744], 50, outline=RO, width=20); centro(d, 600, 230, "PAGO", 170, BL); centro(d, 600, 500, "RECHAZADO", 180, (255, 80, 80)); im.save(T + "/x_rechazado.png")
+im, d = lienzo(1200, 760, (20, 34, 60)); d.rounded_rectangle([16, 16, 1184, 744], 50, outline=(120, 170, 255), width=16); centro(d, 600, 180, "PAGO AUTOMÁTICO", 110, BL); d.rounded_rectangle([420, 360, 780, 540], 90, fill=(110, 116, 136)); d.ellipse([436, 376, 584, 524], fill=BL); centro(d, 600, 640, "DESACTIVADO", 90, (255, 110, 110)); im.save(T + "/x_auto.png")
+cartel("x_7000", 1100, 330, A1, ["7.000 JUGADORES"], OSC, 118); cartel("x_x10", 1000, 440, BL, ["10 VECES", "MÁS LENTO"], OSC, 170); cartel("x_21", 1000, 330, BL, ["21 HORAS"], OSC, 200); cartel("x_75", 1000, 330, RO, ["75 GIGANTES"], BL, 150); cartel("x_300", 1200, 330, VE, ["300.000 $"], BL, 230); cartel("x_libre", 1100, 330, A1, ["SE QUEDA LIBRE"], OSC, 130); cartel("x_luz", 900, 330, A1, ["¿LA LUZ?"], OSC, 200)
