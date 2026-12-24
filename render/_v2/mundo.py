@@ -262,3 +262,12 @@ def catedral(g, col="#e8dcc0", s=1.0, pos=(0, 0, 0), aguja=True):   # catedral g
             q, p = L[i]; k = (t - T0 - dur * r_ / n) / .32
             q.location = (0, 0, -90) if k < 0 else p + Vector((0, 0, 9 * (1 - min(1, k)) ** 2 - .12 * math.sin(min(1, max(0, k - 1)) * math.pi)))
     f.v = v; f.L = L; f.tejado = tj; f.aguja = ag; f.rosa = ro; return f
+class Bocadillo:   # bocadillo de cómic con cara, piernas y brazos (una frase). pon(t, pos, giro, paso, emo, k, incl). malo=True lleva tirita y zigzag
+    def __init__(s, g, col="#e8f4ff", malo=False, esc=1.0, txt=None):
+        s.e = esc; s.v = vac((0, 0, -60), g); s.c = vac((0, 0, .55), s.v); m, n = mat(col, .35), mat("#1c1c28", .4); caja((1.75, .55, 1.2), (0, 0, .75), m, s.c, .27, seg=5); o = cil(.26, .5, (.52, 0, .02), m, s.c, (180, 0, 0), r2=.02); o.rotation_euler = (R(180), R(-24), 0); s.o = ojos(s.c, .82, "#15151b"); s.o.v.location = (0, -.33, .98); s.b = {k: (caja(d, (0, -.29, .5), n, s.c, .03) if k != "risa" else caja(d, (0, -.29, .48), n, s.c, .06)) for k, d in (("recta", (.3, .05, .06)), ("o", (.18, .05, .2)), ("risa", (.42, .05, .18)))}; s.p = []; s.a = []
+        for x in (-.4, .3): q = vac((x, 0, .22), s.c); cil(.075, .5, (0, 0, -.24), n, q); caja((.24, .4, .16), (0, -.08, -.5), mat("#ffffff", .4) if not malo else mat("#ffd23f", .4), q, .06); s.p.append(q)
+        for x in (-1, 1): q = vac((x * .86, 0, .75), s.c); cil(.065, .55, (0, 0, -.27), n, q); bola(.13, (0, 0, -.58), mat("#ffffff", .5), q); s.a.append((q, x))
+        if malo: ti = vac((-.5, -.29, 1.16), s.c, (0, -28, 0)); caja((.56, .04, .2), (0, 0, 0), mat("#e8b48a", .7), ti, .02); caja((.2, .05, .2), (0, -.01, 0), mat("#f6d8b8", .7), ti, .01); [caja((.34, .06, .07), (.42 + .13 * k, -.28, .4 + .0 * k), n, s.c, .02, (0, 50 * (-1) ** k, 0)) for k in range(0)]
+        if txt: letra(txt, .3, mat("#1c1c28", .4), s.c, (0, -.3, .5), .04)
+    def pon(s, t, pos, giro=0, paso=0.0, emo="recta", k=1.0, incl=0, br=(14, 14), vel=11, mx=0, my=0, roll=0):
+        w = t * vel; s.v.location = pos; s.v.scale = (max(.001, s.e * k),) * 3; s.v.rotation_euler = (0, 0, R(giro)); s.c.location.z = .55 + .09 * paso * abs(math.sin(w)); s.c.rotation_euler = (R(incl), R(roll + 5 * paso * math.sin(w)), 0); s.o(t, mx, my, 0); [setattr(o.location, "y", -.29 if q == emo else .1) for q, o in s.b.items()]; [setattr(q, "rotation_euler", (R(sg * 38 * paso * math.sin(w)), 0, 0)) for q, sg in zip(s.p, (1, -1))]; [setattr(q, "rotation_euler", (R(-sg * 30 * paso * math.sin(w)), R(-x * b), 0)) for (q, x), b, sg in zip(s.a, br, (1, -1))]
