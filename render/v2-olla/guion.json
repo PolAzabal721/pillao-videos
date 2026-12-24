@@ -10,10 +10,10 @@
   "fecha": "24/12"
  },
  "ritmo": {
-  "N": 1.15,
-  "H": 1.08,
+  "N": 1.22,
+  "H": 1.1,
   "J": 1.08,
-  "L": 1.08
+  "L": 1.1
  },
  "voces": {
   "L": "SDVJaMLoJa7wc3s2sn7d"
@@ -27,7 +27,7 @@
   "7": 0.25,
   "9": 0.25
  },
- "cola": 1.8,
+ "cola": 1.6,
  "frases": [
   {
    "v": "N",
@@ -84,5 +84,6 @@
    "f": "Hoy, por menos de veinte euros. La olla *no va incluida*.",
    "tono": "[cheerful]"
   }
- ]
+ ],
+ "muestra": 19.3
 }

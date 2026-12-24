@@ -25,6 +25,7 @@ for i, f in enumerate(G["frases"]):
                "w": [[a, round((b - ini) / k, 3), round((c - ini) / k, 3), claves[n_] if n_ < len(claves) else False] for n_, (a, b, c) in enumerate(v["w"])]})
     t += d + PAUSA.get(i, .16)
 dur = round(t + G.get("cola", 1.6), 2)
+if G.get("muestra"): dur = min(dur, G["muestra"])   # "muestra": 19 en el guion = solo los primeros 19 s (para enseñar un trozo)
 json.dump({"id": G["id"], "gancho": G["gancho"], "juego": G["juego"], "opciones": G.get("opciones"), "dur": dur, "frames": int(dur * FPS), "frases": fr}, open(P + "/plan.json", "w"), ensure_ascii=False)
 print("duración", dur, "s;", " ".join(f"{q['i']}:{q['t0']}" for q in fr))
 

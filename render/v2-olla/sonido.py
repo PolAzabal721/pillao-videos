@@ -1,0 +1,9 @@
+# Sonido de la olla (Elden Ring)
+F = PL["frases"]
+def kw(i, s, dt=-.1): return next(TT[i] + w[1] + dt for w in F[i]["w"] if w[0].lower().strip("¿¡*\"'.,…").startswith(s))
+G1, G2, G3 = .10, .62, 1.12; OLL, MIL = kw(0, "olla", -.35), kw(0, "salvó", -.1); T1, T2, T3, T4, T5 = (TT[i] - .06 for i in range(1, 6)); CLA = T1 + .62; RUN = kw(1, "deja", -.25); BAR = kw(1, "casi", -.28); GOL = kw(3, "doscientos", .1); CAE = GOL + .98; DOS = kw(3, "ayudaron", -.25); D1, D2, D3 = kw(2, "diez", -.05), kw(2, "cien", -.12), kw(2, "doscientas", -.12); POL = kw(4, "ayudo", -.34)
+EFECTOS = [(0, "tajos", .55), (G1, "whoosh2", .5), (G1 + .5, "salpica", .4), (G2 + .2, "whoosh", .5), (G2 + .32, "golpe", .5), (G3, "whoosh2", .45), (G3 + .05, "golpe", .6), (OLL, "bonk", .7), (OLL + .5, "whoosh", .2), (MIL + .1, "aplausos", .5), (MIL + .15, "brillo", .35), (MIL + .86, "salpica", .25), (MIL + 1.5, "salpica", .22),
+ (T1, "whoosh", .25), (CLA, "golpe", .8), (CLA + .02, "cae", .4), (CLA + .3, "jefa", .7), (RUN, "salpica", .3), (BAR - .05, "whoosh2", .7), (BAR + .04, "golpe", .7), (BAR + .1, "tajos", .35), (BAR + .3, "cae", .3),
+ (T2 + .05, "puerta", .4), (D1 - .1, "whoosh2", .5), (D1 + .5, "golpe", .7), (D1 + .52, "bonk", .35), (D1 + .75, "bonk", .25), (D2 - .1, "whoosh2", .5), (D2 + .42, "golpe", .7), (D2 + .5, "piezas", .4), (D3 - .1, "whoosh2", .5), (D3 + .36, "golpe", .8), (D3 + .6, "fallo", .3), (T3 + .05, "whoosh", .4), (GOL - .06, "tajos", .5), (GOL, "golpe", .6), (GOL + .35, "ding", .4), (CAE, "cae", .8), (CAE + .1, "aplausos", .4), (DOS + .3, "brillo", .35), (POL - .25, "whoosh", .3), (POL + .04, "bonk", .9), (POL + .35, "brillo", .4)]
+AMBIENTES = [(0, T2, "ruinas", .35), (T2, T3, "viento", .3), (T3, T4, "ruinas", .35), (T4, T5, "viento", .25)]
+MUSICA = [(0, OLL, "epica-2", .36), (OLL, T1, "epica-1", .30), (T1, T2, "tension-1", .32), (T2, T3, "retro-2", .26), (T3, T4, "epica-1", .32), (T4, D, "misterio-2", .26)]
