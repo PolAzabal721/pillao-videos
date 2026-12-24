@@ -1,0 +1,10 @@
+OSC, A1, BL, RO, VE = (22, 24, 40), (255, 210, 63), (255, 255, 255), (214, 40, 54), (60, 176, 96)
+def grad(n, cs, w=1200, h=1600, extra=None):
+    y = np.linspace(0, 1, h); im = np.stack([np.interp(y, [c[0] for c in cs], [c[1][k] for c in cs]) for k in range(3)], 1)[:, None, :].repeat(w, 1); im = Image.fromarray(im.astype(np.uint8)); d = ImageDraw.Draw(im); extra and extra(d); im.save(f"{T}/{n}.png")
+rq = random.Random(4)
+est = lambda n: lambda d: [d.ellipse([x, y, x + s, y + s], fill=BL) for x, y, s in ((rq.random() * 1200, rq.random() * 1300, rq.choice((3, 4, 7))) for _ in range(n))]
+grad("x_rojo", [(0, (50, 12, 40)), (.5, (150, 40, 60)), (1, (255, 140, 80))], extra=est(60)); grad("x_dia", [(0, (70, 150, 220)), (.6, (170, 220, 236)), (1, (250, 240, 200))]); grad("x_noche", [(0, (18, 18, 60)), (.6, (60, 46, 120)), (1, (170, 100, 130))], extra=est(140)); grad("x_nuevo", [(0, (60, 170, 230)), (.5, (150, 220, 240)), (1, (255, 246, 200))])
+cartel("x_2010", 700, 300, BL, ["2010"], OSC, 230); cartel("x_des", 1000, 330, RO, ["DESASTRE"], BL, 200); cartel("x_err", 700, 300, RO, ["ERROR"], BL, 220); cartel("x_cerrar", 900, 330, RO, ["CERRARLO"], BL, 180); cartel("x_otro", 1000, 330, A1, ["¡OTRO ENTERO!"], OSC, 140); cartel("x_2012", 1100, 300, BL, ["NOVIEMBRE 2012"], OSC, 130); cartel("x_off", 1000, 330, (40, 46, 84), ["APAGADOS"], (150, 160, 200), 190); cartel("x_ren", 1000, 330, VE, ["RENACE"], BL, 230); cartel("x_estreno", 1000, 280, (120, 30, 50), ["ESTRENO"], A1, 200)
+# luna roja con cráteres y grietas
+im, d = lienzo(1600, 800, (190, 56, 44)); [d.ellipse([x - r, y - r * .9, x + r, y + r * .9], fill=(156, 40, 36), outline=(216, 86, 60), width=6) for x, y, r in ((rq.randint(0, 1600), rq.randint(80, 720), rq.randint(20, 90)) for _ in range(46))]; im = im.filter(ImageFilter.GaussianBlur(3)) if "ImageFilter" in globals() else im; im.save(T + "/x_luna.png")
+ruido("x_hierba", 1024, 1024, (96, 150, 80), (124, 178, 92), 50, 50, 4).save(T + "/x_hierba.png"); ruido("x_ceniza", 1024, 1024, (70, 58, 66), (96, 80, 86), 40, 40, 4).save(T + "/x_ceniza.png"); ruido("x_suelo", 1024, 1024, (40, 46, 70), (56, 62, 92), 24, 24, 4).save(T + "/x_suelo.png")
