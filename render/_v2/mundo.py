@@ -286,3 +286,17 @@ def contador(g, n=5, tam=1.5, col="#ffd23f", fondo="#1c2030"):   # marcador mec�
         v.location = pos; txt = str(txt).rjust(n)
         for i, ((q, D), c) in enumerate(zip(L, txt)): [setattr(o, "location", (0, -.13, 0) if k == c else (0, 0, -60)) for k, o in D.items()]; q.rotation_euler = (R((gir or [0] * n)[i]), 0, 0)
     f.v = v; f.L = L; return f
+class Pompon:   # pájaro-pompón inventado: redondo, sin patas, con rizo y cara de pocos amigos. pon(t, pos, giro, k, incl, roll, bote)
+    def __init__(s, g, col="#2fb8a8", pico="#ff9ac0", esc=1.0, sem=1):
+        q = random.Random(sem); s.e = esc; s.v = vac((0, 0, -60), g); s.c = vac((0, 0, .8), s.v); m = tela(col, .95, 30, .5); bola(.74, (0, 0, 0), m, s.c)
+        for i in range(46): a, b = i * 2.39996, math.acos(1 - 2 * (i + .5) / 46); r = .7; p = (r * math.sin(b) * math.cos(a), r * math.sin(b) * math.sin(a), r * math.cos(b)); (bola(.17 + .05 * q.random(), p, m, s.c) if not (p[1] < -.42 and -.35 < p[2] < .45) else None)
+        for i, (x, z, r) in enumerate(((0, .82, .15), (.12, 1.0, .13), (.27, 1.08, .11), (.38, 1.0, .09))): bola(r, (x, 0, z), m, s.c)
+        s.oj = []
+        for x in (-1, 1): o = vac((x * .27, -.62, .16), s.c); bola(.23, (0, 0, 0), mat("#ffffff", .12), o, (1, .55, 1)); u = bola(.105, (0, -.1, -.02), mat("#14101a", .1), o, (1, .5, 1)); pa = caja((.5, .3, .22), (0, -.03, .19), m, o, .08, (0, x * 14, 0)); s.oj.append((o, u, pa, x))
+        s.pk = [vac((0, -.72, -.12), s.c) for _ in (0, 1)]; [cil(.17, .34, (0, -.1, 0), mat(pico, .35), v, (90, 0, 0), r2=.03) for v in s.pk]; [setattr(v, "scale", (1.5, 1, .55)) for v in s.pk]; s.al = [bola(.27, (x * .8, .02, -.08), m, s.c, (.42, 1, .85)) for x in (-1, 1)]
+    def pon(s, t, pos, giro=0, k=1.0, incl=0, roll=0, bote=0.0, habla=False, fase=0, mx=0, my=0, estira=1.0):
+        w = abs(math.sin(t * 7 + fase)) * bote; s.v.location = pos; s.v.scale = (max(.001, s.e * k),) * 3; s.v.rotation_euler = (0, 0, R(giro)); s.c.location.z = .8 + .5 * w; s.c.rotation_euler = (R(incl), R(roll), 0); a = 1 - .16 * bote * (1 - min(1, w * 5)) * 1.0; s.c.scale = (1 / a, estira / a, a); ab = .25 if (t + fase) % 3.1 < .12 else 1; b = .16 * (int(t * 9) % 2) if habla else .02
+        for o, u, pa, x in s.oj: u.location.x = .07 * mx; u.location.z = -.02 + .06 * my; o.scale = (1, 1, ab)
+        s.pk[0].rotation_euler = (R(-30 * b * 3), 0, 0); s.pk[1].rotation_euler = (R(30 * b * 3), 0, 0); s.pk[0].location.z = -.12 + b * .3; s.pk[1].location.z = -.2 - b * .3; [setattr(q, "rotation_euler", (0, R(x * 40 * abs(math.sin(t * 12 + fase)) * (bote > .5)), 0)) for q, x in zip(s.al, (-1, 1))]
+def casajuego(p, col, tam=(1.0, .28, 1.35), n=None):   # cajita de juego genérica
+    v = vac((0, 0, -60), p); caja(tam, (0, 0, 0), mat(col, .4), v, .04); caja((tam[0] * .76, .02, tam[2] * .56), (0, -tam[1] / 2 - .005, .08), mat("#ffffff", .5), v, .01); n and letra(str(n), tam[2] * .4, mat("#22243a", .5), v, (0, -tam[1] / 2 - .03, .08), .04); return v

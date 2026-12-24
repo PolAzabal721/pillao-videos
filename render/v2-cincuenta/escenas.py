@@ -1,0 +1,112 @@
+# Cincuenta y un juegos y el pavo quemado. Se ejecuta dentro de _v2/motor.py.
+for _f in ("decorados.py", "sets.py", "piezas_ab.py", "mundo.py", "lucha.py"): exec(open(os.path.join(P, "..", "_v2", _f), encoding="utf8").read())
+Z = [CORTE(i) for i in range(len(FR))]; NIN = kw(0, "ninguno", -.25); RUI = kw(1, "ruina", -.4); CIN = kw(1, "cincuenta", -.2); DOC = kw(1, "doce", -.35); CER = kw(2, "cerramos", -.35); DIB = kw(3, "dibujo", -.3); PAJ = kw(3, "pájaros", -.25); PAT = kw(3, "patas", -.2); MAL = kw(3, "mala", -.2); GUS = kw(5, "gustan", -.35); MAD = kw(6, "madre", -.4); PAV = kw(7, "pavo", -.2); QUE = kw(8, "quema", -.3); ESP = kw(9, "espera", -.15); FUN = kw(9, "funciona", -.25); MIL = kw(10, "mil", -.2)
+TIPO.update(jef=dict(ropa="#e8603a", ropa2="#c04a28", pant="#3a4a6a", pelo="#d8a848", piel="#f7d6b8", zap="#ffffff", barba="#d8a848", corte="lado"), soc=dict(ropa="#3a7ad8", ropa2="#ffffff", pant="#2b3040", pelo="#5a3420", piel="#f4cfa8", zap="#ffffff", corte="revuelto", gafas2=1), dib=dict(ropa="#8a5cf6", ropa2="#ffffff", pant="#3a3f50", pelo="#1c1410", piel="#c98a62", zap="#ffd23f", corte="mono"), mad=dict(ropa="#c8405a", ropa2="#ffffff", pant="#5a4a6a", pelo="#d8dce4", piel="#f2c79b", zap="#8a5534", corte="mono", gafas2=1))
+CJ = ("#e8574a", "#3a8ae8", "#ffb03a", "#3fb56a", "#a05cf0", "#ff7ac8", "#2fc0c0"); PPS = [("#2fb8a8", "#ff9ac0"), ("#a078dc", "#ffc85a"), ("#e8aa3c", "#6ebeff")]
+
+# ================= A. El hoyo de los 51 juegos =================
+A_ = vac((0, 0, 0)); TI_ = matimg("x_tierra", .95, 0, False, (2, 3)); caja((20, 14, .4), (0, 2, -.2), TI_, A_, 0); caja((16, 1, 13), (0, 6.0, 6.5), TI_, A_, .1); [caja((1.4, 14, 13), (x, 0, 6.5), TI_, A_, .1) for x in (-6.2, 6.2)]; caja((30, 9, .6), (0, 10.0, 13.2), mat("#6cc05a", .85), A_, .1); [caja((1.0, .5, .5 + .3 * (i % 3)), (-6 + 1.1 * i, 5.4, 12.9), mat("#5cb04a", .85), A_, .1) for i in range(12)]; fnA = plano(60, 40, (0, 24, 26), matimg("x_cielo", .9, 1.0), A_); PLA_ = []; cjA = []
+_r = random.Random(8)
+for i in range(51):   # torre en escalera de caracol, 3 por piso
+    pi_ = i // 3; a = (i % 3) * 2.094 + pi_ * .38; cjA.append(casajuego(A_, CJ[i % 7], (1.35, .42, 1.0), i + 1)); PLA_.append((.62 * math.cos(a), 1.2 + .5 * math.sin(a), .24 + .42 * pi_, math.degrees(a) + 90, _r.uniform(-1, 1), _r.uniform(-1, 1), _r.random()))
+jA = Pj("jef", A_, (0, 1.2, 0), 0, .92); jA.voz = None; sA = [Pj(k, A_, (x, y, 0), gi, .88) for k, x, y, gi in (("soc", -3.0, .2, 140), ("dib", 3.0, .2, -140))]; [setattr(q, "voz", None) for q in sA]; s51 = letrero(A_, "x_51", 2.6, 1.23, "#161828"); pvA = humo(A_, 24, "#d8b890", .34); luz("AREA", (0, 3, 15), 1500, "#fff0d0", 5, A_, (0, 1, 2)); luz("AREA", (-5, -8, 7), 900, "#ffd8b0", 5, A_, (0, 1, 4)); luz("AREA", (5, -7, 5), 480, "#a0b8ff", 5, A_, (0, 1, 4))
+ALT = 7.35; jA.poses = [(-9, "golpe_arriba", 0), (.45, "manos_arriba", .1), (.9, "golpe_arriba", .1), (1.35, "manos_arriba", .1), (NIN, "volando", .1), (NIN + 1.0, "vencida", .2)]; jA.emos = [(-9, "nervio", 0), (NIN - .1, "susto", .1), (NIN + 1.0, "pena", .2)]; [(setattr(q, "poses", [(-9, "senala", 0), (NIN - .05, "casco", .12)]), setattr(q, "emos", [(-9, "nervio", 0), (NIN - .05, "susto", .1)]), setattr(q, "giros", [(-9, g_, 0), (NIN, g_ * .35, .2)])) for q, g_ in zip(sA, (140, -140))]
+def actA(t):
+    jA.pon(t); [q.pon(t) for q in sA]; k = t - NIN; bal = .05 * math.sin(t * 6) * min(1, t + .3)
+    for i, (v, (x, y, z, g_, a, b, c)) in enumerate(zip(cjA, PLA_)):
+        k_ = k - .012 * (51 - i) * .4
+        if k_ <= 0: v.location = (x + bal * z * .5, y, z); v.rotation_euler = (R(90), 0, R(g_)); continue
+        vx, vy, vz = 2.8 * a, -1.2 + 2.2 * b - 1.0, 1.4 * c; te = (vz + math.sqrt(vz * vz + 2 * 13 * max(0, z - .3))) / 13; u = min(k_, te); v.location = (x + vx * u, y + vy * u, z + vz * u - 6.5 * u * u + .02 * (i % 9) * (k_ > te)); v.rotation_euler = (R(90) + a * 6 * u, b * 5 * u, R(g_) + c * 5 * u)
+    if k <= 0: jA.raiz.location = (bal * 3.6, 1.2, ALT + 1.0 * abs(math.sin((t - .1) * 7)))
+    else: u = min(1, k / .95); jA.raiz.location = (.4 * u, 1.2 - 2.0 * u, max(0, ALT + 1.6 * k - 9.5 * k * k) if k < .95 else 0); jA.raiz.rotation_euler = (R(-30 * u if k < .95 else 0), 0, R(360 * u if k < .95 else 0))
+    pvA(t, NIN + .75, (0, .2, .5), 4.2, .7); pop(s51, t, .05, NIN - .02, (-2.0, -.6, 6.3), .9, -5, True)
+DECORADOS["A"] = (A_, actA, ("#d8c0a8", .26))
+
+# ================= B. El témpano =================
+B_ = vac((200, 0, 0)); fon(B_, "x_polo", em=1.0, y=60, w=190, h=130, z=30); estrellas(B_, 60, 26, (18, 40), (52, 57)); agB = agua(B_, 80, 60, mat("#2a6aa0", .1), pos=(0, 18)); HI = mat("#e8f6ff", .35); HI2 = mat("#a8d8f4", .25)
+def tempano(r, z=0, sem=1): v = vac((0, 0, -60), B_); q = random.Random(sem); n = 9; pt_ = [(r * q.uniform(.86, 1.1) * math.cos(k * 6.283 / n), r * q.uniform(.86, 1.1) * math.sin(k * 6.283 / n)) for k in range(n)]; [(lambda me: (me.from_pydata([(x * e, y * e, a) for a, e in ((z1, e1), (z2, e2)) for x, y in pt_], [], [tuple(range(n))[::-1], tuple(range(n, 2 * n))] + [(k, (k + 1) % n, n + (k + 1) % n, n + k) for k in range(n)]), me.materials.append(m), setattr(COL.objects.link(o) or o, "parent", v) if False else None))(bpy.data.meshes.new("te")) for z1, e1, z2, e2, m, o in ()]; _hielo(v, pt_, n); return v
+def _hielo(v, pt_, n):
+    for z1, e1, z2, e2, m in ((-.5, 1, 0, .97, HI), (-1.6, .72, -.5, .98, HI2)): me = bpy.data.meshes.new("te"); me.from_pydata([(x * e, y * e, a) for a, e in ((z1, e1), (z2, e2)) for x, y in pt_], [], [tuple(range(n))[::-1], tuple(range(n, 2 * n))] + [(k, (k + 1) % n, n + (k + 1) % n, n + k) for k in range(n)]); me.materials.append(m); o = bpy.data.objects.new("te", me); COL.objects.link(o); o.parent = v
+teC = tempano(3.5, 0, 4); teX = [tempano(1.7, 0, 10 + i) for i in range(5)]; POSB = [(-1.2, -1.5), (0, -1.9), (1.2, -1.5), (-1.9, -.4), (-.65, -.6), (.65, -.6), (1.9, -.4), (-1.3, .8), (0, .6), (1.3, .8), (-.65, 1.8), (.65, 1.8)]; TB_ = ("fan1", "jef", "dib", "fan2", "soc", "fan3", "fan4", "agente2", "hacker", "nina" if False else "vh_" if False else "fan1", "fan2", "fan3"); qB = [Pj(k, B_, (x, y, 0), 0, .62) for k, (x, y) in zip(TB_, POSB)]; [setattr(q, "voz", "J" if i == 1 else None) for i, q in enumerate(qB)]; XB = [(-4.6, -1.4, "fan4", "hacker"), (4.7, -1.2, "fan1", "fan2"), (-4.2, 3.2, "fan3", "agente2"), (4.4, 3.4, "fan2", "fan4"), (0, 5.6, "hacker", "fan3")]; qX = [[Pj(k, B_, (0, 0, 0), 0, .62) for k in e[2:]] for e in XB]; [setattr(q, "voz", None) for e in qX for q in e]; nvB = [bola(.05 + .02 * (i % 3), (0, 0, -60), mat("#ffffff", .8, 0, .4), B_) for i in range(70)]; [montana(B_, x, y, r, h, "#7a90b8") for x, y, r, h in ((-14, 40, 9, 12), (3, 46, 12, 9), (17, 42, 9, 14))]; sFi = letrero(B_, "x_fin", 6.2, 1.7, "#161828"); s12 = letrero(B_, "x_12", 3.8, 1.25, "#ffffff"); sUl = letrero(B_, "x_ult", 3.6, 1.08, "#161828"); tres(B_, a=(0, 0, 1), e=(1100, 620, 700), c=("#f0f4ff", "#80c0ff", "#90ffd8"), k=1.1); bnB = vac((0, 0, 0), qB[1].mano["d"]); 
+for i, q in enumerate(qB): q.poses = [(-9, ("casco", "explica", "pie")[i % 3], 0), (DOC + .05 * i, "casco" if i % 2 else "abraza", .2), (Z[2] - .02, "abraza", 0)]; q.emos = [(-9, "nervio", 0), (DOC, "susto", .1), (Z[2] - .02, "nervio", 0)]; q.tiembla = [(Z[1], Z[3], .025)]
+qB[1].poses = [(-9, "explica", 0), (DOC, "casco", .2), (Z[2] - .02, "senala", 0), (CER, "casco", .2)]; qB[1].emos = [(-9, "nervio", 0), (Z[2] - .02, "serio", 0), (CER, "nervio", .15)]
+for e in qX:
+    for i, q in enumerate(e): q.poses = [(-9, "pie", 0), (CIN + .2, "manos_arriba" if i else "saluda", .2)]; q.emos = [(-9, "normal", 0), (CIN + .2, "susto", .1)]
+def actB(t):
+    agB(t, -.75, .13); f = lambda x, y: .1 * math.sin(t * 1.9 + x * .4 + y * .3); [q.pon(t) for q in qB]; [q.pon(t) for e in qX for q in e]; e2 = 1 if t < Z[2] - .02 else .86 - .16 * su((t - CER) / .3); teC.location = (0, 0, f(0, 0)); teC.scale = (e2, e2, 1); teC.rotation_euler = (R(1.6 * math.sin(t * 1.5)), R(2.2 * math.sin(t * 1.2)), 0)
+    for q, (x, y) in zip(qB, POSB): q.raiz.location = (x * e2 * .95, y * e2 * .95, f(0, 0) + .038 * (-x * math.sin(t * 1.2) + y * .7 * math.sin(t * 1.5)))
+    for i, (v, (x, y, *_), e) in enumerate(zip(teX, XB, qX)):
+        k = max(0, t - CIN - .25 - .28 * i); d = Vector((x, y, 0)).normalized(); s_ = -.35 * (1 - su(k / .3)); p = Vector((x, y, 0)) + d * (s_ + .5 * k + 1.1 * k * k * .6); v.location = (p.x, p.y, f(x, y)) if t < Z[2] - .02 else (0, 0, -60); v.rotation_euler = (0, 0, .3 * k); [setattr(q.raiz, "location", (p.x + (-.5 + i_), p.y, f(x, y)) if t < Z[2] - .02 else (0, 0, -60)) for i_, q in enumerate(e)]
+    for i, o in enumerate(nvB): u = (t * .22 + i * .618) % 1; o.location = (-8 + 16 * ((i * .37) % 1) + 1.2 * math.sin(t + i), -5 + 9 * ((i * .73) % 1), 9 - 10 * u)
+    pop(sFi, t, Z[1] + .05, CIN - .05, (0, 1.4, 5.9), .95, -3, True); pop(s12, t, DOC, Z[2] - .03, (0, 1.4, 5.4), .95, 4, True); pop(sUl, t, Z[2] + .1, Z[3] - .03, (0, 1.2, 4.0), .62, -4, True)
+DECORADOS["B"] = (B_, actB, ("#a0c0f0", .34))
+
+# ================= C. Los pájaros salen del papel =================
+C_ = hab(400, "#ffb84a", "suelo_claro", 13, 9, 17, "#ffffff", luces=dict(e=(760, 460, 360), c=("#fff4e0", "#b0d0ff", "#ffc0d0"))); mesa(C_, (0, -.2, 0), 6.0, 1.8, 1.5, "#5a7ac8"); hoC = [vac((x, 4.25, 5.3 + .5 * (i == 1)), C_, (0, (5, 0, -5)[i], 0)) for i, x in enumerate((-2.6, 0, 2.6))]; [plano(2.1, 2.1, (0, 0, 0), matimg(f"x_b{i + 1}", .8), v) for i, v in enumerate(hoC)]; [caja((.5, .06, .16), (0, -.04, 1.05), mat("#ff7ac8", .5), v, .01) for v in hoC]; dC = Pj("dib", C_, (-2.35, 1.5, 0), 20, .94); dC.voz = None; hC = Pj("soc", C_, (2.35, 1.4, 0), -24, .96); hC.voz = "H"; jC = Pj("jef", C_, (.1, 1.9, 0), 0, 1.0); jC.voz = "J"; ppC = [Pompon(C_, c, p, .82, i + 1) for i, (c, p) in enumerate(PPS)]; paC = vac((0, 0, -60), C_); caja((1.9, .05, 1.9), (0, .03, 0), mat("#ffffff", .8), paC, .01); plano(1.8, 1.8, (0, -.01, 0), matimg("x_b1", .8), paC); peC = [caja((.16, .05, .05), (0, 0, -60), mat(c, .5), C_, .01, seg=1) for c, _ in PPS * 6]
+XP = (-1.75, .0, 1.75); TS = [PAJ, PAJ + .3, PAJ + .6]
+dC.poses = [(-9, "ofrece", 0), (DIB, "manos_arriba", .15), (PAJ, "senala", .2), (Z[4] - .02, "pie", 0)]; dC.emos = [(-9, "nervio", 0), (PAJ, "feliz", .15)]; hC.poses = [(-9, "pie", 0), (PAJ + .1, "manos_arriba", .15), (Z[4] - .02, "senala", 0), (Z[5] - .02, "casco", 0)]; hC.emos = [(-9, "normal", 0), (PAJ, "susto", .1), (Z[4] - .02, "nervio", 0)]; jC.poses = [(-9, "pie", 0), (PAJ + .2, "casco", .2), (Z[4] - .02, "pie", 0), (Z[5] - .02, "explica", 0), (GUS, "abraza", .2)]; jC.emos = [(-9, "serio", 0), (PAJ, "susto", .1), (Z[5] - .02, "normal", 0), (GUS, "feliz", .15)]
+def actC(t):
+    [q.pon(t) for q in (dC, hC, jC)]; jC.raiz.location.z = 0; k = t - DIB; paC.location = (-1.7, -.6, 3.4 + 2.2 * (1 - cl(k / .25)) ** 2 - .0) if 0 < k and t < PAJ else (0, 0, -60); paC.rotation_euler = (0, R(-6 + 6 * math.sin(t * 7)), 0)
+    for i, (b, x) in enumerate(zip(ppC, XP)):
+        x = x if t < Z[4] - .02 or t >= Z[5] - .02 else x - 1.15; u = (t - TS[i]) / .55; abz = i == 1 and t > GUS
+        if u <= 0: b.pon(t, (0, 0, -60)); hoC[i].location.z = 5.3 + .5 * (i == 1); continue
+        p0, p1 = Vector((-2.6 + 2.6 * i, 3.6, 4.6 + .5 * (i == 1))), Vector((x, -.5, 1.52)); p = p0.lerp(p1, min(u, 1)) + Vector((0, 0, 6 * min(u, 1) * (1 - min(u, 1)))); c = .9 if u > 1 and t < Z[4] and t > PAT else 0
+        if abz: v = su((t - GUS) / .3); p = p1.lerp(Vector((.1, .95, 1.42)), v)
+        b.pon(t, p, 0 if t < Z[4] - .02 or abz else (-14, 30, 0)[i] if t < Z[5] else 0, 1.0 if not (t > MAL and t < Z[4]) else 1.0 + .16 * math.sin(min(1, (t - MAL) / .3) * math.pi), -300 * min(u, 1) + 300 if u < 1 else 0, 0 if not abz else 6 * math.sin(t * 5), .55 * (c > 0) * (t < MAL) + (.35 if Z[4] < t < Z[5] and i != 1 else 0), (t > MAL and t < Z[4]) or (Z[4] + .9 < t < Z[5]), i * 1.3, (0 if t < Z[4] else .8) if t < Z[5] else (0 if abz else (-.6, 0, .6)[2 - i]), 0, 1.0)
+    for i, o in enumerate(peC): T0 = TS[i % 3]; u = t - T0; a = i * 2.1; o.location = (-2.6 + 2.6 * (i % 3) + 2.4 * math.cos(a) * u, 3.8 - 2 * u, 5.2 + 2.0 * math.sin(a) * u - 4 * u * u) if 0 < u < 1 else (0, 0, -60); o.rotation_euler = (0, a, u * 9)
+DECORADOS["C"] = (C_, actC, ("#ffe8c0", .4))
+
+# ================= D. La cocina de mamá =================
+D_ = vac((600, 0, 0)); cuarto(D_, 13, 9, 16, matimg("x_cocina", .5, 0, False, (2, 1.4)), matimg("x_papel", .85, 0, False, (2, 2)), zoc="#ffffff"); tres(D_, e=(640, 420, 340), c=("#ffe0b0", "#b0c8ff", "#ffb0a0")); hoD = vac((2.7, 2.9, 0), D_); caja((2.9, 2.0, 3.0), (0, 0, 1.5), mat("#e8ecf4", .3, .2), hoD, .1); caja((2.4, .1, 1.5), (0, -1.0, 1.35), mat("#22262f", .3), hoD, .04); viD = caja((2.0, .06, 1.1), (0, -1.05, 1.35), mat("#ff9a3a", .3, 0, .8), hoD, .03); [cil(.13, .12, (-1.0 + .5 * k, -1.05, 2.6), mat("#e23b45", .4), hoD, (90, 0, 0)) for k in range(5)]; [cil(.42, .06, (x, y, 3.03), mat("#22262f", .4), hoD) for x in (-.7, .7) for y in (-.4, .45)]; caja((3.1, 1.5, .8), (0, .2, 7.2), mat("#c8ccd8", .25, .6), hoD, .1); caja((1.3, .9, 3.4), (0, .4, 9.2), mat("#c8ccd8", .25, .6), hoD, .05); arD = arbolnav(D_, (-4.3, 2.9, 0), .95); [caja((.8, .8, .7), (x, y, .35), mat(c, .4), D_, .05) for x, y, c in ((-4.9, 1.4, "#e23b45"), (-3.7, 1.3, "#3fb56a"), (-4.2, .5, "#ffd23f"))]; guD = [bola(.13, (-6 + .5 * i, 4.2, 7.8 - .5 * math.sin(i * .9) ** 2), mat(("#ff4a5a", "#ffd23f", "#5fe08a", "#5fc8ff")[i % 4], .3, 0, 5), D_) for i in range(25)]; siD = vac((-.4, .4, 0), D_); caja((1.8, 1.6, .3), (0, 0, 1.0), mat("#8a5534", .6), siD, .08); caja((1.8, .25, 1.8), (0, .75, 2.0), mat("#8a5534", .6), siD, .08); [cil(.09, 1.0, (x, y, .5), mat("#6a3f26", .6), siD) for x in (-.7, .7) for y in (-.6, .6)]; mD = Pj("mad", D_, (-.4, .15, -.18), 0, .98); mD.voz = "A"; hD = Pj("soc", D_, (-2.4, -.4, 0), 50, .94); hD.voz = "H"; goD = vac((0, 0, 0), hD.cab)
+cil(.98, .5, (0, 0, 1.55), mat("#d8303c", .8), goD, r2=.8); cil(.8, .9, (.12, 0, 2.1), mat("#d8303c", .8), goD, (0, 18, 0), r2=.12); cil(1.03, .32, (0, 0, 1.32), mat("#ffffff", .9), goD); bola(.24, (.36, 0, 2.6), mat("#ffffff", .9), goD); teD = vac((0, 0, -60), D_); caja((1.15, .14, 1.9), (0, 0, 0), mat("#16171d", .25), teD, .1); caja((1.0, .03, 1.7), (0, -.07, 0), mat("#5fc8ff", .3, 0, 1.4), teD, .05); mpD = Pompon(teD, *PPS[0], .3, 5); dlD = caja((.86, .3, .86), (0, 0, -60), mat("#ffffff", .7), D_, .1) if False else None; huD = [bola(.5, (0, 0, -60), mat(c, 1.0), D_) for c in ("#5a5660", "#6e6a76", "#4a4650") * 10]; fuD = [bola(.3, (0, 0, -60), mat(c, .6, 0, e), D_) for c, e in (("#ff7a1a", 2.2), ("#ffc03a", 2.8), ("#ff4a1a", 2)) * 5]; lfD = luz("POINT", (2.7, .6, 1.8), 120, "#ff9a3a", .4, D_); paD = vac((0, 0, -60), D_); bola(.62, (0, 0, .5), mat("#3a2a22", .7), paD, (1.15, .9, .8)); [(cil(.17, .6, (x * .62, -.25, .55), mat("#3a2a22", .7), paD, (30, x * 40, 0)), bola(.13, (x * .84, -.42, .78), mat("#e8e0d0", .6), paD)) for x in (-1, 1)]; caja((2.2, 1.5, .1), (0, 0, 0), mat("#c8ccd8", .25, .7), paD, .05); s_n = letrero(D_, "x_nav", 3.4, 1.25, "#ffffff"); sFn = letrero(D_, "x_func", 4.2, 1.26, "#ffffff"); alD = vac((-1.4, 4.2, 9.0), D_); cil(.5, .2, (0, 0, 0), mat("#ffffff", .4), alD, (90, 0, 0)); bola(.13, (0, -.14, 0), mat("#ff2a3a", .3, 0, 9), alD); cfD = confeti(D_, n=60)
+mD.poses = [(-9, "sentado", 0), (MAD, "sent_movil", .2)]; mD.emos = [(-9, "normal", 0), (MAD, "feliz", .15), (Z[7] - .02, "fijo", 0), (Z[9] + .1, "susto", .1), (ESP, "fijo", .2)]; hD.poses = [(-9, "ofrece", 0), (MAD + .3, "saluda", .2), (Z[9] - .02, "manos_arriba", 0), (ESP, "pie", .2), (FUN, "triunfo", .12)]; hD.emos = [(-9, "feliz", 0), (Z[9] - .02, "susto", 0), (ESP, "fijo", .15), (FUN, "feliz", .1)]; hD.sitio = [(-9, (-2.4, -.4, 0), 0), (Z[7] - .02, (-9, -.4, 0), 0), (Z[9] - .02, (-6, -.6, 0), 0), (Z[9], (-2.5, -.6, 0), .55)]; hD.anda = [(Z[9] - .02, Z[9] + .5, 7)]; hD.giros = [(-9, 50, 0), (Z[9] - .02, 70, 0), (ESP, 55, .2), (FUN, 10, .2)]
+def actD(t):
+    mD.pon(t); hD.pon(t); k = (t - MAD) / .4; teD.location = (0, 0, -60); hq = t >= Z[7] - .02; q = su((t - Z[7]) / 1.6) * hq; qq = su((t - QUE) / .3); [setattr(o, "scale", (1 + .4 * (int(t * 5) % 2 == i % 2),) * 3) for i, o in enumerate(guD)]
+    if t < MAD + .4: u = cl(k); teD.location = (-1.6 + 1.0 * u, -1.0 - .1 * u, 2.4 + .8 * u * (1 - u) * 2); teD.rotation_euler = (0, R(12 * math.sin(t * 6)), R(20 * (1 - u))); mpD.pon(t, (0, -.12, -.24), 0, 1, 0, 0, .4)
+    lfD.data.energy = 50 + 120 * q + 130 * qq * (.8 + .2 * math.sin(t * 27)); alD.scale = (1 + .35 * (int(t * 8) % 2) * (qq > 0),) * 3
+    for i, o in enumerate(huD): u = (t * .5 + i * .618) % 1; o.location = (2.6 + .9 * math.sin(i * i * 1.37) - 1.8 * u * u, 1.5 - 1.0 * u, 2.2 + 6.4 * u) if hq else (0, 0, -60); s = (.3 + 1.7 * u) * (.25 * q + .85 * qq) * (1 - su((u - .8) / .2)); o.scale = (max(.01, s),) * 3
+    for i, o in enumerate(fuD): u = (t * 1.9 + i * .618) % 1; o.location = (2.7 + .85 * math.sin(i * i * 1.37) * (1 - .4 * u), 1.7, 1.9 + 1.5 * u) if qq > 0 else (0, 0, -60); s = (1 - u) * qq * 1.3; o.scale = (max(.01, s), max(.01, s), max(.01, s * 1.6))
+    paD.location = (2.7, .7, 3.12 - 60 * (qq < .5)) if False else (0, 0, -60); pop(s_n, t, Z[6] + .05, MAD - .05, (0, 1.2, 7.0), .95, -4, True); pop(sFn, t, FUN, Z[10] - .03, (-1.5, -.6, 6.3), .84, 5, True); cfD(t, FUN + .05)
+DECORADOS["D"] = (D_, actD, ("#ffe0c0", .34))
+
+# ================= K. Mil millones =================
+K_ = vac((800, 0, 0)); fon(K_, "x_cielo", em=1.0, y=60, w=190, h=130, z=30); nubes(K_, [(-11, 40, 17, 2.0), (10, 42, 23, 2.2), (0, 44, 29, 1.6)]); bola(16, (0, 12, -15.2), mat("#5fc06a", .8), K_); [arbol(K_, x, y, s) for x, y, s in ((-6.5, 9, 1.4), (6.8, 8, 1.3), (-3.8, 12, 1.1), (4.0, 13, 1.1))]; MAx = mat("#8a5534", .6); tiK = vac((0, 1.4, 0), K_); cil(.32, 2.6, (0, 0, 1.3), MAx, tiK); [cil(.24, 2.4, (x * .75, 0, 3.4), MAx, tiK, (0, x * 28, 0)) for x in (-1, 1)]; gmK = [cil(.09, 1, (0, 0, -60), mat("#3a2418", .7), K_, bev=0) for _ in (0, 1)]; ppK = [Pompon(K_, *PPS[i % 3], .8, i + 1) for i in range(9)]; jK_ = Pj("jef", K_, (-2.3, -.2, 0), 16, .92); hK = Pj("soc", K_, (2.3, -.2, 0), -16, .92); jK_.voz = hK.voz = None; sMa = letrero(K_, "x_marca", 4.6, 1.27, "#161828"); sMl = letrero(K_, "x_mil", 6.2, 2.0, "#161828"); teK = [vac((0, 0, -60), K_) for _ in range(30)]; [(caja((.62, .1, 1.05), (0, 0, 0), mat("#16171d", .3), v, .06), caja((.52, .02, .9), (0, -.05, 0), mat(CJ[i % 7], .3, 0, 1.0), v, .03)) for i, v in enumerate(teK)]; cfK = confeti(K_, n=80); tres(K_, a=(0, 1, 3), e=(1300, 620, 620), c=("#fff4e0", "#b0d0ff", "#ffe0c0"), k=1.15); TL = [Z[10] + .55 + .5 * i for i in range(6)]
+jK_.poses = [(-9, "senala", 0), (MIL, "triunfo", .15)]; hK.poses = [(-9, "manos_arriba", 0), (MIL, "triunfo", .15)]; jK_.emos = hK.emos = [(-9, "feliz", 0)]
+def actK(t):
+    jK_.pon(t); hK.pon(t); n = sum(t > T for T in TL); T = TL[n] if n < len(TL) else 1e9; ca = cl((t - (TL[n - 1] + .12 if n else Z[10])) / .3); tr = .0 + 1.3 * su(ca); C = Vector((0, 1.2 - tr, 4.0 - .5 * tr))
+    if n >= len(TL): C = Vector((0, 1.3, 4.2))
+    for o, x in zip(gmK, (-1, 1)): A = Vector((x * 1.25, 1.4, 4.35)); d = C - A; o.location = (A + C) / 2; o.rotation_euler = d.to_track_quat("Z", "Y").to_euler(); o.scale = (1, 1, d.length)
+    for i, b in enumerate(ppK):
+        if i < 6: k = t - TL[i]
+        else: b.pon(t, ((-3.6, 3.6, 0)[i - 6], (2.4, 2.4, 3.4)[i - 6], .55), 0, 1.15, 0, 0, .7, False, i) if t > MIL else b.pon(t, (0, 0, -60)); continue
+        if i == n and n < len(TL): b.pon(t, (C.x, C.y - .1, C.z - .65), 0, .95 * cl(ca * 3), 0, 6 * math.sin(t * 9), 0, False, i, 0, .4)
+        elif 0 < k < 1.6: a = (i * 1.9) % 2 - 1; b.pon(t, (2.2 * a * k * 1.4, C.y - 5.2 * k, 3.6 + 5.0 * k - 5.2 * k * k), 0, 1, -420 * k, 0, 0, True, i, estira=1.25)
+        else: b.pon(t, (0, 0, -60))
+    for i, v in enumerate(teK): u = ((t - MIL) * .55 + i * .618) % 1; k = t - MIL - .03 * i; v.location = (-5.0 + 10 * ((i * .37) % 1), 3.5 + 3 * ((i * .73) % 1), 13 - 14 * u) if k > 0 else (0, 0, -60); v.rotation_euler = (t * 2 + i, t * 1.4 + i, 0)
+    pop(sMa, t, Z[10] + .1, MIL - .06, (0, .4, 7.1), .95, -4, True); pop(sMl, t, MIL, 1e9, (0, .4, 7.1), .95, 4, True); cfK(t, MIL + .1)
+DECORADOS["K"] = (K_, actK, ("#e0f0ff", .42))
+
+PLANOS = [
+ (0, 1.5, "A", cam((.9, -5.6, 9.6), (.4, -6.4, 9.4), (0, 1, 9.0), (0, 1, 8.8), 21, 21, 5)),
+ (1.5, NIN - .08, "A", cam((-1.4, -9.6, 2.0), (-.8, -9.2, 2.4), (0, 1, 5.0), (0, 1, 5.2), 18, 19, 8)),
+ (NIN - .08, Z[1], "A", cam((.8, -9.8, 3.4), (.4, -9.0, 3.2), (0, 0, 4.4), (0, 0, 3.4), 21, 22, 7)),
+ (Z[1], CIN - .06, "B", cam((1.6, -13.0, 5.2), (.8, -11.6, 4.8), (0, 0, 2.2), (0, 0, 2.3), 22, 23, 10)),
+ (CIN - .06, DOC - .06, "B", cam((-2.4, -11.0, 7.4), (-1.0, -12.6, 8.2), (0, .5, 1.0), (0, .5, 1.0), 21, 21, 11)),
+ (DOC - .06, Z[2], "B", cam((.8, -10.4, 3.4), (.3, -9.2, 3.3), (0, 0, 2.6), (0, 0, 2.7), 23, 24, 8)),
+ (Z[2], Z[3], "B", cam((.5, -5.6, 2.3), (.2, -4.9, 2.3), (0, -1, 2.3), (0, -1, 2.3), 23, 24, 3)),
+ (Z[3], PAJ - .1, "C", cam((-1.4, -6.8, 3.4), (-1.0, -6.0, 3.4), (-.9, 0, 3.6), (-1.0, 0, 3.7), 22, 23, 5)),
+ (PAJ - .1, PAT - .08, "C", cam((1.0, -8.0, 3.2), (.5, -7.4, 3.2), (0, 0, 3.6), (0, 0, 3.6), 21, 22, 6)),
+ (PAT - .08, Z[4], "C", cam((.4, -4.8, 2.5), (0, -4.0, 2.5), (0, 0, 2.5), (0, 0, 2.5), 21, 22, 3)),
+ (Z[4], Z[5], "C", cam((.9, -5.8, 3.1), (1.3, -5.2, 3.1), (1.2, 0, 3.0), (1.5, 0, 3.0), 23, 24, 4)),
+ (Z[5], Z[6], "C", cam((-.4, -5.4, 3.1), (0, -4.6, 3.1), (0, 0, 3.2), (0, 0, 3.2), 23, 24, 4)),
+ (Z[6], MAD - .06, "D", cam((1.0, -9.2, 3.6), (.4, -8.4, 3.5), (0, 1, 3.7), (-.2, 1, 3.6), 22, 23, 7)),
+ (MAD - .06, Z[7], "D", cam((-.6, -6.4, 3.0), (-.6, -5.8, 3.0), (-1.0, 0, 3.0), (-1.0, 0, 3.0), 23, 24, 5)),
+ (Z[7], Z[8], "D", cam((-.9, -5.8, 2.8), (-.6, -5.2, 2.9), (.5, 0, 3.0), (.6, 0, 3.0), 21, 22, 4)),
+ (Z[8], Z[9], "D", cam((1.4, -5.6, 2.4), (1.9, -4.8, 2.4), (1.9, 1, 2.9), (2.3, 1, 3.0), 21, 22, 4)),
+ (Z[9], ESP - .05, "D", cam((.6, -8.6, 3.0), (.2, -7.8, 3.1), (0, 0, 3.4), (-.2, 0, 3.4), 21, 22, 6)),
+ (ESP - .05, FUN - .05, "D", cam((-1.0, -5.2, 3.0), (-1.2, -4.6, 3.0), (-1.4, 0, 3.0), (-1.5, 0, 3.0), 22, 23, 4)),
+ (FUN - .05, Z[10], "D", cam((-.4, -8.4, 2.8), (-.6, -8.0, 2.9), (-.6, 0, 3.7), (-.6, 0, 3.7), 21, 22, 6)),
+ (Z[10], Z[10] + 1.7, "K", cam((1.0, -8.8, 2.6), (.5, -8.2, 2.7), (0, 0, 3.7), (0, 0, 3.8), 22, 23, 6)),
+ (Z[10] + 1.7, MIL - .08, "K", cam((-2.4, -5.0, 3.0), (-1.8, -5.2, 3.2), (0, 0, 3.8), (0, 0, 4.0), 20, 20, 6)),
+ (MIL - .08, FIN + 9, "K", cam((.6, -10.2, 3.0), (0, -9.6, 3.1), (0, 0, 4.1), (0, 0, 4.1), 22, 23, 8)),
+]
