@@ -15,14 +15,16 @@ def peluche(p, pos, s=1.0, c="#c98a4a"): v = vac(pos, p); v.scale = (s,) * 3; m,
 def oficina(x0): g = vac((x0, 0, 0)); cuarto(g, 13, 10, 17, matimg("suelo_claro", .4, 0, False, (2, 2)), matimg("x_pared", .8, 0, False, (2, 2)), zoc="#ffd23f"); tres(g, e=(460, 340, 300), c=("#ffe0b0", "#a8d8ff", "#ffc890")); return g
 
 # ================= A. La elección: dos plataformas =================
-A_ = vac((0, 0, 0)); fon(A_, "x_gal", em=1.1, y=50, w=120, h=150, z=30); caja((50, 40, .3), (0, 8, -.15), mat("#1c2250", .25, .2), A_, 0); [cil(1.25, .7, (x, 1.6, .35), mat("#e6eaf4", .3, .2), A_, v=40, bev=.1) for x in (-1.6, 1.6)]; [cil(1.28, .1, (x, 1.6, .66), mat(c, .3, 0, 5), A_, v=40) for x, c in ((-1.6, "#ff5a3a"), (1.6, "#4fe0ff"))]; mA = mina(A_, (0, 0, 0), .95); sp = [luz("SPOT", (x, .6, 9.5), 2200, c, .3, A_, (x, 2, 1), 26) for x, c in ((-2.1, "#ffb8a0"), (2.1, "#c8f4ff"))]; aS = armadura(Pj("sol", A_, (0, 3.3, 0), 0, 1.05)); aN = [Pj(k, A_, (x, y, .72), 0, .52) for k, x, y in (("n1", 1.05, 1.6), ("n2", 2.15, 1.6), ("n3", 1.6, 1.05))]; pA = peluche(aN[2].tr, (0, -.72, .1), 1.2); ra_ = [caja((.08, .08, .6), (0, 0, -60), mat("#ffe27a", .3, 0, 6), A_, .02) for _ in range(10)]; coA = [corazon(A_, .16) for _ in range(5)]
+A_ = vac((0, 0, 0)); fon(A_, "x_gal", em=1.1, y=50, w=120, h=150, z=30); caja((50, 40, .3), (0, 8, -.15), mat("#1c2250", .25, .2), A_, 0); plt = [vac((x, 1.6, 0), A_) for x in (-1.6, 1.6)]; [cil(1.25, .34, (0, 0, .53), mat("#e6eaf4", .3, .2), v, v=40, bev=.08) for v in plt]; [cil(1.28, .1, (0, 0, .66), mat(c, .3, 0, 2.6), v, v=40) for v, c in zip(plt, ("#ff5a3a", "#4fe0ff"))]; bal = caja((3.4, .4, .26), (0, 1.6, 1.3), mat("#8f9ac8", .3, .5), A_, .08); cil(.5, 1.3, (0, 1.6, .62), mat("#5a66a0", .3, .4), A_, r2=.2); expA = boom(A_, 14, .16); mA = mina(A_, (0, 0, 0), .95); sp = [luz("SPOT", (x, .6, 9.5), 2200, c, .3, A_, (x, 2, 1), 26) for x, c in ((-2.1, "#ffb8a0"), (2.1, "#c8f4ff"))]; aS = armadura(Pj("sol", A_, (0, 3.3, 0), 0, 1.05)); aN = [Pj(k, A_, (x, y, .72), 0, .52) for k, x, y in (("n1", 1.05, 1.6), ("n2", 2.15, 1.6), ("n3", 1.6, 1.05))]; pA = peluche(aN[2].tr, (0, -.72, .1), 1.2); ra_ = [caja((.08, .08, .6), (0, 0, -60), mat("#ffe27a", .3, 0, 6), A_, .02) for _ in range(10)]; coA = [corazon(A_, .16) for _ in range(5)]
 aS.poses = [(-9, "pie", 0), (.5, "explica", .25)]; aS.giros = [(-9, 0, 0), (ELI, 24, .25), (SAL - .1, -24, .25), (Z[1] - .7, 0, .3)]; aS.mira = [(-9, (0, 0), 0), (ELI, (-.9, -.5), .2), (SAL - .1, (.9, -.5), .2), (Z[1] - .7, (0, .1), .15)]; aS.emos = [(-9, "nervio", 0)]; aN[2].poses = [(-9, "abraza", 0)]
 for i, q in enumerate(aN[:2]): q.poses = [(-9, "saluda", 0)] + [(.4 + .4 * k + .1 * i, ("manos_arriba", "saluda")[k % 2], .2) for k in range(9)]
 for q in aN: q.emos = [(-9, "feliz", 0)]
 def actA(t):
-    aS.pon(t); [q.pon(t) for q in aN]; mA.location = (-1.6, 1.5, 1.5 + .1 * math.sin(t * 2)); mA.rotation_euler = (R(64), 0, 0); mA.rotation_euler = (R(62 + 6 * math.sin(t)), R(8 * math.sin(t * 1.7)), t * .9 if False else 0)
-    for i, o in enumerate(ra_): q = i * .628 + t * .8; o.location = (-1.6 + math.cos(q) * 1.4, 1.8, 1.7 + math.sin(q) * 1.5); o.rotation_euler = (0, -q + math.pi / 2, 0)
-    for i, o in enumerate(coA): u = (t * .5 + i / 5) % 1; o.location = (1.6 + .9 * math.sin(i * 2.4), .8, 2.2 + 2.2 * u); o.scale = (max(.01, math.sin(u * math.pi)),) * 3
+    aS.pon(t); [q.pon(t) for q in aN]; h = -.62 * su((t - .34) / .12) + 1.24 * su((t - SAL - .12) / .14) + .05 * math.sin(t * 16) * (math.exp(-max(0, t - .46) * 5) * (t > .46) + math.exp(-max(0, t - SAL - .26) * 5) * (t > SAL + .26)); plt[0].location.z = .7 + h; plt[1].location.z = .7 - h; bal.rotation_euler = (0, R(-20 * h), 0); fl = max(0, 1 - t / .36); up = max(0, math.sin(cl((t - SAL - .14) / .6) * math.pi)) * 1.2
+    for q in aN: q.raiz.location.z += .7 - h + .8 * math.sin(cl((t - .36) / .5) * math.pi) + .7 * math.sin(cl((t - SAL + .3) / .42) * math.pi)
+    expA(t, .36, (-1.6, .9, 1.0), 1.4, .5); mA.location = (-1.6, 1.5, 2.2 + h + 8 * fl * fl + up + .05 * math.sin(t * 2)); mA.rotation_euler = (R(64), 0, 0); mA.rotation_euler = (R(62 + 6 * math.sin(t)), R(8 * math.sin(t * 1.7)), t * .9 if False else 0)
+    for i, o in enumerate(ra_): q = i * .628 + t * .8; o.location = (-1.6 + math.cos(q) * 1.4, 1.8, mA.location.z + .2 + math.sin(q) * 1.5); o.rotation_euler = (0, -q + math.pi / 2, 0)
+    for i, o in enumerate(coA): u = (t * .5 + i / 5) % 1; o.location = (1.6 + .9 * math.sin(i * 2.4), .8, 2.9 - h + 2.2 * u); o.scale = (max(.01, math.sin(u * math.pi)),) * 3
 DECORADOS["A"] = (A_, actA, ("#8f90f0", .32)); luz("AREA", (-5, -8, 7), 520, "#ffe6c8", 5, A_, (0, 0, 2)); luz("AREA", (6, -6, 5), 360, "#90b0ff", 5, A_, (0, 0, 2))
 
 # ================= B. La mesa de guerra =================
@@ -99,7 +101,7 @@ DECORADOS["N"] = (N_, actN, ("#dfe8ff", .42))
 K_ = vac((1600, 0, 0)); fon(K_, "dia", em=1.0, y=50, w=130, h=130, z=34); caja((70, 50, .4), (0, 16, -.2), mat("#8fbf7a", .9), K_, 0); caja((70, 5, .1), (0, 5.2, .02), mat("#5a6072", .8), K_, 0); fur = vac((0, 5.4, 0), K_); caja((7.0, 2.6, 3.4), (.4, 0, 2.3), mat("#ffffff", .35), fur, .3); caja((2.0, 2.5, 2.2), (-3.9, 0, 1.7), mat("#ffffff", .35), fur, .3); caja((1.2, 2.55, 1.0), (-4.1, 0, 2.3), mat("#8fd0f4", .08, .2, .2), fur, .1); caja((7.1, 2.64, .5), (.4, 0, 1.5), mat("#e23b45", .4), fur, .06); plano(1.6, 1.6, (1.8, -1.32, 2.9), matimg("x_cruz", .5), fur); [rueda(fur, (x, y, .75), .75, .4).__setattr__("rotation_euler", (0, 0, R(90))) for x in (-3.2, 2.4) for y in (-1.2, 1.2)]; che = vac((0, 0, 0), K_); caja((4.7, .1, 2.25), (0, .06, 0), mat("#ffffff", .5), che, .04); plano(4.6, 2.15, (0, 0, 0), matimg("x_cheque", .5, .3), che); kJ = Pj("jef", K_, (-1.7, .3, 0), 8, .98); kD = Pj("doc", K_, (1.75, .3, 0), -8, .95); kN = [Pj(k, K_, (x, y, 0), g, .56) for k, x, y, g in (("n3", -.6, 1.9, 0), ("n2", .6, 1.9, 0))]; cK = confeti(K_, n=90); [arbol(K_, *q) for q in ((-6.4, 9, 1.5), (6.8, 10, 1.7), (3.4, 12, 1.4))]
 kJ.poses = [(-9, "abraza", 0)]; kD.poses = [(-9, "abraza", 0)]; kJ.emos = kD.emos = [(-9, "feliz", 0)]; fiesta(kN, Z[9], Z[10] + 1, .55, .5)
 for q in kN: q.raiz.location.z = 1
-def actK(t): kJ.pon(t); kD.pon(t); [q.pon(t) for q in kN]; [setattr(q.raiz.location, "z", q.raiz.location.z + 1.5) for q in kN]; che.location = (0, -.62, 1.75 + .05 * math.sin(t * 3)); che.rotation_euler = (R(-4), R(1.5 * math.sin(t * 2)), 0); cK(t, VDD)
+def actK(t): kJ.pon(t); kD.pon(t); [q.pon(t) for q in kN]; [setattr(q.raiz.location, "z", q.raiz.location.z + 1.1) for q in kN]; che.scale = (.86,) * 3; che.location = (0, -.62, 1.3 + .05 * math.sin(t * 3)); che.rotation_euler = (R(-4), R(1.5 * math.sin(t * 2)), 0); cK(t, VDD)
 DECORADOS["K"] = (K_, actK, ("#dff0ff", .46)); luz("AREA", (-7, -8, 10), 1250, "#fff0d2", 6, K_, (0, 1, 2)); luz("AREA", (8, -6, 7), 520, "#cfe0ff", 5, K_, (0, 1, 2)); luz("AREA", (0, 12, 12), 900, "#fff4e0", 6, K_, (0, 1, 2))
 
 # ================= F. Cierre: sin minas, con dibujo =================
@@ -110,8 +112,10 @@ def actF(t):
 DECORADOS["F"] = (F_, actF, ("#a8a8f8", .36)); luz("AREA", (-6, -8, 8), 900, "#ffe6c8", 5, F_, (0, 0, 2)); luz("AREA", (7, -6, 6), 480, "#8fb0ff", 5, F_, (0, 0, 2)); luz("AREA", (0, 9, 9), 800, "#ff9a5a", 6, F_, (0, 0, 2))
 
 PLANOS = [
- (0, SAL, "A", cam((1.2, -7.2, 3.8), (-.3, -6.0, 3.6), (0, 1.8, 2.7), (-.3, 1.8, 2.7), 29, 31, 4)),
- (SAL, Z[1], "A", cam((-.4, -6.0, 3.6), (.5, -5.0, 3.4), (.4, 1.6, 2.6), (.6, 1.6, 2.6), 30, 31, 4)),
+ (0, ELI, "A", cam((1.0, -8.0, 3.6), (.3, -7.4, 3.6), (0, 1.8, 3.4), (0, 1.8, 3.4), 28, 29, 4)),
+ (ELI, SAL - .1, "A", cam((-1.4, -5.0, 3.0), (-1.6, -4.2, 3.0), (-1.1, 1.8, 2.7), (-1.1, 1.8, 2.8), 28, 30, 3)),
+ (SAL - .1, SAL + .75, "A", cam((-.6, -7.8, 3.3), (-.2, -7.4, 3.3), (0, 1.8, 3.4), (0, 1.8, 3.4), 28, 29, 4)),
+ (SAL + .75, Z[1], "A", cam((1.0, -4.8, 2.5), (1.4, -4.0, 2.5), (1.3, 1.6, 2.5), (1.4, 1.6, 2.5), 28, 30, 3)),
  (Z[1], PLN + .1, "B", cam((-2.0, -8.6, 5.4), (-1.0, -7.8, 5.2), (0, 1.0, 3.9), (0, 1.0, 3.8), 28, 29, 4)),
  (PLN + .1, Z[2], "B", cam((.6, -5.6, 4.6), (.1, -5.0, 4.4), (0, .8, 3.6), (0, .8, 3.6), 29, 31, 3)),
  (Z[2], HOS, "C", cam((1.4, -7.4, 4.0), (.5, -6.6, 3.8), (0, 1.8, 3.2), (0, 1.8, 3.4), 29, 30, 4)),
@@ -125,6 +129,7 @@ PLANOS = [
  (LIB - .1, Z[7], "D", cam((1.0, -7.4, 3.0), (.3, -6.6, 2.9), (.2, 0, 3.6), (.2, 0, 3.6), 29, 31, 3.4)),
  (Z[7], Z[8], "N", cam((-1.0, -8.2, 3.2), (-.2, -7.2, 3.2), (0, .6, 4.4), (0, .6, 4.4), 28, 30, 4)),
  (Z[8], Z[9], "E", cam((-.5, -5.0, 3.6), (-.9, -4.2, 3.5), (-.6, -.7, 3.1), (-.9, -.7, 3.1), 32, 34, 2.2)),
- (Z[9], Z[10], "K", cam((1.0, -7.4, 3.4), (.2, -6.4, 3.2), (0, .4, 2.35), (0, .4, 2.3), 30, 31, 3.4)),
+ (Z[9], VDD - .5, "K", cam((1.0, -7.6, 3.2), (.2, -6.8, 3.0), (0, .4, 2.9), (0, .4, 2.8), 29, 30, 3.4)),
+ (VDD - .5, Z[10], "K", cam((-.8, -5.0, 3.7), (-.3, -4.2, 3.7), (0, 1.4, 3.4), (0, 1.4, 3.4), 29, 31, 3)),
  (Z[10], FIN + 9, "F", cam((.4, -7.4, 3.0), (0, -6.9, 2.9), (0, 0, 2.85), (0, 0, 2.8), 31, 32, 3.4)),
 ]
