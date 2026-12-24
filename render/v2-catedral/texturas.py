@@ -1,0 +1,12 @@
+OSC, A1, BL, RO, VE, AZ = (22, 24, 40), (255, 210, 63), (255, 255, 255), (214, 40, 54), (60, 176, 96), (44, 96, 220)
+def grad(n, cs, w=1200, h=1600, extra=None):
+    y = np.linspace(0, 1, h); im = np.stack([np.interp(y, [c[0] for c in cs], [c[1][k] for c in cs]) for k in range(3)], 1)[:, None, :].repeat(w, 1); im = Image.fromarray(im.astype(np.uint8)); d = ImageDraw.Draw(im); extra and extra(d); im.save(f"{T}/{n}.png")
+def par(c, v=None):
+    def f(d):
+        q = random.Random(5); x = 0
+        while x < 1200: w = q.randint(90, 170); h = q.randint(150, 260); d.rectangle([x, 1600 - h, x + w, 1600], fill=c); d.polygon([(x - 4, 1600 - h), (x + 18, 1600 - h - 46), (x + w - 18, 1600 - h - 46), (x + w + 4, 1600 - h)], fill=tuple(int(k * .8) for k in c)); [d.rectangle([x + 16 + 30 * i, 1620 - h + 46 * j, x + 30 + 30 * i, 1644 - h + 46 * j], fill=v or tuple(int(k * .7) for k in c)) for i in range((w - 20) // 30) for j in range(h // 46) if not v or q.random() < .5]; x += w
+    return f
+grad("x_cielo", [(0, (70, 150, 230)), (1, (214, 238, 255))], extra=par((190, 200, 220))); grad("x_oro", [(0, (90, 120, 200)), (.6, (255, 190, 130)), (1, (255, 232, 170))], extra=par((206, 150, 130))); grad("x_tarde", [(0, (22, 20, 50)), (.55, (96, 50, 80)), (1, (236, 130, 70))], extra=par((50, 34, 56), (255, 200, 110)))
+def pap(d): [d.line([(x, 0), (x, 1600)], fill=(214, 226, 222), width=22) for x in range(0, 1200, 90)]
+grad("x_taller", [(0, (232, 240, 236)), (1, (222, 232, 228))], extra=pap); cartel("x_dos", 900, 330, A1, ["2 AÑOS"], OSC, 220); cartel("x_iglesia", 900, 330, BL, ["DÍA 214"], OSC, 190); cartel("x_dia2", 900, 330, BL, ["DÍA 730"], OSC, 190); cartel("x_2014", 700, 330, BL, ["2014"], OSC, 250); cartel("x_2019", 1000, 330, BL, ["ABRIL, 2019"], OSC, 160); cartel("x_free", 1000, 420, VE, ["GRATIS", "7 DÍAS"], BL, 150); cartel("x_tres", 1000, 330, A1, ["+3 MILLONES"], OSC, 160); cartel("x_ja", 700, 330, RO, ["¡JA, JA!"], BL, 170); cartel("x_cheque", 1400, 700, (236, 246, 232), ["500.000 €"], (24, 92, 60), 230, lambda d: (d.rectangle([20, 20, 1380, 680], outline=(60, 160, 100), width=14), d.line([(80, 580), (640, 580)], fill=(120, 150, 130), width=6), d.line([(860, 580), (1310, 580)], fill=(120, 150, 130), width=6), [d.line([(80 + 9 * i, 130 + 12 * (i % 2)), (89 + 9 * i, 142 - 12 * (i % 2))], fill=(60, 160, 100), width=5) for i in range(40)]))
+cartel("x_viejo", 600, 840, (92, 84, 104), ["2014"], (176, 168, 190), 170, lambda d: d.rectangle([40, 40, 560, 800], outline=(140, 130, 156), width=12))

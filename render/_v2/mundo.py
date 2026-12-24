@@ -242,3 +242,23 @@ def trozos(g, w, h, nx, nz, m, gr=.45, sem=5):   # pared de trozos irregulares q
             if k <= 0: o.location = (cx, 0, cz); o.rotation_euler = (0, 0, 0); continue
             vx, vy, vz = cx * 1.6 * fz + a, (-2.6 - 2.4 * c) * fz, (2.2 + 2.6 * b) * fz; te = (vz + math.sqrt(max(0, vz * vz + 2 * 14 * max(0, cz - .25)))) / 14; u = min(k, te); o.location = (cx + vx * u, vy * u, cz + vz * u - 7 * u * u); o.rotation_euler = (a * 4.5 * u, b * 3 * u, a * b * 4 * u)
     f.v = v; f.L = L; return f
+def catedral(g, col="#e8dcc0", s=1.0, pos=(0, 0, 0), aguja=True):   # catedral gótica de bloques (fachada a −Y). f(t, T0, dur) la monta desde el cielo; f.v, f.L=[(vacío, destino)], f.tejado
+    v = vac(pos, g); v.scale = (s,) * 3; m, m2, o_, te = mat(col, .75), mat("#d2c4a2", .8), mat("#2a2230", .9), mat("#5a6a80", .6); L = []
+    def blo(d, p, *ex, mm=None):
+        q = vac(p, v); caja(d, (0, 0, 0), mm or m, q, .05); [e(q) for e in ex]; L.append((q, Vector(p))); return q
+    def portal(w, h, y): return lambda q: (caja((w, .1, h), (0, y, -.3), o_, q, 0), cil(w / 2, .1, (0, y, h / 2 - .3), o_, q, (90, 0, 0), bev=0), caja((w * .62, .1, h * .8), (0, y - .05, -.38), mat("#a5482f", .6), q, .02), [bola(.07, (w * .58 * math.cos(a), y - .06, h / 2 - .3 + w * .58 * math.sin(a)), m2, q) for a in (.2, .7, 1.2, 1.57, 1.94, 2.44, 2.94)])
+    def arcos(n, w, h, y): return lambda q: [(caja((w, .1, h), ((k - (n - 1) / 2) * w * 1.6, y, -.05), o_, q, 0), cil(w / 2, .1, ((k - (n - 1) / 2) * w * 1.6, y, h / 2 - .05), o_, q, (90, 0, 0), bev=0)) for k in range(n)]
+    for x in (-2.45, 2.45): blo((2.3, 2.4, 2.5), (x, 0, 1.25), portal(1.1, 1.5, -1.22))
+    blo((2.6, 2.3, 2.5), (0, 0, 1.25), portal(1.35, 1.7, -1.17)); blo((7.2, 2.5, .35), (0, 0, 2.68), mm=m2); [blo((.36, .5, .62), (-3.2 + .8 * k, -.95, 3.16), lambda q: bola(.12, (0, -.2, .38), m2, q)) for k in range(9)]
+    for x in (-2.45, 2.45): blo((2.3, 2.2, 2.6), (x, .1, 4.15), arcos(2, .5, 1.3, -1.12))
+    ro = blo((2.6, 2.0, 2.6), (0, .1, 4.15)); cil(1.12, .12, (0, -1.02, 0), m2, ro, (90, 0, 0)); cil(.98, .14, (0, -1.05, 0), mat("#3a2a6a", .2, 0, .6), ro, (90, 0, 0)); [bola(.17, (.68 * math.cos(a * .5236), -1.12, .68 * math.sin(a * .5236)), mat(("#ff5a7a", "#5fc8ff", "#ffd23f")[a % 3], .2, 0, 2.2), ro, (1, .4, 1)) for a in range(12)]; [bola(.13, (.34 * math.cos(a * 1.047), -1.12, .34 * math.sin(a * 1.047)), mat(("#c08aff", "#7af0b0")[a % 2], .2, 0, 2.2), ro, (1, .4, 1)) for a in range(6)]; bola(.14, (0, -1.12, 0), mat("#ffffff", .2, 0, 2.5), ro, (1, .4, 1))
+    blo((7.2, 2.4, .3), (0, 0, 5.6), mm=m2); [blo((.2, .3, 1.0), (-1.05 + .35 * k, -.7, 6.2), mm=m2) for k in range(7)]
+    for x in (-2.45, 2.45): blo((2.2, 2.1, 1.5), (x, .1, 6.5), arcos(2, .52, .9, -1.07)); blo((2.1, 2.0, 1.4), (x, .1, 7.9), arcos(2, .5, .8, -1.02)); blo((2.4, 2.3, .28), (x, .1, 8.72), mm=m2); [blo((.3, .3, .5), (x + a * 1.0, .1 - .95, 9.05)) for a in (-1, 1)]
+    blo((4.4, 7.5, 4.8), (0, 4.8, 2.4)); tj = vac((0, 4.8, 4.8), v); me = bpy.data.meshes.new("tj"); me.from_pydata([(-2.5, -3.8, 0), (2.5, -3.8, 0), (0, -3.8, 2.6), (-2.5, 3.8, 0), (2.5, 3.8, 0), (0, 3.8, 2.6)], [], [(0, 1, 2), (3, 5, 4), (0, 2, 5, 3), (1, 4, 5, 2), (0, 3, 4, 1)]); me.materials.append(te); oj = bpy.data.objects.new("tj", me); COL.objects.link(oj); oj.parent = tj; L.append((tj, Vector((0, 4.8, 4.8)))); ag = None
+    if aguja: ag = vac((0, 5.2, 7.2), v); cil(.55, 4.6, (0, 0, 2.3), te, ag, r2=.03); caja((.8, .8, .5), (0, 0, .1), te, ag, .05); L.append((ag, Vector((0, 5.2, 7.2))))
+    n = len(L); od = sorted(range(n), key=lambda i: L[i][1].z + .35 * abs(L[i][1].x))
+    def f(t, T0=-99, dur=2.5):
+        for r_, i in enumerate(od):
+            q, p = L[i]; k = (t - T0 - dur * r_ / n) / .32
+            q.location = (0, 0, -90) if k < 0 else p + Vector((0, 0, 9 * (1 - min(1, k)) ** 2 - .12 * math.sin(min(1, max(0, k - 1)) * math.pi)))
+    f.v = v; f.L = L; f.tejado = tj; f.aguja = ag; f.rosa = ro; return f
