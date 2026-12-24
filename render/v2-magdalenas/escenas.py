@@ -25,11 +25,11 @@ DECORADOS["A"] = (A_, actA, ("#e0f4f8", .4))
 B_ = vac((200, 0, 0)); fon(B_, "x_esp", em=1.0, y=50, w=200, h=140, z=34); caja((7, 26, .5), (0, 6, -.25), matimg("x_metal", .4, .3, False, (2, 6)), B_, .1); [caja((.2, 26, .1), (x, 6, .06), mat("#ffd23f", .4, 0, 2), B_, .02) for x in (-3.4, 3.4)]; cam_ = []; [(cil(1.15, .5, (x, 5.4, .25), mat("#3a3f5a", .3, .5), B_, v=30, bev=.06), cil(.95, .1, (x, 5.4, .54), mat(c, .3, 0, 5), B_, v=30)) for x, c in zip((-2.5, 0, 2.5), RVA)]; ray = [cil(.62, 16, (x, 5.4, 8.5), mat(c, .4, 0, 3.0), B_, v=24, bev=0) for x, c in zip((-2.5, 0, 2.5), RVA)]; lrB = [luz("POINT", (x, 4.2, 2.6), 260, c, .4, B_) for x, c in zip((-2.5, 0, 2.5), RVA)]; bJ = Pj("jug", B_, (0, -.6, 0), 0, .98); bJ.voz = "L"; flc = [vac((0, 0, -60), B_) for _ in range(14)]
 for k, v in enumerate(flc): c = mat(COLC[k % 7], .4, 0, 1.2); caja((.5, 1.1, .1), (0, 0, 0), c, v, .03); [caja((.2, .8, .1), (x * .3, -.3, 0), c, v, .03, (0, 0, x * 45)) for x in (-1, 1)]
 sta = letrero(B_, "x_tres", 3.7, 1.22, "#ffffff"); [bola(1.6, (-9, 34, 16), mat("#e8a060", .7, 0, .3), B_), bola(.9, (8, 30, 20), mat("#8fd0ff", .7, 0, .4), B_)]
-bJ.poses = [(-9, "pie", 0), (COL3, "casco", .2), (Z[2], "explica", .1), (YA, "ofrece", .12)]; bJ.emos = [(-9, "serio", 0), (Z[2], "nervio", .1), (YA, "enfado", .1)]; bJ.giros = [(-9, 180, 0), (Z[2] - .05, 0, 0)]; bJ.anda = [(Z[1], COL3, 6)]; bJ.sitio = [(-9, (0, -5.5, 0), 0), (Z[1] + .02, (0, -.4, 0), max(.6, COL3 - Z[1]))]
+bJ.poses = [(-9, "pie", 0), (COL3, "casco", .2), (Z[2], "explica", .1), (YA, "ofrece", .12)]; bJ.emos = [(-9, "serio", 0), (Z[2], "nervio", .1), (YA, "enfado", .1)]; bJ.giros = [(-9, 180, 0), (Z[2] - .05, 0, 0)]; bJ.anda = [(Z[1], COL3, 6)]; bJ.sitio = [(-9, (0, -3.6, 0), 0), (Z[1] + .02, (0, -.4, 0), max(.6, COL3 - Z[1]))]
 def actB(t):
     bJ.pon(t); k = t - COL3
     for i, (o, l) in enumerate(zip(ray, lrB)): a = su((k - .12 * i) / .15); o.scale = (a * (1 + .06 * math.sin(t * 22 + i)) + .001, a * (1 + .06 * math.sin(t * 22 + i)) + .001, 1); l.data.energy = 300 * a
-    for i, v in enumerate(flc): u = ((t - Z[1]) * .55 + i / 14) % 1; v.location = (((i % 5) - 2) * 1.3 * (1 - .4 * u), -4 + 11 * u, 2.2 + 1.5 * math.sin(i * 1.7) + u) if t < COL3 + .1 else (0, 0, -60); v.rotation_euler = (0, 0, R(180 + 40 * math.sin(i * 2.2)))
+    for i, v in enumerate(flc): u = ((t - Z[1]) * .55 + i / 14) % 1; v.location = ((-2.6, -1.5, 1.5, 2.6)[i % 4] * (1 - .25 * u), -4 + 11 * u, 2.2 + 1.5 * math.sin(i * 1.7) + u) if t < COL3 + .1 else (0, 0, -60); v.rotation_euler = (0, 0, R(180 + 40 * math.sin(i * 2.2)))
     pop(sta, t, YA, 1e9, (0, 1.4, 6.2), .95, -4, True)
 DECORADOS["B"] = (B_, actB, ("#a898f0", .3)); luz("AREA", (-6, -8, 9), 760, "#ffe6d0", 5, B_, (0, 0, 2)); luz("AREA", (7, -6, 6), 380, "#8f9cff", 5, B_, (0, 0, 2))
 
@@ -65,12 +65,12 @@ def actE(t):
 DECORADOS["E"] = (E_, actE, ("#f0e8ff", .4))
 
 # ================= F. Tres gigantes que saben igual =================
-F_ = vac((1000, 0, 0)); fon(F_, None, "#ffb0c8", .8, y=28, w=220, h=160); caja((60, 40, .4), (0, 12, -.2), mat("#ffc4d8", .6), F_, 0); gig = [magdalena(F_, c, 2.7, (x, 1.8, 0)) for x, c in zip((-2.75, 0, 2.75), RVA)]; mds = [bola(.62, (x + .1, .55, 2.05), mat("#ffc4d8", .6), F_) for x in ()]; fJ = Pj("jug", F_, (-2.6, -1.0, 0), 0, .84); sig = letrero(F_, "x_igual", 4.2, 1.26, "#ffffff"); mig = [bola(.09, (0, 0, -60), mat(RVA[k % 3], .6), F_) for k in range(18)]; tF = [Z[6] + .1 + (SAB - Z[6]) * k / 3 for k in range(3)]; chsp = [caja((.16, .05, .05), (rn.uniform(-6, 6), rn.uniform(5, 9), rn.uniform(1, 10)), mat(COLC[k % 7], .5, 0, .3), F_, 0, (0, rn.uniform(0, 180), 0), seg=1) for k in range(70)]
-fJ.sitio = [(-9, (-2.5, -.7, 0), 0), (tF[1] - .15, (0, -.7, 0), .2), (tF[2] - .15, (2.5, -.7, 0), .2), (SAB - .1, (0, -1.1, 0), .22)]; fJ.poses = [(-9, "come", 0) if False else (-9, "abraza", 0)] + [x for q in tF for x in ((q, "agarra", .08), (q + .3, "abraza", .15))] + [(SAB, "explica", .12)]; fJ.emos = [(-9, "feliz", 0), (tF[0] + .3, "serio", .1), (SAB, "sueno", .15)]; fJ.salta = [(q - .15, .5, .25) for q in tF[1:]]; fJ.giros = [(-9, 170, 0), (tF[0] + .3, 20, .1), (tF[1] - .1, 170, .1), (tF[1] + .3, 0, .1), (tF[2] - .1, 170, .1), (tF[2] + .3, -20, .1), (SAB - .1, 0, .1)]
+F_ = vac((1000, 0, 0)); fon(F_, None, "#ffb0c8", .8, y=28, w=220, h=160); caja((60, 40, .4), (0, 12, -.2), mat("#ffc4d8", .6), F_, 0); gig = [magdalena(F_, c, 2.3, (x, 1.8, 0)) for x, c in zip((-2.25, 0, 2.25), RVA)]; mds = [bola(.62, (x + .1, .55, 2.05), mat("#ffc4d8", .6), F_) for x in ()]; fJ = Pj("jug", F_, (-2.6, -1.0, 0), 0, .84); sig = letrero(F_, "x_igual", 4.2, 1.26, "#ffffff"); mig = [bola(.09, (0, 0, -60), mat(RVA[k % 3], .6), F_) for k in range(18)]; tF = [Z[6] + .1 + (SAB - Z[6]) * k / 3 for k in range(3)]; chsp = [caja((.16, .05, .05), (rn.uniform(-6, 6), rn.uniform(5, 9), rn.uniform(1, 10)), mat(COLC[k % 7], .5, 0, .3), F_, 0, (0, rn.uniform(0, 180), 0), seg=1) for k in range(70)]
+fJ.sitio = [(-9, (-1.95, -.7, 0), 0), (tF[1] - .15, (0, -.7, 0), .2), (tF[2] - .15, (1.95, -.7, 0), .2), (SAB - .1, (0, -1.1, 0), .22)]; fJ.poses = [(-9, "come", 0) if False else (-9, "abraza", 0)] + [x for q in tF for x in ((q, "agarra", .08), (q + .3, "abraza", .15))] + [(SAB, "explica", .12)]; fJ.emos = [(-9, "feliz", 0), (tF[0] + .3, "serio", .1), (SAB, "sueno", .15)]; fJ.salta = [(q - .15, .5, .25) for q in tF[1:]]; fJ.giros = [(-9, 170, 0), (tF[0] + .3, 20, .1), (tF[1] - .1, 170, .1), (tF[1] + .3, 0, .1), (tF[2] - .1, 170, .1), (tF[2] + .3, -20, .1), (SAB - .1, 0, .1)]
 def actF(t):
     fJ.pon(t); pop(sig, t, SAB, 1e9, (0, 0, 6.2), .95, -4, True)
-    for i, (o, q) in enumerate(zip(gig, tF)): k = t - q; o.scale = tuple(2.7 * (1 + s_ * .12 * math.exp(-max(0, k) * 6) * math.sin(k * 24) * (k > 0)) for s_ in (1, 1, -1)); o.rotation_euler = (0, 0, t * .4)
-    for i, o in enumerate(mig): L = [q for q in tF if q <= t]; q = L[-1] if L else 99; u = (t - q) / .5; c = tF.index(q) if L else 0; o.location = ((-2.5, 0, 2.5)[c] + 1.4 * math.sin(i * 2.4) * u, -.4 - u * .8, 2.2 + 1.8 * u - 3.6 * u * u + .5 * math.cos(i)) if 0 < u < 1 and i % 3 == c else (0, 0, -60)
+    for i, (o, q) in enumerate(zip(gig, tF)): k = t - q; o.scale = tuple(2.3 * (1 + s_ * .12 * math.exp(-max(0, k) * 6) * math.sin(k * 24) * (k > 0)) for s_ in (1, 1, -1)); o.rotation_euler = (0, 0, t * .4)
+    for i, o in enumerate(mig): L = [q for q in tF if q <= t]; q = L[-1] if L else 99; u = (t - q) / .5; c = tF.index(q) if L else 0; o.location = ((-1.95, 0, 1.95)[c] + 1.4 * math.sin(i * 2.4) * u, -.4 - u * .8, 2.2 + 1.8 * u - 3.6 * u * u + .5 * math.cos(i)) if 0 < u < 1 and i % 3 == c else (0, 0, -60)
 DECORADOS["F"] = (F_, actF, ("#ffe0ec", .44)); luz("AREA", (-6, -8, 9), 1100, "#fff4e0", 5, F_, (0, 0, 2)); luz("AREA", (7, -6, 6), 500, "#c0c0ff", 5, F_, (0, 0, 2)); luz("AREA", (0, 9, 10), 700, "#ffffff", 5, F_, (0, 0, 2))
 
 # ================= G. El albergue =================
@@ -101,8 +101,10 @@ DECORADOS["K"] = (K_, actK, ("#e8f4ff", .44)); luz("AREA", (-7, -8, 10), 1250, "
 
 PLANOS = [
  (0, CUA - .1, "A", cam((1.2, -7.8, 3.6), (.5, -7.2, 3.6), (0, 2, 3.0), (0, 1.6, 3.0), 27, 28, 5)),
- (CUA - .1, Z[1], "A", cam((-1.0, -8.0, 3.4), (-.3, -7.4, 3.6), (0, 1, 3.4), (0, 1, 3.5), 28, 29, 4)),
- (Z[1], COL3 - .05, "B", cam((.8, -8.0, 4.4), (.3, -7.6, 4.2), (0, 1, 3.0), (0, 1, 3.2), 27, 28, 5)),
+ (CUA - .1, CUA + .95, "A", cam((-1.0, -8.0, 3.4), (-.6, -7.6, 3.5), (0, 1, 3.4), (0, 1, 3.5), 28, 29, 4)),
+ (CUA + .95, Z[1], "A", cam((1.6, -5.2, 1.7), (1.0, -4.5, 1.9), (0, .4, 3.0), (0, .4, 3.1), 27, 28, 3.4)),
+ (Z[1], kw(1, "tomando", -.2), "B", cam((1.0, -9.4, 4.6), (.6, -9.0, 4.4), (0, 1, 3.0), (0, 1, 3.2), 27, 28, 6)),
+ (kw(1, "tomando", -.2), COL3 - .05, "B", cam((-3.4, -5.4, 2.0), (-2.8, -4.6, 2.2), (0, -.8, 2.7), (.2, 0, 2.8), 26, 27, 4)),
  (COL3 - .05, Z[2], "B", cam((0, -6.8, 2.2), (0, -7.4, 2.4), (0, 3, 4.4), (0, 3, 4.6), 26, 26, 5)),
  (Z[2], Z[3], "B", cam((.6, -5.8, 3.1), (.2, -5.0, 3.1), (0, 0, 3.6), (0, 0, 3.6), 29, 31, 3)),
  (Z[3], IDE - .05, "C", cam((1.6, -12.0, 7.4), (.6, -11.0, 6.8), (0, 3, 6.2), (0, 3, 6.2), 28, 29, 7)),
