@@ -7,7 +7,7 @@ def ruta(n): return next(q for q in (f"{P}/son/{n}.mp3", f"{A}/son/{n}.mp3", f"{
 arg, fil, voz, fx, mus = [], [], [], [], []; n = 0
 def mete(f, cad, l, *ex):
     global n
-    arg.extend([*ex, "-i", f]); fil.append(f"[{n}]aformat=sample_rates=48000:channel_layouts=stereo,{cad}[a{n}]"); l.append(f"[a{n}]"); n += 1
+    arg.extend([*ex, "-i", f]); fil.append(f"[{n}]aformat=sample_rates=48000:channel_layouts=stereo,{cad},asetpts=N/SR/TB[a{n}]"); l.append(f"[a{n}]"); n += 1
 for f in PL["frases"]: mete(f"{P}/tex/voz/{f['i']:02d}.wav", f"loudnorm=I=-16:TP=-2,aresample=48000,adelay={int(f['t0'] * 1000)}:all=1", voz)
 for t, nom, v in ns["EFECTOS"]: mete(ruta(nom), f"volume={v},adelay={int(max(0, t) * 1000)}:all=1", fx)
 for a, b, nom, v in ns["AMBIENTES"]: mete(ruta(nom), f"atrim=0:{b - a:.3f},volume={v},afade=t=in:d=0.2,afade=t=out:st={max(0, b - a - .25):.3f}:d=0.25,adelay={int(a * 1000)}:all=1", fx, "-stream_loop", "-1")

@@ -111,3 +111,4 @@ publicación `v2-piloto`). Todo vídeo nuevo se hace igual que ese. El estilo an
 ## Muñeco de palo con física (24-dic, PRUEBA, pendiente del visto bueno de Pol)
 - `_v2/palo/`: `fisica.c` (partículas, músculos, choques), `cuerpo.py` (esqueleto y posturas; `Mundo.avanza`) y `palo.py` (dibujo: tubos que se doblan con fuelles, cara, manos con dedos, bufanda, pelotas).
 - `v2-palo-prueba/simula.py` calcula el movimiento y guarda `sim.npz` (120 pasos por segundo; hace falta `gcc`). El render solo lee `sim.npz`. Con `PRUEBA=1 VG=(…) VB=…` prueba otras caídas.
+- `mezcla.py` pone `asetpts=N/SR/TB` en cada pista: sin eso, ffmpeg 6 deja el principio de las voces sin marca de tiempo y el recorte se las come (con una sola frase desaparecía casi todo el sonido).
