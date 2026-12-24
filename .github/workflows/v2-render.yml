@@ -1,6 +1,6 @@
 name: "Bloques v2: render"
 # Renderiza por trozos (máquinas de GitHub, gratis) y monta los vídeos de render/_v2/cola.json: {"proyectos": ["v2-hl2"], "res": 100, "muestras": 16, "publicacion": "v2-lote1"}.
-# Se lanza al cambiar ese archivo en la rama bloques-v2. Hasta 12 vídeos por tanda; las tandas esperan en cola.
+# Se lanza al cambiar ese archivo en la rama bloques-v2. Hasta 16 vídeos por tanda. Solo puede esperar UNA tanda: si se sube otra, sustituye a la que espera (no a la que está en marcha).
 on:
   push:
     branches: [bloques-v2]
@@ -36,7 +36,7 @@ jobs:
           python3 - >> "$GITHUB_OUTPUT" <<'PY'
           import json
           import re
-          r = json.load(open("render/_v2/cola.json")); ps = r["proyectos"]; assert all(re.fullmatch(r"v2-[a-z0-9-]+", p) for p in ps) and len(ps) <= 12
+          r = json.load(open("render/_v2/cola.json")); ps = r["proyectos"]; assert all(re.fullmatch(r"v2-[a-z0-9-]+", p) for p in ps) and len(ps) <= 16   # 16 trozos x 16 = 256, el tope de GitHub
           k = 20 if len(ps) == 1 else 16; tr = []
           for p in ps:
               n = json.load(open(f"render/{p}/plan.json"))["frames"]; q = -(-n // k); tr += [{"p": p, "t": f"{a}-{min(n, a + q - 1)}"} for a in range(1, n + 1, q)]
