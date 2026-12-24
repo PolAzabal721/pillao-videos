@@ -1,0 +1,28 @@
+{
+ "id": "v2-olla",
+ "gancho": "CON UNA OLLA EN LA CABEZA… SALVÓ A MILES",
+ "juego": {"titulo": "Elden Ring", "id": "elden-ring", "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/library_600x900.jpg", "precio": "19,90 €", "tienda": "MediaMarkt (PS5)", "fecha": "24/12"},
+ "ritmo": {"N": 1.15, "H": 1.08, "J": 1.08, "L": 1.08},
+ "voces": {"L": "SDVJaMLoJa7wc3s2sn7d"},
+ "pausas": {"0": 0.25, "3": 0.25, "4": 0.25, "6": 0.2, "7": 0.3, "9": 0.3, "10": 0.25, "13": 0.2, "14": 0.25, "15": 0.3},
+ "cola": 2.2,
+ "frases": [
+  {"v": "N", "f": "Un tipo en calzoncillos y con una olla en la cabeza salvó a *miles de jugadores*.", "tono": "[intrigued]"},
+  {"v": "N", "f": "Dos mil veintidós. Elden Ring tiene una jefa que no deja pasar *a casi nadie*.", "tono": "[dramatic]"},
+  {"v": "N", "f": "Un jugador lo intenta. Diez veces. Cien. *Doscientas*.", "tono": ""},
+  {"v": "N", "f": "Gana a la doscientos cuarenta y dos. Y porque *le ayudaron otros dos*.", "tono": "[amused]"},
+  {"v": "H", "f": "Vale. Ahora *ayudo yo*.", "tono": "[determined]"},
+  {"v": "N", "f": "Deja su señal en el suelo. Quien esté desesperado, que *lo llame*.", "tono": "[mysterious]"},
+  {"v": "L", "f": "¿En serio? ¿*Esta* es la ayuda?", "tono": "[confused]"},
+  {"v": "H", "f": "Tú, quieta ahí. *Déjamela a mí*.", "tono": "[confident]"},
+  {"v": "N", "f": "Ese era su nombre en el juego: «Déjamela a mí».", "tono": "[amused]"},
+  {"v": "N", "f": "Esquiva casi todo, un tajo, otro… y la jefa, *al suelo*.", "tono": "[excited]"},
+  {"v": "L", "f": "Pero… ¿quién eres?", "tono": "[amazed]"},
+  {"v": "N", "f": "Corre la voz. Lo dibujan, lo copian… y en mayo llega a las *mil victorias*.", "tono": "[cheerful]"},
+  {"v": "N", "f": "Entonces la empresa del juego le manda un regalo a casa: una *espada de verdad*.", "tono": "[impressed]"},
+  {"v": "N", "f": "Claro… se quedó parada en la aduana.", "tono": "[amused]"},
+  {"v": "J", "f": "¿Y esto para qué lo quiere?", "tono": "[suspicious]"},
+  {"v": "H", "f": "Para… *una jefa*.", "tono": "[nervous]"},
+  {"v": "N", "f": "Hoy, por menos de veinte euros. La olla *no va incluida*.", "tono": "[cheerful]"}
+ ]
+}
