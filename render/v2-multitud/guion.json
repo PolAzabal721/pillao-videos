@@ -1,0 +1,81 @@
+{
+ "id": "v2-multitud",
+ "gancho": "UN MILLÓN DE PERSONAS CON UN SOLO MANDO",
+ "juego": {
+  "titulo": "Pokémon Rojo",
+  "cierre": "pillaojuegos.com"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "5": 0.1,
+  "9": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Más de un millón de personas jugando… *con un solo mando*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Febrero de dos mil catorce. Alguien pone Pokémon Rojo en directo. Y el personaje hace lo que diga *el chat*.",
+   "tono": ""
+  },
+  {
+   "v": "L",
+   "f": "¡*Izquierda*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "H",
+   "f": "¡*Abajo*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "J",
+   "f": "¡*Arriba*!",
+   "tono": "[shouting]"
+  },
+  {
+   "v": "N",
+   "f": "Resultado: un pobre chaval, *horas* dándose contra una pared.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Abren la mochila sin querer. Y siempre sale *el mismo fósil*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "Nos quiere… *decir algo*.",
+   "tono": "[mystical]"
+  },
+  {
+   "v": "N",
+   "f": "Y un domingo, entre todos, sueltan sin querer a *doce* de los suyos.",
+   "tono": "[sad]"
+  },
+  {
+   "v": "L",
+   "f": "¿Quién ha pulsado *eso*?",
+   "tono": "[crying]"
+  },
+  {
+   "v": "N",
+   "f": "Era imposible. Y a los dieciséis días… *se lo pasan*.",
+   "tono": "[triumphant]"
+  }
+ ]
+}

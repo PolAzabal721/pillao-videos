@@ -1,0 +1,84 @@
+{
+ "id": "v2-bar",
+ "gancho": "SE ROMPIÓ… DE TANTO DINERO",
+ "juego": {
+  "titulo": "Atari 50",
+  "id": "atari-50-the-anniversary-celebration",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1919470/library_600x900.jpg",
+  "precio": "2,79 €",
+  "tienda": "WinGameStore (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "A": "eEyWolF7iBpMA65GbtAm"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "7": 0.35
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Su máquina se rompió enseguida… *de tanto dinero*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "California, mil novecientos setenta y dos. Casi nadie ha visto *un videojuego*.",
+   "tono": ""
+  },
+  {
+   "v": "N",
+   "f": "Montan uno con una tele, unos cables y una caja. Y lo dejan *en un bar*.",
+   "tono": ""
+  },
+  {
+   "v": "A",
+   "f": "¿Y esto… *qué hace*?",
+   "tono": "[suspicious]"
+  },
+  {
+   "v": "H",
+   "f": "Es tenis. *Más o menos*.",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "Y un día, suena *el teléfono*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "A",
+   "f": "¡Venid! ¡Vuestro trasto *se ha roto*!",
+   "tono": "[angry]"
+  },
+  {
+   "v": "N",
+   "f": "Abren la caja…",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "H",
+   "f": "No está roto. Está *lleno*.",
+   "tono": "[shocked]"
+  },
+  {
+   "v": "N",
+   "f": "No cabía ni una moneda más. La gente hacía cola *para jugar*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Se llamaba Pong. Y con él empezó… *todo esto*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

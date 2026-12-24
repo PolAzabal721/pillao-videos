@@ -1,0 +1,90 @@
+{
+ "id": "v2-codigo",
+ "gancho": "LA TRAMPA MÁS FAMOSA FUE UN DESPISTE",
+ "juego": {
+  "titulo": "Contra Anniversary Collection",
+  "id": "contra-anniversary-collection",
+  "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1018020/library_600x900.jpg",
+  "precio": "5,35 €",
+  "tienda": "IndieGala (PC)",
+  "fecha": "24/12"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "3": 0.1,
+  "7": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "Su propio juego era tan difícil… que tuvo que *hacer trampas*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Mil novecientos ochenta y seis. Pasa Gradius a la consola de casa. Y tiene que probarlo *entero*.",
+   "tono": ""
+  },
+  {
+   "v": "H",
+   "f": "¡Pero si no paso ni *del primero*!",
+   "tono": "[frustrated]"
+  },
+  {
+   "v": "N",
+   "f": "Así que se fabrica un truco. Arriba, arriba, abajo, abajo, izquierda, derecha, izquierda, derecha… *B, A*.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "H",
+   "f": "¡*Todas* las armas!",
+   "tono": "[triumphant]"
+  },
+  {
+   "v": "N",
+   "f": "Ya puede probarlo. Solo falta una cosa: *quitar el truco*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "¿Está *todo* listo?",
+   "tono": "[serious]"
+  },
+  {
+   "v": "H",
+   "f": "…*Todo*.",
+   "tono": "[nervous]"
+  },
+  {
+   "v": "N",
+   "f": "Pues no. Se le olvida. Y el juego sale a la venta… *con la trampa dentro*.",
+   "tono": "[dramatic]"
+  },
+  {
+   "v": "L",
+   "f": "¡Arriba, arriba, abajo, *abajo*!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "En Contra te daba *treinta vidas*. Hoy lo llevan un montón de juegos.",
+   "tono": "[cheerful]"
+  },
+  {
+   "v": "N",
+   "f": "La trampa más famosa del mundo… fue *un despiste*.",
+   "tono": "[amused]"
+  }
+ ]
+}

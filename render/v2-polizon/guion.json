@@ -1,0 +1,83 @@
+{
+ "id": "v2-polizon",
+ "gancho": "LO METIERON A ESCONDIDAS",
+ "juego": {
+  "titulo": "Pokémon",
+  "cierre": "pillaojuegos.com"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "L": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "4": 0.15
+ },
+ "cola": 1.4,
+ "semitonos": {
+  "L": 3
+ },
+ "frases": [
+  {
+   "v": "N",
+   "f": "Metieron una criatura en el juego… *sin que nadie lo supiera*.",
+   "tono": "[whispers]"
+  },
+  {
+   "v": "N",
+   "f": "Japón, mil novecientos noventa y seis. El primer Pokémon está acabado. No cabe *ni una letra más*.",
+   "tono": ""
+  },
+  {
+   "v": "J",
+   "f": "Que nadie toque *nada*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "N",
+   "f": "Pero al borrar las pruebas queda un huequito. *Trescientos* bytes.",
+   "tono": "[mysterious]"
+  },
+  {
+   "v": "H",
+   "f": "Justo. *Cabe uno*.",
+   "tono": "[mischievous]"
+  },
+  {
+   "v": "N",
+   "f": "A dos semanas de acabarlo, lo cuelan. Es el número *ciento cincuenta y uno*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Nadie debía verlo. Pero hay un fallo… y a algunos niños *les aparece*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "L",
+   "f": "¡Mamá, tengo uno que *no existe*!",
+   "tono": "[excited]"
+  },
+  {
+   "v": "J",
+   "f": "¿Quién ha sido *el gracioso*?",
+   "tono": "[angry]"
+  },
+  {
+   "v": "N",
+   "f": "En vez de taparlo, sortean veinte en una revista. Se apuntan *setenta y ocho mil* personas.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "Y el juego que se vendía regular… *no paró de venderse*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}

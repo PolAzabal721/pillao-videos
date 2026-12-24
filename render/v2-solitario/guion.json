@@ -1,0 +1,80 @@
+{
+ "id": "v2-solitario",
+ "gancho": "EL SOLITARIO ERA UNA CLASE",
+ "juego": {
+  "titulo": "Solitario",
+  "cierre": "pillaojuegos.com"
+ },
+ "ritmo": {
+  "N": 1.22,
+  "H": 1.1,
+  "J": 1.08,
+  "L": 1.1,
+  "A": 1.08
+ },
+ "voces": {
+  "A": "eEyWolF7iBpMA65GbtAm"
+ },
+ "aire": 0.2,
+ "pausas": {
+  "7": 0.2
+ },
+ "cola": 1.4,
+ "frases": [
+  {
+   "v": "N",
+   "f": "El Solitario del ordenador no era un juego. Era *una clase*.",
+   "tono": "[intrigued]"
+  },
+  {
+   "v": "N",
+   "f": "Mil novecientos noventa. Casi nadie ha tocado nunca *un ratón*.",
+   "tono": ""
+  },
+  {
+   "v": "A",
+   "f": "¿Y esto? ¿Se *habla* por aquí?",
+   "tono": "[confused]"
+  },
+  {
+   "v": "N",
+   "f": "Hay que enseñar a medio planeta a pinchar, arrastrar *y soltar*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "Hacemos un manual. De *trescientas páginas*.",
+   "tono": "[serious]"
+  },
+  {
+   "v": "H",
+   "f": "¿Y el juego de cartas… *del becario*?",
+   "tono": "[amused]"
+  },
+  {
+   "v": "N",
+   "f": "Coges la carta. La arrastras. La sueltas. Y ya sabes usar *un ratón*.",
+   "tono": "[excited]"
+  },
+  {
+   "v": "N",
+   "f": "El becario lo hizo un verano, porque se aburría. ¿Y sabes cuánto cobró? *Nada*.",
+   "tono": "[amused]"
+  },
+  {
+   "v": "J",
+   "f": "¿Usted no estaba *trabajando*?",
+   "tono": "[suspicious]"
+  },
+  {
+   "v": "A",
+   "f": "¡Estoy *estudiando*!",
+   "tono": "[proud]"
+  },
+  {
+   "v": "N",
+   "f": "Más de treinta años después, sigue ahí. Y tú… *aprobaste*.",
+   "tono": "[cheerful]"
+  }
+ ]
+}
