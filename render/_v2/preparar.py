@@ -147,9 +147,10 @@ for y in range(-1, 9):
 im.save(T + "/papel.png")
 import urllib.request
 por = P + "/portada0.jpg"
-if G["juego"].get("img") and not os.path.exists(por):
-    try:
-        r = urllib.request.Request(G["juego"].get("img", ""), headers={"User-Agent": "Mozilla/5.0"}); open(por, "wb").write(urllib.request.urlopen(r, timeout=30).read())
-    except Exception as e: print("portada:", e)
+if G["juego"].get("img") and not (os.path.exists(por) and os.path.getsize(por) > 1000):   # tres intentos; nunca deja un archivo vacío
+    for _i in range(3):
+        try:
+            _d = urllib.request.urlopen(urllib.request.Request(G["juego"]["img"], headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read(); open(por, "wb").write(_d); break
+        except Exception as e: print("portada:", e); os.path.exists(por) and os.path.getsize(por) == 0 and os.remove(por); __import__("time").sleep(3 * (_i < 2))
 print("texturas", len(os.listdir(T)))
 if os.path.exists(P + "/texturas.py"): exec(open(P + "/texturas.py", encoding="utf8").read())   # texturas propias del vídeo
