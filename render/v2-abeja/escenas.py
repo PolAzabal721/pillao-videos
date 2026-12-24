@@ -36,7 +36,7 @@ for q in (a1, a2): q.poses = [(-9, "sentado", 0), (TIE, "sent_arriba", .15)]; q.
 a1.giros = [(-9, 62, 0), (PRE, 24, .3), (TIE, 40, .2)]; a2.giros = [(-9, -62, 0), (TIE, -40, .2)]; a3.poses = [(-9, "sentado", 0), (TIE, "sent_arriba", .15)]; a3.emos = [(-9, "serio", 0), (TIE, "susto", .1)]
 def actC(t):
     h = t < Z[1]; b = Z[2] <= t < Z[3]; vu = max(0, t - DIS) if b else max(0, t - CAR) if h else 0; av = (t if not vu else (DIS if b else CAR)) * 7; fC(-av, -99 if h else -1.5); cv(av * 60); tb = (cl((t - TIE) / .3) if b and not vu else 0) + (.7 if h and not vu else 0); [q.pon(t) for q in (a1, a2, a3)]
-    z = 26 * vu * vu + 3 * vu if vu else .05 * abs(math.sin(t * 13)) + .16 * tb * abs(math.sin(t * 41)); cv.v.location = (0, 0, z); cv.v.rotation_euler = (R(-34 * out(vu / .4) + 2.5 * tb * math.sin(t * 47)), R(3 * tb * math.sin(t * 39) + 60 * vu * vu), R(1.5 * math.sin(t * 2) + 40 * vu)); cab(t, 1.5 if vu else 1)
+    z = min(26, 20 * vu * vu + 3 * vu) if vu else .05 * abs(math.sin(t * 13)) + .16 * tb * abs(math.sin(t * 41)); cv.v.location = (0, 0, z); cv.v.rotation_euler = (R(-34 * out(vu / .4) + 2.5 * tb * math.sin(t * 47)), R(3 * tb * math.sin(t * 39) + 60 * vu * vu), R(1.5 * math.sin(t * 2) + 40 * vu)); cab(t, 1.5 if vu else 1)
     if PRE <= t < Z[2]: a3.raiz.location.z = -60
     hC(t, (DIS if b else CAR) + .02, (0, -1, .3), 2.8, .8) if (b or h) else hC(t, -99, (0, 0, 0))
     gro(t, (.55 + .15 * math.sin(t * 2), -8.9, 3.3 + .1 * math.sin(t * 3)), 8 * math.sin(t * 2)) if h else gro(t, (0, 0, -60))
@@ -99,7 +99,7 @@ DECORADOS["F"] = (F_, actF, ("#dfe8ff", .46)); luz("AREA", (-7, -8, 11), 1500, "
 
 PLANOS = [
  (0, CAR, "C", cam((2.6, -15.4, 4.4), (1.8, -14.0, 4.2), (.1, -6, 3.5), (.1, -6, 3.6), 31, 33, 4)),
- (CAR, Z[1], "C", lambda u, t: cam((2.0, -14.8, 2.4), (1.6, -15.2, 2.0), (0, -1, 3.4 + 16 * max(0, t - CAR - .1) ** 1.3), (0, -1, 3.6 + 16 * max(0, t - CAR - .1) ** 1.3), 26, 25, 5)(u, t)),
+ (CAR, Z[1], "C", lambda u, t: cam((2.0, -14.8, 2.4), (1.6, -15.2, 2.0), (0, -1, 3.4 + min(12, 14 * max(0, t - CAR - .1) ** 1.3)), (0, -1, 3.6 + min(12, 14 * max(0, t - CAR - .1) ** 1.3)), 26, 25, 5)(u, t)),
  (Z[1], PRE, "C", cam((-7.8, -9.5, 4.6), (-6.4, -9.0, 4.2), (0, -1.6, 2.4), (0, -1.4, 2.5), 28, 30, 4)),
  (PRE, Z[2], "C", cam((.5, -4.6, 4.6), (.1, -3.9, 4.4), (-.25, .8, 3.1), (-.35, .8, 3.15), 30, 32, 2.6)),
  (Z[2], DIS + .3, "C", lambda u, t: cam((5.2, -10.0, 3.0), (4.4, -9.4, 2.8), (0, -1.6, 2.6 + 26 * max(0, t - DIS)), (0, -1.6, 2.6 + 26 * max(0, t - DIS)), 28, 29, 4)(u, t)),
