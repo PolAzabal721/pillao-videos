@@ -11,7 +11,7 @@ def servidor(p, pos, s=1.0, cara=True):   # torre de servidor con ojos y maletit
 
 # ================= A. El juramento… y la manta =================
 A_ = vac((0, 0, 0)); cuarto(A_, 14, 11, 17, matimg("suelo_osc", .4, 0, False, (2, 2)), mat("#3a4a8a", .8), zoc="#ffd23f"); tres(A_, e=(520, 380, 320), c=("#ffe0b0", "#a8b8ff", "#ffb0c0")); [caja((3.2, .2, 9), (x, 5.2, 7), tela("#b0283c", .9, 6), A_, .1) for x in (-4.6, 4.6)]; sj = letrero(A_, "x_juro", 3.6, 1.44, "#ffd23f"); sp = letrero(A_, "x_pilla", 3.8, 1.44, "#ffffff"); po = ((-2.5, .9), (-1.3, -.1), (0, -.7), (1.3, -.1), (2.5, .9)); aj = [Pj(k, A_, (x, y, 0), -x * 6, .9) for k, (x, y) in zip(GE, po)]; man = [mando(q.tr, (0, -.98, .52), (-24, 0, 0), c, .92) for q, c in zip(aj, ("#f2f3f7", "#2b2d3a", "#ff7a3c", "#4fc3ff", "#ffd23f"))]; flA = luz("AREA", (0, -7, 6), 0, "#ffffff", 5, A_, (0, 0, 2)); mt = vac((0, 0, 0), A_); mm = tela("#7a5ae0", .9, 8); mtp = [(bola(1.5, (x, y, 1.7), mm, mt, (1.0, .95, 1.25))) for x, y in po]; caja((7.4, 3.6, 1.4), (0, .3, .7), mm, mt, .5); lm = [luz("POINT", (x, y - 1.3, 2.2), 70, "#7fd0ff", .4, A_) for x, y in po[1:4]]
-for i, q in enumerate(aj): q.poses = [(-9, "mano_i" if False else "saluda", 0), (PIL - .02, "mando", 0), (PIL + .45 + .05 * i, "manos_arriba" if i % 2 else "mando", .15)]; q.emos = [(-9, "serio", 0), (PIL - .02, "feliz", 0), (PIL + .4, "susto", .08)]; q.mira = [(-9, (0, .2), 0), (PIL - .02, (0, -.5), 0), (PIL + .42, (0, 0), .06)]
+for i, q in enumerate(aj): q.poses = [(-9, "mano_i" if False else "saluda", 0), (PIL - .02, "mando", 0), (PIL + .45 + .05 * i, "manos_arriba" if i % 2 else "mando", .15)]; q.emos = [(-9, "serio", 0), (PIL - .02, "feliz", 0), (PIL + .4, "susto", .08)]; q.salta = [(.12 + .1 * (i % 3), .45, .32), (.85 + .06 * i, .35, .3)]; q.mira = [(-9, (0, .2), 0), (PIL - .02, (0, -.5), 0), (PIL + .42, (0, 0), .06)]
 TAP = kw(0, "jugar", .22)
 def actA(t):
     [q.pon(t) for q in aj]; [setattr(o.v if hasattr(o, "v") else o, "hide_viewport", False) for o in ()]; k = t - PIL; b = TAP <= t < PIL + .02
@@ -110,7 +110,8 @@ def actH(t):
 DECORADOS["H"] = (H_, actH, ("#dfe8ff", .44)); luz("AREA", (-7, -8, 10), 1250, "#fff0d2", 6, H_, (0, 1, 2)); luz("AREA", (8, -6, 7), 520, "#bcd4ff", 5, H_, (0, 1, 2)); luz("AREA", (0, 11, 12), 900, "#fff4e0", 6, H_, (0, 1, 2))
 
 PLANOS = [
- (0, TAP, "A", cam((1.0, -7.8, 3.4), (.3, -7.0, 3.3), (0, .4, 3.5), (0, .4, 3.5), 28, 30, 4)),
+ (0, .75, "A", cam((.9, -4.6, 2.2), (.6, -4.0, 2.3), (0, -.6, 3.0), (0, -.6, 3.1), 26, 28, 3)),
+ (.75, TAP, "A", cam((-.8, -7.8, 3.2), (-.3, -7.2, 3.2), (0, .4, 3.6), (0, .4, 3.6), 28, 29, 4)),
  (TAP, Z[1], "A", cam((-.8, -8.2, 3.6), (0, -7.4, 3.5), (0, .4, 3.4), (0, .4, 3.6), 28, 29, 4)),
  (Z[1], SIN, "B", cam((1.6, -7.4, 3.0), (.7, -6.8, 3.0), (0, 2, 3.7), (0, 2, 3.7), 28, 30, 4)),
  (SIN, Z[2], "B", cam((-1.2, -8.6, 3.0), (-.5, -9.4, 3.2), (0, 1.4, 3.6), (0, 1.4, 3.8), 28, 28, 4)),
