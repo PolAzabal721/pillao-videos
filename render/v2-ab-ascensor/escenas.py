@@ -18,10 +18,11 @@ aH.poses = [(-9, "movil", 0), (BOT - .1, "manos_arriba", .18), (Z[1], "pie", .2)
 aH.mira = [(-9, (.1, -.5), 0), (BOT - .1, (.9, .1), .15), (Z[2], (.8, .5), .2), (Z[6], (0, .1), 0), (Z[8], (-.7, 0), .2), (Z[8] + .8, (.7, 0), .2), (TB, (0, 0), 0), (TB + 1.4, (0, .1), .2)]; aH.giros = [(-9, 0, 0), (Z[1] - .1, 180, .25), (Z[2], 0, 0), (TB, 180, 0), (TB + 1.2, 0, .3), (TQ, 0, 0)]; aH.sitio = [(-9, (-.35, .3, 0), 0), (BOT - .02, (-1.3, .2, 0), 0), (Z[1], (.83, .82, 0), 0), (Z[2], (-.2, .2, 0), 0), (Z[6], (0, 0, 0), 0), (TB, (.83, .82, 0), 0), (TB + 1.2, (0, .3, 0), .3)]; aH.tiembla = [(DIS[1][1], Z[3], 1), (Z[6], Z[7], 1)]; duda(aH)
 def actA(t):
     aH.pon(t); n = next(k for k, a in reversed(DIS) if t >= a) if t < Z[6] else "x_d9"; elige(dA, n); pz = .5 + .5 * math.sin(t * 7); l9.data.energy = 5 + 14 * pz if t < PUL else 26; b9.location.y = -.08 + (.05 if PUL <= t < PUL + .3 else 0)
-    ap = 1 if t < Z[8] else 1 - .72 * su((t - Z[8] - .1) / 1.9) if t < TB else 1 - su((t - TB - .9) / .8) if t < TQ else .62 + .1 * math.sin((t - TQ) * 1.6); vis = t >= Z[8]
+    ap = 1 if t < Z[8] else 1 - .72 * su((t - Z[8] - .1) / 1.9) if t < TB else 1 - su((t - TB - .7) / 2.1) if t < TQ else .62 + .1 * math.sin((t - TQ) * 1.6); vis = t >= Z[8]
     for s_, o in zip((-1, 1), pu): o.location = (s_ * (1.2 + 2.35 * ap), -2.5, 3.3) if vis else (0, 0, -60)
     fl = 1 if not (DIS[1][1] < t < Z[3]) else (.35 if math.sin(t * 43) + math.sin(t * 29) > 1.0 else 1); lA.data.energy = 260 * fl; [setattr(l.data, "energy", e * (.45 + .55 * fl) * (.7 if t >= Z[6] else 1)) for l, e in zip(fr_, (210, 130))]
     mv[0].location.z = 7.4 - ((t * 2.2) % 1) * 8 if DIS[1][1] < t < Z[3] - .3 else -60; abA(t, TQ, TQ + .16, 1e9, (-1.35, 1.6, 5.0), (1.35, 1.6, 5.0), TQ + .8)
+for _o in mv: _o.visible_camera = _o.visible_glossy = False   # solo ilumina al pasar: que no se vea por delante de la cara
 DECORADOS["A"] = (A_, actA, ("#8f9ad8", .22))
 
 # ================= R. El rellano, cuarenta años después =================

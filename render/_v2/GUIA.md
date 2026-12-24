@@ -94,3 +94,20 @@ publicación `v2-piloto`). Todo vídeo nuevo se hace igual que ese. El estilo an
 - **Contraplano** (cámara mirando hacia −Y): hace falta pared trasera y luz propia que solo existan en ese plano (ver `rw` y `lr` en v2-portal).
 - Letreros: que quepan enteros en el encuadre; la franja de arriba del primer plano, libre para el gancho.
 - Carpeta nueva: `git sparse-checkout add render/v2-X` antes de `git pull`, o no aparece lo que graba el flujo de voces.
+
+## «¿A o B?» (24-dic, visto bueno de Pol al prototipo)
+- Vídeos `render/v2-ab-*` (gato, ascensor, espejo, nave, boton, papa, millon, consola, genio, examen). Máximo 40 s: comprobar la duración que imprime `preparar.py`.
+- `guion.json`: `"opciones": {"a": "…", "b": "…"}`; una frase empieza por `*A*:`, la siguiente por `*B*:` y la última es la pregunta. `capa.py` pone solo las tarjetas y la caja de comentario. `"semitonos"` cambia el tono de una voz y `"filtro"` la pasa por radio.
+- `piezas_ab.py` (después de `decorados.py` y `sets.py`): TA/TB/TQ (A, B y pregunta), `letrasAB`, `duda`, `puerta`, `sofa`, `tele`, `mando`, `fajo`, `billete`, `maletin`, `boton`, `Gato`, `casco`/`traje`, `mundo`, `vapor`, `cuadro`, `vaho`, `pared_hueco`, `corazon`, `coche`…
+- `sonido_ab.py`: desde `sonido.py`, `exec(open(A + "/sonido_ab.py").read())`. Da `kw`, `Z`, `cortes()` y `FINAL`.
+- `consola` y `papa` usan fotos fijas hechas con el propio motor (`c0.jpg`…, `foto.jpg`): si cambia el escenario, hay que repetirlas (entorno `FOTO=1`).
+
+## Motor mejorado (24-dic)
+- Unas 5 veces más rápido por fotograma. Personajes con párpados de verdad, colorete, tela en la ropa, inercia de brazos, cabeza y pelo, y peso al moverse. Emociones y posturas nuevas en `EMO` y `POSE` (`super`, `apenado`, `flota`, `sent_mando`…).
+- `planos` como lista de fotogramas saca uno por plano (`EN=.6`). `SOLO=n,n` en `capa.py` guarda fotogramas sueltos con subtítulos.
+- Antes del render final, SIEMPRE un borrador en movimiento (1 de cada 3 fotogramas, `RES=17 MUESTRAS=2`): caza lo que no se ve en las fotos (franja blanca del ascensor, gota gigante delante de la cámara, carteles que se quedan de más).
+- La postura `triste` agacha tanto la cabeza que tapa la cara: en primeros planos usar `apenado`.
+
+## Muñeco de palo con física (24-dic, PRUEBA, pendiente del visto bueno de Pol)
+- `_v2/palo/`: `fisica.c` (partículas, músculos, choques), `cuerpo.py` (esqueleto y posturas; `Mundo.avanza`) y `palo.py` (dibujo: tubos que se doblan con fuelles, cara, manos con dedos, bufanda, pelotas).
+- `v2-palo-prueba/simula.py` calcula el movimiento y guarda `sim.npz` (120 pasos por segundo; hace falta `gcc`). El render solo lee `sim.npz`. Con `PRUEBA=1 VG=(…) VB=…` prueba otras caídas.

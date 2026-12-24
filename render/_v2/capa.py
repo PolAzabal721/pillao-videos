@@ -74,6 +74,7 @@ def precio(d, t):
     if OP: return opciones(d, t)
     u = t - TP
     if u < 0: return
+    if J.get("nada"): return   # "juego": {"nada": 1} = sin cierre
     if J.get("cierre"):   # final de marca, sin precio: solo la web
         k = back((u - .5) / .4)
         if u > .5: s = J["cierre"]; w = d.textlength(s, font=fn(92)) / 2 + 48; d.rounded_rectangle([cx0 - w * k, 1600 - 78 * k, cx0 + w * k, 1600 + 78 * k], 44, fill=(255, 214, 64), outline=K, width=9); k > .8 and d.text((cx0, 1596), s, font=fn(92), anchor="mm", fill=(24, 16, 30))

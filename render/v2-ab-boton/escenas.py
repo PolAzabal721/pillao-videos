@@ -20,7 +20,7 @@ sal = [billete(S_) for _ in range(10)]
 sB.poses = [(-9, "pie", 0), (GAN - .3, "pulsa", .18), (GAN + .35, "manos_arriba", .2), (OLV + .1, "explica", .3), (PU1 - .3, "pulsa", .18), (PU1 + .4, "pie", .3), (NOS + .1, "explica", .2), (Z[2], "saluda", .2), (Z[2] + .8, "cruza", .3), (Z[3], "pulsa", .15), (Z[4], "triunfo", 0), (Z[4] + 1.2, "pie", .3), (Z[6], "explica", .2), (Z[7], "ofrece", 0), (TA, "manos_arriba", 0), (TA + .65, "pulsa", .16), (TQ, "explica", 0)]
 sB.emos = [(-9, "pillo", 0), (GAN + .1, "feliz", .1), (OLV + .1, "nervio", .2), (PU1, "feliz", .1), (NOS + .1, "nervio", .15), (Z[2], "pillo", .1), (Z[3], "feliz", 0), (TRE, "fijo", .2), (Z[4], "feliz", 0), (Z[4] + 1.2, "normal", .2), (Z[6], "nervio", .1), (Z[7], "susto", 0), (TA, "nervio", 0), (TQ, "nervio", 0)]
 sB.mira = [(-9, (0, -.7), 0), (GAN + .3, (0, .4), .15), (OLV + .1, (-.5, .5), .2), (PU1 - .3, (0, -.7), .15), (NOS + .1, (.7, .6), .2), (Z[2], (0, 0), .1), (Z[3], (0, -.6), 0), (Z[4], (0, .3), 0), (Z[4] + 1.2, (.9, 0), .2), (Z[6], (.9, 0), 0), (Z[7], (0, -.5), 0), (TA, (0, -.6), 0)]; sB.salta = [(TRE + .2 + k * .5, .3, .3) for k in range(1)] + [(Z[4] + .1, .5, .4), (Z[4] + .65, .5, .4)]; sB.giros = [(-9, 0, 0), (Z[4] + 1.2, 26, .3), (Z[7], 0, 0), (TQ, 0, 0)]; duda(sB)
-ENT = kw(4, "entra", -.35); sC.sitio = [(-9, (6.2, .8, 0), 0), (ENT, (2.0, .2, 0), 1.0)]; sC.anda = [(ENT, ENT + .95, 5)]; sC.giros = [(-9, -80, 0), (ENT + .9, -30, .3)]; sC.poses = [(-9, "pie", 0), (Z[5], "ofrece", .3), (Z[6] + 1.0, "susurra", .3), (Z[6] + 1.7, "triste", .5)]; sC.emos = [(-9, "feliz", 0), (Z[6] + .55, "susto", .1), (Z[6] + 1.3, "pena", .4)]; sC.mira = [(-9, (-.3, 0), 0), (Z[6] + 1.7, (0, -.6), .5)]
+ENT = kw(4, "entra", -.35); sC.sitio = [(-9, (6.2, .8, 0), 0), (ENT, (2.0, .2, 0), 1.0)]; sC.anda = [(ENT, ENT + .95, 5)]; sC.giros = [(-9, -80, 0), (ENT + .9, -30, .3)]; sC.poses = [(-9, "pie", 0), (Z[5], "ofrece", .3), (Z[6] + 1.0, "susurra", .3), (Z[6] + 1.7, "apenado", .5)]; sC.emos = [(-9, "feliz", 0), (Z[6] + .55, "susto", .1), (Z[6] + 1.3, "pena", .4)]; sC.mira = [(-9, (-.3, 0), 0), (Z[6] + 1.7, (0, -.6), .5)]
 def actS(t):
     POSE["pulsa"]["bd"] = (96 - 22 * pulsado(t), -4, 6); bo.lz.data.energy = 6 + 16 * pulsado(t)
     sB.pon(t); sC.pon(t); bo(pulsado(t)); bo.lz.data.energy = 6 + 16 * pulsado(t); fin = t >= Z[4]; bi(t, CIEN - .2 <= t < Z[5] or TA + .9 <= t < TB); nm = 0 if t < DIEZ else 120 * su((t - DIEZ) / (Z[4] - DIEZ)); [setattr(m.location, "z", (m["h"] if m["k"] < nm else -60)) for m in mon]
@@ -30,7 +30,7 @@ def actS(t):
         q = max([p for p in PULS if p <= t] or [-9]); k = t - q - .03 * i
         if 0 < k < .9: a = (i % 5) * .5 + .9; a = a if i % 2 else -a; o.location = (.34 + a * (.55 + k * 1.3), -.9 + .5 * k, 2.0 + (6.5 + i % 3) * k - 9 * k * k); o.rotation_euler = (t * 9 + i, t * 7, i)
         else: o.location.z = -60
-    pop(m1, t, GAN + .08, OLV - .05, (0, .9, 5.3), 1.0, -5, True) if t < Z[1] else pop(m1, t, PU1 + .1, NOS, (0, .9, 5.3), 1.0, 4, True); pop(nota, t, Z[7] + .35, TA, (0, -1.9, 3.0), .9, -3)
+    pop(m1, t, GAN + .08, OLV - .05, (0, .9, 5.3), 1.0, -5, True) if t < Z[1] else pop(m1, t, PU1 + .1, NOS - .1, (0, .9, 5.3), 1.0, 4, True); pop(nota, t, Z[7] + .35, TA, (0, -1.9, 3.0), .9, -3)
     abS(t, TQ, TQ + .16, 1e9, (-2.05, 2.0, 5.25), (2.05, 2.0, 5.25), TQ + .8); [setattr(q.raiz.location, "z", q.raiz.location.z - (60 if (t < ENT or t >= Z[7]) else 0)) for q in (sC,)]
 DECORADOS["S"] = (S_, actS, ("#ffd9c0", .34))
 
