@@ -202,3 +202,8 @@ def mfant(col="#8fd8ff", a=.32, em=1.1):   # material de fantasma: se ve a trav√
 def hazfant(v, m, menos=()):   # vuelve fantasma todo lo que cuelga de v (menos los materiales cuyo nombre empiece por‚Ä¶)
     for o in hijos(v):
         if o.type == "MESH" and not any((o.data.materials and o.data.materials[0] and o.data.materials[0].name.startswith(q)) for q in menos): o.data = o.data.copy(); o.data.materials.clear(); o.data.materials.append(m)
+CHA = ("#e23b45", "#3a8ae8", "#ffd23f", "#4fc47a", "#f4f6fa", "#ff8a3a")
+def chapa(p, col="#e23b45", s=1.0, pos=(0, 0, 0), rot=(0, 0, 0)):   # chapa de botella, cara a +Z
+    v = vac(pos, p, rot); v.scale = (s,) * 3; cil(.3, .11, (0, 0, 0), mat(col, .25, .5), v, r2=.25, v=22, bev=.02); [caja((.05, .07, .1), (.3 * math.cos(k * .3307), .3 * math.sin(k * .3307), -.02), mat(col, .25, .5), v, .012, (0, 0, k * 18.95), seg=1) for k in range(19)]; cil(.17, .02, (0, 0, .06), mat("#ffffff" if col != "#f4f6fa" else "#e23b45", .4), v, v=18, bev=.004); return v
+def chapita(p, col): return cil(.17, .07, (0, 0, -60), mat(col, .3, .5), p, r2=.14, v=12, bev=.01)   # barata, para montones
+def botella(p, pos=(0, 0, 0), s=1.0, col="#c8503a", liq=True, tapon=True): v = vac(pos, p); v.scale = (s,) * 3; cil(.24, .7, (0, 0, .35), mat(col, .08, .1), v, bev=.06); cil(.24, .26, (0, 0, .82), mat(col, .08, .1), v, r2=.1); cil(.09, .3, (0, 0, 1.08), mat(col, .08, .1), v); caja((.02, .02, .02), (0, 0, .2), mat("#ffffff"), v, 0, seg=1); cil(.245, .26, (0, 0, .4), mat("#fff4e0", .5), v, bev=.01); tapon and cil(.12, .07, (0, 0, 1.25), mat("#ffd23f", .25, .5), v, r2=.1, v=16, bev=.01); return v
