@@ -1,6 +1,6 @@
 name: "Bloques v2: render"
 # Renderiza por trozos (máquinas de GitHub, gratis) y monta los vídeos de render/_v2/cola.json: {"proyectos": ["v2-hl2"], "res": 100, "muestras": 16, "publicacion": "v2-lote1"}.
-# Se lanza al cambiar ese archivo en la rama bloques-v2. Hasta 16 vídeos por tanda. Solo puede esperar UNA tanda: si se sube otra, sustituye a la que espera (no a la que está en marcha).
+# Se lanza al cambiar ese archivo en la rama bloques-v2. Hasta 32 vídeos por tanda (256 trozos entre todos). Solo puede esperar UNA tanda: si se sube otra, sustituye a la que espera (no a la que está en marcha).
 on:
   push:
     branches: [bloques-v2]
@@ -36,14 +36,14 @@ jobs:
           python3 - >> "$GITHUB_OUTPUT" <<'PY'
           import json
           import re
-          r = json.load(open("render/_v2/cola.json")); ps = r["proyectos"]; assert all(re.fullmatch(r"v2-[a-z0-9-]+", p) for p in ps) and len(ps) <= 16   # 16 trozos x 16 = 256, el tope de GitHub
-          k = 20 if len(ps) == 1 else 16; tr = []
+          r = json.load(open("render/_v2/cola.json")); ps = r["proyectos"]; assert all(re.fullmatch(r"v2-[a-z0-9-]+", p) for p in ps) and len(ps) <= 32   # 256 trozos en total, el tope de GitHub
+          k = 20 if len(ps) == 1 else min(16, 256 // len(ps)); tr = []
           for p in ps:
               n = json.load(open(f"render/{p}/plan.json"))["frames"]; q = -(-n // k); tr += [{"p": p, "t": f"{a}-{min(n, a + q - 1)}"} for a in range(1, n + 1, q)]
           print("trozos=" + json.dumps(tr)); print("proyectos=" + json.dumps(ps)); print("res=" + str(int(r["res"]))); print("mue=" + str(int(r["muestras"]))); assert re.fullmatch(r"[a-z0-9-]+", r["publicacion"]); print("pub=" + r["publicacion"])
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with: { name: prep, path: "render/v2-*/plan.json\nrender/v2-*/tex\nrender/v2-*/portada0.jpg", retention-days: 2 }
+        with: { name: prep, path: "render/v2-*/plan.json\nrender/v2-*/tex\nrender/v2-*/portada0.jpg", retention-days: 6 }
   render:
     needs: plan
     runs-on: ubuntu-latest
@@ -65,7 +65,7 @@ jobs:
           a=${T%-*}; b=${T#*-}; test "$(ls fot/*.jpg | wc -l)" -eq $((b - a + 1))
         env: { RES: "${{ needs.plan.outputs.res }}", MUESTRAS: "${{ needs.plan.outputs.mue }}", T: "${{ matrix.t.t }}", P: "${{ matrix.t.p }}" }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with: { name: "fot-${{ matrix.t.p }}-${{ matrix.t.t }}", path: fot/, retention-days: 2 }
+        with: { name: "fot-${{ matrix.t.p }}-${{ matrix.t.t }}", path: fot/, retention-days: 6 }
       # Cada vídeo se monta en cuanto acaba su último trozo, sin esperar al resto de la tanda. El trabajo «montar» del final solo repasa los que falten.
       - id: fin
         continue-on-error: true
