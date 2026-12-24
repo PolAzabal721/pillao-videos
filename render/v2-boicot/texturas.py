@@ -1,0 +1,16 @@
+OSC, A1, BL, RO, VE = (22, 24, 40), (255, 210, 63), (255, 255, 255), (214, 40, 54), (60, 176, 96)
+def grad(n, cs, w=1200, h=1600, extra=None):
+    y = np.linspace(0, 1, h); im = np.stack([np.interp(y, [c[0] for c in cs], [c[1][k] for c in cs]) for k in range(3)], 1)[:, None, :].repeat(w, 1); im = Image.fromarray(im.astype(np.uint8)); d = ImageDraw.Draw(im); extra and extra(d); im.save(f"{T}/{n}.png")
+rq = random.Random(4)
+grad("x_dia", [(0, (70, 140, 230)), (.6, (168, 212, 248)), (1, (255, 238, 206))]); grad("x_noche", [(0, (10, 14, 46)), (.6, (36, 40, 96)), (1, (80, 66, 126))], extra=lambda d: [d.ellipse([x, y, x + 5, y + 5], fill=BL) for x, y in ((rq.random() * 1200, rq.random() * 900) for _ in range(160))]); grad("x_selva", [(0, (120, 170, 150)), (.6, (190, 214, 160)), (1, (240, 230, 180))])
+cartel("p_no", 700, 460, BL, ["NO LO", "COMPRO"], RO, 150); cartel("p_boi", 700, 460, A1, ["BOICOT"], OSC, 180); cartel("p_nunca", 700, 460, RO, ["¡NUNCA!"], BL, 170); cartel("p_ser", 700, 460, (60, 100, 220), ["SERVIDORES", "YA"], BL, 116)
+cartel("x_juro", 900, 360, OSC, ["LO JURO"], A1, 200); cartel("x_pilla", 1000, 380, RO, ["¡PILLADOS!"], BL, 190); cartel("x_2009", 700, 300, BL, ["2009"], OSC, 230); cartel("x_silencio", 900, 330, (40, 46, 84), ["…"], BL, 260); cartel("x_estreno", 1000, 340, A1, ["HOY: ESTRENO"], OSC, 140); cartel("x_jug", 1100, 300, (30, 40, 80), ["¿A QUÉ JUEGAN?"], A1, 128); cartel("x_sinserv", 1100, 330, RO, ["SIN SERVIDORES"], BL, 126)
+for n in (1000, 5000, 20000): cartel(f"x_m{n}", 1000, 400, (30, 40, 80), [f"{n:,}".replace(",", ".")], A1, 250)
+def lista(n, w=900, h=1300, filas=11, foto=False):
+    im, d = lienzo(w, h, (28, 34, 58)); d.rectangle([0, 0, w, 120], fill=(60, 74, 124)); centro(d, w / 2, 60, "GRUPO: BOICOT", 74, BL); r = random.Random(8)
+    for k in range(filas):
+        y = 150 + k * 104; d.rounded_rectangle([24, y, w - 24, y + 90], 14, fill=(40, 48, 80)); d.rounded_rectangle([40, y + 10, 110, y + 80], 10, fill=r.choice(((232, 90, 80), (90, 160, 240), (255, 200, 80), (120, 200, 120), (180, 110, 230)))); [d.ellipse([a, y + 32, a + 10, y + 46], fill=OSC) for a in (60, 82)]; d.rounded_rectangle([130, y + 14, 130 + r.randint(140, 260), y + 38], 8, fill=(150, 164, 204)); d.text((130, y + 44), "Modern Warfare 2" if k != 6 else "Ausente", font=fn(38), fill=(150, 230, 110) if k != 6 else (130, 140, 170))
+    im.save(f"{T}/{n}.png")
+lista("x_lista"); lista("x_lista2", 900, 1300, 11)
+im, d = lienzo(1024, 1024, (120, 92, 150)); [d.rectangle([x * 256 + (128 if y % 2 else 0) + 4, y * 128 + 4, x * 256 + (128 if y % 2 else 0) + 252, y * 128 + 124], fill=(132, 104, 164)) for x in range(-1, 4) for y in range(8)]; im.save(T + "/x_pared.png"); ruido("x_acera", 1024, 1024, (150, 150, 164), (176, 176, 188), 60, 60, 3).save(T + "/x_acera.png"); ruido("x_hierba", 1024, 1024, (92, 128, 70), (130, 160, 84), 50, 50, 4).save(T + "/x_hierba.png")
+im, d = lienzo(960, 720, (150, 176, 120)); d.rectangle([0, 420, 960, 720], fill=(116, 104, 70)); [d.rectangle([x, 300, x + 130, 430], fill=(90, 90, 96)) for x in (80, 380, 700)]; d.line([(440, 360), (520, 360)], fill=BL, width=6); d.line([(480, 320), (480, 400)], fill=BL, width=6); d.rectangle([640, 520, 960, 640], fill=(50, 54, 48)); im.save(T + "/x_tiro.png")

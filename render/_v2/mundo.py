@@ -113,3 +113,19 @@ def esqueleto(g, s=1.0):   # montón de huesos con calavera, sentado en el suelo
     v = vac((0, 0, -60), g); v.scale = (s,) * 3; b, n = mat("#f4efdf", .5), mat("#1a1420", .8); caja((1.1, 1.0, .95), (0, 0, 1.45), b, v, .26); caja((.7, .7, .3), (0, -.08, .95), b, v, .1); [bola(.19, (x, -.46, 1.5), n, v, (1, .5, 1.1)) for x in (-.25, .25)]; caja((.12, .1, .14), (0, -.5, 1.22), n, v, .03); [caja((.05, .06, .2), (x, -.44, .98), n, v, .01) for x in (-.16, 0, .16)]; [caja((.95 - .1 * k, .5, .11), (0, .1, .72 - .2 * k), b, v, .05) for k in range(3)]; cil(.08, .8, (0, .25, .45), b, v)
     for x, r_ in ((-.8, 24), (.8, -30)): c = vac((x, -.3, .12), v, (90, 0, r_)); cil(.08, 1.0, (0, 0, 0), b, c); [bola(.13, (a, 0, z), b, c) for z in (-.5, .5) for a in (-.07, .07)]
     return v
+class Gusano:   # gusano inventado: anillos blandos, ojos grandes y boca. pon(t, pos, giro, alza)
+    def __init__(s, g, col="#ff9ab0", esc=1.0, vend=None):
+        s.v = vac((0, 0, -60), g); s.v.scale = (esc,) * 3; m, m2 = mat(col, .45), mat("#ffd8e0", .5); s.an = [bola(.42 - .03 * k, (0, 0, 0), m, s.v, (1, 1, .9)) for k in range(5)]; s.cab = vac((0, 0, 0), s.v); bola(.5, (0, 0, 0), m, s.cab); bola(.3, (0, -.3, -.12), m2, s.cab, (1.1, .7, .7)); s.o = ojos(s.cab, 1.0, "#7a3b4a", 0); s.o.v.location = (0, -.4, .2); s.bo = {n: plano(.46, .46, (0, -.54, -.12), matimg("boca_" + n, .6, 0, True), s.cab) for n in ("cerrada", "risa", "a3", "o")}
+        if vend: cil(.52, .2, (0, 0, .28), mat(vend, .5), s.cab); [caja((.12, .3, .34), (.46, .3, .2 - .1 * k), mat(vend, .5), s.cab, .04, (30, 30 * (k + 1), 0)) for k in range(2)]
+    def pon(s, t, pos, giro=0, alza=1.0, boca="cerrada", mx=0, my=0):
+        s.v.location = pos; s.v.rotation_euler = (0, 0, R(giro)); w = .07 * math.sin(t * 6)
+        for k, o in enumerate(s.an): u = k / 4; o.location = (.05 * math.sin(t * 6 + k), .95 * u ** 1.3, .38 + 1.0 * alza * (1 - u) ** 2 + .03 * math.sin(t * 7 + k))
+        s.cab.location = (w, -.12, 1.72 * alza + .38 * (1 - alza) + .04 * math.sin(t * 7)); s.cab.rotation_euler = (R(4 * math.sin(t * 3)), R(5 * math.sin(t * 4)), 0); s.o(t, mx, my, pos[0]); [setattr(o, "hide_render", n != boca) for n, o in s.bo.items()]
+def bazuca(p, pos=(0, 0, 0), rot=(0, 0, 0), s=1.0, col="#5a7a4a"): v = vac(pos, p, rot); v.scale = (s,) * 3; cil(.16, 1.8, (0, 0, 0), mat(col, .4, .2), v, (90, 0, 0)); cil(.24, .3, (0, -.95, 0), mat(col, .4, .2), v, (90, 0, 0), r2=.17); cil(.17, .3, (0, .95, 0), mat("#3a4a34", .4), v, (90, 0, 0), r2=.24); caja((.1, .16, .3), (0, -.2, -.24), mat("#2b2d3a", .4), v, .03); caja((.08, .3, .14), (.14, -.1, .16), mat("#2b2d3a", .4), v, .03); return v
+def cohete(g, s=1.0): v = vac((0, 0, -60), g); v.scale = (s,) * 3; cil(.17, .7, (0, 0, 0), mat("#e6eaf4", .3, .3), v, (90, 0, 0)); cil(.17, .34, (0, -.5, 0), mat("#e23b45", .3), v, (90, 0, 0), r2=.01); [caja((.04, .3, .3), (math.cos(a) * .2, .3, math.sin(a) * .2), mat("#e23b45", .4), v, .01, (0, -math.degrees(a) + 90, 0)) for a in (.8, 2.4, 3.9, 5.5)]; bola(.16, (0, .5, 0), mat("#ffb03f", .2, 0, 7), v, (1, 1.8, 1)); return v
+def boom(g, n=22, r=.3):   # explosión de bolas. f(t, t0, pos, tam)
+    c = [(bola(rn.uniform(.5, 1.3) * r, (0, 0, -60), mat(("#ffd23f", "#ff8a2f", "#ffffff", "#ff5a3a", "#6a6270")[k % 5], .5, 0, (5, 4, 6, 3, 0)[k % 5]), g), Vector((rn.gauss(0, 1), rn.gauss(0, 1), rn.gauss(0, 1) + .3)).normalized(), rn.uniform(.4, 1)) for k in range(n)]
+    def f(t, t0, pos, tam=2.0, dur=.6):
+        k = (t - t0) / dur
+        for o, d, v in c: q = out(k); o.location = tuple(Vector(pos) + d * v * tam * q) if 0 <= k < 1 else (0, 0, -60); o.scale = (max(.01, 1.7 * (1 - k)),) * 3
+    return f
