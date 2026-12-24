@@ -9,7 +9,7 @@ A_ = vac((0, 0, 0)); caja((40, 7, .5), (0, -1.6, -.25), mat("#8a8f9e", .5), A_, 
 aP.poses = [(-9, "saluda", 0), (.4, "pie", .15), (SUBE + .1, "manos_arriba", .12), (EXI + .2, "casco", .2)]; aP.emos = [(-9, "feliz", 0), (SUBE + .05, "susto", .08)]; aP.giros = [(-9, 160, 0), (EXI + .1, 20, .2)]; aB.poses = [(-9, "pie", 0), (SUBE + .2, "manos_arriba", .12)]; aB.emos = [(-9, "feliz", 0), (SUBE + .1, "susto", .08)]; aP.salta = aB.salta = [(SUBE + .12, .5, .35)]; aB.giros = [(-9, -160, 0), (EXI + .15, -20, .2)]
 def actA(t):
     aP.pon(t); aB.pon(t); u = out(t / LLA); x = -13 + 13 * u if t < LLA else 0; q = su((t - SUBE) / .3); k = max(0, t - EXI - .25); vA.pon(t, (x + (.6 * math.sin(t * 9) if t > SUBE + .3 and k == 0 else 0) + 9 * k * k, 4.2, -.95), 0, 1 if t < LLA or t > SUBE + .25 else 0, .75 - .75 * su((t - LLA) / .2) + 1.5 * q, 18); pop(sne, t, EXI, 1e9, (0, 0, 7.4), .95, -4, True)
-    for i, o in enumerate(chsA): v = (t * 3 + i * .618) % 1; o.location = (x - 2 + (i % 5) - 1.6 * v, 3.2, -.8 + 1.4 * v * (1 - v)) if .35 < t < LLA else (0, 0, -60)
+    for i, o in enumerate(chsA): v = (t * 3 + i * .618) % 1; o.location = (x + (-1.8, 1.8)[i % 2] - .4 * math.sin(i * 2.4) - 1.8 * v, 3.3 + .3 * math.sin(i), -.85 + (1.2 + .8 * math.sin(i * 1.7)) * v * (1 - v) * 2) if .35 < t < LLA else (0, 0, -60)
 DECORADOS["A"] = (A_, actA, ("#d0dcf0", .3))
 
 # ================= B. El yermo: nada con ruedas =================
@@ -91,7 +91,7 @@ def actK(t):
 DECORADOS["K"] = (K_, actK, ("#fff0d0", .42))
 
 PLANOS = [
- (0, LLA, "A", cam((-2.6, -2.2, .7), (-.6, -2.0, .9), (-3.0, 4, 1.6), (.4, 4, 1.7), 18, 18, 5)),
+ (0, LLA, "A", cam((-2.4, .5, .6), (-.4, .5, .7), (-2.6, 5, 2.0), (.3, 5, 2.0), 13, 13, 4)),
  (LLA, SUBE, "A", cam((1.0, -7.4, 3.2), (.4, -6.8, 3.0), (0, 2, 3.4), (0, 2, 3.3), 27, 28, 5)),
  (SUBE, Z[1], "A", cam((-.5, -8.4, 1.5), (-.1, -8.8, 1.8), (0, 2, 3.4), (0, 2, 3.7), 27, 27, 5)),
  (Z[1], TRE - .1, "B", cam((1.2, -8.2, 3.0), (.5, -7.6, 2.8), (0, 1, 2.9), (0, 1, 2.8), 28, 29, 5)),
