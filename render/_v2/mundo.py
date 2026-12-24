@@ -300,3 +300,19 @@ class Pompon:   # pájaro-pompón inventado: redondo, sin patas, con rizo y cara
         s.pk[0].rotation_euler = (R(-30 * b * 3), 0, 0); s.pk[1].rotation_euler = (R(30 * b * 3), 0, 0); s.pk[0].location.z = -.12 + b * .3; s.pk[1].location.z = -.2 - b * .3; [setattr(q, "rotation_euler", (0, R(x * 40 * abs(math.sin(t * 12 + fase)) * (bote > .5)), 0)) for q, x in zip(s.al, (-1, 1))]
 def casajuego(p, col, tam=(1.0, .28, 1.35), n=None):   # cajita de juego genérica
     v = vac((0, 0, -60), p); caja(tam, (0, 0, 0), mat(col, .4), v, .04); caja((tam[0] * .76, .02, tam[2] * .56), (0, -tam[1] / 2 - .005, .08), mat("#ffffff", .5), v, .01); n and letra(str(n), tam[2] * .4, mat("#22243a", .5), v, (0, -tam[1] / 2 - .03, .08), .04); return v
+def carta(p, n="A", palo="c", s=1.0, pos=(0, 0, 0), rot=(0, 0, 0), dorso="#3a5ad8"):   # carta de baraja (mira a −Y), 1,5 x 2,1. palo: c corazones, d diamantes, t tréboles, p picas
+    v = vac(pos, p, rot); v.scale = (s,) * 3; caja((1.5, .07, 2.1), (0, 0, 0), mat("#fbfaf4", .45), v, .03); caja((1.36, .02, 1.96), (0, .036, 0), mat(dorso, .5), v, .02); m = mat("#d8283a" if palo in "cd" else "#1c1c28", .4)
+    def sim(e, x, z, gi=0):
+        w = vac((x, -.045, z), v, (0, gi, 0)); w.scale = (e,) * 3
+        if palo == "c": [bola(.24, (a * .2, 0, .14), m, w, (1, .12, 1)) for a in (-1, 1)]; o = caja((.42, .05, .42), (0, 0, -.06), m, w, .03, (0, 45, 0)); o.scale = (1.02, 1, 1.02)
+        elif palo == "d": o = caja((.46, .05, .46), (0, 0, 0), m, w, .02, (0, 45, 0)); w.scale = (e * .85, e, e * 1.15)
+        elif palo == "t": [bola(.2, (.22 * a, 0, b), m, w, (1, .12, 1)) for a, b in ((-1, -.04), (1, -.04), (0, .26))]; caja((.1, .05, .4), (0, 0, -.24), m, w, .01)
+        else: [bola(.21, (a * .18, 0, -.08), m, w, (1, .12, 1)) for a in (-1, 1)]; caja((.38, .05, .38), (0, 0, .1), m, w, .02, (0, 45, 0)); caja((.09, .05, .34), (0, 0, -.28), m, w, .01)
+    sim(1.15, 0, 0); [(letra(n, .42, m, v, (sg * -.52, -.05, sg * .76), .03), sim(.34, sg * -.52, sg * .42, 0 if sg > 0 else 180)) for sg in (1,)]; q = letra(n, .42, m, v, (.52, -.05, -.76), .03); q.rotation_euler = (0, R(180), 0); return v
+def raton(p, pos=(0, 0, 0), s=1.0, col="#ece6d6", rot=(0, 0, 0)):   # ratón de ordenador de los 90, visto desde arriba (apoyado en z=0, cable hacia +Y)
+    v = vac(pos, p, rot); v.scale = (s,) * 3; caja((.62, 1.0, .36), (0, 0, .2), mat(col, .45), v, .14, seg=5); [caja((.27, .38, .06), (x * .15, .27, .38), mat("#d4cdbb", .45), v, .03) for x in (-1, 1)]; return v
+def flecha(p, s=1.0, col="#ffffff", pos=(0, 0, -60)):   # puntero de ordenador gigante, punta en el origen, mira a −Y
+    v = vac(pos, p); v.scale = (s,) * 3; F = [(0, 0), (0, -1.6), (.37, -1.26), (.63, -1.86), (.9, -1.74), (.64, -1.16), (1.14, -1.14)]; n = len(F)
+    for e, y0, y1, m in ((1.0, -.1, .1, mat(col, .35, 0, .25)), (1.12, -.06, .14, mat("#14141c", .5))): c = (.45, -1.0); P_ = [(c[0] + (x - c[0]) * e, c[1] + (z - c[1]) * e) for x, z in F]; me = bpy.data.meshes.new("fl"); me.from_pydata([(x, y, z) for y in (y0, y1) for x, z in P_], [], [(0, 1, 2), (0, 2, 5), (0, 5, 6), (2, 3, 4), (2, 4, 5), (n, n + 2, n + 1), (n, n + 5, n + 2), (n, n + 6, n + 5), (n + 2, n + 4, n + 3), (n + 2, n + 5, n + 4)] + [(i, n + i, n + (i + 1) % n, (i + 1) % n) for i in range(n)]); me.materials.append(m); o = bpy.data.objects.new("fl", me); COL.objects.link(o); o.parent = v
+    return v
+def birrete(pj, col="#23283c"): v = vac((0, 0, 1.5), pj.cab); cil(.92, .4, (0, 0, .0), mat(col, .6), v); caja((2.3, 2.3, .12), (0, 0, .26), mat(col, .6), v, .02); bola(.1, (0, 0, .36), mat("#ffd23f", .4), v); cil(.03, .9, (.95, -.95, -.1), mat("#ffd23f", .4), v, bev=0); cil(.09, .3, (.95, -.95, -.6), mat("#ffd23f", .4), v); return v
