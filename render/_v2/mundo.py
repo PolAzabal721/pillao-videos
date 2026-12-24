@@ -146,3 +146,15 @@ def tarta(p, pos=(0, 0, 0), r=1.0, trozo=(0, 55), col="#ffb0c8", col2="#7a4a2a",
     return v
 def saquito(p, pos=(0, 0, 0), s=1.0, col="#a5643a"):   # bolsa de monedas atada con cuerda
     v = vac(pos, p); v.scale = (s,) * 3; m = tela(col, .9, 10); bola(.46, (0, 0, .4), m, v, (1, .9, .9)); cil(.2, .22, (0, 0, .84), m, v, r2=.32); cil(.21, .08, (0, 0, .74), mat("#ffd23f", .5), v); [cil(.13, .03, (.12 * x, -.02, .98), mat("#ffcb2e", .18, .85), v, (70, 20 * x, 0)) for x in (-1, 0, 1)]; return v
+class Vagon:   # vagón de metro inventado, a lo largo de X (morro a +X). patas=True le salen piernas. pon(t, pos, giro, corre)
+    def __init__(s, g, esc=1.0, col="#3fb5a8", franja="#ffd23f", patas=True, L=5.6, cara=False):
+        s.v = vac((0, 0, -60), g); s.v.scale = (esc,) * 3; s.c = vac((0, 0, 1.0), s.v); m = mat(col, .35, .2); caja((L, 2.3, 2.5), (0, 0, 1.35), m, s.c, .3, seg=4); caja((L + .04, 2.34, .3), (0, 0, .75), mat(franja, .4), s.c, .06); caja((L - .5, 1.7, .2), (0, 0, 2.66), mat("#e6eaf4", .4, .3), s.c, .08); n = int(L / 1.15)
+        for y in (-1, 1): [caja((.8, .06, .85), (-L / 2 + .75 + 1.12 * k, y * 1.15, 1.75), mat("#ffeeb0", .2, 0, 1.5), s.c, .06) for k in range(n)]
+        caja((.06, 1.7, .95), (L / 2 + .01, 0, 1.75), mat("#bfe8ff", .1, .1, .8), s.c, .05); [bola(.19, (L / 2 + .02, y * .8, .72), mat("#fff6d0", .2, 0, 8), s.c, (.5, 1, 1)) for y in (-1, 1)]; caja((L - .3, 1.9, .3), (0, 0, .02), mat("#2b2f3a", .5, .3), s.c, .08); s.p = []; s.r = []
+        if cara: s.o = ojos(s.c, 1.2, "#1a1c30", 16); s.o.v.location = (L / 2 + .06, 0, 1.8); s.o.v.rotation_euler = (0, 0, R(90))
+        for x in ((-L * .32, L * .32) if patas else ()):
+            for y in (-.45, .45): q = vac((x, y, .95), s.v); cil(.17, .5, (0, 0, -.25), mat("#33406e", .7), q); k = vac((0, 0, -.5), q); cil(.16, .4, (0, 0, -.16), mat("#33406e", .7), k); caja((.52, .3, .24), (.1, 0, -.38), mat("#ffffff", .4), k, .09); s.p.append((q, k, (x > 0) != (y > 0)))
+        if not patas: s.r = [cil(.34, .2, (x, y, .42), mat("#1c1c22", .5, .3), s.v, (90, 0, 0)) for x in (-L * .34, -L * .2, L * .2, L * .34) for y in (-.8, .8)]
+    def pon(s, t, pos, giro=0, corre=0.0, alza=0.0, vel=16):
+        s.v.location = pos; s.v.rotation_euler = (0, 0, R(giro)); s.c.location.z = 1.0 - .28 * (not s.p) + alza + .09 * abs(math.sin(t * vel)) * corre; s.c.rotation_euler = (R(1.6 * math.sin(t * vel)) * corre, 0, 0)
+        for q, k, a in s.p: w = math.sin(t * vel + (math.pi if a else 0)); q.location.z = .95 + alza; q.scale = (1, 1, 1 + alza / .95); q.rotation_euler = (0, R(-46 * w) * corre, 0); k.rotation_euler = (0, R(52 * max(0, -w) + 10) * corre, 0)
