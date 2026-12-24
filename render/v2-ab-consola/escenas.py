@@ -35,7 +35,7 @@ rN.poses = [(-9, "sent_mando", 0), (Z[5] + .45, "sent_mando", 0), (kw(5, "levant
 rN.emos = [(-9, "nervio", 0), (Z[1], "susto", .1), (Z[2], "nervio", .1), (Z[5], "nervio", 0), (Z[6], "susto", 0), (TA, "nervio", 0), (TB, "susto", 0)]; rN.mira = [(-9, (0, 0), 0), (Z[7] + .5, (.9, 0), .3), (Z[7] + 1.0, (0, 0), .2), (TA, (0, 0), 0)]; rN.giros = [(-9, 0, 0), (TA, 0, 0), (TA + .35, 168, .55), (TB, 0, 0)]; rN.tiembla = [(Z[7], TA, 1.4)]
 duda(rN); rN.poses = [p if not (p[0] >= TQ and p[1] in ("explica", "ofrece", "manos_arriba")) else (p[0], "sent_mando", p[2]) for p in rN.poses]
 def actR(t):
-    b = TB <= t < TQ; tt = TB + .02 if b else t; rN.pon(tt); a = TA <= t < TB; q = t >= TQ
+    b = TB <= t < TQ; tt = TB + .02 if b else t; rN.parpadea = not b; rN.pon(tt); a = TA <= t < TB; q = t >= TQ
     pR(0 if t < Z[7] else 16 * su((t - Z[7]) / 1.2) if t < TA else 100 if (a or b) else 34); vis = a or b or q; [setattr(o.location, "z", (3.7 if i < 2 else 3.68) + (0 if vis else -60) + (.03 * math.sin(tt * 3) if a else 0)) for i, o in enumerate(oR)]
     if q: [setattr(o.location, "x", 2.35 + (-.24 if i % 2 == 0 else .24)) for i, o in enumerate(oR)]
     pe = (.12 if (t % 3.4) < .12 else 1) if vis and not b else 1; [setattr(o, "scale", (1, .3, (1.15 if i < 2 else 1.3) * pe)) for i, o in enumerate(oR)]; lO.data.energy = 70 if a or b else 30 if q else 0
