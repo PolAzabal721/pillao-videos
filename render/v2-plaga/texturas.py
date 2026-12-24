@@ -1,7 +1,7 @@
 OSC, A1, BL = (26, 20, 34), (255, 210, 63), (255, 255, 255)
 def grad(n, cs, w=1200, h=1600, extra=None):
     y = np.linspace(0, 1, h); im = np.stack([np.interp(y, [c[0] for c in cs], [c[1][k] for c in cs]) for k in range(3)], 1)[:, None, :].repeat(w, 1); im = Image.fromarray(im.astype(np.uint8)); d = ImageDraw.Draw(im); extra and extra(d); im.save(f"{T}/{n}.png")
-grad("x_dia", [(0, (76, 140, 226)), (.6, (170, 214, 246)), (1, (255, 232, 200))]); grad("x_plaga", [(0, (30, 44, 58)), (.5, (70, 106, 84)), (.8, (150, 180, 90)), (1, (196, 210, 120))]); grad("x_campo", [(0, (255, 150, 90)), (.5, (255, 196, 130)), (1, (255, 236, 190))], extra=lambda d: d.ellipse([500, 760, 760, 1020], fill=(255, 250, 226)))
+grad("x_dia", [(0, (76, 140, 226)), (.6, (170, 214, 246)), (1, (255, 232, 200))]); grad("x_plaga", [(0, (30, 44, 58)), (.5, (70, 106, 84)), (.8, (150, 180, 90)), (1, (196, 210, 120))]); grad("x_campo", [(0, (255, 150, 90)), (.5, (255, 196, 130)), (1, (255, 236, 190))], extra=lambda d: d.ellipse([572, 760, 688, 1020], fill=(255, 250, 226)))
 im = ruido("x_adoq", 1024, 1024, (150, 138, 146), (180, 168, 170), 60, 60, 3); d = ImageDraw.Draw(im)
 for f in range(16):
     for k in range(-1, 9): x = k * 128 + (64 if f % 2 else 0); d.rounded_rectangle([x + 3, f * 64 + 3, x + 125, f * 64 + 61], 18, outline=(108, 98, 112), width=7)

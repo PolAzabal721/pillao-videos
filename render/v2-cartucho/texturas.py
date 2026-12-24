@@ -1,7 +1,7 @@
 OSC, A1, BL = (28, 20, 34), (255, 210, 63), (255, 255, 255)
 def grad(n, cs, w=1200, h=1600, extra=None):
     y = np.linspace(0, 1, h); im = np.stack([np.interp(y, [c[0] for c in cs], [c[1][k] for c in cs]) for k in range(3)], 1)[:, None, :].repeat(w, 1); im = Image.fromarray(im.astype(np.uint8)); d = ImageDraw.Draw(im); extra and extra(d); im.save(f"{T}/{n}.png")
-grad("x_tarde", [(0, (52, 60, 140)), (.42, (214, 104, 128)), (.62, (255, 164, 92)), (.72, (255, 214, 140)), (1, (255, 226, 160))], extra=lambda d: d.ellipse([780, 900, 1010, 1130], fill=(255, 246, 214)))
+grad("x_tarde", [(0, (52, 60, 140)), (.42, (214, 104, 128)), (.62, (255, 164, 92)), (.72, (255, 214, 140)), (1, (255, 226, 160))], extra=lambda d: d.ellipse([835, 900, 955, 1130], fill=(255, 246, 214)))
 rq = random.Random(3)
 def estr(d):
     for _ in range(420): x, y, r = rq.random() * 1200, rq.random() * 1250, rq.random() * 2.4 + .6; d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 250, 230))

@@ -1,6 +1,6 @@
 # El rascacielos por error. Se ejecuta dentro de _v2/motor.py.
 for _f in ("decorados.py", "sets.py", "piezas_ab.py", "mundo.py"): exec(open(os.path.join(P, "..", "_v2", _f), encoding="utf8").read())
-Z = [CORTE(i) for i in range(len(FR))]; CRE = kw(0, "creó", -.25); DOS = kw(2, "dos", -.1) if False else TT[2] + FR[2]["w"][2][1] - .1; ENV = kw(2, "enviar", -.12); D12 = kw(3, "doscientos", -.2); PLA = kw(4, "planeta", -.3); MAP = kw(5, "mapa", -.3); QUE = kw(6, "qué", -.15); SEG = kw(7, "segunda", -.25); ATE = kw(8, "aterrizan", -.35); FUI = kw(9, "eso", -.15); REV = kw(10, "revisa", -.2)
+Z = [CORTE(i) for i in range(len(FR))]; CRE = .3; DOS = kw(2, "dos", -.1) if False else TT[2] + FR[2]["w"][2][1] - .1; ENV = kw(2, "enviar", -.12); D12 = kw(3, "doscientos", -.2); PLA = kw(4, "nuevo", -.15); MAP = kw(5, "mapa", -.3); QUE = kw(6, "qué", -.15); SEG = kw(7, "segunda", -.25); ATE = kw(8, "aterrizan", -.35); FUI = kw(9, "eso", -.15); REV = kw(10, "revisa", -.2)
 TIPO.update(est=dict(ropa="#3fa7ff", ropa2="#ffffff", pant="#3a4a7a", pelo="#d98a3a", piel="#f4cfa8", zap="#ffffff", corte="revuelto", cascos=0), pil=dict(ropa="#3a3f5e", ropa2="#ffd23f", pant="#2b2d3a", pelo="#4a2c1a", piel="#c98a62", zap="#101014", corte="melena", cascos=1), vec=dict(ropa="#f2b43c", ropa2="#c98a22", pant="#5a4636", pelo="#cfd2da", piel="#f2c79b", zap="#2a1d18", corte="lado", gafas2=1), vec2=dict(ropa="#e26d8f", ropa2="#b84d6c", pant="#4a3a6a", pelo="#8b8f9c", piel="#e8b48a", zap="#ffffff", corte="mono"))
 CC = [("#fff0d8", "#c4523c"), ("#dff0ff", "#4a6fae"), ("#ffe0c8", "#8a5534"), ("#e8f6d8", "#3f8f6a"), ("#ffe8f0", "#a4486a")]
 def torre(g, w=2.6, d=2.4, H=44):   # aguja de 212 pisos: tramos con ventanas. f(u) crece
@@ -20,12 +20,12 @@ bc = casita(B_, 0, 4.6, 1.0, "#fff0d8", "#c4523c"); bt = torre(B_); bt.v.locatio
 for q, dl in ((v1, 0), (v2, .12)): q.poses = [(-9, "saluda", 0), (CRE + .3 + dl, "manos_arriba", .15), (Z[7], "explica", 0), (SEG + dl, "casco", .2)]; q.emos = [(-9, "feliz", 0), (CRE + .3, "susto", .1)]; q.giros = [(-9, 12 if q is v1 else -12, 0), (CRE + .35 + dl, 172 if q is v1 else 188, .3)]; q.mira = [(-9, (0, 0), 0), (CRE + .5, (0, 1), .2)]; q.salta = [(CRE + .25 + dl, .7, .45)]
 re_ = vac((0, 0, 0), B_); caja((9.2, .5, .08), (0, 0, 0), mat("#ffffff", .8), re_, 0)
 def actB(t):
-    v1.pon(t); v2.pon(t); u = back((t - CRE) / 1.5, .8) if t < Z[1] else 1; fin = t >= Z[10]
-    bt(max(.001, .03 + .97 * u) if t > CRE else .001); ver(bc, t < CRE + .12); hB(t, CRE, (0, 3.6, .8), 3.6, 1.2); pop(s212, t, CRE + .5, Z[1], (0, -.4, 5.7), .95, -4, True); pop(sseg, t, SEG, Z[8], (0, 1.2, 6.5), .95, -4, True); re_.location.z = -60
+    v1.pon(t); v2.pon(t); u = (.42 * out((t - CRE) / .5) + .58 * back((t - kw(0, "creó", -.35)) / 1.1, .7)) if t < Z[1] else 1; fin = t >= Z[10]
+    bt(max(.001, .03 + .97 * u) if t > CRE else .001); ver(bc, t < CRE + .12); hB(t, CRE, (0, 3.6, .8), 3.6, 1.2); pop(s212, t, kw(0, "rascacielos", -.1), Z[1], (0, -.4, 5.7), .95, -4, True); pop(sseg, t, SEG, Z[8], (0, 1.2, 6.5), .95, -4, True); re_.location.z = -60
 DECORADOS["B"] = (B_, actB, ("#dff0ff", .5)); luz("AREA", (-10, -10, 16), 3000, "#fff0d2", 7, B_, (0, 4, 3)); luz("AREA", (10, -8, 9), 900, "#cfe0ff", 6, B_, (0, 4, 2)); luz("AREA", (0, -6, 26), 2600, "#fff4e0", 8, B_, (0, 6, 14))
 
 # ================= H. El cuarto del estudiante =================
-H_ = hab(200, "x", "suelo_claro") if False else vac((200, 0, 0)); cuarto(H_, 12, 9, 17, matimg("suelo_claro", .4, 0, False, (2, 2)), matimg("x_pared", .8, 0, False, (3, 4)), zoc="#8a94d0"); tres(H_, e=(420, 340, 260), c=("#ffd9a0", "#8f9cff", "#7fd0ff")); ventana(H_, 3.2, 4.3, 5.8, 2.8, 3.6, "noche", 1.1); cuadro(H_, (-3.6, 4.34, 6.4), "x_uni", 1.6, 2.2); mesa(H_, (0, -.3, 0), 5.0); caja((4.0, .9, .16), (-3.6, 4.0, 4.4), mat("#c98a4a", .5), H_, .04); libros(H_, (-5.2, 4.0, 4.5), 14); lampara(H_, (2.0, -.3, 1.85), "#ffb866", 90); silla(H_, (0, 1.5, 0), 180, "#4a5ae0")
+H_ = hab(200, "x", "suelo_claro") if False else vac((200, 0, 0)); cuarto(H_, 12, 9, 17, matimg("suelo_claro", .4, 0, False, (2, 2)), matimg("x_pared", .8, 0, False, (3, 4)), zoc="#8a94d0"); tres(H_, e=(420, 340, 260), c=("#ffd9a0", "#8f9cff", "#7fd0ff")); ventana(H_, 3.2, 4.3, 5.8, 2.8, 3.6, "noche", 1.1); cuadro(H_, (-3.6, 4.34, 6.4), "x_uni", 1.6, 2.2); mesa(H_, (0, -.3, 0), 5.0); caja((4.0, .9, .16), (-3.6, 4.0, 4.4), mat("#c98a4a", .5), H_, .04); libros(H_, (-5.2, 4.0, 4.5), 14); lampara(H_, (2.0, -.3, 1.85), "#ffb866", 90); silla(H_, (0, 1.15, 0), 0, "#4a5ae0")
 mh = Pj("est", H_, (0, 1.1, .1), 0, 1.0); mh.voz = "H"; po = vac((-.1, -.7, 1.86), H_); caja((1.7, 1.1, .08), (0, 0, .04), mat("#c9ccd6", .3, .6), po, .04); ta = vac((0, -.52, .08), po, (0, 0, 0)); caja((1.7, .07, 1.15), (0, 0, .56), mat("#c9ccd6", .3, .6), ta, .04); ta.rotation_euler = (R(30), 0, 0); po.scale = (.78,) * 3; luz("AREA", (0, -.5, 2.7), 20, "#bfe0ff", .8, H_, (0, 1.4, 3.2)); taz = vac((-1.7, -.5, 1.86), H_); cil(.24, .42, (0, 0, .21), mat("#ff7a3c", .3), taz); vapor(H_, (-1.7, -.5, 2.4)) if False else None
 mh.poses = [(-9, "sentado", 0), (kw(1, "apuntar", -.1), "escribe", .3), (Z[2], "sent_mano", 0), (ENV, "escribe", .15)]; mh.emos = [(-9, "normal", 0), (Z[1] + .5, "sueno", .3)]; mh.mira = [(-9, (0, -.6), 0), (Z[2] + .1, (.3, -.6), 0), (ENV + .35, (0, 0), .2)]
 def actH(t): mh.pon(t)
@@ -52,7 +52,7 @@ def actG(t):
     u = back((t - PLA) / .6); gm.scale = (max(.01, .2 + .8 * u),) * 3; gm.location.z = 1.6 + 3.1 * cl(u, 0, 1.2) + .1 * math.sin(t * 2); gm.rotation_euler = (R(16), 0, t * .8)
     for q, k in ed: q.scale = (1, 1, max(.001, back((t - Z[5] - .03 * k) / .35)))
     for i, f_ in enumerate(av): a = -t * 1.3 + i * 2.1; f_(t); f_.v.location = (math.cos(a) * 3.0, .4 + math.sin(a) * 3.0, 4.6 + .9 * math.sin(i * 2)) if t > PLA + .3 else (0, 0, -60); f_.v.rotation_euler = (0, R(-14), a + math.pi)
-    k = t - MAP; pap.location = (1.35, -2.6 - .4 * out(k / .3), 5.9 + .06 * math.sin(t * 3)) if k > 0 else (0, 0, -60); pap.scale = (max(.01, back(k / .3)),) * 3; pap.rotation_euler = (0, R(5), R(-7))
+    k = t - MAP; cj.rotation_euler = (R(2.4 * math.sin(t * 41)), R(2.4 * math.sin(t * 37)), 0) if t < PLA else (0, 0, 0); pap.location = (.75, -2.6 - .4 * out(k / .3), 5.9 + .06 * math.sin(t * 3)) if k > 0 else (0, 0, -60); pap.scale = (max(.01, back(k / .3)),) * 3; pap.rotation_euler = (0, R(5), R(-7))
 DECORADOS["G"] = (G_, actG, ("#8f9cff", .36))
 
 # ================= C. La cabina =================
@@ -91,9 +91,10 @@ def actF(t):
 DECORADOS["F"] = (F_, actF, ("#dff0ff", .5)); luz("AREA", (-8, -9, 12), 1900, "#fff0d2", 6, F_, (0, 1, 2)); luz("AREA", (8, -7, 7), 700, "#cfe0ff", 5, F_, (0, 1, 2)); luz("AREA", (0, 12, 14), 1500, "#fff4e0", 6, F_, (0, 1, 2))
 
 PLANOS = [
- (0, CRE, "B", cam((1.8, -6.6, 3.0), (1.0, -5.8, 3.0), (0, 3.4, 2.6), (0, 3.4, 2.7), 28, 29, 5)),
- (CRE, Z[1], "B", cam((1.4, -8.4, 2.2), (.4, -9.6, 1.6), (0, 4.4, 5.0), (0, 4.4, 13.5), 26, 21, 6)),
- (Z[1], Z[2], "H", cam((-2.0, -6.6, 5.2), (-1.0, -5.6, 5.0), (0, .8, 3.1), (0, .8, 3.0), 31, 32, 3)),
+ (0, kw(0, "creó", -.35), "B", cam((2.2, -7.2, 3.4), (1.4, -8.0, 2.8), (0, 3.4, 2.9), (0, 3.4, 5.4), 28, 26, 5)),
+ (kw(0, "creó", -.35), Z[1], "B", cam((-1.6, -9.6, 2.0), (-.4, -10.8, 1.6), (0, 4.4, 5.6), (0, 4.4, 11.6), 25, 22, 6)),
+ (Z[1], kw(1, "apuntar", -.15), "H", cam((-2.0, -6.6, 5.2), (-1.0, -5.6, 5.0), (0, .8, 3.1), (0, .8, 3.0), 31, 32, 3)),
+ (kw(1, "apuntar", -.15), Z[2], "H", cam((3.0, -3.6, 3.7), (2.4, -2.9, 3.6), (0, .7, 2.7), (0, .7, 2.7), 31, 33, 2.4)),
  (Z[2], DOS + .1, "H", cam((1.6, -3.4, 3.9), (1.0, -2.9, 3.7), (0, .9, 3.0), (0, .9, 3.0), 33, 34, 2)),
  (DOS + .1, ENV, "P", cam((.4, -11.4, 5.2), (.8, -10.2, 5.0), (.2, 0, 3.4), (.8, 0, 3.5), 30, 32, 6)),
  (ENV, Z[3], "H", cam((-1.7, -3.7, 4.6), (-1.2, -3.2, 4.4), (0, .9, 3.0), (0, .9, 2.95), 33, 35, 2)),
@@ -102,7 +103,8 @@ PLANOS = [
  (Z[5], Z[6], "G", cam((1.4, -7.8, 5.6), (.5, -7.2, 5.4), (.2, .4, 4.7), (.4, .4, 4.9), 30, 31, 4)),
  (Z[6], QUE, "C", cam((-1.5, 4.6 - 9.4, 3.0), (-1.0, -4.2, 2.8), (0, .3, 2.0), (0, .3, 2.0), 30, 32, 3)),
  (QUE, Z[7], "C", cam((1.5, -5.4, 3.4), (.9, -4.6, 3.3), (0, 6, 2.6), (.1, 6, 3.0), 27, 28, 9)),
- (Z[7], Z[8], "B", cam((-1.4, -8.4, 2.4), (-.3, -9.4, 2.0), (0, 4.4, 5.2), (0, 4.4, 8.6), 25, 23, 6)),
+ (Z[7], SEG - .1, "B", cam((2.6, -4.6, 3.2), (1.8, -5.4, 2.6), (.2, 2.4, 3.0), (.1, 3.4, 4.6), 29, 27, 4)),
+ (SEG - .1, Z[8], "B", cam((-1.4, -9.0, 2.2), (-.3, -10.2, 1.8), (0, 4.4, 5.4), (0, 4.4, 10.4), 25, 23, 6)),
  (Z[8], ATE + .25, "A", cam((-3.4, -6.6, 5.0), (-2.4, -6.0, 4.4), (0, 3.4, 2.6), (0, 2.6, 2.2), 27, 28, 5)),
  (ATE + .25, Z[9], "A", cam((2.6, -7.4, 4.4), (1.8, -8.2, 5.2), (0, 1.4, 1.5), (0, 1.4, 1.0), 28, 26, 5)),
  (Z[9], Z[10], "S", cam((.6, -6.6, 3.8), (.1, -5.4, 3.6), (0, .4, 3.8), (0, -.4, 3.4), 31, 34, 2.8)),
