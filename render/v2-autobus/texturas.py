@@ -1,0 +1,13 @@
+OSC, A1, BL, RO, VE, AZ = (22, 24, 40), (255, 210, 63), (255, 255, 255), (214, 40, 54), (60, 176, 96), (44, 96, 220)
+def grad(n, cs, w=1200, h=1600, extra=None):
+    y = np.linspace(0, 1, h); im = np.stack([np.interp(y, [c[0] for c in cs], [c[1][k] for c in cs]) for k in range(3)], 1)[:, None, :].repeat(w, 1); im = Image.fromarray(im.astype(np.uint8)); d = ImageDraw.Draw(im); extra and extra(d); im.save(f"{T}/{n}.png")
+def lomas(col, y0, am, s):
+    def f(d): q = random.Random(s); d.polygon([(0, 1600)] + [(x, y0 - q.randint(0, am)) for x in range(0, 1300, 100)] + [(1300, 1600)], fill=col)
+    return f
+grad("x_desi", [(0, (110, 190, 230)), (.7, (236, 230, 200)), (1, (250, 226, 170))], extra=lomas((210, 170, 130), 1190, 60, 3)); grad("x_vegas", [(0, (16, 8, 50)), (.6, (90, 20, 110)), (1, (230, 70, 130))]); grad("x_platon", [(0, (60, 30, 110)), (1, (150, 50, 130))])
+ruido("x_arena", 1024, 1024, (222, 184, 124), (238, 204, 148), 40, 40, 4).save(T + "/x_arena.png"); im, d = lienzo(1024, 1024, (90, 92, 100)); [d.rectangle([0, y, 1024, y + 5], fill=(84, 86, 94)) for y in range(0, 1024, 70)]; im.save(T + "/x_asfalto.png")
+cartel("x_aburr", 1200, 330, A1, ["EL MÁS ABURRIDO"], OSC, 128); cartel("x_vegaskm", 1100, 420, (30, 110, 70), ["LAS VEGAS", "580 km"], BL, 150); cartel("x_8h", 900, 330, BL, ["8 HORAS"], OSC, 210); cartel("x_nada", 900, 330, BL, ["NADA."], OSC, 250); cartel("x_nopausa", 1100, 330, RO, ["NO SE PAUSA"], BL, 160); cartel("x_der", 1000, 330, RO, ["SE TUERCE"], BL, 190); cartel("x_princ", 1100, 330, A1, ["AL PRINCIPIO"], OSC, 160); cartel("x_dir", 900, 280, RO, ["EN DIRECTO"], BL, 118, lambda d: d.ellipse([44, 112, 100, 168], fill=BL)); cartel("x_12", 1300, 420, VE, ["12.000.000 $"], BL, 200); cartel("x_2007", 700, 330, BL, ["2007"], OSC, 250); cartel("x_nosale", 1000, 330, RO, ["CANCELADO"], BL, 180); cartel("x_cada", 1000, 330, A1, ["CADA AÑO"], OSC, 200)
+def tv(n, dx):
+    im, d = lienzo(960, 540, (240, 220, 170)); d.rectangle([0, 0, 960, 250], fill=(130, 200, 236)); d.polygon([(200 + dx, 540), (900 + dx, 540), (520, 250), (470, 250)], fill=(90, 92, 100)); [d.polygon([(495 + (a - 495) * k + dx * (k - .3) * .6, 250 + 290 * k), (495 + (b - 495) * k + dx * (k - .3) * .6, 250 + 290 * k), (495 + (b - 495) * (k + .1) + dx * (k - .2) * .6, 250 + 290 * (k + .1)), (495 + (a - 495) * (k + .1) + dx * (k - .2) * .6, 250 + 290 * (k + .1))], fill=BL) for a, b in ((530, 556),) for k in (.2, .45, .75)]; d.rounded_rectangle([180, 430, 780, 600], 60, fill=(40, 44, 60)); d.ellipse([380, 410, 580, 610], outline=(20, 22, 30), width=24); im.save(f"{T}/{n}.png")
+tv("x_tv1", 0); tv("x_tv2", -170)
+im, d = lienzo(800, 300, (30, 20, 70)); centro(d, 400, 150, "LAS VEGAS", 130, (255, 230, 120)); im.save(T + "/x_neonv.png")
