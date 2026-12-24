@@ -34,7 +34,7 @@ def actB(t):
     [q.pon(t) for q in qB]; i2 = t >= Z[2] - .02; [setattr(v, "location", (0, 0, 0 if t > FIR + .12 * i else 4.2 - 4.2 * su((t - FIR - .12 * i + .22) / .22) if t > FIR + .12 * i - .22 else 60)) for i, v in enumerate(boB)]
     if i2: [setattr(v, "location", (0, 0, 0)) for v in boB]; jB.pon(t)
     else: jB.raiz.location = (0, 0, -60)
-    k = (t - FAL) / .45; A, B = Vector((-1.0, -2.3, 2.15)), Vector((3.0, -1.0, 1.2)); plB.location = (0, 0, -60) if not i2 else A if k < 0 else A.lerp(B, k) + Vector((0, 0, 6 * k * (1 - k))) if k < 1 else (3.0, -1.0, .9); plB.rotation_euler = (0, 0, 0) if k < 0 else (R(500 * min(k, 1)), R(70 * min(1, k)), 0); plB.scale = (1.0 - .35 * cl(k),) * 3; paB.location = (3.0, -1.0, 0) if i2 else (0, 0, -60); paB.rotation_euler = (0, R(9 * math.sin((t - FAL - .45) * 22) * math.exp(-4 * max(0, t - FAL - .45)) * (k > 1)), 0); pvB(t, FAL + .45, (3.0, -1.2, 1.9), 1.2, .4)
+    k = (t - FAL) / .45; A, B = Vector((-.7, -2.85, 2.2)), Vector((3.0, -1.0, 1.2)); plB.location = (0, 0, -60) if not i2 else A if k < 0 else A.lerp(B, k) + Vector((0, 0, 6 * k * (1 - k))) if k < 1 else (3.0, -1.0, .9); plB.rotation_euler = (0, 0, 0) if k < 0 else (R(500 * min(k, 1)), R(70 * min(1, k)), 0); plB.scale = (1.0 - .35 * cl(k),) * 3; paB.location = (3.0, -1.0, 0) if i2 else (0, 0, -60); paB.rotation_euler = (0, R(9 * math.sin((t - FAL - .45) * 22) * math.exp(-4 * max(0, t - FAL - .45)) * (k > 1)), 0); pvB(t, FAL + .45, (3.0, -1.2, 1.9), 1.2, .4)
     pop(s78, t, Z[1] + .05, FIR - .1, (0, 1.0, 7.0), .95, -3, True); pop(sNa, t, FIR + .3, Z[2] - .03, (0, 1.0, 7.0), .95, 4, True)
 DECORADOS["B"] = (B_, actB, ("#ffd8b0", .3))
 
