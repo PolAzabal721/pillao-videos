@@ -19,6 +19,16 @@ jobs:
         with: { sparse-checkout: "/render/_v2/\n/render/v2-*/\n/render/_bloques/\n/render/_comun/sfx2/", sparse-checkout-cone-mode: false }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q pillow numpy
+          # Norma de Pol (24-dic): cada vídeo nace con su TXT (título y descripción). Sin él no se renderiza, salvo pruebas ("prueba": true en cola.json)
+          python3 - <<'PY'
+          import json, os, re, sys
+          c = json.load(open("render/_v2/cola.json")); mal = []
+          for p in c["proyectos"]:
+              f = f"render/{p}/{p}.txt"; t = open(f, encoding="utf-8").read() if os.path.exists(f) else ""
+              if not re.match(r"\s*T[ÍI]TULO:\s*\S.*\n+\s*DESCRIPCI[ÓO]N:\s*\n\s*\S", t): mal.append(f)
+          for f in mal: print(("::warning::" if c.get("prueba") else "::error::") + "Falta el TXT con TÍTULO: y DESCRIPCIÓN: " + f)
+          sys.exit(1 if mal and not c.get("prueba") else 0)
+          PY
           for p in $(python3 -c "import json;print(*json.load(open('render/_v2/cola.json'))['proyectos'])"); do python3 render/_v2/preparar.py "render/$p"; done
       - id: r
         run: |
@@ -74,3 +84,4 @@ jobs:
           python3 render/_v2/capa.py "render/$P" fot video.mp4 && python3 render/_v2/mezcla.py "render/$P" video.mp4 "$P.mp4"; ls -la *.mp4
           gh release view "$PUB" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$PUB" -R "$GITHUB_REPOSITORY" --target bloques-v2 --prerelease --title "$PUB" --notes "Vídeos de bloques v2." || true
           gh release upload "$PUB" "$P.mp4" -R "$GITHUB_REPOSITORY" --clobber
+          if [ -f "render/$P/$P.txt" ]; then gh release upload "$PUB" "render/$P/$P.txt" -R "$GITHUB_REPOSITORY" --clobber; fi

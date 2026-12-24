@@ -40,7 +40,23 @@ publicación `v2-piloto`). Todo vídeo nuevo se hace igual que ese. El estilo an
 | `sonidos.json` / `sonido.py` | efectos que hay que crear / cuándo suena cada cosa |
 | `escenas.py` | decorados, personajes, qué hace cada uno y planos de cámara |
 | `render.json` | {"res", "muestras", "publicacion"}: al subirlo se lanza el render |
+| **`v2-<nombre>.txt`** | **Obligatorio (norma de Pol, 24-dic):** el título y la descripción de ese vídeo. Ver «El TXT de cada vídeo» |
 | `voz/`, `voz.json`, `son/` | los crea el flujo de voces (se guardan en el repo) |
+
+### El TXT de cada vídeo
+Cada vídeo nace con su TXT, con el mismo nombre (`render/v2-ftl/v2-ftl.txt`), y su texto es solo suyo: ninguna descripción repetida. Se escribe a la vez que el guion. Formato:
+
+```
+TÍTULO: Pidieron 10.000 $ y les dieron 200.000 🤯
+
+DESCRIPCIÓN:
+Pidieron 10.000 dólares… y les cayeron 200.000 🤯
+
+(el texto entero, con sus etiquetas al final)
+```
+- Título: hasta 90 letras, sin `#shorts` (se añade solo en YouTube, donde `#fyp #parati` pasa a `#shorts`).
+- El flujo de render lo sube a la publicación al lado del MP4. Sin TXT no renderiza, salvo pruebas (`"prueba": true` en `cola.json`).
+- El panel (pillaojuegos.com/videos.html → «Del repositorio») lo coge solo: al elegir el vídeo pone su título y su descripción. Lo prepara el flujo «Catálogo de vídeos» (rama `main`, `catalogo/montar.py`) cada hora y al acabar cada render.
 
 ## 5. Pasos
 1. Rama `bloques-v2`. Crear la carpeta con `guion.json` y `sonidos.json` y subirlos → el flujo «Bloques v2: voces y sonidos» graba y los guarda. `git pull`.
