@@ -108,7 +108,7 @@ def actK(t):
     if f1: bpK.location = (p.x, -.4, p.z); [setattr(o, "location", (sg * 2.15, -.4, p.z)) for o, sg in zip(paK, (-1, 1))]
     else: [setattr(o, "location", (0, 0, -60)) for o in paK]; bpK.location = (.35 * math.sin(t * 2), -.3, 3.45 + .9 * abs(math.sin(t * 5)))
     oK(t, .6 * math.sin(t * 3), 0); bpK.scale = (1, 1, 1 + .2 * math.exp(-u * 9))
-    for i, v in enumerate(obK): T0 = REB[i]; k = (t - T0) / .22; q = ((-3.4, 3.2, 3.6), (3.4, 3.2, 3.6), (-1.7, 3.8, 5.0), (1.7, 3.8, 5.0), (-3.6, 2.8, 1.0), (3.6, 2.8, 1.0))[i]; v.location = (q[0], q[1], q[2] + .2 * math.sin(t * 3 + i)) if k > 0 else (0, 0, -60); v.scale = (1.05 * max(.01, back(cl(k))),) * 3; v.rotation_euler = (0, R(6 * math.sin(t * 2.4 + i)), R(18 * math.sin(t * 1.8 + i)))
+    for i, v in enumerate(obK): T0 = REB[i]; k = (t - T0) / .22; q = ((-3.2, 3.2, 4.9), (3.2, 3.2, 4.9), (-1.5, 3.8, 5.6), (1.5, 3.8, 5.6), (-3.6, 2.8, 1.0), (3.6, 2.8, 1.0))[i]; v.location = (q[0], q[1], q[2] + .2 * math.sin(t * 3 + i)) if k > 0 else (0, 0, -60); v.scale = (1.05 * max(.01, back(cl(k))),) * 3; v.rotation_euler = (0, R(6 * math.sin(t * 2.4 + i)), R(18 * math.sin(t * 1.8 + i)))
     jK(t, TOD - .4, 1e9, (0, .0, .2), .9); pop(sPo, t, PON, TOD - .5, (0, 1.4, 6.6), .95, -4, True); pop(sTo, t, TOD, 1e9, (0, 1.0, 7.4), .95, 4, True); cfK(t, TOD + .1)
 DECORADOS["K"] = (K_, actK, ("#d0c0ff", .34))
 

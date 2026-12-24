@@ -16,3 +16,9 @@ sil = f"apad=whole_dur={D},atrim=0:{D}"
 fil += [f"{''.join(voz)}amix=inputs={len(voz)}:normalize=0,{sil},acompressor=threshold=-20dB:ratio=2.5:attack=6:release=120,asplit=3[v][k1][k2]", f"{''.join(mus)}amix=inputs={len(mus)}:normalize=0,{sil}[m0]", f"{''.join(fx)}amix=inputs={len(fx)}:normalize=0,{sil}[f0]",
  "[m0][k1]sidechaincompress=threshold=0.03:ratio=7:attack=25:release=350[m]", "[f0][k2]sidechaincompress=threshold=0.06:ratio=2.5:attack=10:release=180[f]", f"[v][m][f]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000,{sil}[o]"]
 subprocess.check_call(["ffmpeg", "-v", "error", "-y", *arg, "-i", V, "-filter_complex", ";".join(fil), "-map", f"{n}:v", "-map", "[o]", "-c:v", "copy", "-c:a", "aac", "-b:a", "224k", "-movflags", "+faststart", S]); print("mezcla:", len(voz), "voces,", len(fx), "efectos,", len(mus), "músicas")
+# Segunda pasada: si el conjunto ha quedado por debajo de -14,6 LUFS (efectos con mucho pico), se sube con limitador hasta -14,2.
+import re
+def _lufs(f): r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", f, "-af", "ebur128=framelog=quiet", "-f", "null", "-"], capture_output=True, text=True, errors="replace").stderr; return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
+_i = _lufs(S)
+if _i < -14.6:
+    _t = S + ".sube.mp4"; subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", S, "-c:v", "copy", "-af", f"volume={-14.0 - _i:.2f}dB,alimiter=limit=0.82:attack=4:release=60:level=false,aresample=48000", "-c:a", "aac", "-b:a", "224k", "-movflags", "+faststart", _t]); os.replace(_t, S); print("volumen:", _i, "->", _lufs(S))
