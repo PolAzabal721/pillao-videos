@@ -5,9 +5,9 @@ CG = ("#ff7ab0", "#4fc3ff", "#ffd23f", "#7de07a", "#a458ff", "#ff8a2f"); FK = tu
 TIPO.update(nin=dict(ropa="#ff7a3c", ropa2="#ffffff", pant="#33406e", pelo="#5a3a22", piel="#f4cfa8", zap="#ffffff", corte="corto"), joven=dict(ropa="#ff7a3c", ropa2="#d95f26", pant="#33406e", pelo="#5a3a22", piel="#f4cfa8", zap="#ffffff", corte="revuelto", capucha=1), maduro=dict(ropa="#ff7a3c", ropa2="#d95f26", pant="#33406e", pelo="#5a3a22", piel="#f4cfa8", zap="#2a1d18", corte="corto", barba="#5a3a22"), viejo=dict(ropa="#ff7a3c", ropa2="#d95f26", pant="#33406e", pelo="#e6e8ee", piel="#f0c8a0", zap="#2a1d18", corte="lado", barba="#e6e8ee", gafas2=1), exp=dict(ropa="#2f8f7a", ropa2="#ffffff", pant="#3a3050", pelo="#3a3050", piel="#e8b48a", zap="#2a1d18", corte="lado", gafas2=1, corbata="#ffd23f"), teo=dict(ropa="#4f7ae8", ropa2="#ffffff", pant="#5a5f6e", pelo="#d2a14c", piel="#f4cfa8", zap="#ffffff", corte="revuelto", capucha=1), tu=dict(ropa="#7de07a", ropa2="#5fae4a", pant="#4a3a6a", pelo="#1b1b22", piel="#c98a62", zap="#ffffff", corte="afro"))
 
 # ================= A. Treinta y cuatro años recibiendo piezas =================
-A_ = vac((0, 0, 0)); fon(A_, "x_menta", em=.95, y=40, w=150, h=120, z=32); caja((60, 40, .4), (0, 12, -.2), mat("#e6ddb0", .7), A_, 0); [caja((.7, .7, 14), (x, 3.0, 7), mat("#2a5a70", .4), A_, .1) for x in (-5.0, 5.0)]; ANO = (1989, 1998, 2007, 2016, 2023); sA = [letrero(A_, f"x_a{n}", 3.2, 1.36, "#1a2a40") for n in ANO]; eA = [Pj(k, A_, (0, 0, 0), 0, e) for k, e in (("nin", .78), ("joven", .95), ("maduro", 1.0), ("viejo", .95), ("viejo", .92))]; TA = [.3 + (NAD + .25 - .3) * k / 4 for k in range(5)]; puf = humo(A_, 16, "#ffffff", .3); pzA = [pieza(A_, FK[k % 7], CG[k % 6], .82, cara=k == 0) for k in range(20)]; REP = []
+A_ = vac((0, 0, 0)); fon(A_, "x_menta", em=.95, y=40, w=150, h=120, z=32); caja((60, 40, .4), (0, 12, -.2), mat("#e6ddb0", .7), A_, 0); [caja((.7, .7, 14), (x, 3.0, 7), mat("#2a5a70", .4), A_, .1) for x in (-5.0, 5.0)]; ANO = (1989, 1998, 2007, 2016, 2023); sA = [letrero(A_, f"x_a{n}", 3.2, 1.36, "#1a2a40") for n in ANO]; eA = [Pj(k, A_, (0, 0, 0), 0, e) for k, e in (("nin", .78), ("joven", .95), ("maduro", 1.0), ("viejo", .95), ("viejo", .92))]; TA = [.3 + (Z[1] - .8 - .3) * k / 4 for k in range(5)]; puf = humo(A_, 16, "#ffffff", .3); pzA = [pieza(A_, FK[k % 7], CG[k % 6], .82, cara=k == 0) for k in range(20)]; REP = []
 for k in range(20): REP.append((TA[k] if k < 5 else TA[k % 5] + .1 + .11 * (k // 5), (0, -1.9, 1.9, -3.0, 3.0)[k % 5] if k < 5 else rn.choice((-1, 1)) * rn.uniform(1.7, 3.8), 0 if k < 5 else rn.uniform(.8, 2.6), .7 + .9 * (k // 7) if k >= 5 else .55, rn.choice((0, 90, 180, 270))))
-for i, q in enumerate(eA): q.poses = [(-9, "olla", 0), (TA[i] if i < 4 else NAD + .3, "vencida" if i < 4 else "olla", .08)]; q.emos = [(-9, ("feliz", "serio", "enfado", "nervio", "susto")[i], 0), (TA[i], "susto", .05)]
+for i, q in enumerate(eA): q.poses = [(-9, "olla", 0), (TA[i] if i < 4 else TA[4] + .1, "vencida" if i < 4 else "olla", .08)]; q.emos = [(-9, ("feliz", "serio", "enfado", "nervio", "susto")[i], 0), (TA[i], "susto", .05)]
 def actA(t):
     n = sum(t >= q + .16 for q in TA[:4])
     for i, q in enumerate(eA): q.pon(t); q.raiz.location.z = 0 if i == n else -60
@@ -93,7 +93,8 @@ PLANOS = [
  (TA[2] - .1, Z[1], "A", cam((-1.0, -8.4, 3.0), (-.3, -8.8, 3.3), (0, .4, 3.7), (0, .4, 3.8), 28, 28, 4)),
  (Z[1], RAP - .4, "B", cam((.8, -10.6, 5.0), (.2, -9.8, 4.8), (0, 0, 4.6), (0, 0, 4.4), 27, 28, 5)),
  (RAP - .4, Z[2], "B", cam((-.6, -6.6, 2.6), (0, -6.2, 2.6), (0, 0, 3.8), (0, 0, 3.8), 27, 28, 4)),
- (Z[2], Z[3], "C", cam((1.0, -8.2, 3.2), (.3, -7.4, 3.2), (.2, 1.4, 4.3), (.2, 1.4, 4.4), 28, 29, 4)),
+ (Z[2], ACB + .5, "C", cam((1.0, -8.2, 3.2), (.5, -7.7, 3.2), (.2, 1.4, 4.3), (.2, 1.4, 4.4), 28, 29, 4)),
+ (ACB + .5, Z[3], "C", cam((-1.6, -5.6, 3.3), (-1.4, -4.6, 3.3), (-1.0, 0, 3.4), (-1.0, 0, 3.4), 29, 32, 3)),
  (Z[3], GOLP - .25, "D", cam((-1.2, -8.0, 4.0), (-.6, -7.6, 4.0), (0, 1, 3.7), (0, 1, 3.7), 28, 29, 4)),
  (GOLP - .25, Z[4], "D", cam((1.2, -9.4, 4.2), (.5, -9.0, 4.2), (0, 0, 4.7), (0, 0, 5.0), 27, 28, 5)),
  (Z[4], CHI, "E", cam((.8, -8.8, 4.6), (.3, -8.2, 4.4), (0, 2, 4.6), (0, 2, 4.4), 27, 28, 5)),
@@ -102,7 +103,8 @@ PLANOS = [
  (N12, N15, "F", lambda u, t: ((-2.2, -7.0, HF(t) + 3.8), (0, 0, HF(t) + 2.2), 28, 4)),
  (N15, Z[6], "F", lambda u, t: ((.6, -7.4 - .6 * u, HF(t) + .4), (0, 0, HF(t) + 2.5), 28, 4)),
  (Z[6], Z[7], "E", cam((-.8, -4.4, 3.3), (-1.0, -3.4, 3.3), (-1.15, .2, 3.1), (-1.15, .2, 3.1), 32, 36, 2.2)),
- (Z[7], CONG - .1, "B", cam((.9, -8.6, 4.4), (.3, -7.8, 4.2), (0, 0, 4.2), (0, 0, 4.1), 28, 29, 4)),
+ (Z[7], ENC - .1, "B", cam((.9, -8.6, 4.4), (.5, -8.2, 4.2), (0, 0, 4.2), (0, 0, 4.1), 28, 29, 4)),
+ (ENC - .1, CONG - .1, "B", cam((-1.8, -5.4, 1.9), (-1.2, -5.0, 2.1), (0, 0, 3.2), (0, 0, 3.1), 27, 28, 3.4)),
  (CONG - .1, Z[8], "B", cam((-.5, -7.4, 3.4), (-.2, -6.8, 3.6), (0, 0, 4.2), (0, 0, 4.2), 28, 29, 4)),
  (Z[8], Z[9], "E", cam((.4, -6.0, 3.0), (0, -5.4, 3.0), (-1.0, .2, 3.2), (-1.1, .2, 3.3), 29, 31, 3)),
  (Z[9], GANA - .1, "G", cam((1.4, -6.0, 3.0), (1.3, -5.4, 3.0), (1.1, .2, 3.0), (1.1, .2, 2.9), 28, 29, 3)),
