@@ -19,3 +19,6 @@ def pant(n, col, pol):
     im.save(f"{T}/{n}.png")
 pant("x_pant1", (96, 150, 96), [(440, 560)]); pant("x_pant2", (190, 120, 96), [(350, 480), (530, 440), (340, 180), (540, 170), (440, 560)])
 im, d = lienzo(1024, 1024, (74, 78, 92)); [d.rectangle([0, y, 1024, y + 6], fill=(68, 72, 86)) for y in range(0, 1024, 64)]; im.save(T + "/x_asfalto.png"); ruido("x_cesped", 1024, 1024, (90, 160, 80), (120, 190, 96), 30, 30, 4).save(T + "/x_cesped.png")
+im = Image.new("RGBA", (700, 700), (0, 0, 0, 0)); d = ImageDraw.Draw(im); import math as _m
+pts = lambda r: [(350 + r * _m.cos(_m.pi / 8 + k * _m.pi / 4), 350 + r * _m.sin(_m.pi / 8 + k * _m.pi / 4)) for k in range(8)]
+im, d = lienzo(700, 700, (214, 40, 54)); d.rounded_rectangle([24, 24, 676, 676], 60, outline=BL, width=26); centro(d, 350, 350, "STOP", 230, BL); im.save(T + "/x_stop.png")
