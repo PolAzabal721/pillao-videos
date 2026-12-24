@@ -112,3 +112,10 @@ publicación `v2-piloto`). Todo vídeo nuevo se hace igual que ese. El estilo an
 - `_v2/palo/`: `fisica.c` (partículas, músculos, choques), `cuerpo.py` (esqueleto y posturas; `Mundo.avanza`) y `palo.py` (dibujo: tubos que se doblan con fuelles, cara, manos con dedos, bufanda, pelotas).
 - `v2-palo-prueba/simula.py` calcula el movimiento y guarda `sim.npz` (120 pasos por segundo; hace falta `gcc`). El render solo lee `sim.npz`. Con `PRUEBA=1 VG=(…) VB=…` prueba otras caídas.
 - `mezcla.py` pone `asetpts=N/SR/TB` en cada pista: sin eso, ffmpeg 6 deja el principio de las voces sin marca de tiempo y el recorte se las come (con una sola frase desaparecía casi todo el sonido).
+
+## Stickman de goma (24-dic, pedido de Pol: «más elástico al recibir golpes, hundible»)
+- `v2-palo-goma/`: misma base que `v2-palo-prueba`, con la cabeza y las pelotas blandas. En `fisica.c`, `gel()` mueve una malla de gelatina (vuelve a su forma, tiembla y conserva el volumen) que se hunde contra pelotas, escalones y suelo.
+- `Mundo.bl` / `Mundo.kb`: cuánto se hunde cada nodo antes de tocar «hueso» y con qué fuerza empuja de vuelta. `Mundo.elastico(1)` = huesos de goma (cuello, brazos y piernas se estiran hasta 1,55-1,75 veces); `elastico(0)` = firmes.
+- Más o menos blando: `Gelatina(wg=…)` (más bajo = más deformación y temblor), `ze` (cuánto tarda en parar), `wl` (lo suave que es el hundimiento), `kp` (volumen).
+- Dibujo: `Palo(g, sim, True)`; ojos, cejas, boca y colorete se deforman con la piel (`Blanda.afin`, `Blanda.campo`). La cámara lenta va en `sim.npz` (`ls`, `lv`).
+- La caída depende muchísimo de la velocidad inicial: buscar una buena probando muchas con `PRUEBA=1 VG=(…) VB=(…)`.
