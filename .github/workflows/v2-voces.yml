@@ -23,7 +23,9 @@ jobs:
       - env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          for p in render/v2-*; do python3 render/_v2/voces.py "$p"; done
+          pip install -q mutagen
+          for p in render/v2-*; do if [ -f "$p/guion.json" ]; then timeout 600 python3 render/_v2/voces.py "$p" || echo "::warning::voces a medias en $p"; fi; done
+      - if: always()   # guarda lo ya grabado aunque algo falle: está pagado
+        run: |
           git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
           git add render/v2-*; git diff --cached --quiet || (git commit -qm "Bloques v2: voces y sonidos" && git pull -q --rebase && git push -q)

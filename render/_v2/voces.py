@@ -37,7 +37,8 @@ for i, f in enumerate(G["frases"]):
                 cur += c; t1 = e
         if c == "]": corch = False
     if cur: ws.append([cur, round(t0, 3), round(t1, 3)])
-    dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3]))
+    try: from mutagen.mp3 import MP3; dur = MP3(mp3).info.length   # sin ffmpeg: instalarlo atascaba el flujo (24-dic)
+    except ImportError: dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3]))
     out[str(i)] = {"clave": clave, "d": round(dur, 3), "w": ws, "modelo": m}; print("@@", i, m, round(dur, 2), limpio)
     json.dump(out, open(P + "/voz.json", "w"), ensure_ascii=False)
 SON = json.load(open(P + "/sonidos.json")) if os.path.exists(P + "/sonidos.json") else {}
