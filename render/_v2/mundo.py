@@ -158,3 +158,7 @@ class Vagon:   # vagón de metro inventado, a lo largo de X (morro a +X). patas=
     def pon(s, t, pos, giro=0, corre=0.0, alza=0.0, vel=16):
         s.v.location = pos; s.v.rotation_euler = (0, 0, R(giro)); s.c.location.z = 1.0 - .28 * (not s.p) + alza + .09 * abs(math.sin(t * vel)) * corre; s.c.rotation_euler = (R(1.6 * math.sin(t * vel)) * corre, 0, 0)
         for q, k, a in s.p: w = math.sin(t * vel + (math.pi if a else 0)); q.location.z = .95 + alza; q.scale = (1, 1, 1 + alza / .95); q.rotation_euler = (0, R(-46 * w) * corre, 0); k.rotation_euler = (0, R(52 * max(0, -w) + 10) * corre, 0)
+def magdalena(p, col="#e23b45", s=1.0, pos=(0, 0, 0), papel="#f3ead8", cara=False):   # magdalena con nata en espiral y guinda
+    v = vac(pos, p); v.scale = (s,) * 3; cil(.3, .42, (0, 0, .21), mat(papel, .7), v, r2=.42, v=18, bev=.02); m = mat(col, .45); [bola(r_, (.03 * math.sin(k * 2), .03 * math.cos(k * 2), z), m, v, (1, 1, .62)) for k, (r_, z) in enumerate(((.47, .5), (.37, .68), (.25, .84)))]; bola(.1, (0, 0, 1.02), mat("#ffffff", .3), v)
+    if cara: o = ojos(v, .55, "#1a1c30", 10); o.v.location = (0, -.4, .3)
+    return v
