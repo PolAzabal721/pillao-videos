@@ -1,0 +1,38 @@
+name: Catálogo de vídeos
+# Lista de vídeos para el panel (pillaojuegos.com/videos.html, «Del repositorio»): título y descripción de cada TXT, miniatura y duración.
+# También pone junto a cada vídeo el TXT que le falte, si está en textos/. Todo en catalogo/montar.py; el resultado, en la rama «catalogo».
+on:
+  push:
+    branches: [main]
+    paths: ["textos/**", "catalogo/**", ".github/workflows/catalogo.yml"]
+  workflow_run:
+    workflows: ["Bloques v2: render"]
+    types: [completed]
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catalogo
+  cancel-in-progress: false
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { ref: main, sparse-checkout: "/textos/\n/catalogo/", sparse-checkout-cone-mode: false }
+      - run: command -v ffprobe >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
+      - name: Traer lo que ya había
+        run: |
+          mkdir -p "$RUNNER_TEMP/sal"; cd "$RUNNER_TEMP/sal"; git init -q -b catalogo
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads origin catalogo >/dev/null; then git fetch -q --depth 1 origin catalogo && git reset -q --hard FETCH_HEAD; fi
+      - run: python3 catalogo/montar.py "$RUNNER_TEMP/sal"
+      - name: Guardar si ha cambiado
+        run: |
+          cd "$RUNNER_TEMP/sal"; git config user.name "Pillao"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A; git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
+          git commit -qm "Catálogo de vídeos"; git push -q origin catalogo
