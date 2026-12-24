@@ -271,3 +271,18 @@ class Bocadillo:   # bocadillo de cómic con cara, piernas y brazos (una frase).
         if txt: letra(txt, .3, mat("#1c1c28", .4), s.c, (0, -.3, .5), .04)
     def pon(s, t, pos, giro=0, paso=0.0, emo="recta", k=1.0, incl=0, br=(14, 14), vel=11, mx=0, my=0, roll=0):
         w = t * vel; s.v.location = pos; s.v.scale = (max(.001, s.e * k),) * 3; s.v.rotation_euler = (0, 0, R(giro)); s.c.location.z = .55 + .09 * paso * abs(math.sin(w)); s.c.rotation_euler = (R(incl), R(roll + 5 * paso * math.sin(w)), 0); s.o(t, mx, my, 0); [setattr(o.location, "y", -.29 if q == emo else .1) for q, o in s.b.items()]; [setattr(q, "rotation_euler", (R(sg * 38 * paso * math.sin(w)), 0, 0)) for q, sg in zip(s.p, (1, -1))]; [setattr(q, "rotation_euler", (R(-sg * 30 * paso * math.sin(w)), R(-x * b), 0)) for (q, x), b, sg in zip(s.a, br, (1, -1))]
+def misil(p, col="#e8ecf4", col2="#e23b45", s=1.0, cara=True, pos=(0, 0, 0)):   # misil gordito de dibujos, de pie. f(t, mx, my) mueve los ojos; f.v; f.tapa y f.aletas para desmontarlo
+    v = vac(pos, p); v.scale = (s,) * 3; m, n = mat(col, .3, .15), mat(col2, .35); cil(.72, 2.2, (0, 0, 1.6), m, v); cil(.74, .22, (0, 0, .85), n, v); cil(.74, .12, (0, 0, 2.5), n, v); tp = vac((0, 0, 2.72), v); [cil(r1, .22, (0, 0, .1 + .2 * k), n if k > 1 else m, tp, r2=r2, bev=0) for k, (r1, r2) in enumerate(((.7, .64), (.64, .52), (.52, .35), (.35, .1)))]; bola(.11, (0, 0, .84), n, tp); cil(.45, .3, (0, 0, .35), mat("#3a3f56", .4, .5), v, r2=.62); al = []
+    for a in (0, 90, 180, 270): q = vac((0, 0, .7), v, (0, 0, a + 45)); caja((.75, .14, .9), (.85, 0, -.1), n, q, .06, (0, 28, 0)); al.append(q)
+    o = ojos(v, 1.05, "#1c1c28"); o.v.location = (0, -.72, 1.95); cil(.16, .05, (0, -.72, 1.45), mat("#ffd23f", .4), v, (90, 0, 0)); [caja((.05, .06, .13), (.085 * math.cos(math.radians(a)), -.75, 1.45 + .085 * math.sin(math.radians(a))), mat("#1c1c28", .5), v, 0, (0, 90 - a, 0)) for a in (90, 210, 330)]
+    if not cara: o.v.scale = (.001,) * 3
+    def f(t, mx=0, my=0, f0=0): o(t, mx, my, f0)
+    f.v = v; f.tapa = tp; f.aletas = al; return f
+def contador(g, n=5, tam=1.5, col="#ffd23f", fondo="#1c2030"):   # marcador mecánico de n cifras. f(texto, pos, giros) ; f.v
+    v = vac((0, 0, -60), g); L = []; an = tam * .95; caja((an * n + .5, .5, tam * 1.6), (0, .1, 0), mat("#3a4058", .4, .3), v, .15); m = mat(col, .3, 0, 1.4)
+    for i in range(n):
+        q = vac(((i - (n - 1) / 2) * an, -.2, 0), v); caja((an * .9, .2, tam * 1.3), (0, 0, 0), mat(fondo, .4), q, .06); caja((an * .9, .03, .04), (0, -.12, 0), mat("#0c0e16", .6), q, 0); L.append((q, {c: letra(c, tam, m, q, (0, 0, -60), .05) for c in "0123456789"}))
+    def f(txt, pos, gir=None):
+        v.location = pos; txt = str(txt).rjust(n)
+        for i, ((q, D), c) in enumerate(zip(L, txt)): [setattr(o, "location", (0, -.13, 0) if k == c else (0, 0, -60)) for k, o in D.items()]; q.rotation_euler = (R((gir or [0] * n)[i]), 0, 0)
+    f.v = v; f.L = L; return f
