@@ -7,6 +7,7 @@ on:
     paths: ["render/_v2/cola.json"]
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: v2-render
   cancel-in-progress: false
@@ -65,6 +66,35 @@ jobs:
         env: { RES: "${{ needs.plan.outputs.res }}", MUESTRAS: "${{ needs.plan.outputs.mue }}", T: "${{ matrix.t.t }}", P: "${{ matrix.t.p }}" }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with: { name: "fot-${{ matrix.t.p }}-${{ matrix.t.t }}", path: fot/, retention-days: 2 }
+      # Cada vídeo se monta en cuanto acaba su último trozo, sin esperar al resto de la tanda. El trabajo «montar» del final solo repasa los que falten.
+      - id: fin
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}", P: "${{ matrix.t.p }}", TROZOS: "${{ needs.plan.outputs.trozos }}" }
+        run: |
+          sleep 8; hay=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '.artifacts[].name' | sort -u | grep -cE "^fot-$P-[0-9]+-[0-9]+$" || true)
+          son=$(python3 -c "import json,os;print(sum(t['p']==os.environ['P'] for t in json.loads(os.environ['TROZOS'])))"); echo "$P: $hay de $son trozos"
+          if [ "$hay" -ge "$son" ]; then echo "listo=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.fin.outputs.listo == '1'
+        continue-on-error: true
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { sparse-checkout: "/render/_v2/\n/render/v2-*/\n/render/_bloques/\n/render/_comun/sfx2/\n/render/_lote3/musica/", sparse-checkout-cone-mode: false }
+      - if: steps.fin.outputs.listo == '1'
+        continue-on-error: true
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with: { name: prep, path: render }
+      - if: steps.fin.outputs.listo == '1'
+        continue-on-error: true
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with: { pattern: "fot-${{ matrix.t.p }}-*", merge-multiple: true, path: fot/ }
+      - if: steps.fin.outputs.listo == '1'
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}", PUB: "${{ needs.plan.outputs.pub }}", P: "${{ matrix.t.p }}" }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q pillow numpy opencv-python-headless
+          python3 render/_v2/capa.py "render/$P" fot video.mp4 && python3 render/_v2/mezcla.py "render/$P" video.mp4 "$P.mp4"; ls -la *.mp4
+          gh release view "$PUB" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$PUB" -R "$GITHUB_REPOSITORY" --target bloques-v2 --prerelease --title "$PUB" --notes "Vídeos de bloques v2." || true
+          gh release upload "$PUB" "$P.mp4" -R "$GITHUB_REPOSITORY" --clobber
+          if [ -f "render/$P/$P.txt" ]; then gh release upload "$PUB" "render/$P/$P.txt" -R "$GITHUB_REPOSITORY" --clobber; fi
   montar:
     needs: [plan, render]
     if: always() && needs.plan.result == 'success'
@@ -72,13 +102,22 @@ jobs:
     timeout-minutes: 60
     strategy: { fail-fast: false, matrix: { p: "${{ fromJSON(needs.plan.outputs.proyectos) }}" } }
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - id: ya
+        env: { GH_TOKEN: "${{ github.token }}", PUB: "${{ needs.plan.outputs.pub }}", P: "${{ matrix.p }}" }
+        run: |
+          ini=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at); sub=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$PUB" --jq ".assets[]|select(.name==\"$P.mp4\")|.updated_at" || true); echo "inicio $ini, subido $sub"
+          if [[ -n "$sub" && "$sub" > "$ini" ]]; then echo "hecho=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.ya.outputs.hecho != '1'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { sparse-checkout: "/render/_v2/\n/render/v2-*/\n/render/_bloques/\n/render/_comun/sfx2/\n/render/_lote3/musica/", sparse-checkout-cone-mode: false }
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+      - if: steps.ya.outputs.hecho != '1'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with: { name: prep, path: render }
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+      - if: steps.ya.outputs.hecho != '1'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with: { pattern: "fot-${{ matrix.p }}-*", merge-multiple: true, path: fot/ }
-      - env: { GH_TOKEN: "${{ github.token }}", PUB: "${{ needs.plan.outputs.pub }}", P: "${{ matrix.p }}" }
+      - if: steps.ya.outputs.hecho != '1'
+        env: { GH_TOKEN: "${{ github.token }}", PUB: "${{ needs.plan.outputs.pub }}", P: "${{ matrix.p }}" }
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q pillow numpy opencv-python-headless
           python3 render/_v2/capa.py "render/$P" fot video.mp4 && python3 render/_v2/mezcla.py "render/$P" video.mp4 "$P.mp4"; ls -la *.mp4

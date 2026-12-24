@@ -15,7 +15,7 @@ def salpicon(g, n=30, r=.12):   # f(t, t0, pos, tam)
     return f
 
 # ================= A. La oficina: entra el agua =================
-A_ = oficina(0); aA = agua(A_, 13, 10, MA); mA = [vac((x, 1.4, 0), A_) for x in (-2.4, 2.0)]; [mesa(q, (0, 0, 0), 3.2, 1.5) for q in mA]; pA = [pc(A_) for _ in range(4)]; anA = arbolnav(A_, (4.6, 3.4, 0), .95); sil = [silla(A_, (0, 0, 0), 0, c) for c in ("#e8604a", "#ffd23f")]; cho = [bola(rn.uniform(.06, .17), (0, 0, -60), MAS, A_) for k in range(80)]; cas = [cascada(A_, x, 4.75, 6.0, 2.7, 5.2, MA) for x in (-3.2, 1.6)]; sA = salpicon(A_, 40, .14); pa_ = [caja((.5, .02, .7), (0, 0, -60), mat("#ffffff", .7), A_, .004, seg=1) for _ in range(22)]; gA = [Pj(n, A_, (0, 0, -60), 0, .92) for n in NOM]; gA[0].voz = "L"
+A_ = oficina(0); aA = agua(A_, 13, 15, MA, 46, 60, (0, -2.4)); mA = [vac((x, 1.4, 0), A_) for x in (-2.4, 2.0)]; [mesa(q, (0, 0, 0), 3.2, 1.5) for q in mA]; pA = [pc(A_) for _ in range(4)]; anA = arbolnav(A_, (4.6, 3.4, 0), .95); sil = [silla(A_, (0, 0, 0), 0, c) for c in ("#e8604a", "#ffd23f")]; cho = [bola(rn.uniform(.06, .17), (0, 0, -60), MAS, A_) for k in range(80)]; cas = [cascada(A_, x, 4.75, 6.0, 2.7, 5.2, MA) for x in (-3.2, 1.6)]; sA = salpicon(A_, 40, .14); pa_ = [caja((.5, .02, .7), (0, 0, -60), mat("#ffffff", .7), A_, .004, seg=1) for _ in range(22)]; gA = [Pj(n, A_, (0, 0, -60), 0, .92) for n in NOM]; gA[0].voz = "L"
 gA[0].poses = [(-9, "manos_arriba", 0), (ARR, "golpe_arriba", .15)] + [(ARR + .3 + .35 * k, ("manos_arriba", "golpe_arriba")[k % 2], .16) for k in range(6)]; gA[0].emos = [(-9, "susto", 0)]
 for i, q in enumerate(gA[1:3]): q.poses = [(-9, "abraza", 0), (ARR + .1 * i, "olla" if "olla" in POSE else "golpe_arriba", .2)]; q.emos = [(-9, "susto", 0)]
 luz("POINT", (3.6, 2.2, 3.4), 160, "#ffb870", .5, A_)
@@ -31,7 +31,7 @@ def actA(t):
     for i, o in enumerate(cho):
         w = (-3.2, 1.6)[i % 2]; u = ((t * 1.7 + i * .618) % 1)
         if not (h and k > -.05): o.location = (0, 0, -60); continue
-        o.location = (w + 1.2 * math.sin(i * 2.3) * (1 + .5 * u), 4.6 - 5.4 * u, 6.9 + 1.0 * math.cos(i * 1.7) - (6.6 - zz) * u * u); o.scale = (1.2 + u,) * 3
+        o.location = (w + 1.2 * math.sin(i * 2.3) * (1 + .5 * u), 4.6 - 5.4 * u, 6.9 + 1.0 * math.cos(i * 1.7) - (6.6 - zz) * u * u); o.scale = (.75 + .4 * u,) * 3
     sA(t, RIO + .1, (0, 2.4, 2), 3.4, 1.0)
     for i, o in enumerate(pa_): u = (t * .5 + i / 22) % 1; o.location = (4.4 * math.sin(i * 2.1), 1.5 * math.cos(i * 1.3) - .5, zz + .1 + .1 * math.sin(t * 3 + i)) if h and zz > .2 else (0, 0, -60); o.rotation_euler = (R(90 + 8 * math.sin(t * 2 + i)), 0, i)
     for i, q in enumerate(gA):
@@ -53,7 +53,7 @@ DECORADOS["B"] = (B_, actB, ("#8a70e8", .3)); luz("AREA", (0, -7, 9), 420, "#c8b
 
 # ================= C. La calle nevada: se van de vacaciones =================
 C_ = vac((400, 0, 0)); fon(C_, "x_nieve", em=1.0, y=44, w=140, h=110, z=34); caja((90, 60, .4), (0, 16, -.2), mat("#e6eeff", .8), C_, 0); caja((14, 4, 13), (0, 7.4, 6.5), matimg("x_ladrillo", .9, 0, False, (3, 3)), C_, 0); caja((14.6, 4.6, .5), (0, 7.4, 13.1), mat("#eef4ff", .8), C_, .2); pu = puerta(C_, (0, 5.3, .1), 2.6, 4.8, "#2f6f5a", 0, "#ffe9c8", None); caja((2.5, .1, 4.7), (0, 5.45, 2.4), mat("#ffcf8a", .5, 0, 1.3), C_, 0); [ventana(C_, x, 5.36, 4.2, 2.6, 2.8, "noche", .2) for x in (-4.3, 4.3)]; [plano(2.5, 2.7, (x, 5.3, 4.2), mat("#ffd08a", .5, 0, 1.1), C_) for x in (-4.3, 4.3)]; [ventana(C_, x, 5.28, 4.2, 2.6, 2.8, "noche", .2) for x in ()]; ro = letrero(C_, "x_cerrado", 3.6, 1.44, "#ffffff"); ro.location = (0, 5.1, 6.6); ang = arbolnav(C_, (-3.4, 2.2, 0), .9, "#eef4ff"); [(cil(.1, 5.2, (x, 1.6, 2.6), mat("#23252f", .4, .5), C_), bola(.42, (x, 1.6, 5.4), mat("#ffe0a0", .3, 0, 5), C_), luz("POINT", (x, 1.2, 5.2), 260, "#ffcf90", .4, C_)) for x in (4.4,)]; [bola(.09, (-5.6 + .42 * k, 5.05, 7.7 - .5 * math.sin(k / 27 * math.pi * 3) ** 2), mat(COLC[k % 7], .2, 0, 4), C_) for k in range(28)]
-cH = Pj("leo", C_, (0, 3.4, 0), 0, 1.0); cH.voz = "H"; cg = [Pj(n, C_, (x, y, 0), gi, .92) for n, x, y, gi in (("ana", -2.0, .8, 30), ("raj", 1.9, .9, -30), ("tom", 3.0, -.4, -50))]; bu = [caja((.95, .5, .28), (0, -.16, -.02), tela(c, .9, 14), q.cu, .12) for q, c in zip([cH] + cg, ("#e23b45", "#ffd23f", "#e23b45", "#4dba7a"))]; ni = lluvia(C_, lambda k: bola(rn.uniform(.03, .08), (0, 0, 0), mat("#ffffff", .8, 0, .6), C_), 130, (-6, 6), (-7, 4), (0, 12), 1.5)
+cH = Pj("leo", C_, (0, 3.4, 0), 0, 1.0); cH.voz = "H"; cg = [Pj(n, C_, (x, y, 0), gi, .92) for n, x, y, gi in (("ana", -2.0, .8, 30), ("raj", 1.9, .9, -30), ("tom", 3.0, -.4, -50))]; bu = [caja((.95, .5, .28), (0, -.16, -.02), tela(c, .9, 14), q.cu, .12) for q, c in zip([cH] + cg, ("#e23b45", "#ffd23f", "#e23b45", "#4dba7a"))]; ni = lluvia(C_, lambda k: bola(rn.uniform(.03, .08), (0, 0, 0), mat("#ffffff", .8, 0, .6), C_), 130, (-6, 6), (-4.5, 4), (0, 12), 1.5)
 for q in cg: q.poses = [(-9, "pie", 0), (ENE, "saluda", .2)]; q.emos = [(-9, "feliz", 0)]
 cH.poses = [(-9, "saluda", 0), (ENE, "triunfo", .2)]; cH.emos = [(-9, "feliz", 0)]; cH.salta = [(ENE + .05, .5, .45)]; cH.sitio = [(-9, (0, 2.6, 0), 0), (Z[2] + .1, (0, .6, 0), .8)]; cH.anda = [(Z[2] + .1, Z[2] + .9, 3.4)]
 def actC(t): [q.pon(t) for q in [cH] + cg]; ni(t); ang(t); pu(86 * (1 - su((t - Z[2] - .5) / .5)))
@@ -143,7 +143,7 @@ DECORADOS["F"] = (F_, actF, ("#ffe0c8", .34)); luz("AREA", (-5, -8, 7), 700, "#f
 
 PLANOS = [
  (0, LLE - .1, "A", cam((1.6, -8.8, 4.6), (.9, -7.8, 4.7), (1.2, 1.6, 3.7), (1.1, 1.6, 3.8), 28, 29, 4)),
- (LLE - .1, Z[1], "A", cam((-2.6, -7.6, 6.4), (-1.8, -6.6, 6.2), (.6, 1.4, 3.4), (.8, 1.4, 3.5), 27, 28, 4)),
+ (LLE - .1, Z[1], "A", cam((-3.0, -5.4, 4.9), (-2.0, -4.6, 5.0), (1.9, 1.0, 3.7), (2.3, 1.0, 4.0), 27, 29, 3)),
  (Z[1], UNI, "B", cam((-1.4, -7.6, 4.0), (-.5, -6.4, 4.2), (0, 5, 4.0), (0, 5, 4.2), 28, 30, 5)),
  (UNI, Z[2], "B", cam((1.0, -4.4, 4.6), (.3, -5.4, 4.8), (0, 5.4, 4.6), (0, 5.4, 4.9), 29, 28, 5)),
  (Z[2], Z[3], "C", cam((1.0, -7.6, 3.4), (.4, -6.4, 3.4), (0, 2, 3.6), (0, 1.2, 3.4), 30, 32, 3)),
