@@ -60,7 +60,7 @@ jobs:
         with: { pattern: "par-${{ matrix.m.p }}-*", merge-multiple: true, path: par/, run-id: "${{ matrix.m.par }}", github-token: "${{ github.token }}" }
       - env: { GH_TOKEN: "${{ github.token }}", P: "${{ matrix.m.p }}" }
         run: |
-          ls par | wc -l; cp par/*.jpg fot/; test "$(ls fot/*.jpg | wc -l)" -eq "$(python3 -c "import json;print(json.load(open('render/$P/plan.json'))['frames'])")"
+          mkdir -p par; ls par | wc -l; if ls par/*.jpg >/dev/null 2>&1; then cp par/*.jpg fot/; fi; test "$(ls fot/*.jpg | wc -l)" -eq "$(python3 -c "import json;print(json.load(open('render/$P/plan.json'))['frames'])")"
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q pillow numpy opencv-python-headless
           python3 render/_v2/capa.py "render/$P" fot video.mp4 && python3 render/_v2/mezcla.py "render/$P" video.mp4 "$P.mp4"; ls -la *.mp4
           gh release upload v2-historias "$P.mp4" "render/$P/$P.txt" -R "$GITHUB_REPOSITORY" --clobber
