@@ -26,11 +26,16 @@ def subt(d, t):
         on = b - .03 <= t; act = on and t < c + .06; dy = -8 * math.sin(max(0, min(1, (t - b) / .18)) * math.pi) if on else 0
         if cl and on: d.rounded_rectangle([x - 16, y - tam * .64 + dy, x + w + 16, y + tam * .6 + dy], 24, fill=(232, 40, 58), outline=K, width=6)
         d.text((x + w / 2, y + dy), s, font=F, anchor="mm", fill=(255, 255, 255) if (cl or not act) else COL.get(v, COL["N"]), stroke_width=0 if cl and on else 12, stroke_fill=K); x += w + 26
+def partes(g):   # un gancho largo sin puntos suspensivos se parte en dos líneas parecidas (en una sola saldría diminuto)
+    q = [x.strip() for x in g.replace("…", "…|").split("|")]
+    if len([x for x in q if x]) == 1 and len(g) > 24 and " " in g:
+        w = g.split(); k = min(range(1, len(w)), key=lambda k: max(len(" ".join(w[:k])), len(" ".join(w[k:]))) + 6 * (w[k - 1] in ("DE", "NO", "UNA", "UN", "QUE", "PARA", "SI", "SE", "Y", "LO", "LA", "EL", "EN", "SU", "CON"))); q = [" ".join(w[:k]), " ".join(w[k:])]
+    return q
 def gancho(d, t):
     if t > 2.7 or not PL["gancho"]: return   # "gancho": "" en el guion = sin letrero al principio
     k = back((t + .1) / .3) if t < 2.4 else 1 - (t - 2.4) / .3
     if k <= .05: return
-    for i, (s, c) in enumerate(zip([q.strip() for q in PL["gancho"].replace("…", "…|").split("|")], ((255, 255, 255), (255, 214, 64)))):
+    for i, (s, c) in enumerate(zip(partes(PL["gancho"]), ((255, 255, 255), (255, 214, 64)))):
         tam = 116
         while d.textlength(s, font=fn(tam)) > 940: tam -= 4
         d.text((W / 2, 250 + i * 128), s, font=fn(max(8, int(tam * k))), anchor="mm", fill=c, stroke_width=int(16 * k), stroke_fill=K)
