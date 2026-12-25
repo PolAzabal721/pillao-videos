@@ -1,17 +1,17 @@
 name: "Bloques v2: repetir fotogramas"
-# Repite solo unos fotogramas de un vídeo ya hecho (para arreglar un plano sin volver a hacerlo entero). render/_v2/parche.json: {"prep": <flujo de donde salen plan y texturas>, "trozos": [{"p": "v2-abeja", "t": "82-107"}]}.
-# Los fotogramas salen como artefactos par-<vídeo>-<trozo>; se juntan con los fot-* del flujo original y se vuelve a montar con capa.py y mezcla.py.
+# Repite solo unos fotogramas de un vídeo ya hecho (para arreglar un plano sin volver a hacerlo entero). render/_v2/parche.json: {"prep": <flujo de donde salen plan y texturas>, "trozos": [{"p": "v2-abeja", "t": "82-107"}], "montar": []}.
+# Los fotogramas salen como artefactos par-<vídeo>-<trozo>. Después, con "trozos": [] y "montar": [{"p": "v2-abeja", "fot": <flujo original>, "par": <flujo de los repetidos>}], se juntan, se monta el vídeo otra vez y se cambia en la publicación v2-historias.
 on:
   push:
     branches: [bloques-v2]
     paths: ["render/_v2/parche.json"]
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: { t: "${{ steps.r.outputs.t }}", prep: "${{ steps.r.outputs.prep }}" }
+    outputs: { t: "${{ steps.r.outputs.t }}", m: "${{ steps.r.outputs.m }}", nt: "${{ steps.r.outputs.nt }}", nm: "${{ steps.r.outputs.nm }}", prep: "${{ steps.r.outputs.prep }}" }
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { sparse-checkout: "/render/_v2/", sparse-checkout-cone-mode: false }
@@ -20,10 +20,12 @@ jobs:
           python3 - >> "$GITHUB_OUTPUT" <<'PY'
           import json, re
           c = json.load(open("render/_v2/parche.json")); assert all(re.fullmatch(r"v2-[a-z0-9-]+", x["p"]) and re.fullmatch(r"\d+-\d+", x["t"]) for x in c["trozos"])
-          print("t=" + json.dumps(c["trozos"])); print("prep=" + str(int(c["prep"])))
+          m = [{"p": x["p"], "fot": int(x["fot"]), "par": int(x["par"])} for x in c.get("montar", [])]; assert all(re.fullmatch(r"v2-[a-z0-9-]+", x["p"]) for x in m)
+          print("nt=" + str(len(c["trozos"]))); print("nm=" + str(len(m))); print("m=" + json.dumps(m)); print("t=" + json.dumps(c["trozos"])); print("prep=" + str(int(c["prep"])))
           PY
   render:
     needs: plan
+    if: needs.plan.outputs.nt != '0'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy: { fail-fast: false, matrix: { t: "${{ fromJSON(needs.plan.outputs.t) }}" } }
@@ -41,3 +43,24 @@ jobs:
         env: { RES: "100", MUESTRAS: "16", T: "${{ matrix.t.t }}", P: "${{ matrix.t.p }}" }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with: { name: "par-${{ matrix.t.p }}-${{ matrix.t.t }}", path: fot/, retention-days: 6 }
+  montar:
+    needs: plan
+    if: needs.plan.outputs.nm != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { m: "${{ fromJSON(needs.plan.outputs.m) }}" } }
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { sparse-checkout: "/render/_v2/\n/render/v2-*/\n/render/_bloques/\n/render/_comun/sfx2/\n/render/_lote3/musica/", sparse-checkout-cone-mode: false }
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with: { name: prep, path: render, run-id: "${{ needs.plan.outputs.prep }}", github-token: "${{ github.token }}" }
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with: { pattern: "fot-${{ matrix.m.p }}-*", merge-multiple: true, path: fot/, run-id: "${{ matrix.m.fot }}", github-token: "${{ github.token }}" }
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with: { pattern: "par-${{ matrix.m.p }}-*", merge-multiple: true, path: par/, run-id: "${{ matrix.m.par }}", github-token: "${{ github.token }}" }
+      - env: { GH_TOKEN: "${{ github.token }}", P: "${{ matrix.m.p }}" }
+        run: |
+          ls par | wc -l; cp par/*.jpg fot/; test "$(ls fot/*.jpg | wc -l)" -eq "$(python3 -c "import json;print(json.load(open('render/$P/plan.json'))['frames'])")"
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q pillow numpy opencv-python-headless
+          python3 render/_v2/capa.py "render/$P" fot video.mp4 && python3 render/_v2/mezcla.py "render/$P" video.mp4 "$P.mp4"; ls -la *.mp4
+          gh release upload v2-historias "$P.mp4" "render/$P/$P.txt" -R "$GITHUB_REPOSITORY" --clobber
