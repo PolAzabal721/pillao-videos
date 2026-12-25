@@ -98,8 +98,8 @@ fH.poses = [(-9, "saluda", 0), (APA + .5, "triste", .3)]; fH.emos = [(-9, "pena"
 def actF(t):
     fH.pon(t); n = 0
     for i, lm in enumerate(rck): on = t < APA - .3 + .13 * i; n += on; [setattr(next(q for q in m.node_tree.nodes if q.type == "BSDF_PRINCIPLED").inputs["Emission Strength"], "default_value", 6 if on else .0) for m in lm]
-    lzF.data.energy = 520 * n / 5 + 20; lz2.data.energy = 200 * n / 5 + 75; lnt.data.energy = 700 * (n == 0); pop(soff, t, APA + .3, 1e9, (0, 2.0, 6.2), .85, -3, True)
-DECORADOS["F"] = (F_, actF, ("#5a6ac0", .16))
+    lzF.data.energy = 450 * n / 5 + 170; lz2.data.energy = 60 * n / 5 + 260; lnt.data.energy = 3000 * (n == 0); pop(soff, t, APA + .3, 1e9, (0, 2.0, 6.2), .85, -3, True)
+DECORADOS["F"] = (F_, actF, ("#6a7ad8", .3))
 
 # ================= G. Cierre: mira al cielo =================
 G_ = vac((1200, 0, 0)); fon(G_, "x_nuevo", em=1.0, y=50, w=180, h=120, z=36); caja((60, 44, .4), (0, 14, -.2), matimg("x_hierba", .95, 0, False, (6, 5)), G_, 0); [arbol(G_, *q) for q in ((-5.8, 8, 1.8), (6, 9, 2.0), (3, 13, 1.8))]; [casita(G_, *q) for q in ((-3.4, 11, .9, "#fff0d8", "#4f8ae8"), (1.2, 15, 1.0, "#ffe0c8", "#e8604a"))]; jG = juego(G_, 3.0); cG = confeti(G_, n=80); g1 = Pj("her", G_, (-1.8, -.1, 0), 14, .92); g2 = Pj("jefe2", G_, (1.8, -.1, 0), -14, .92); luG = Luna(G_, .5); fdG = [Pj(n, G_, (x, y, 0), -x * 5, .72) for n, x, y in (("fan1", -3.4, 3.4), ("fan2", 3.4, 3.6), ("ald2", -1.4, 4.6), ("fan4", 1.5, 4.8))]; hG = humo(G_, 10, "#ffffff", .18); CAE_ = CASO + .1
