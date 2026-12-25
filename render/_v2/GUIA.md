@@ -153,3 +153,8 @@ Pidieron 10.000 dólares… y les cayeron 200.000 🤯
 - **Volumen**: `mezcla.py` hace una segunda pasada: si el vídeo queda por debajo de -14,6 LUFS, lo sube con limitador hasta unos -14,2.
 - **Calidad**: SIEMPRE la máxima, `res` 100 y `muestras` 16 (Pol, 25-dic 0:13: «no bajes la calidad»). El `res` 75 que se puso el 24-dic a las 23:45 no llegó a usarse.
 - Hasta 36 vídeos por tanda: el flujo reparte los 256 trozos entre todos.
+- **Que no se vea el final del decorado**: `fon` lleva detrás un fondo cinco veces mayor, `cuarto` y `hab` prolongan suelo y paredes, y `solo_cam(objetos)` sirve para prolongar cualquier otra pared sin cambiar la luz. Antes de lanzar: `python3 render/_v2/bordes.py render/v2-X` (tarda un minuto) avisa del plano y el segundo donde se ve el vacío.
+- **Primer fotograma**: tiene que verse claro y con algo ya en marcha (el tren empieza ya entrando; el cuarto del míster lleva luz propia hasta que caen las paredes).
+- **Arreglar un trozo sin repetir el vídeo**: `render/_v2/parche.json` con el flujo original y los fotogramas; salen como artefactos `par-*` y se montan encima de los `fot-*`.
+- Medido el 25-dic con los mismos 5 fotogramas: Linux de GitHub 34 s, Mac de GitHub 55 s. El límite es de la cuenta (unas 10 máquinas a la vez entre todas), así que no compensa usar Mac.
+- En el PC de Pol (RTX 3080) el motor usa la gráfica si se le pasa `GPU=1`; la calidad es la misma.
