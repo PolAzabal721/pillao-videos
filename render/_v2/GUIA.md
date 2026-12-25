@@ -158,3 +158,4 @@ Pidieron 10.000 dólares… y les cayeron 200.000 🤯
 - **Arreglar un trozo sin repetir el vídeo**: `render/_v2/parche.json` con el flujo original y los fotogramas; salen como artefactos `par-*` y se montan encima de los `fot-*`.
 - Medido el 25-dic con los mismos 5 fotogramas: Linux de GitHub 34 s, Mac de GitHub 55 s. El límite es de la cuenta (unas 10 máquinas a la vez entre todas), así que no compensa usar Mac.
 - En el PC de Pol (RTX 3080) el motor usa la gráfica si se le pasa `GPU=1`; la calidad es la misma.
+- **Precio que tapa el nombre del juego**: el cartel del precio va a 1236 de alto; si ahí tapa el nombre en la carátula, se sube con `render/_v2/precio_y.json` (`"v2-X": 300`). Comprobarlo antes de lanzar con `SOLO=<fotograma final>` en `capa.py`. Si el vídeo ya está hecho, basta con volver a montarlo con `parche.json` (no hay que repetir fotogramas).

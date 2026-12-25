@@ -70,6 +70,8 @@ def opciones(d, t):
                 else: d.text((W / 2 - 250, y - 6), "AB"[q], font=fn(int(84 * back((e - .16) / .25))) if e > .18 else fn(20), anchor="lm", fill=(TEAL, CORAL)[q])
                 d.ellipse([W / 2 + 278, y - 38, W / 2 + 354, y + 38], fill=(TEAL, CORAL)[q]); d.polygon([(W / 2 + 302, y - 18), (W / 2 + 338, y), (W / 2 + 302, y + 18)], fill=(255, 255, 255))
         if t > TQ + 1.1: d.text((W / 2, 1688), J.get("cierre", "pillaojuegos.com"), font=fn(40), anchor="mm", fill=(255, 255, 255), stroke_width=6, stroke_fill=K)   # marca, discreta
+_py = os.path.join(os.path.dirname(os.path.abspath(__file__)), "precio_y.json")   # altura del precio en los vídeos donde el sitio normal (1236) tapa el nombre del juego
+PY = int(os.environ.get("PRECIO_Y") or (json.load(open(_py)) if os.path.exists(_py) else {}).get(os.path.basename(P.rstrip("/")), 1236))
 def precio(d, t):
     if OP: return opciones(d, t)
     u = t - TP
@@ -79,7 +81,7 @@ def precio(d, t):
         k = back((u - .5) / .4)
         if u > .5: s = J["cierre"]; w = d.textlength(s, font=fn(92)) / 2 + 48; d.rounded_rectangle([cx0 - w * k, 1600 - 78 * k, cx0 + w * k, 1600 + 78 * k], 44, fill=(255, 214, 64), outline=K, width=9); k > .8 and d.text((cx0, 1596), s, font=fn(92), anchor="mm", fill=(24, 16, 30))
         return
-    k = back(u / .4); cx, cy = W / 2, 1236; a, b = 300 * k, 118 * k
+    k = back(u / .4); cx, cy = W / 2, PY; a, b = 300 * k, 118 * k
     if k > .1:
         d.rounded_rectangle([cx - a, cy - b + 12, cx + a, cy + b + 12], 50, fill=K); d.rounded_rectangle([cx - a, cy - b, cx + a, cy + b], 50, fill=(255, 214, 64), outline=K, width=9); d.text((cx, cy - 4), J["precio"], font=fn(int(168 * max(.1, k))), anchor="mm", fill=(24, 16, 30))
     k = back((u - .35) / .35)
