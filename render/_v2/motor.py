@@ -53,7 +53,7 @@ def tela(h, rough=.75, esc=26, fuerza=.22):
 def matimg(f, rough=.5, emis=0, alfa=False, rep=None):
     k = (f, rough, emis, alfa, rep)
     if k in M: return M[k]
-    m = bpy.data.materials.new(f); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]; i = nt.nodes.new("ShaderNodeTexImage"); i.image = bpy.data.images.load(f if f[0] == "/" else T + f + ".png", check_existing=True)
+    m = bpy.data.materials.new(f); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]; i = nt.nodes.new("ShaderNodeTexImage"); i.image = bpy.data.images.load(f if os.path.isabs(f) else T + f + ".png", check_existing=True)
     if rep:
         c = nt.nodes.new("ShaderNodeTexCoord"); mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (rep[0], rep[1], 1); nt.links.new(c.outputs["UV"], mp.inputs["Vector"]); nt.links.new(mp.outputs["Vector"], i.inputs["Vector"])
     b.inputs["Roughness"].default_value = rough
@@ -270,7 +270,7 @@ def voz(v, t):
 
 exec(open(P + "/escenas.py", encoding="utf8").read())   # define DECORADOS (grupo → actualiza(t)) y PLANOS [(t0, t1, decorado, cámara)]
 
-CAM = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); COL.objects.link(CAM); sc.camera = CAM; CAM.data.sensor_fit = "VERTICAL"; CAM.data.sensor_height = 36; CAM.data.dof.use_dof = True; CAM.data.clip_end = 300
+CAM = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); COL.objects.link(CAM); sc.camera = CAM; CAM.data.sensor_fit = "VERTICAL"; CAM.data.sensor_height = 36; CAM.data.dof.use_dof = True; CAM.data.clip_end = 3000
 def hijos(o): return [o] + [y for h in o.children for y in hijos(h)]
 LISTA = {n: [o for o in hijos(g) if o.type in ("MESH", "LIGHT")] for n, (g, _, _) in DECORADOS.items()}
 def monta(fr):
@@ -284,5 +284,12 @@ a = ARG[1]
 if a == "planos": k_ = [float(q) for q in os.environ.get("EN", ".6").split(",")]; a = ",".join(str(int((p[0] + (min(p[1], PLAN["dur"]) - p[0]) * k) * FPS) + 1) for p in PLANOS for k in k_) + ","   # un fotograma (o varios) de cada plano, para revisar
 frs = [int(x) for x in a.split(",") if x] if "," in a or "-" not in a else list(range(int(a.split("-")[0]), min(PLAN["frames"], int(a.split("-")[1])) + 1))
 S = os.environ.get("SALIDA", P + "/fot"); os.makedirs(S, exist_ok=True); import time; json.dump([[p[0], p[1], p[2]] for p in PLANOS], open(S + "/cortes.json", "w"))
+if os.environ.get("GPU"):   # en el PC de Pol (RTX 3080): misma calidad, con la gráfica
+    pr = bpy.context.preferences.addons["cycles"].preferences
+    for d_ in ("OPTIX", "CUDA"):
+        try:
+            pr.compute_device_type = d_; pr.get_devices(); gp = [d for d in pr.devices if d.type == d_]
+            if gp: [setattr(d, "use", d.type == d_) for d in pr.devices]; C.device = "GPU"; print("GPU", d_, [d.name for d in gp], flush=True); break
+        except Exception as e: print(d_, e, flush=True)
 for fr in frs:
     z = time.time(); monta(fr); sc.render.filepath = f"{S}/{fr:05d}.jpg"; bpy.ops.render.render(write_still=True); print("FOTO", fr, round(time.time() - z, 1), "s", flush=True)

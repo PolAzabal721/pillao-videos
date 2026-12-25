@@ -6,8 +6,18 @@ def kw(i, s, dt=-.1):
     for w in FR[i]["w"]:
         if w[0].lower().strip("¿¡*\"'.,…").startswith(s.lower()): return TT[i] + w[1] + dt
     raise ValueError((i, s, [w[0] for w in FR[i]["w"]]))
-def fon(g, img=None, col=None, em=.9, y=34, w=120, h=110, z=16):   # fondo enorme (cielo, espacio…)
-    return plano(w, h, (0, y, z), matimg(img, .6, em) if img else mat(col, .9, 0, em), g)
+def solo_cam(*os_):   # prolongaciones de paredes y suelos: las ve la cámara, pero no dan sombra ni cambian la luz
+    for o in os_: o.visible_diffuse = o.visible_glossy = o.visible_shadow = o.visible_transmission = False
+def fon(g, img=None, col=None, em=.9, y=34, w=120, h=110, z=16):   # fondo enorme (cielo, espacio…). Detrás lleva otro cinco veces mayor que repite el borde: nunca se ve dónde acaba
+    o = plano(w, h, (0, y, z), matimg(img, .6, em) if img else mat(col, .9, 0, em), g)
+    if img:
+        k = ("borde", img, em)
+        if k not in M:
+            m = M[k] = matimg(img, .6, em).copy(); [setattr(n, "extension", "EXTEND") for n in m.node_tree.nodes if n.type == "TEX_IMAGE"]
+        b = plano(w * 5, h * 5, (0, 0, -.4), M[k], o, (0, 0, 0))
+        for l in b.data.uv_layers[0].data: l.uv = ((l.uv[0] - .5) * 5 + .5, (l.uv[1] - .5) * 5 + .5)
+    else: b = plano(w * 5, h * 5, (0, 0, -.4), mat(col, .9, 0, em), o, (0, 0, 0))
+    solo_cam(b); return o
 def tres(g, a=(0, 1, 2.4), e=(640, 400, 260), c=("#ffe3bd", "#a9c0ff", "#ff9ad0"), k=1.0):   # luz principal, relleno y contraluz
     return [luz("AREA", (-5 * k, -5.4 * k, 7.4 * k), e[0], c[0], 4 * k, g, a), luz("AREA", (5.6 * k, -4.4 * k, 6.2 * k), e[1], c[1], 3.6 * k, g, a), luz("AREA", (0, 4.4 * k, 8.6 * k), e[2], c[2], 3.4 * k, g, (0, 0, 2))]
 def hab(x0, pared, suelo="suelo_osc", an=13, fo=10, al=17, zoc="#ffe6c4", noche=False, luces=None):   # habitación completa

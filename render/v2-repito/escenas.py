@@ -64,7 +64,7 @@ DECORADOS["C"] = (C_, actC, ("#ffe0b8", .4))
 # ================= E. El templo, viejo y nuevo =================
 E_ = vac((800, 0, 0)); T1, T2 = [vac((0, 0, 0), E_) for _ in (0, 1)]
 def templo(g, tx, vd, cc, oro, em, vl):
-    PT = matimg(tx, .75, 0, False, (2, 3)); caja((16, 16, .3), (0, 3, -.15), matimg(tx, .6, 0, False, (3, 3)), g, 0); caja((16, .4, 26), (0, 7.6, 13), PT, g, 0); [plano(2.0, 5.4, (x, 7.36, 7.0), matimg(vd, .4, em), g) for x in (-3.6, 0, 3.6)]
+    PT = matimg(tx, .75, 0, False, (2, 3)); caja((16, 16, .3), (0, 3, -.15), matimg(tx, .6, 0, False, (3, 3)), g, 0); caja((16, .4, 26), (0, 7.6, 13), PT, g, 0); solo_cam(*[caja((16, .4, 26), (x, 7.6, 13), PT, g, 0) for x in (-16, 16)], *[caja((16, 16, .3), (x, 3, -.15), matimg(tx, .6, 0, False, (3, 3)), g, 0) for x in (-16, 16)]); [plano(2.0, 5.4, (x, 7.36, 7.0), matimg(vd, .4, em), g) for x in (-3.6, 0, 3.6)]
     for x in (-4.3, 4.3):
         for y in (1.6, 5.2): cil(.55, 10, (x, y, 5), mat(cc, .6), g, v=vl, bev=0 if vl < 12 else .03); caja((1.5, 1.5, .5), (x, y, .25), mat(oro, .4, .5 * (vl > 12)), g, .06 if vl > 12 else 0); caja((1.5, 1.5, .5), (x, y, 9.6), mat(oro, .4, .5 * (vl > 12)), g, .06 if vl > 12 else 0)
     caja((3.0, 1.3, 1.5), (0, 5.6, .75), mat(cc, .6), g, .08 if vl > 12 else 0); caja((3.4, 1.5, .2), (0, 5.6, 1.6), mat(oro, .4, .4 * (vl > 12)), g, .04 if vl > 12 else 0)

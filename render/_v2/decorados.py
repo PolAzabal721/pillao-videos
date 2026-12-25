@@ -11,6 +11,10 @@ def cuarto(g, ancho, fondo, alto, suelo, pared, rep=(2, 2), zoc="#f1ead8"):
     me = plano(ancho, fondo, (0, 0, 0), suelo, g, (0, 0, 0)); caja((ancho, .3, alto), (0, fondo / 2 + .15, alto / 2), mat("#20233f"), g, 0)
     plano(ancho, alto, (0, fondo / 2 - .01, alto / 2), pared, g)
     for x in (-1, 1): plano(fondo, alto, (x * ancho / 2, 0, alto / 2), pared, g, (90, 0, -90 * x))
+    # Prolongación que solo ve la cámara (no da sombra ni cambia la luz): así nunca se ve dónde acaban el suelo o las paredes
+    pro = [plano(ancho, fondo, (i * ancho, -j * fondo, -.004 * bool(i)), suelo, g, (0, 0, 0)) for j in (0, 1, 2) for i in (-1, 0, 1) if j]
+    pro += [plano(ancho, alto, (0, fondo / 2 - .01, alto * 1.5), pared, g)] + [plano(fondo, alto, (x * ancho / 2, 0, alto * 1.5), pared, g, (90, 0, -90 * x)) for x in (-1, 1)]
+    for o in pro: o.visible_diffuse = o.visible_glossy = o.visible_shadow = o.visible_transmission = False
     caja((ancho, .12, .36), (0, fondo / 2 - .06, .18), mat(zoc, .5), g, .03); [caja((.12, fondo, .36), (x * (ancho / 2 - .06), 0, .18), mat(zoc, .5), g, .03) for x in (-1, 1)]
 def ventana(g, x, y, z, w, h, img, em, marco="#f4efe2"):
     plano(w, h, (x, y, z), matimg(img, .4, em), g); m = mat(marco, .45)
