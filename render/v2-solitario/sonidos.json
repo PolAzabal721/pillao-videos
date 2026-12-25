@@ -1,1 +1,18 @@
-{"cartas_baraja": ["Deck of cards shuffled quickly", 1.4], "cartas_cascada": ["Cascade of playing cards bouncing on a table, endless", 3], "raton_clic": ["Old computer mouse click", 0.4], "ratoncito": ["Tiny mouse squeak, cartoon", 0.6]}
+{
+ "cartas_baraja": [
+  "Deck of cards shuffled quickly",
+  1.4
+ ],
+ "cartas_cascada": [
+  "Cascade of playing cards bouncing on a table, endless",
+  3
+ ],
+ "raton_clic": [
+  "Old computer mouse click",
+  0.4
+ ],
+ "ratoncito": [
+  "Tiny mouse squeak, cartoon",
+  0.6
+ ]
+}
