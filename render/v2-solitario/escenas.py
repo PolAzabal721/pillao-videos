@@ -1,7 +1,7 @@
 # El Solitario era una clase. Se ejecuta dentro de _v2/motor.py.
 for _f in ("decorados.py", "sets.py", "piezas_ab.py", "mundo.py", "lucha.py"): exec(open(os.path.join(P, "..", "_v2", _f), encoding="utf8").read())
 def pal_(i, s, dt=-.15): return [TT[i] + w[1] + dt for w in FR[i]["w"] if w[0].lower().strip("¿¡*\"'.,…:!?") == s][-1]
-Z = [CORTE(i) for i in range(len(FR))]; CLA = kw(0, "clase", -.35); PLA = kw(3, "planeta", -.35); PIN = kw(3, "pinchar", -.2); ARR = kw(3, "arrastrar", -.2); SOL = kw(3, "soltar", -.25); TRE = kw(4, "trescientas", -.35); CAR = kw(5, "cartas", -.35); BEC = kw(5, "becario", -.3); COG = kw(6, "coges", -.1); ARS = kw(6, "arrastras", -.4); SUE = kw(6, "sueltas", -.35); YA_ = pal_(6, "ya", -.2); ABU = kw(7, "aburría", -.4); CUA = kw(7, "cuánto", -.4); NAD = kw(7, "nada", -.2); SIG = kw(10, "sigue", -.3); APR = kw(10, "aprobaste", -.35)
+Z = [CORTE(i) for i in range(len(FR))]; CLA = kw(0, "clase", -.35); PLA = kw(3, "planeta", -.35); PIN = kw(3, "pinchar", -.2); ARR = kw(3, "arrastrar", -.2); SOL = kw(3, "soltar", -.25); TRE = kw(4, "trescientas", -.35); CAR = kw(5, "cartas", -.35); TOC = kw(1, "tocado", -.1); BEC = kw(5, "becario", -.3); COG = kw(6, "coges", -.1); ARS = kw(6, "arrastras", -.4); SUE = kw(6, "sueltas", -.35); YA_ = pal_(6, "ya", -.2); ABU = kw(7, "aburría", -.4); CUA = kw(7, "cuánto", -.4); NAD = kw(7, "nada", -.2); SIG = kw(10, "sigue", -.3); APR = kw(10, "aprobaste", -.35)
 TIPO.update(ofi=dict(ropa="#ff9ab0", ropa2="#ffffff", pant="#6a5a9a", pelo="#c8843a", piel="#f4cfa8", zap="#e23b45", corte="melena", gafas2=1), jef=dict(ropa="#4a5a7a", ropa2="#36445e", pant="#2a3040", pelo="#8b8f9c", piel="#e8b48a", zap="#15151b", corbata="#ffd23f", corte="lado", ancho=1.18), soc=dict(ropa="#3fa58a", ropa2="#ffffff", pant="#3a3f50", pelo="#20150f", piel="#c98a62", zap="#22222a", corte="corto"), bec=dict(ropa="#ffd23f", ropa2="#ffffff", pant="#3f7ad0", pelo="#d8783a", piel="#f7d6b8", zap="#ffffff", corte="revuelto"), alu=dict(ropa="#e8604a", ropa2="#ffffff", pant="#2b3350", pelo="#1c1410", piel="#a86a44", zap="#ffffff", corte="afro"))
 class Profe:   # la carta profesora: rey de corazones con cara, brazos y piernas. pon(t, pos, giro, paso, bi, bd, habla)
     def __init__(s, g, esc=1.0):
@@ -88,7 +88,8 @@ DECORADOS["F"] = (F_, actF, ("#e0f8ff", .4))
 PLANOS = [
  (0, CLA - .3, "A", cam((-1.2, -8.2, 3.4), (-.6, -7.6, 3.5), (0, 1, 4.0), (0, 1, 4.1), 21, 22, 6)),
  (CLA - .3, Z[1], "A", cam((1.4, -8.6, 4.6), (.7, -7.8, 4.8), (0, 1, 4.4), (0, 1, 4.5), 22, 23, 7)),
- (Z[1], Z[2], "B", cam((1.2, -7.2, 3.6), (.4, -6.2, 3.5), (0, 0, 3.6), (0, 0, 3.6), 23, 24, 5)),
+ (Z[1], TOC, "B", cam((1.2, -7.2, 3.6), (.6, -6.6, 3.5), (0, 0, 3.6), (0, 0, 3.6), 23, 24, 5)),
+ (TOC, Z[2], "B", cam((2.6, -4.9, 4.6), (2.0, -4.3, 4.5), (.7, 0, 4.1), (.9, 0, 4.2), 24, 25, 5)),
  (Z[2], Z[3], "B", cam((-.6, -5.4, 3.5), (-.4, -4.6, 3.5), (-.3, 0, 3.5), (-.2, 0, 3.5), 23, 24, 3)),
  (Z[3], PIN - .1, "C", cam((-1.4, -12.0, 5.4), (-.6, -10.6, 5.4), (0, 0, 4.2), (0, 0, 4.6), 23, 23, 9)),
  (PIN - .1, Z[4], "C", cam((1.2, -8.4, 5.0), (.6, -9.2, 5.2), (0, 0, 5.2), (0, 0, 5.2), 21, 21, 8)),
