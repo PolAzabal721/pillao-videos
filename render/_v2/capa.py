@@ -28,6 +28,8 @@ def subt(d, t):
         on = b - .03 <= t; act = on and t < c + .06; dy = -8 * math.sin(max(0, min(1, (t - b) / .18)) * math.pi) if on else 0
         if cl and on: d.rounded_rectangle([x - 16, y - tam * .64 + dy, x + w + 16, y + tam * .6 + dy], 24, fill=(232, 40, 58), outline=K, width=6)
         d.text((x + w / 2, y + dy), s, font=F, anchor="mm", fill=(255, 255, 255) if (cl or not act) else COL.get(v, COL["N"]), stroke_width=0 if cl and on else 12, stroke_fill=K); x += w + 26
+_gy = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gancho_y.json")   # {"v2-X": [altura de la primera línea, separación, tamaño máximo]}: cuando el texto del principio choca con un cartel de la escena
+GY = (json.load(open(_gy)) if os.path.exists(_gy) else {}).get(os.path.basename(P.rstrip("/")), [250, 128, 116])
 def partes(g):   # un gancho largo sin puntos suspensivos se parte en dos líneas parecidas (en una sola saldría diminuto)
     q = [x.strip() for x in g.replace("…", "…|").split("|")]
     if len([x for x in q if x]) == 1 and len(g) > 24 and " " in g:
@@ -38,9 +40,9 @@ def gancho(d, t):
     k = back((t + .1) / .3) if t < 2.4 else 1 - (t - 2.4) / .3
     if k <= .05: return
     for i, (s, c) in enumerate(zip(partes(PL["gancho"]), ((255, 255, 255), (255, 214, 64)))):
-        tam = 116
+        tam = GY[2]
         while d.textlength(s, font=fn(tam)) > 940: tam -= 4
-        d.text((W / 2, 250 + i * 128), s, font=fn(max(8, int(tam * k))), anchor="mm", fill=c, stroke_width=int(16 * k), stroke_fill=K)
+        d.text((W / 2, GY[0] + i * GY[1]), s, font=fn(max(8, int(tam * k))), anchor="mm", fill=c, stroke_width=int(16 * k), stroke_fill=K)
 cx0 = W / 2; J = PL["juego"]; TP = PL["frases"][-1]["t0"] + .15
 OP = PL.get("opciones"); TEAL, CORAL = (30, 200, 160), (255, 84, 92)
 if OP:   # final «¿A o B?»: frases que empiezan por *A* y *B*, y la última es la pregunta

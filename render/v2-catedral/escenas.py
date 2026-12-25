@@ -20,7 +20,7 @@ def actA(t):
             u = cl((t - Z[10] - .12 * i) / max(.8, OTR - Z[10] - .12 * i)); z = .2 + (zt * 1.1 - .2) * u; w = t * 9 + i; cima = i >= 6; q.raiz.location = (x * 1.1 + .05 * math.sin(w), 4.95 if not (cima and u >= 1) else 5.9, z + .07 * abs(math.sin(w)) + (.4 if cima and u >= 1 else 0)); q.raiz.rotation_euler = (0, R(5 * math.sin(w)), R(180 if u < 1 or not cima else 0))
         for i, v in enumerate(paA): k = t - OTR + .2 - .03 * i; a = .5236 * i; v.location = (-1 + 3.4 * math.cos(a) * k * 1.3, 2.5 - 2 * k, 8.2 + 2.6 * k + .8 * math.sin(a)) if 0 < k < 3 else (0, 0, -60); fl = 40 * math.sin(t * 26 + i); v.rotation_euler = (R(20), 0, a); [setattr(o, "rotation_euler", (0, R(sg * fl), 0)) for o, sg in zip(list(v.children)[1:], (-1, 1))]
         p = qA.raiz.location; qA.raiz.location = (-2.5, -3.6, -.55); piA.location = (-1.8, -4.1, 3.5 + .1 * math.sin(t * 5)) if False else (0, 0, -60)
-    jA(t, Z[10] + .15, 1e9, (0, -3.6, -.35), .86); pop(sTr, t, BAJ, SUB, (0, -2.4, 8.7), .92, -4, True); cfA(t, OTR)
+    jA(t, Z[10] + .15, 1e9, (0, -3.6, -.35), .86); pop(sTr, t, BAJ, SUB, (0, -2.4, 7.72), .76, -4, True); cfA(t, OTR)
 qA.poses = [(-9, "ofrece", 0), (.5, "senala", .2), (1.3, "manos_arriba", .2), (DOS, "explica", .2), (Z[10] - .02, "saluda", 0), (OTR, "triunfo", .15)]; qA.emos = [(-9, "feliz", 0)]; qA.giros = [(-9, 200, 0), (DOS, 20, .25), (Z[10] - .02, 16, 0)]; hA.poses = [(-9, "pie", 0), (Z[9] + .3, "toca", .3)]; hA.giros = [(-9, 180, 0), (Z[9] + .5, 25, .3)]; hA.emos = [(-9, "pena", 0), (Z[9] + .5, "feliz", .3)]
 DECORADOS["A"] = (A_, actA, ("#ffe0c0", .4))
 
