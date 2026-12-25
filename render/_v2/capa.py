@@ -16,12 +16,14 @@ for f in PL["frases"]:
         if len(s) > 13 or len(cur) == 3 or w[0][-1] in ".,:;?!…" or k == len(f["w"]) - 1: GR.append([f["v"], cur]); cur = []
 for i, g in enumerate(GR): g += [g[1][0][1] - .03, min(GR[i + 1][1][0][1] - .03 if i + 1 < len(GR) else 1e9, g[1][-1][2] + .35)]
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); vin = 1 - .30 * np.clip((((xx / W - .5) / .78) ** 2 + ((yy / H - .5) / .78) ** 2), 0, 1) ** 1.5; vin = cv2.merge([vin] * 3)
+_sy = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sub_y.json")   # {"v2-X": [[desde, hasta, altura]]}: subtítulos en otra altura cuando tapan un texto importante
+SY = (json.load(open(_sy)) if os.path.exists(_sy) else {}).get(os.path.basename(P.rstrip("/")), [])
 def subt(d, t):
     g = next((g for g in GR if g[2] <= t < g[3]), None)
     if not g: return
     v, ws, a, _ = g; k = .8 + .2 * back((t - a) / .14); tam = 96
     while sum(d.textlength(x[0], font=fn(tam)) for x in ws) + 26 * (len(ws) - 1) > 930: tam -= 4
-    F = fn(int(tam * k)); an = [d.textlength(x[0], font=F) for x in ws]; x = W / 2 - (sum(an) + 26 * (len(ws) - 1)) / 2; y = 1390 if t < TP - .1 or PL["juego"].get("cierre") else 1446
+    F = fn(int(tam * k)); an = [d.textlength(x[0], font=F) for x in ws]; x = W / 2 - (sum(an) + 26 * (len(ws) - 1)) / 2; y = 1390 if t < TP - .1 or PL["juego"].get("cierre") else 1446; y = next((q for a_, b_, q in SY if a_ <= t < b_), y)
     for (s, b, c, cl), w in zip(ws, an):
         on = b - .03 <= t; act = on and t < c + .06; dy = -8 * math.sin(max(0, min(1, (t - b) / .18)) * math.pi) if on else 0
         if cl and on: d.rounded_rectangle([x - 16, y - tam * .64 + dy, x + w + 16, y + tam * .6 + dy], 24, fill=(232, 40, 58), outline=K, width=6)
