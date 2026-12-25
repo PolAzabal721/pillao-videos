@@ -54,10 +54,12 @@ jobs:
         with: { sparse-checkout: "/render/_v2/\n/render/v2-*/\n/render/_bloques/\n/render/_comun/sfx2/\n/render/_lote3/musica/", sparse-checkout-cone-mode: false }
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with: { name: prep, path: render, run-id: "${{ needs.plan.outputs.prep }}", github-token: "${{ github.token }}" }
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
-        with: { pattern: "fot-${{ matrix.m.p }}-*", merge-multiple: true, path: fot/, run-id: "${{ matrix.m.fot }}", github-token: "${{ github.token }}" }
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
-        with: { pattern: "par-${{ matrix.m.p }}-*", merge-multiple: true, path: par/, run-id: "${{ matrix.m.par }}", github-token: "${{ github.token }}" }
+      - name: Bajar los fotogramas   # con gh api: download-artifact solo ve los 100 artefactos más recientes de otro flujo
+        env: { GH_TOKEN: "${{ github.token }}", P: "${{ matrix.m.p }}", FOT: "${{ matrix.m.fot }}", PAR: "${{ matrix.m.par }}" }
+        run: |
+          mkdir -p fot par
+          baja() { gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$1/artifacts?per_page=100" --jq ".artifacts[]|select(.name|startswith(\"$2-$P-\"))|[.id,.name]|@tsv" | sort -u -k2,2 > lista; while IFS=$'\t' read -r i n; do gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$i/zip" > a.zip; unzip -q -o a.zip -d "$2"; done < lista; rm -f a.zip; echo "$2: $(wc -l < lista) trozos, $(ls $2 | wc -l) fotogramas"; }
+          baja "$FOT" fot; baja "$PAR" par
       - env: { GH_TOKEN: "${{ github.token }}", P: "${{ matrix.m.p }}" }
         run: |
           mkdir -p par; ls par | wc -l; if ls par/*.jpg >/dev/null 2>&1; then cp par/*.jpg fot/; fi; test "$(ls fot/*.jpg | wc -l)" -eq "$(python3 -c "import json;print(json.load(open('render/$P/plan.json'))['frames'])")"
