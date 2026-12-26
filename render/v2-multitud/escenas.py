@@ -23,7 +23,7 @@ def actA(t):
     for j, L in enumerate(fuK):
         for e in range(1): T0 = DIE + .25 + .55 * j; per = 1.65; k = (t - T0) % per if t > T0 and fin else -1; C = ((-3.0, 3.0, 0)[j], 7, (10.2, 9.4, 12.2)[j])
         for i, o in enumerate(L): b_ = i * .349; u = k / 1.0; o.location = (C[0] + 2.4 * out(u) * math.cos(b_), C[1], C[2] + 2.4 * out(u) * math.sin(b_) - .9 * u * u) if 0 < u < 1 else (0, 0, -60); o.scale = (max(.05, 1.5 * (1 - u)),) * 3 if u > 0 else (1,) * 3
-    pop(sMi, t, MIL, SOL - .12, (0, -.6, 9.4), 1.1, -4, True); pop(sIm, t, IMP, DIE - .1, (0, 2.0, 10.7), .62, -4, True); pop(s16, t, DIE, 1e9, (0, -.6, 10.6), 1.1, 4, True); cfK(t, PAS)
+    pop(sMi, t, MIL if t >= MIL + .099 else 9e8, SOL - .12, (0, -.6, 9.4), 1.1, -4, True); pop(sIm, t, IMP, DIE - .1, (0, 2.0, 10.7), .62, -4, True); pop(s16, t, DIE, 1e9, (0, -.6, 10.6), 1.1, 4, True); cfK(t, PAS)
 DECORADOS["A"] = (A_, actA, ("#ffd8b8", .36))
 
 # ================= B. El juego y el chat =================

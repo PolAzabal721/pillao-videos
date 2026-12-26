@@ -18,7 +18,7 @@ def actA(t):
     for o in man: o.location.z = .52 if t >= PIL - .02 else -60
     mt.location = (0, 0, 0) if b else ((0, 2.0 * k, 14 * k + 2 * k * k) if t >= PIL and k < 1.2 else (0, 0, -60)); mt.rotation_euler = (R(-60 * k) if k > 0 else 0, 0, 0); mt.scale = (1 + .012 * math.sin(t * 31), 1, 1 + .02 * math.sin(t * 23)); [setattr(l.data, "energy", 90 * (1 + .5 * math.sin(t * 17 + i)) if b else 0) for i, l in enumerate(lm)]
     if b: [setattr(q.raiz.location, "z", -60) for q in aj]
-    pop(sj, t, .12, TAP, (0, 1.4, 6.0), .95, -3, True); pop(sp, t, PIL + .3, 1e9, (0, 1.4, 6.1), .95, -4, True); flA.data.energy = 9000 * math.exp(-max(0, k - .38) * 9) if k > .38 else 0
+    pop(sj, t, .12 if t >= .74 else 9e8, TAP, (0, 1.4, 6.0), .95, -3, True); pop(sp, t, PIL + .3, 1e9, (0, 1.4, 6.1), .95, -4, True); flA.data.energy = 9000 * math.exp(-max(0, k - .38) * 9) if k > .38 else 0
 DECORADOS["A"] = (A_, actA, ("#b8c0ff", .32))
 
 # ================= B. Echan a los servidores =================
