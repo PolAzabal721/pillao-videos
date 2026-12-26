@@ -32,7 +32,7 @@ _gy = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gancho_y.json") 
 GY = (json.load(open(_gy)) if os.path.exists(_gy) else {}).get(os.path.basename(P.rstrip("/")), [250, 128, 116])
 def partes(g):   # un gancho largo sin puntos suspensivos se parte en dos líneas parecidas (en una sola saldría diminuto)
     q = [x.strip() for x in g.replace("…", "…|").split("|")]
-    if len([x for x in q if x]) == 1 and len(g) > 24 and " " in g:
+    if len([x for x in q if x]) == 1 and len(g) > 18 and " " in g:
         w = g.split(); k = min(range(1, len(w)), key=lambda k: max(len(" ".join(w[:k])), len(" ".join(w[k:]))) + 6 * (w[k - 1] in ("DE", "NO", "UNA", "UN", "QUE", "PARA", "SI", "SE", "Y", "LO", "LA", "EL", "EN", "SU", "CON"))); q = [" ".join(w[:k]), " ".join(w[k:])]
     return q
 def gancho(d, t):
