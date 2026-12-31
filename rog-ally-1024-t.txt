@@ -1,5 +1,4 @@
-fely.
-21:36:55 [32m[INFO][0m Total VRAM 15982 MB, total RAM 15982 MB
+ MB
 21:36:55 [32m[INFO][0m pytorch version: 2.16.0+cpu
 21:36:55 [32m[INFO][0m Set vram state to: DISABLED
 21:36:55 [32m[INFO][0m Device: cpu
@@ -80,6 +79,7 @@ fely.
 22:16:14  17%|█▋        | 2/12 [09:34<47:54, 287.50s/it]
 22:21:02  25%|██▌       | 3/12 [14:22<43:06, 287.43s/it]
 22:25:50  33%|███▎      | 4/12 [19:10<38:23, 287.92s/it]
+22:30:39  42%|████▏     | 5/12 [23:58<33:35, 287.87s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5656        1479          49        9239       10325
+Mem:           15982        6185         950          49        9239        9796
 Swap:          13311           0       13311
