@@ -1,4 +1,4 @@
-tize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 21:36:52 [32m[INFO][0m Checkpoint files will always be loaded safely.
 21:36:52 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
 21:36:52 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -71,6 +71,11 @@ tize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a
 22:02:14  58%|█████▊    | 7/12 [10:17<07:19, 87.80s/it]
 22:03:41  67%|██████▋   | 8/12 [11:44<05:50, 87.56s/it]
 22:04:24  75%|███████▌  | 9/12 [13:11<04:22, 87.42s/it]
+22:05:08  83%|████████▎ | 10/12 [13:55<02:27, 73.87s/it]
+22:05:53  92%|█████████▏| 11/12 [14:38<01:04, 64.64s/it]
+22:05:53 100%|██████████| 12/12 [15:23<00:00, 58.52s/it]
+22:05:53 100%|██████████| 12/12 [15:23<00:00, 76.96s/it]
+22:07:18 
                total        used        free      shared  buff/cache   available
-Mem:           15700        5785        1554          49        8745        9915
+Mem:           15700        7589         449          49        8046        8111
 Swap:          13311           0       13311
