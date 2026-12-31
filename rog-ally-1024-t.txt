@@ -1,5 +1,3 @@
-45 [32m[INFO][0m Found quantization metadata version 1
-21:37:45 [32m[INFO][0m Detected mixed precision quantization
 21:37:45 [32m[INFO][0m Using mixed precision operations
 21:37:45 [32m[INFO][0m Native ops: w5a8_int8, asym_w4a8_int8, w6a8_int8, convrot_w4a4, w3a8_int8, int8_tensorwise , emulated ops: float8_e4m3fn, nvfp4, mxfp8, float8_e5m2
 21:37:45 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
@@ -82,6 +80,8 @@
 23:02:04 [32m[INFO][0m Requested to load Trellis2
 23:02:04 
 23:04:31   0%|          | 0/12 [00:00<?, ?it/s]
+23:06:54   8%|▊         | 1/12 [02:26<26:54, 146.73s/it]
+23:09:17  17%|█▋        | 2/12 [04:49<24:04, 144.43s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        8054         819          49        7501        7927
+Mem:           15982        7679        1309          49        7386        8302
 Swap:          13311           0       13311
