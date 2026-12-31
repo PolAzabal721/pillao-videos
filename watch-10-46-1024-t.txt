@@ -1,4 +1,4 @@
-_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+tize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 21:36:52 [32m[INFO][0m Checkpoint files will always be loaded safely.
 21:36:52 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
 21:36:52 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -68,6 +68,9 @@ _apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_ro
 21:57:53  33%|███▎      | 4/12 [05:54<11:49, 88.69s/it]
 21:59:20  42%|████▏     | 5/12 [07:23<10:20, 88.69s/it]
 22:00:47  50%|█████     | 6/12 [08:50<08:49, 88.20s/it]
+22:02:14  58%|█████▊    | 7/12 [10:17<07:19, 87.80s/it]
+22:03:41  67%|██████▋   | 8/12 [11:44<05:50, 87.56s/it]
+22:04:24  75%|███████▌  | 9/12 [13:11<04:22, 87.42s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5494        1846          48        8744       10206
+Mem:           15700        5785        1554          49        8745        9915
 Swap:          13311           0       13311
