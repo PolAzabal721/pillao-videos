@@ -1,12 +1,4 @@
-ckages/comfyui_frontend_package/static
-20:21:29 [32m[INFO][0m Asset seeder disabled
-20:21:30 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-20:21:32 [32m[INFO][0m Skipping loading of custom nodes
-20:21:33 [32m[INFO][0m Using RAM pressure cache.
-20:21:33 [32m[INFO][0m Starting server
-20:21:33 
-20:21:33 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-20:21:34 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
+[DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
 20:21:34 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
 20:21:34 [32m[INFO][0m got prompt
 20:21:34 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
@@ -79,6 +71,12 @@ ckages/comfyui_frontend_package/static
 21:54:22  58%|█████▊    | 7/12 [13:23<09:29, 113.98s/it]
 21:56:03  67%|██████▋   | 8/12 [15:07<07:23, 110.95s/it]
 21:57:44  75%|███████▌  | 9/12 [16:48<05:23, 107.72s/it]
+21:59:25  83%|████████▎ | 10/12 [18:29<03:31, 105.66s/it]
+22:01:07  92%|█████████▏| 11/12 [20:10<01:44, 104.30s/it]
+22:01:07 100%|██████████| 12/12 [21:53<00:00, 103.73s/it]
+22:01:07 100%|██████████| 12/12 [21:53<00:00, 109.44s/it]
+22:01:07 [32m[INFO][0m Requested to load TextureVae
+22:01:07 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15983       13432         517          40        2418        2550
-Swap:          13311        6411        6900
+Mem:           15983       14291         642          40        1434        1691
+Swap:          13311        6414        6897
