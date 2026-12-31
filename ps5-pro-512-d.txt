@@ -1,5 +1,4 @@
-rver instead of browser storage. ******
-20:21:29 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+r CLI argument to enable multiple user profiles. ******
 20:21:29 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
 20:21:29 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
 20:21:29 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
@@ -77,6 +76,8 @@ rver instead of browser storage. ******
 21:39:14 [32m[INFO][0m Requested to load Trellis2
 21:39:14 
 21:41:19   0%|          | 0/12 [00:00<?, ?it/s]
+21:43:12   8%|▊         | 1/12 [02:04<22:53, 124.87s/it]
+21:45:04  17%|█▋        | 2/12 [03:57<19:38, 117.87s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983       13409         347          40        2611        2573
+Mem:           15983       13342         512          40        2513        2640
 Swap:          13311        6411        6900
