@@ -80,5 +80,5 @@ on': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 22:37:16   8%|▊         | 1/12 [16:23<3:00:14, 983.12s/it]
 22:53:53  17%|█▋        | 2/12 [32:33<2:42:35, 975.53s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6156        2238          50        7690        9543
+Mem:           15700        6017        2377          50        7690        9682
 Swap:          13311           0       13311
