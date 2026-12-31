@@ -79,5 +79,5 @@ kend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA no
 22:26:46   0%|          | 0/12 [00:00<?, ?it/s]
 22:46:24   8%|▊         | 1/12 [19:40<3:36:21, 1180.09s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6222        2790          49        7105        9478
+Mem:           15700        5583        3428          49        7105       10117
 Swap:          13311           0       13311
