@@ -49,5 +49,5 @@ int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequ
 21:38:03 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 21:38:03 
                total        used        free      shared  buff/cache   available
-Mem:           15983        4974        2081          51        9322       11008
+Mem:           15983        4973        2082          51        9322       11009
 Swap:          13311           0       13311
