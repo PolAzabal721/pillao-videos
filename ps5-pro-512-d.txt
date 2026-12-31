@@ -1,17 +1,4 @@
-'", 'capabilities': []}
-20:21:24 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
-20:21:24 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
-20:21:24 [32m[INFO][0m Checkpoint files will always be loaded safely.
-20:21:25 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
-20:21:25 [32m[INFO][0m pytorch version: 2.16.0+cpu
-20:21:25 [32m[INFO][0m Set vram state to: DISABLED
-20:21:25 [32m[INFO][0m Device: cpu
-20:21:25 [32m[INFO][0m Using pytorch attention
-20:21:29 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-20:21:29 [32m[INFO][0m ComfyUI version: 0.50.0
-20:21:29 [32m[INFO][0m comfy-aimdo version: 0.6.2
-20:21:29 [32m[INFO][0m comfy-kitchen version: 0.2.45
-20:21:29 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
+rver instead of browser storage. ******
 20:21:29 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
 20:21:29 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
 20:21:29 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
@@ -77,6 +64,19 @@
 21:36:47 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
 21:36:52 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
 21:36:56 QEM simplify:   1%|          | 1/100 [00:04<08:10,  4.95s/it]
+21:37:50 QEM simplify:   2%|▏         | 2/100 [00:09<07:30,  4.60s/it]
+21:38:23 QEM simplify:  40%|████      | 40/100 [01:02<01:34,  1.57s/it]
+21:38:44 QEM simplify:  64%|██████▍   | 64/100 [01:36<00:54,  1.51s/it]
+21:38:55 QEM simplify:  82%|████████▏ | 82/100 [01:57<00:25,  1.43s/it]
+21:39:01 QEM simplify:  92%|█████████▏| 92/100 [02:08<00:11,  1.40s/it]
+21:39:03 QEM simplify:  99%|█████████▉| 99/100 [02:13<00:01,  1.35s/it]
+21:39:03 QEM simplify: 100%|██████████| 100/100 [02:16<00:00,  1.37s/it]
+21:39:03                                                                
+21:39:11 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_texture_vae_bf16.safetensors']
+21:39:14 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+21:39:14 [32m[INFO][0m Requested to load Trellis2
+21:39:14 
+21:41:19   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983       11249         594          40        4523        4733
-Swap:          13311        6398        6913
+Mem:           15983       13409         347          40        2611        2573
+Swap:          13311        6411        6900
