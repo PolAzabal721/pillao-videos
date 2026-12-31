@@ -1,5 +1,4 @@
-[0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
-21:36:51 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 21:36:51 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 21:36:51 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 21:36:51 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
@@ -70,6 +69,9 @@
 21:53:47  17%|█▋        | 2/12 [02:23<11:58, 71.88s/it]
 21:55:00  25%|██▌       | 3/12 [03:36<10:49, 72.20s/it]
 21:56:13  33%|███▎      | 4/12 [04:49<09:40, 72.51s/it]
+21:57:28  42%|████▏     | 5/12 [06:02<08:29, 72.80s/it]
+21:58:41  50%|█████     | 6/12 [07:17<07:20, 73.41s/it]
+21:59:56  58%|█████▊    | 7/12 [08:31<06:07, 73.56s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5395        1733          48        8955       10304
+Mem:           15700        5590        1538          48        8956       10109
 Swap:          13311           0       13311
