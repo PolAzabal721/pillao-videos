@@ -1,1 +1,1 @@
-[{"id":"ps5-pro","res":1024,"peso":"bf16","ops":"--bf16-unet --use-pytorch-cross-attention","v":"-r"},{"id":"switch-2","res":1024,"peso":"int8_convrot","ops":"--use-pytorch-cross-attention","v":"-r"}]
+[{"id":"ps5-pro","res":512,"peso":"bf16","ops":"--bf16-unet --use-pytorch-cross-attention","v":"-d"},{"id":"switch-2","res":512,"peso":"int8_convrot","ops":"--use-pytorch-cross-attention","v":"-d"}]

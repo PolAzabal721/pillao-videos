@@ -45,6 +45,11 @@ P = {
     "p": nodo("PaintMesh", mesh=["q", 0], voxel_colors=["d4", 0]),
     "g": nodo("SaveGLB", mesh=["p", 0], filename_prefix=nombre),
 }
+if res == 512:  # vía rápida: sin la segunda pasada de forma
+    for x in ("f2", "k3"):
+        del P[x]
+    P["d3"]["inputs"]["samples"] = ["k2", 0]
+    P["t1"] = nodo("Trellis2TextureStage", positive=["f1", 0], negative=["f1", 1], shape_latent=["k2", 0])
 U = "http://127.0.0.1:8188"
 
 

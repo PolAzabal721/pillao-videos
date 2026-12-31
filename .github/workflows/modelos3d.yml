@@ -47,9 +47,12 @@ jobs:
           baja diffusion_models/trellis_2_${{ matrix.x.peso }}.safetensors
           ls -la */trellis*; df -h / | tail -1
       - name: Crear el modelo
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           cp fotos/*.png cu/input/; cd cu
-          (python main.py --cpu ${{ matrix.x.ops }} --disable-all-custom-nodes --disable-auto-launch 2>&1 | tr '\r' '\n' | while IFS= read -r l; do echo "$(date +%H:%M:%S) $l"; done) &
+          (python main.py --cpu ${{ matrix.x.ops }} --disable-all-custom-nodes --disable-auto-launch 2>&1 | tr '\r' '\n' | while IFS= read -r l; do echo "$(date +%H:%M:%S) $l"; done | tee ../diario.txt) &
+          (while sleep 240; do tail -c 6000 ../diario.txt > /tmp/d.txt; free -m >> /tmp/d.txt; S=$(gh api "repos/$GITHUB_REPOSITORY/contents/${{ matrix.x.id }}-${{ matrix.x.res }}${{ matrix.x.v }}.txt?ref=modelos3d-diario" -q .sha 2>/dev/null || true); jq -n --arg c "$(base64 -w0 /tmp/d.txt)" --arg s "$S" '{message:"diario",branch:"modelos3d-diario",content:$c}+(if ($s|length)==40 then {sha:$s} else {} end)' | gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/${{ matrix.x.id }}-${{ matrix.x.res }}${{ matrix.x.v }}.txt" --input - >/dev/null 2>&1 || true; done) &
           python ../hacer.py ${{ matrix.x.id }}.png ${{ matrix.x.id }} ${{ matrix.x.res }} trellis_2_${{ matrix.x.peso }}.safetensors 20000
           ls -la output; free -g | head -3
       - name: Guardar
