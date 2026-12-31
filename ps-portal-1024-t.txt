@@ -1,6 +1,4 @@
-, 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-21:37:06 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
-21:37:06 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+ed: No module named 'torch_npu'", 'capabilities': []}
 21:37:06 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 21:37:06 [32m[INFO][0m Checkpoint files will always be loaded safely.
 21:37:06 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -65,6 +63,19 @@
 22:00:30 [32m[INFO][0m Requested to load Trellis2
 22:00:30 
 22:00:57   0%|          | 0/12 [00:00<?, ?it/s]
+22:01:23   8%|▊         | 1/12 [00:26<04:52, 26.56s/it]
+22:01:50  17%|█▋        | 2/12 [00:53<04:25, 26.55s/it]
+22:02:16  25%|██▌       | 3/12 [01:19<03:59, 26.56s/it]
+22:02:43  33%|███▎      | 4/12 [01:46<03:32, 26.53s/it]
+22:03:10  42%|████▏     | 5/12 [02:12<03:05, 26.56s/it]
+22:03:36  50%|█████     | 6/12 [02:39<02:39, 26.56s/it]
+22:04:03  58%|█████▊    | 7/12 [03:05<02:12, 26.56s/it]
+22:04:29  67%|██████▋   | 8/12 [03:32<01:46, 26.56s/it]
+22:04:42  75%|███████▌  | 9/12 [03:58<01:19, 26.52s/it]
+22:04:55  83%|████████▎ | 10/12 [04:11<00:44, 22.25s/it]
+22:05:07  92%|█████████▏| 11/12 [04:24<00:19, 19.34s/it]
+22:05:07 100%|██████████| 12/12 [04:37<00:00, 17.34s/it]
+22:05:07 100%|██████████| 12/12 [04:37<00:00, 23.09s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5122        2214          48        9039       10860
+Mem:           15983        4951        2383          48        9041       11031
 Swap:          13311           0       13311
