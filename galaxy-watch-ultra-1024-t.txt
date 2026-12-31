@@ -1,4 +1,4 @@
-ms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 21:36:43 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 21:36:43 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 21:36:43 [32m[INFO][0m Checkpoint files will always be loaded safely.
@@ -70,6 +70,10 @@ ms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_ro
 21:57:32  33%|███▎      | 4/12 [05:37<11:16, 84.54s/it]
 21:58:57  42%|████▏     | 5/12 [07:02<09:52, 84.66s/it]
 22:00:22  50%|█████     | 6/12 [08:26<08:27, 84.53s/it]
+22:01:47  58%|█████▊    | 7/12 [09:51<07:04, 84.84s/it]
+22:03:12  67%|██████▋   | 8/12 [11:17<05:39, 84.99s/it]
+22:03:54  75%|███████▌  | 9/12 [12:41<04:14, 84.85s/it]
+22:04:36  83%|████████▎ | 10/12 [13:23<02:23, 71.68s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5430        2011          48        8666       10270
+Mem:           15700        5526        1914          49        8667       10173
 Swap:          13311           0       13311
