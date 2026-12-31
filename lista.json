@@ -1,1 +1,1 @@
-[{"id":"switch-2","res":1536,"peso":"int8_convrot","ops":"--use-pytorch-cross-attention","v":"-max"}]
+[{"id": "iphone-17-256", "res": 1024, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-t"}, {"id": "iphone-17-pro-256", "res": 1024, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-t"}, {"id": "galaxy-s26-ultra-256", "res": 1024, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-t"}, {"id": "pixel-8-128", "res": 1024, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-t"}]
