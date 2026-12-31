@@ -79,5 +79,5 @@ lable': False, 'disabled': False, 'unavailable_reason': 'TileLang is not install
 22:54:05   0%|          | 0/12 [00:00<?, ?it/s]
 23:23:33   8%|▊         | 1/12 [29:27<5:24:00, 1767.30s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7010        1754          51        7614        8972
+Mem:           15983        6338        2426          51        7614        9644
 Swap:          13311           0       13311
