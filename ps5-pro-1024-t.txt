@@ -1,4 +1,4 @@
-sorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 21:36:59 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 21:36:59 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 21:36:59 [32m[INFO][0m Checkpoint files will always be loaded safely.
@@ -67,6 +67,8 @@ sorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quanti
 22:04:05   8%|▊         | 1/12 [01:54<20:57, 114.28s/it]
 22:06:00  17%|█▋        | 2/12 [03:49<19:06, 114.69s/it]
 22:07:55  25%|██▌       | 3/12 [05:44<17:13, 114.87s/it]
+22:09:52  33%|███▎      | 4/12 [07:39<15:20, 115.05s/it]
+22:11:48  42%|████▏     | 5/12 [09:36<13:30, 115.72s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6047        1035          50        9295        9935
+Mem:           15983        5526        1556          50        9295       10456
 Swap:          13311           0       13311
