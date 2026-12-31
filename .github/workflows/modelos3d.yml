@@ -1,0 +1,66 @@
+name: Modelos en 3D a partir de una foto
+# Prueba: crea el modelo 3D de cada foto con TRELLIS.2 (Microsoft, MIT) en los ordenadores gratis de GitHub, sin tarjeta gráfica.
+# Los GLB quedan en la rama modelos3d-salida. Arranca al cambiar lista.json en la rama modelos3d
+on:
+  push:
+    branches: [modelos3d]
+    paths: [lista.json]
+permissions:
+  contents: write
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      l: ${{ steps.l.outputs.l }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "l=$(jq -c . lista.json)" >> "$GITHUB_OUTPUT"
+  modelo:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        x: ${{ fromJSON(needs.lista.outputs.l) }}
+    name: ${{ matrix.x.id }} ${{ matrix.x.res }} ${{ matrix.x.peso }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Preparar
+        run: |
+          lscpu | grep -E "Model name|^CPU\(s\)"; lscpu | grep -o "avx512[a-z_0-9]*\|amx[a-z_0-9]*\|avx2" | sort -u | tr '\n' ' '; free -g | head -3; df -h / | cat
+          git init -q cu; cd cu; git remote add o https://github.com/comfyanonymous/ComfyUI.git
+          git fetch -q --depth 1 o 507b58302b1a4c466d64be50aca5173c88c30da6; git checkout -q FETCH_HEAD
+          pip install -q torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r requirements.txt
+      - name: Bajar el programa
+        run: |
+          cd cu/models; B=https://huggingface.co/Comfy-Org/TRELLIS.2/resolve/main
+          baja() { curl -sSfL --retry 8 --retry-delay 20 --retry-all-errors -o "$1" "$B/$1"; }
+          baja clip_vision/dino_v3_vit_l.safetensors; baja vae/trellis_2_shape_vae_bf16.safetensors; baja vae/trellis_2_texture_vae_bf16.safetensors
+          baja diffusion_models/trellis_2_${{ matrix.x.peso }}.safetensors
+          ls -la */trellis*; df -h / | tail -1
+      - name: Crear el modelo
+        run: |
+          cp fotos/*.png cu/input/; cd cu
+          (python main.py --cpu --disable-all-custom-nodes --disable-auto-launch 2>&1 | tr '\r' '\n' | while IFS= read -r l; do echo "$(date +%H:%M:%S) $l"; done) &
+          python ../hacer.py ${{ matrix.x.id }}.png ${{ matrix.x.id }} ${{ matrix.x.res }} trellis_2_${{ matrix.x.peso }}.safetensors 20000
+          ls -la output; free -g | head -3
+      - name: Guardar
+        run: |
+          N=${{ matrix.x.id }}-${{ matrix.x.res }}-${{ matrix.x.peso }}; F=$(ls "$PWD"/cu/output/*.glb | head -1)
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          for i in 1 2 3 4 5 6; do
+            S=$(mktemp -d)
+            git clone -q --depth 1 -b modelos3d-salida "$R" "$S/s" 2>/dev/null || { git init -q -b modelos3d-salida "$S/s"; git -C "$S/s" remote add origin "$R"; }
+            cp "$F" "$S/s/$N.glb"; git -C "$S/s" add -A
+            git -C "$S/s" -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Modelo 3D: $N"
+            git -C "$S/s" push -q origin HEAD:modelos3d-salida && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
