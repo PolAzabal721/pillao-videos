@@ -1,6 +1,4 @@
-9 [32m[INFO][0m comfy-aimdo version: 0.6.2
-20:21:29 [32m[INFO][0m comfy-kitchen version: 0.2.45
-20:21:29 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
+ckages/comfyui_frontend_package/static
 20:21:29 [32m[INFO][0m Asset seeder disabled
 20:21:30 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
 20:21:32 [32m[INFO][0m Skipping loading of custom nodes
@@ -78,6 +76,9 @@
 21:48:49  33%|███▎      | 4/12 [07:42<15:13, 114.24s/it]
 21:50:43  42%|████▏     | 5/12 [09:35<13:14, 113.56s/it]
 21:52:38  50%|█████     | 6/12 [11:28<11:20, 113.49s/it]
+21:54:22  58%|█████▊    | 7/12 [13:23<09:29, 113.98s/it]
+21:56:03  67%|██████▋   | 8/12 [15:07<07:23, 110.95s/it]
+21:57:44  75%|███████▌  | 9/12 [16:48<05:23, 107.72s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983       13476         473          40        2418        2506
+Mem:           15983       13432         517          40        2418        2550
 Swap:          13311        6411        6900
