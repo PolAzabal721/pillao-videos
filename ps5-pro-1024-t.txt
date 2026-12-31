@@ -78,5 +78,5 @@ omfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailabl
 22:22:29 
 22:44:58   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5690        2278          51        8409       10292
+Mem:           15983        5584        2384          51        8409       10398
 Swap:          13311           0       13311
