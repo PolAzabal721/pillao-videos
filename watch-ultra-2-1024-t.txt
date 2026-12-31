@@ -1,4 +1,4 @@
-'CUDA not available on this system', 'capabilities': []}
+es': []}
 21:36:51 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 21:36:51 [32m[INFO][0m Checkpoint files will always be loaded safely.
 21:36:51 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
@@ -77,6 +77,7 @@
 22:03:06 100%|██████████| 12/12 [12:55<00:00, 50.34s/it]
 22:03:06 100%|██████████| 12/12 [12:55<00:00, 64.66s/it]
 22:04:43 
+22:21:06   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6082        2206          49        7812        9618
+Mem:           15700        6330        1957          49        7814        9370
 Swap:          13311           0       13311
