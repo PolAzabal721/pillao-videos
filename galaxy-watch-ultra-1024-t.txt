@@ -79,5 +79,5 @@ ilities': []}
 22:07:06 
 22:26:46   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6176        2836          49        7105        9523
+Mem:           15700        6205        2807          49        7105        9495
 Swap:          13311           0       13311
