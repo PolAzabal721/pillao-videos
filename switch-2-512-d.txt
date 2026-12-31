@@ -1,19 +1,4 @@
-tchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
-20:21:10 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
-20:21:10 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
-20:21:10 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
-20:21:10 [32m[INFO][0m Checkpoint files will always be loaded safely.
-20:21:11 [32m[INFO][0m Total VRAM 15982 MB, total RAM 15982 MB
-20:21:11 [32m[INFO][0m pytorch version: 2.16.0+cpu
-20:21:11 [32m[INFO][0m Set vram state to: DISABLED
-20:21:11 [32m[INFO][0m Device: cpu
-20:21:11 [32m[INFO][0m Using pytorch attention
-20:21:13 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-20:21:13 [32m[INFO][0m ComfyUI version: 0.50.0
-20:21:13 [32m[INFO][0m comfy-aimdo version: 0.6.2
-20:21:13 [32m[INFO][0m comfy-kitchen version: 0.2.45
-20:21:13 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-20:21:13 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+ltiple user profiles. ******
 20:21:13 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
 20:21:13 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
 20:21:13 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
@@ -72,6 +57,28 @@ tchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_rea
 20:39:56  42%|████▏     | 5/12 [02:28<03:27, 29.65s/it]
 20:40:25  50%|█████     | 6/12 [02:57<02:57, 29.59s/it]
 20:40:56  58%|█████▊    | 7/12 [03:27<02:27, 29.58s/it]
+20:41:25  67%|██████▋   | 8/12 [03:57<01:59, 29.83s/it]
+20:41:39  75%|███████▌  | 9/12 [04:27<01:29, 29.78s/it]
+20:41:53  83%|████████▎ | 10/12 [04:40<00:49, 24.76s/it]
+20:42:06  92%|█████████▏| 11/12 [04:54<00:21, 21.39s/it]
+20:42:06 100%|██████████| 12/12 [05:08<00:00, 18.99s/it]
+20:42:06 100%|██████████| 12/12 [05:08<00:00, 25.67s/it]
+20:42:51 
+20:42:51 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+20:42:53 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+20:43:11 QEM simplify:   0%|          | 0/100 [00:01<?, ?it/s]
+20:43:20 QEM simplify:  62%|██████▏   | 62/100 [00:19<00:11,  3.17it/s]
+20:43:20 QEM simplify: 100%|██████████| 100/100 [00:29<00:00,  3.42it/s]
+20:43:20                                                                
+20:43:26 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_texture_vae_bf16.safetensors']
+20:43:27 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+20:43:27 [32m[INFO][0m Requested to load Trellis2
+20:43:27 
+20:43:47   0%|          | 0/12 [00:00<?, ?it/s]
+20:44:04   8%|▊         | 1/12 [00:20<03:44, 20.37s/it]
+20:44:22  17%|█▋        | 2/12 [00:37<03:06, 18.62s/it]
+20:44:40  25%|██▌       | 3/12 [00:55<02:43, 18.16s/it]
+20:44:58  33%|███▎      | 4/12 [01:13<02:23, 17.96s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5356        2071          47        8946       10625
+Mem:           15982        7107         418          47        8847        8874
 Swap:          13311           0       13311
