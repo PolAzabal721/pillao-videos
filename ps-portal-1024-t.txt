@@ -1,6 +1,4 @@
- to load DINOv3ViTModel
-21:37:12 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-21:37:26 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 21:38:02 [32m[INFO][0m Found quantization metadata version 1
 21:38:02 [32m[INFO][0m Detected mixed precision quantization
 21:38:02 [32m[INFO][0m Using mixed precision operations
@@ -83,6 +81,8 @@
 22:57:05  25%|██▌       | 3/12 [05:19<15:59, 106.60s/it]
 22:58:51  33%|███▎      | 4/12 [07:08<14:20, 107.53s/it]
 23:00:38  42%|████▏     | 5/12 [08:55<12:30, 107.28s/it]
+23:02:27  50%|█████     | 6/12 [10:42<10:42, 107.14s/it]
+23:04:14  58%|█████▊    | 7/12 [12:30<08:58, 107.70s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7277        1581          49        7517        8705
+Mem:           15983        8169         689          49        7518        7813
 Swap:          13311           0       13311
