@@ -36,6 +36,7 @@ jobs:
           lscpu | grep -E "Model name|^CPU\(s\)"; lscpu | grep -o "avx512[a-z_0-9]*\|amx[a-z_0-9]*\|avx2" | sort -u | tr '\n' ' '; free -g | head -3; df -h / | cat
           git init -q cu; cd cu; git remote add o https://github.com/comfyanonymous/ComfyUI.git
           git fetch -q --depth 1 o 507b58302b1a4c466d64be50aca5173c88c30da6; git checkout -q FETCH_HEAD
+          sudo fallocate -l 10G /swap3d && sudo chmod 600 /swap3d && sudo mkswap /swap3d >/dev/null && sudo swapon /swap3d || true
           pip install -q torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r requirements.txt
       - name: Bajar el programa
@@ -48,12 +49,12 @@ jobs:
       - name: Crear el modelo
         run: |
           cp fotos/*.png cu/input/; cd cu
-          (python main.py --cpu --disable-all-custom-nodes --disable-auto-launch 2>&1 | tr '\r' '\n' | while IFS= read -r l; do echo "$(date +%H:%M:%S) $l"; done) &
+          (python main.py --cpu ${{ matrix.x.ops }} --disable-all-custom-nodes --disable-auto-launch 2>&1 | tr '\r' '\n' | while IFS= read -r l; do echo "$(date +%H:%M:%S) $l"; done) &
           python ../hacer.py ${{ matrix.x.id }}.png ${{ matrix.x.id }} ${{ matrix.x.res }} trellis_2_${{ matrix.x.peso }}.safetensors 20000
           ls -la output; free -g | head -3
       - name: Guardar
         run: |
-          N=${{ matrix.x.id }}-${{ matrix.x.res }}-${{ matrix.x.peso }}; F=$(ls "$PWD"/cu/output/*.glb | head -1)
+          N=${{ matrix.x.id }}-${{ matrix.x.res }}-${{ matrix.x.peso }}${{ matrix.x.v }}; F=$(ls "$PWD"/cu/output/*.glb | head -1)
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           for i in 1 2 3 4 5 6; do
             S=$(mktemp -d)
