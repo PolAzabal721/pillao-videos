@@ -80,5 +80,5 @@ eason': 'CUDA not available on this system', 'capabilities': []}
 22:46:24   8%|▊         | 1/12 [19:40<3:36:21, 1180.09s/it]
 23:05:48  17%|█▋        | 2/12 [39:18<3:16:31, 1179.18s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6276        2735          50        7106        9424
+Mem:           15700        7225        1786          50        7106        8475
 Swap:          13311           0       13311
