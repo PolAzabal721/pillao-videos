@@ -1,5 +1,4 @@
-_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-21:36:43 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+ "ImportError: No module named 'triton'", 'capabilities': []}
 21:36:43 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 21:36:43 [32m[INFO][0m Checkpoint files will always be loaded safely.
 21:36:43 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
@@ -74,6 +73,10 @@ _attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_de
 22:03:12  67%|██████▋   | 8/12 [11:17<05:39, 84.99s/it]
 22:03:54  75%|███████▌  | 9/12 [12:41<04:14, 84.85s/it]
 22:04:36  83%|████████▎ | 10/12 [13:23<02:23, 71.68s/it]
+22:05:19  92%|█████████▏| 11/12 [14:06<01:02, 62.70s/it]
+22:05:19 100%|██████████| 12/12 [14:48<00:00, 56.46s/it]
+22:05:19 100%|██████████| 12/12 [14:48<00:00, 74.03s/it]
+22:07:06 
                total        used        free      shared  buff/cache   available
-Mem:           15700        5526        1914          49        8667       10173
+Mem:           15700        6287        2501          49        7337        9413
 Swap:          13311           0       13311
