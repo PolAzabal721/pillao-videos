@@ -1,14 +1,4 @@
-otal RAM 15701 MB
-02:34:03 [32m[INFO][0m pytorch version: 2.16.0+cpu
-02:34:03 [32m[INFO][0m Set vram state to: DISABLED
-02:34:03 [32m[INFO][0m Device: cpu
-02:34:03 [32m[INFO][0m Using pytorch attention
-02:34:06 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-02:34:06 [32m[INFO][0m ComfyUI version: 0.50.0
-02:34:06 [32m[INFO][0m comfy-aimdo version: 0.6.2
-02:34:06 [32m[INFO][0m comfy-kitchen version: 0.2.45
-02:34:06 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-02:34:06 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+. ******
 02:34:06 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
 02:34:06 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
 02:34:06 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
@@ -80,6 +70,17 @@ otal RAM 15701 MB
 02:52:40  25%|██▌       | 3/12 [01:59<05:57, 39.67s/it]
 02:53:19  33%|███▎      | 4/12 [02:38<05:17, 39.75s/it]
 02:53:59  42%|████▏     | 5/12 [03:18<04:38, 39.75s/it]
+02:54:39  50%|█████     | 6/12 [03:58<03:58, 39.76s/it]
+02:55:19  58%|█████▊    | 7/12 [04:38<03:18, 39.74s/it]
+02:55:59  67%|██████▋   | 8/12 [05:17<02:39, 39.76s/it]
+02:56:39  75%|███████▌  | 9/12 [05:58<01:59, 39.90s/it]
+02:56:58  83%|████████▎ | 10/12 [06:38<01:20, 40.06s/it]
+02:57:17  92%|█████████▏| 11/12 [06:57<00:33, 33.61s/it]
+02:57:17 100%|██████████| 12/12 [07:16<00:00, 29.15s/it]
+02:57:17 100%|██████████| 12/12 [07:16<00:00, 36.37s/it]
+02:57:59 
+02:57:59 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+02:58:01 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5463        1940          48        8681       10236
+Mem:           15700        6321        1082          48        8681        9379
 Swap:          13311           0       13311
