@@ -1,5 +1,4 @@
-[32m[INFO][0m Asset seeder disabled
-15:06:17 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+o OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
 15:06:19 [32m[INFO][0m Skipping loading of custom nodes
 15:06:19 [32m[INFO][0m Using RAM pressure cache.
 15:06:19 [32m[INFO][0m Starting server
@@ -77,6 +76,7 @@
 16:32:21   0%|          | 0/12 [00:00<?, ?it/s]
 16:35:24   8%|▊         | 1/12 [03:02<33:26, 182.39s/it]
 16:38:27  17%|█▋        | 2/12 [06:04<30:25, 182.52s/it]
+16:41:30  25%|██▌       | 3/12 [09:07<27:23, 182.67s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7756        1490          50        7131        8226
+Mem:           15983        7794        1449          50        7135        8188
 Swap:          13311           0       13311
