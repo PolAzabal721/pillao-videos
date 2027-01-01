@@ -50,5 +50,5 @@ antize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_p
 21:38:03 
 01:47:43   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5031        1955          51        9392       10951
+Mem:           15983        5009        1977          51        9393       10973
 Swap:          13311           0       13311
