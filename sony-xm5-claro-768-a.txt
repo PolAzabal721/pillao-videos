@@ -1,5 +1,4 @@
-s=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-09:54:22 [32m[INFO][0m Requested to load DINOv3ViTModel
+uested to load DINOv3ViTModel
 09:54:22 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
 09:54:36 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 09:55:06 [32m[INFO][0m Found quantization metadata version 1
@@ -82,6 +81,8 @@ s=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_
 11:32:07   0%|          | 0/12 [00:00<?, ?it/s]
 11:34:34   8%|▊         | 1/12 [02:30<27:31, 150.09s/it]
 11:36:59  17%|█▋        | 2/12 [04:57<24:45, 148.53s/it]
+11:39:33  25%|██▌       | 3/12 [07:22<22:02, 146.97s/it]
+11:42:06  33%|███▎      | 4/12 [09:56<19:57, 149.64s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7373        1397          51        7608        8609
+Mem:           15983        7322        1606          51        7449        8660
 Swap:          13311           0       13311
