@@ -1,9 +1,14 @@
 # 36 fotogramas de cada modelo terminado (los que usa la web): vt/<id>/00..35.png
 import subprocess,os,sys,glob
 M='-768-int8_convrot-a'
-Q={'galaxy-s23-128':('galaxy-s23-128'+M,'pantalla=rec/galaxy-s23-128_pan.png'),'galaxy-s24-256':('galaxy-s24-256'+M,'frontal=1 pantalla=rec/galaxy-s24-256_pan.png'),'iphone-15-pro-256':('iphone-15-pro-256'+M,'pantalla=rec/iphone-15-pro-256_pan.png'),
+Q={'galaxy-s25-ultra-256':('galaxy-s25-ultra-256-medidas','frontal=1 liso=0 pantalla=negra'),
+'galaxy-s24-ultra-256':('galaxy-s24-ultra-256-medidas','frontal=1 liso=0 pantalla=negra'),
+'pixel-9-128':('pixel-9-128-medidas','frontal=1 liso=0 pantalla=rec/pixel-9-128_pan.png'),
+'pixel-9-pro-256':('pixel-9-pro-256-medidas','frontal=1 liso=0 pantalla=rec/pixel-9-pro-256_pan.png'),
+'pixel-8-128':('pixel-8-128'+M,'pantalla=negra'),
+'galaxy-s23-128':('galaxy-s23-128'+M,'pantalla=rec/galaxy-s23-128_pan.png'),'galaxy-s24-256':('galaxy-s24-256'+M,'frontal=1 pantalla=rec/galaxy-s24-256_pan.png'),'iphone-15-pro-256':('iphone-15-pro-256'+M,'pantalla=rec/iphone-15-pro-256_pan.png'),
 'switch-2':('switch-2-1024-int8_convrot-r','frontal=1 plano=.38,.61,.2,.64'),'rog-ally':('rog-ally-1024-int8_convrot-t','limpio=.8'),'ps-portal':('ps-portal-1024-int8_convrot-t','negro=1'),
-'galaxy-s25-256':('','frontal=1 pantalla=rec/galaxy-s25-256_pan.png'),'galaxy-s24-ultra-256':('','frontal=1 pantalla=negra radio=.022'),'galaxy-s26-ultra-256':('','pantalla=negra'),
+'galaxy-s25-256':('','frontal=1 pantalla=rec/galaxy-s25-256_pan.png'),'galaxy-s26-ultra-256':('','pantalla=negra'),
 'iphone-15-128':('','pantalla=rec/iphone-15-128_pan.png'),'iphone-16-128':('','pantalla=rec/iphone-16-128_pan.png liso=.67'),'iphone-16-pro-256':('','pantalla=rec/iphone-16-pro-256_pan.png'),
 'iphone-17-pro-256':('','pantalla=negra'),'garmin-fenix-7':('','frontal=1 disco=.075 ancho=.26 suelo=.03 claridad=.09'),'watch-ultra-2':('watch-ultra-2-1024-int8_convrot-t','sensor=.27,.3'),'wii-u':('wii-u-1024-int8_convrot-t',''),
 'galaxy-watch-ultra':('',''),'bose-qc-ultra':('',''),'ps5-pro':('ps5-pro-512-bf16-d','sua=14 duo=.2 franja=.527,.602'),'watch-se-2-44':('',''),'galaxy-watch-7-44':('','')}
