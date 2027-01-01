@@ -1,4 +1,4 @@
-d: No module named 'torch_npu'", 'capabilities': []}
+le named 'torch_npu'", 'capabilities': []}
 12:48:40 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 12:48:40 [32m[INFO][0m Checkpoint files will always be loaded safely.
 12:48:40 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -76,6 +76,7 @@ d: No module named 'torch_npu'", 'capabilities': []}
 13:55:00  92%|█████████▏| 11/12 [44:14<03:14, 194.42s/it]
 13:55:00 100%|██████████| 12/12 [46:25<00:00, 175.09s/it]
 13:55:00 100%|██████████| 12/12 [46:25<00:00, 232.10s/it]
+13:58:40 
                total        used        free      shared  buff/cache   available
-Mem:           15983        6046        1105          50        9226        9936
+Mem:           15983        5823        2145          50        8425       10159
 Swap:          13311           0       13311
