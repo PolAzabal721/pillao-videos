@@ -1,5 +1,4 @@
- 'torch_npu'", 'capabilities': []}
-01:23:40 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 01:23:40 [32m[INFO][0m Checkpoint files will always be loaded safely.
 01:23:40 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 01:23:40 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -77,6 +76,7 @@
 02:05:47 100%|██████████| 12/12 [18:13<00:00, 66.36s/it]
 02:05:47 100%|██████████| 12/12 [18:13<00:00, 91.17s/it]
 02:07:48 
+02:30:30   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5900        2055          51        8423       10082
+Mem:           15983        6658        1296          51        8424        9324
 Swap:          13311           0       13311
