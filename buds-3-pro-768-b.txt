@@ -1,4 +1,4 @@
-ailable': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+ang is not installed', 'capabilities': []}
 12:48:40 [32m[INFO][0m Checkpoint files will always be loaded safely.
 12:48:40 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 12:48:40 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -78,6 +78,7 @@ ailable': False, 'disabled': False, 'unavailable_reason': 'TileLang is not insta
 13:58:40 
 14:19:34   0%|          | 0/12 [00:00<?, ?it/s]
 14:40:41   8%|▊         | 1/12 [20:54<3:49:54, 1254.04s/it]
+15:01:40  17%|█▋        | 2/12 [42:00<3:30:12, 1261.29s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6229        2080          50        8068        9753
+Mem:           15983        5725        2584          50        8068       10257
 Swap:          13311           0       13311
