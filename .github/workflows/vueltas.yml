@@ -1,0 +1,59 @@
+name: Vueltas completas de los modelos
+# Hace las 36 imágenes de la vuelta de cada modelo de vueltas.json con acabado/final.py y las deja en la rama modelos3d-vueltas
+on:
+  push:
+    branches: [modelos3d]
+    paths: [vueltas.json]
+permissions:
+  contents: write
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      l: ${{ steps.l.outputs.l }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "l=$(jq -c . vueltas.json)" >> "$GITHUB_OUTPUT"
+  vuelta:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        x: ${{ fromJSON(needs.lista.outputs.l) }}
+    name: ${{ matrix.x.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: |
+          pip install -q bpy==5.3.1 scipy scikit-image pillow --extra-index-url https://download.blender.org/pypi/
+          sudo apt-get install -y -q libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 >/dev/null
+          sudo mkdir -p /home/claude/pv/m3 && sudo chown -R "$USER" /home/claude && echo '{}' > /home/claude/pv/m3/conf.json
+          cp acabado/estudio2.py /home/claude/pv/m3/; cp -r acabado /home/claude/pv/m3g_sal
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /home/claude/pv/m3g_sal; G=${{ matrix.x.glb }}.glb; mkdir -p f w
+          gh api "repos/$GITHUB_REPOSITORY/contents/$G?ref=modelos3d-salida" -H "Accept: application/vnd.github.raw" > m.glb; ls -la m.glb
+          A=$(python3 -c "print(','.join(str(-32+10*i) for i in range(36)))")
+          python3 final.py "$PWD/m.glb" rec/${{ matrix.x.foto || matrix.x.id }}.png "$PWD/f/a" "$A" px=600 ms=32 ${{ matrix.x.op }} | grep -v Saved
+          python3 - <<'P'
+          from PIL import Image
+          for i in range(36): Image.open(f'f/a_{-32+10*i}.png').save(f'w/{i:02d}.webp',quality=96,alpha_quality=100,method=4)
+          P
+          tar cf "$GITHUB_WORKSPACE/v.tar" -C w .
+      - run: |
+          N=${{ matrix.x.id }}${{ matrix.x.v }}; R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            S=$(mktemp -d)
+            git clone -q --depth 1 -b modelos3d-vueltas "$R" "$S/s" 2>/dev/null || { git init -q -b modelos3d-vueltas "$S/s"; git -C "$S/s" remote add origin "$R"; }
+            cp v.tar "$S/s/$N.tar"; git -C "$S/s" add -A
+            git -C "$S/s" -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Vuelta: $N" || exit 0
+            git -C "$S/s" push -q origin HEAD:modelos3d-vueltas && exit 0
+            sleep $((RANDOM % 15 + 3))
+          done
+          exit 1

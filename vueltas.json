@@ -1,0 +1,44 @@
+[
+{
+"id": "iphone-17-pro-256",
+"glb": "iphone-17-pro-256-768-int8_convrot-m",
+"op": "pantalla=negra",
+"v": ""
+},
+{
+"id": "watch-se-2-44",
+"glb": "watch-se-2-44-768-int8_convrot-m",
+"op": "",
+"v": ""
+},
+{
+"id": "galaxy-watch-7-44",
+"glb": "galaxy-watch-7-44-768-int8_convrot-m",
+"op": "",
+"v": ""
+},
+{
+"id": "galaxy-s23-128",
+"glb": "galaxy-s23-128-768-int8_convrot-a",
+"op": "frontal=1 pantalla=rec/galaxy-s23-128_pan.png",
+"v": ""
+},
+{
+"id": "galaxy-s24-256",
+"glb": "galaxy-s24-256-768-int8_convrot-a",
+"op": "frontal=1 pantalla=rec/galaxy-s24-256_pan.png",
+"v": ""
+},
+{
+"id": "iphone-14-128",
+"glb": "iphone-14-128-768-int8_convrot-a",
+"op": "pantalla=rec/iphone-14-128_pan.png",
+"v": ""
+},
+{
+"id": "pixel-9-128",
+"glb": "pixel-9-128-768-int8_convrot-a",
+"op": "pantalla=rec/pixel-9-128_pan.png",
+"v": ""
+}
+]
