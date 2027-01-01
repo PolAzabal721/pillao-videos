@@ -75,6 +75,9 @@ if O.get('limpio'):
     w2=(N[:,1]>float(O['limpio']))&(sin>.5);ig[w2]=np.median(ig[w2],0) if O.get('claro') is None else np.percentile(ig[w2],float(O['claro']),axis=0)
 if O.get('dorso'):
     w2=(N[:,1]>float(O.get('corte','.3')))&(sin>.5);ig[w2]=[float(t) for t in O['dorso'].split(',')]
+if O.get('base'):  # peana de metal oscuro, sin restos de la foto
+    w2=v[:,2]<float(O['base']);ig[w2]=(.06,.06,.065)
+    for k9 in K:k9[1][w2]=0
 if O.get('duo'):  # dorso de dos tonos (PS5 Pro): cada zona toma el claro o el oscuro que más se repite alrededor
     u9,cla,osc9=float(O['duo']),[.62,.64,.68],[.012,.012,.014];h9=.01;gx,gz=((v[:,0]-v[:,0].min())/h9).astype(int),((v[:,2]-v[:,2].min())/h9).astype(int);YM=np.full((gx.max()+1,gz.max()+1),-9.);np.maximum.at(YM,(gx,gz),v[:,1]);bk=np.where((N[:,1]>.2)&(v[:,1]>nd.maximum_filter(YM,3)[gx,gz]-.06))[0];rs=np.random.default_rng(0);mu=rs.choice(bk,min(40000,len(bk)),False);lu=(ig[mu].mean(1)>u9).astype(float);fj=[float(t) for t in O.get('franja','0,0').split(',')];zz9=(v[bk,2]-v[:,2].min())/np.ptp(v[:,2]);fr=(1-np.clip((zz9-fj[0])/.004,0,1)*np.clip((fj[1]-zz9)/.004,0,1))[:,None];ig[bk]=fr*np.array(cla)+(1-fr)*np.array(osc9);print('duo',fr.mean().round(2))
 if O.get('sensor'):  # parte de atrás de un reloj: cerámica oscura con aro claro, sin los dibujos inventados
