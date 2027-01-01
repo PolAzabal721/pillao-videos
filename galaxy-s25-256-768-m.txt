@@ -1,9 +1,4 @@
-dtype: torch.float32
-01:34:47 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-01:34:47 [32m[INFO][0m Requested to load DINOv3ViTModel
-01:34:48 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-01:35:01 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
-01:35:30 [32m[INFO][0m Found quantization metadata version 1
+tadata version 1
 01:35:30 [32m[INFO][0m Detected mixed precision quantization
 01:35:30 [32m[INFO][0m Using mixed precision operations
 01:35:30 [32m[INFO][0m Native ops: w3a8_int8, int8_tensorwise, w6a8_int8, asym_w4a8_int8, convrot_w4a4, w5a8_int8 , emulated ops: nvfp4, float8_e4m3fn, mxfp8, float8_e5m2
@@ -83,6 +78,14 @@ dtype: torch.float32
 02:25:02  42%|████▏     | 5/12 [03:49<05:21, 45.89s/it]
 02:25:48  50%|█████     | 6/12 [04:35<04:35, 45.98s/it]
 02:26:34  58%|█████▊    | 7/12 [05:21<03:50, 46.01s/it]
+02:27:21  67%|██████▋   | 8/12 [06:07<03:04, 46.09s/it]
+02:28:07  75%|███████▌  | 9/12 [06:53<02:18, 46.09s/it]
+02:28:53  83%|████████▎ | 10/12 [07:39<01:32, 46.06s/it]
+02:29:39  92%|█████████▏| 11/12 [08:26<00:46, 46.10s/it]
+02:29:39 100%|██████████| 12/12 [09:12<00:00, 46.13s/it]
+02:29:39 100%|██████████| 12/12 [09:12<00:00, 46.02s/it]
+02:29:39 [32m[INFO][0m Requested to load TextureVae
+02:29:39 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15982        7500         685          50        8191        8481
+Mem:           15982        7364        1331          50        7681        8617
 Swap:          13311           0       13311
