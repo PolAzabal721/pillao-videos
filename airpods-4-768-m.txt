@@ -80,5 +80,5 @@ Error: No module named 'triton'", 'capabilities': []}
 04:32:35   8%|▊         | 1/12 [15:04<2:45:45, 904.14s/it]
 04:47:28  17%|█▋        | 2/12 [29:39<2:27:53, 887.31s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        7410         663          50        8010        8289
+Mem:           15700        6051        2023          50        8010        9649
 Swap:          13311           0       13311
