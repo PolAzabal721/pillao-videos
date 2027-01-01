@@ -1,4 +1,4 @@
-'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+, 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 12:53:54 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 12:53:54 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 12:53:54 [32m[INFO][0m Checkpoint files will always be loaded safely.
@@ -64,6 +64,7 @@
 13:17:18 [32m[INFO][0m Requested to load Trellis2
 13:17:18 
 13:22:34   0%|          | 0/12 [00:00<?, ?it/s]
+13:27:50   8%|▊         | 1/12 [05:16<58:05, 316.90s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5579        1513          50        9285       10403
+Mem:           15983        5583        1509          50        9286       10399
 Swap:          13311           0       13311
