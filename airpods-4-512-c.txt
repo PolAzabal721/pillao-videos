@@ -1,5 +1,4 @@
-oading of custom nodes
-12:53:59 [32m[INFO][0m Using RAM pressure cache.
+ressure cache.
 12:53:59 [32m[INFO][0m Starting server
 12:53:59 
 12:53:59 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
@@ -76,6 +75,7 @@ oading of custom nodes
 14:18:47 [32m[INFO][0m Requested to load Trellis2
 14:18:47 
 14:21:55   0%|          | 0/12 [00:00<?, ?it/s]
+14:25:04   8%|▊         | 1/12 [03:08<34:33, 188.54s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7904         943          51        7530        8078
+Mem:           15983        7591        1366          51        7421        8391
 Swap:          13311           0       13311
