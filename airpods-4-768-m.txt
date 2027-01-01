@@ -75,5 +75,5 @@
 07:06:57 
 07:14:33   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15700        8171        4315          50        3615        7529
+Mem:           15700        8158        4326          50        3617        7542
 Swap:          13311           0       13311
