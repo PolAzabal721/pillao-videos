@@ -48,5 +48,5 @@ ies': []}
 03:13:32 
 07:19:55   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        4923        2288          49        9166       11059
+Mem:           15983        5063        2147          49        9166       10919
 Swap:          13311           0       13311
