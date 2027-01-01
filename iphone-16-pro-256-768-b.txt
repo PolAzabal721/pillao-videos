@@ -1,5 +1,4 @@
-or: No module named 'triton'", 'capabilities': []}
-11:06:35 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 11:06:35 [32m[INFO][0m Checkpoint files will always be loaded safely.
 11:06:35 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 11:06:35 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -77,6 +76,8 @@ or: No module named 'triton'", 'capabilities': []}
 11:32:46 100%|██████████| 12/12 [07:49<00:00, 29.75s/it]
 11:32:46 100%|██████████| 12/12 [07:49<00:00, 39.16s/it]
 11:33:40 
+11:35:33   0%|          | 0/12 [00:00<?, ?it/s]
+11:37:25   8%|▊         | 1/12 [01:53<20:45, 113.23s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5594        1326          49        9456       10388
+Mem:           15983        6159         761          50        9457        9823
 Swap:          13311           0       13311
