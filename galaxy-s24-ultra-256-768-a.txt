@@ -1,7 +1,4 @@
-end ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
-12:00:14 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
-12:00:14 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
-12:00:14 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+d hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 12:00:14 [32m[INFO][0m Checkpoint files will always be loaded safely.
 12:00:14 [32m[INFO][0m Total VRAM 15982 MB, total RAM 15982 MB
 12:00:14 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -72,6 +69,15 @@ end ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch
 12:19:27  42%|████▏     | 5/12 [01:38<02:17, 19.68s/it]
 12:19:47  50%|█████     | 6/12 [01:57<01:57, 19.65s/it]
 12:20:06  58%|█████▊    | 7/12 [02:17<01:38, 19.63s/it]
+12:20:26  67%|██████▋   | 8/12 [02:37<01:18, 19.65s/it]
+12:20:35  75%|███████▌  | 9/12 [02:56<00:58, 19.65s/it]
+12:20:45  83%|████████▎ | 10/12 [03:06<00:32, 16.43s/it]
+12:20:54  92%|█████████▏| 11/12 [03:15<00:14, 14.28s/it]
+12:20:54 100%|██████████| 12/12 [03:24<00:00, 12.79s/it]
+12:20:54 100%|██████████| 12/12 [03:24<00:00, 17.08s/it]
+12:21:17 
+12:22:21   0%|          | 0/12 [00:00<?, ?it/s]
+12:23:26   8%|▊         | 1/12 [01:04<11:45, 64.10s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5059        2046          49        9271       10922
+Mem:           15982        5797        1306          49        9272       10184
 Swap:          13311           0       13311
