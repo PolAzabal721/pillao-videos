@@ -1,8 +1,10 @@
 {
  "imagenes": {},
- "paginas": {},
- "lh3": {
-  "p9": "https://fi.google.com/about/phones/pixel-9",
-  "p8": "https://fi.google.com/about/phones/pixel-8"
- }
+ "paginas": {
+  "apid": "https://support.apple.com/en-us/108044",
+  "ap17p": "https://support.apple.com/en-us/125090",
+  "apcomp": "https://www.apple.com/iphone/compare/",
+  "apcompes": "https://www.apple.com/es/iphone/compare/"
+ },
+ "lh3": {}
 }
