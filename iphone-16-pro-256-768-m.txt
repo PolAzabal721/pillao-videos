@@ -1,10 +1,4 @@
-ntion
-05:15:09 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-05:15:09 [32m[INFO][0m ComfyUI version: 0.50.0
-05:15:09 [32m[INFO][0m comfy-aimdo version: 0.6.2
-05:15:09 [32m[INFO][0m comfy-kitchen version: 0.2.45
-05:15:09 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-05:15:09 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+. ******
 05:15:09 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
 05:15:09 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
 05:15:09 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
@@ -79,6 +73,14 @@ ntion
 05:43:34  50%|█████     | 6/12 [08:41<08:43, 87.27s/it]
 05:44:59  58%|█████▊    | 7/12 [10:08<07:14, 86.94s/it]
 05:46:25  67%|██████▋   | 8/12 [11:33<05:45, 86.40s/it]
+05:47:53  75%|███████▌  | 9/12 [12:59<04:19, 86.39s/it]
+05:48:36  83%|████████▎ | 10/12 [14:27<02:53, 86.90s/it]
+05:49:20  92%|█████████▏| 11/12 [15:10<01:13, 73.44s/it]
+05:49:20 100%|██████████| 12/12 [15:54<00:00, 64.42s/it]
+05:49:20 100%|██████████| 12/12 [15:54<00:00, 79.55s/it]
+05:50:58 
+05:50:58 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+05:51:01 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5290        1997          49        8797       10410
+Mem:           15700        6979         747          49        8359        8721
 Swap:          13311           0       13311
