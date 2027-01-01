@@ -1,5 +1,4 @@
-ected mixed precision quantization
-06:44:40 [32m[INFO][0m Using mixed precision operations
+ precision operations
 06:44:40 [32m[INFO][0m Native ops: w3a8_int8, w5a8_int8, int8_tensorwise, w6a8_int8, convrot_w4a4, asym_w4a8_int8 , emulated ops: mxfp8, float8_e5m2, float8_e4m3fn, nvfp4
 06:44:40 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
 06:44:40 [32m[INFO][0m model_type FLOW
@@ -84,6 +83,7 @@ ected mixed precision quantization
 09:38:54  42%|████▏     | 5/12 [21:42<30:24, 260.61s/it]
 09:43:19  50%|█████     | 6/12 [26:04<26:06, 261.06s/it]
 09:47:41  58%|█████▊    | 7/12 [30:29<21:51, 262.33s/it]
+09:52:01  67%|██████▋   | 8/12 [34:51<17:28, 262.07s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7615        1363          52        7401        8367
+Mem:           15983        7782        1195          52        7401        8200
 Swap:          13311           0       13311
