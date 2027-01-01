@@ -1,29 +1,4 @@
-Skipping loading of custom nodes
-06:14:11 [32m[INFO][0m Using RAM pressure cache.
-06:14:11 [32m[INFO][0m Starting server
-06:14:11 
-06:14:11 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-06:14:12 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-06:14:12 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
-06:14:12 [32m[INFO][0m got prompt
-06:14:12 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-06:14:13 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-06:14:13 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-06:14:14 [32m[INFO][0m Requested to load DINOv3ViTModel
-06:14:14 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-06:14:27 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
-06:14:46 [32m[INFO][0m Found quantization metadata version 1
-06:14:46 [32m[INFO][0m Detected mixed precision quantization
-06:14:46 [32m[INFO][0m Using mixed precision operations
-06:14:46 [32m[INFO][0m Native ops: w3a8_int8, asym_w4a8_int8, w6a8_int8, w5a8_int8, convrot_w4a4, int8_tensorwise , emulated ops: float8_e4m3fn, nvfp4, float8_e5m2, mxfp8
-06:14:46 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
-06:14:46 [32m[INFO][0m model_type FLOW
-06:14:46 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
-06:14:46 [32m[INFO][0m Requested to load Trellis2
-06:14:46 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
-06:14:46 
-06:15:59   0%|          | 0/12 [00:00<?, ?it/s]
-06:17:13   8%|▊         | 1/12 [01:12<13:16, 72.41s/it]
+16, 72.41s/it]
 06:18:26  17%|█▋        | 2/12 [02:26<12:11, 73.18s/it]
 06:19:40  25%|██▌       | 3/12 [03:39<11:00, 73.36s/it]
 06:20:53  33%|███▎      | 4/12 [04:53<09:47, 73.47s/it]
@@ -80,6 +55,32 @@ Skipping loading of custom nodes
 07:45:34 QEM simplify:  23%|██▎       | 23/100 [00:47<02:39,  2.07s/it]
 07:46:07 QEM simplify:  42%|████▏     | 42/100 [01:32<02:08,  2.21s/it]
 07:46:29 QEM simplify:  55%|█████▌    | 55/100 [02:05<01:42,  2.28s/it]
+07:46:45 QEM simplify:  65%|██████▌   | 65/100 [02:28<01:19,  2.28s/it]
+07:46:55 QEM simplify:  72%|███████▏  | 72/100 [02:43<01:03,  2.27s/it]
+07:47:02 QEM simplify:  76%|███████▌  | 76/100 [02:54<00:54,  2.29s/it]
+07:47:06 QEM simplify:  79%|███████▉  | 79/100 [03:00<00:48,  2.29s/it]
+07:47:09 QEM simplify:  81%|████████  | 81/100 [03:05<00:43,  2.28s/it]
+07:47:12 QEM simplify:  83%|████████▎ | 83/100 [03:08<00:38,  2.27s/it]
+07:47:14 QEM simplify:  83%|████████▎ | 83/100 [03:10<00:39,  2.30s/it]
+07:47:16 QEM simplify:  84%|████████▍ | 84/100 [03:13<00:36,  2.30s/it]
+07:47:26 QEM simplify:  84%|████████▍ | 84/100 [03:15<00:37,  2.32s/it]
+07:47:33 QEM simplify:  88%|████████▊ | 88/100 [03:25<00:28,  2.33s/it]
+07:47:38 QEM simplify:  91%|█████████ | 91/100 [03:32<00:20,  2.33s/it]
+07:47:42 QEM simplify:  93%|█████████▎| 93/100 [03:36<00:16,  2.33s/it]
+07:47:45 QEM simplify:  94%|█████████▍| 94/100 [03:40<00:14,  2.35s/it]
+07:47:47 QEM simplify:  95%|█████████▌| 95/100 [03:43<00:11,  2.35s/it]
+07:47:49 QEM simplify:  95%|█████████▌| 95/100 [03:46<00:11,  2.38s/it]
+07:47:52 QEM simplify:  95%|█████████▌| 95/100 [03:48<00:12,  2.40s/it]
+07:47:58 QEM simplify:  96%|█████████▌| 96/100 [03:50<00:09,  2.40s/it]
+07:48:03 QEM simplify:  97%|█████████▋| 97/100 [03:56<00:07,  2.44s/it]
+07:48:06 QEM simplify:  99%|█████████▉| 99/100 [04:01<00:02,  2.44s/it]
+07:48:09 QEM simplify:  99%|█████████▉| 99/100 [04:05<00:02,  2.48s/it]
+07:48:09 QEM simplify: 100%|██████████| 100/100 [04:08<00:00,  2.48s/it]
+07:48:09                                                                
+07:48:14 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_texture_vae_bf16.safetensors']
+07:48:15 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+07:48:15 [32m[INFO][0m Requested to load Trellis2
+07:48:15 
                total        used        free      shared  buff/cache   available
-Mem:           15700        7814        1594          50        6676        7885
+Mem:           15700        7877         995          50        7227        7822
 Swap:          13311           0       13311
