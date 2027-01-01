@@ -1,5 +1,4 @@
-Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
-07:19:10 [32m[INFO][0m Found quantization metadata version 1
+data version 1
 07:19:10 [32m[INFO][0m Detected mixed precision quantization
 07:19:10 [32m[INFO][0m Using mixed precision operations
 07:19:10 [32m[INFO][0m Native ops: w5a8_int8, w3a8_int8, int8_tensorwise, w6a8_int8, convrot_w4a4, asym_w4a8_int8 , emulated ops: float8_e5m2, mxfp8, float8_e4m3fn, nvfp4
@@ -84,6 +83,8 @@ Unprefixed API routes are deprecated and will be removed; use /api/history/{prom
 09:26:30  42%|████▏     | 5/12 [15:01<21:00, 180.04s/it]
 09:29:32  50%|█████     | 6/12 [18:03<18:03, 180.57s/it]
 09:32:37  58%|█████▊    | 7/12 [21:05<15:05, 181.10s/it]
+09:35:41  67%|██████▋   | 8/12 [24:10<12:08, 182.18s/it]
+09:38:42  75%|███████▌  | 9/12 [27:14<09:08, 182.84s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7632        1177          51        7568        8350
+Mem:           15983        7573        1236          51        7568        8409
 Swap:          13311           0       13311
