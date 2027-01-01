@@ -79,5 +79,5 @@ m Using pytorch attention
 14:20:46  50%|█████     | 6/12 [1:00:32<1:00:33, 605.51s/it]
 14:30:46  58%|█████▊    | 7/12 [1:10:36<50:24, 604.83s/it]  
                total        used        free      shared  buff/cache   available
-Mem:           15983        5565        1934          50        8878       10417
+Mem:           15983        5732        1767          50        8878       10250
 Swap:          13311           0       13311
