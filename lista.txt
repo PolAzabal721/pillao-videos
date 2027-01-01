@@ -1,0 +1,17 @@
+lg_00 Xbox_one_logo.svg
+lg_01 Xbox_Logo.svg
+lg_02 Xbox_logo_(2019).svg
+lg_03 WiiU.svg
+lg 4 Wii_U_logo.svg HTTP Error 404: Not Found
+lg_05 Game_Boy_Color_logo.svg
+lg_06 Game_Boy_Advance_SP_logo.svg
+lg_07 Gameboy_advance_SP_logo.svg
+lg_08 Game_Boy_Advance_logo.svg
+lg_09 Nintendo.svg
+lg_10 Nintendo_Switch_Logo.svg
+lg_11 PlayStation_3_Logo_neu.svg
+lg_12 PlayStation_3_logo_(2009).svg
+lg_13 Playstation_logo_colour.svg
+lg_14 PlayStation_logo_and_wordmark.svg
+lg_15 New_Nintendo_2DS_XL_logo.png
+lg_16 Xbox_360_logo.svg
