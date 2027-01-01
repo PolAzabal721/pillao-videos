@@ -78,5 +78,5 @@ mfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable
 07:29:58 
 07:38:32   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5571        1906          50        8900       10411
+Mem:           15983        5700        1777          51        8900       10282
 Swap:          13311           0       13311
