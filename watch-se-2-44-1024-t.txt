@@ -84,5 +84,5 @@ int8_tensorwise, asym_w4a8_int8, w3a8_int8, convrot_w4a4 , emulated ops: nvfp4, 
 03:52:24  33%|███▎      | 4/12 [33:41<1:07:17, 504.73s/it]
 04:00:53  42%|████▏     | 5/12 [42:08<58:59, 505.58s/it]  
                total        used        free      shared  buff/cache   available
-Mem:           15983        8115        1884          50        6377        7867
+Mem:           15983        7849        2151          50        6377        8133
 Swap:          13311           0       13311
