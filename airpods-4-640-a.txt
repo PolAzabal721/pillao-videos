@@ -70,5 +70,5 @@ _convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 
 11:30:57  50%|█████     | 6/12 [45:14<45:16, 452.78s/it]
 11:38:30  58%|█████▊    | 7/12 [52:46<37:43, 452.66s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5629        1417          51        9331       10353
+Mem:           15983        5360        1687          51        9331       10622
 Swap:          13311           0       13311
