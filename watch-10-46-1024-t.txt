@@ -1,4 +1,4 @@
-FO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
+work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
 21:37:31 [32m[INFO][0m Requested to load Trellis2
 21:37:31 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 21:37:31 
@@ -83,6 +83,7 @@ FO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-v
 01:21:11  17%|█▋        | 2/12 [14:53<1:14:28, 446.85s/it]
 01:28:40  25%|██▌       | 3/12 [22:22<1:07:10, 447.80s/it]
 01:36:11  33%|███▎      | 4/12 [29:51<59:47, 448.40s/it]  
+01:43:42  42%|████▏     | 5/12 [37:22<52:24, 449.19s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        7220        2158          27        6684        8480
-Swap:          13311        1456       11855
+Mem:           15700        7418        1959          32        6689        8281
+Swap:          13311        1448       11863
