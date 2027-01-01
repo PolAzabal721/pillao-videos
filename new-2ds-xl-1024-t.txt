@@ -82,5 +82,5 @@ ixed precision quantization
 06:35:08 
 06:46:42   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        8632        1209          33        6535        7350
+Mem:           15983        7968        1827          33        6564        8014
 Swap:          13311          98       13213
