@@ -1,4 +1,4 @@
-s not installed: No module named 'torch_npu'", 'capabilities': []}
+}
 01:29:43 [32m[INFO][0m Checkpoint files will always be loaded safely.
 01:29:43 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
 01:29:43 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -79,6 +79,7 @@ s not installed: No module named 'torch_npu'", 'capabilities': []}
 02:02:39   0%|          | 0/12 [00:00<?, ?it/s]
 02:10:34   8%|▊         | 1/12 [08:07<1:29:17, 487.02s/it]
 02:18:27  17%|█▋        | 2/12 [16:01<1:19:55, 479.58s/it]
+02:26:43  25%|██▌       | 3/12 [23:55<1:11:31, 476.88s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6031        1620          50        8434        9669
+Mem:           15700        6021        1630          50        8434        9678
 Swap:          13311           0       13311
