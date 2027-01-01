@@ -79,5 +79,5 @@ user setups add the --multi-user CLI argument to enable multiple user profiles. 
 01:13:31 100%|██████████| 12/12 [3:00:08<00:00, 727.92s/it]
 01:13:31 100%|██████████| 12/12 [3:00:08<00:00, 900.70s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5755        2091          50        8531       10227
+Mem:           15983        6371        1474          50        8531        9611
 Swap:          13311           0       13311
