@@ -82,5 +82,5 @@ ta version 1
 06:35:08 [32m[INFO][0m Requested to load Trellis2
 06:35:08 
                total        used        free      shared  buff/cache   available
-Mem:           15983        8112        1816          52        6451        7870
+Mem:           15983        7778        1864          52        6738        8204
 Swap:          13311           0       13311
