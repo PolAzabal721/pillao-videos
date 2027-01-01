@@ -1,5 +1,4 @@
-talled: No module named 'torch_npu'", 'capabilities': []}
-03:05:18 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
+end cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 03:05:18 [32m[INFO][0m Checkpoint files will always be loaded safely.
 03:05:18 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 03:05:18 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -77,6 +76,8 @@ talled: No module named 'torch_npu'", 'capabilities': []}
 03:27:50 100%|██████████| 12/12 [04:01<00:00, 15.02s/it]
 03:27:50 100%|██████████| 12/12 [04:01<00:00, 20.09s/it]
 03:28:20 
+03:30:01   0%|          | 0/12 [00:00<?, ?it/s]
+03:31:45   8%|▊         | 1/12 [01:41<18:35, 101.45s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5272        2101          49        9003       10710
+Mem:           15983        5645        1728          50        9004       10337
 Swap:          13311           0       13311
