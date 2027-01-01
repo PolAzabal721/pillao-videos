@@ -79,5 +79,5 @@ able': False, 'disabled': True, 'unavailable_reason': "ImportError: No module na
 00:55:34   0%|          | 0/12 [00:00<?, ?it/s]
 01:30:40   8%|▊         | 1/12 [35:04<6:25:52, 2104.77s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        6139        3170          51        7068        9843
+Mem:           15982        6364        2946          51        7068        9618
 Swap:          13311           0       13311
