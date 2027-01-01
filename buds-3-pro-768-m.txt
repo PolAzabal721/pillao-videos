@@ -1,4 +1,4 @@
-No module named 'triton'", 'capabilities': []}
+named 'triton'", 'capabilities': []}
 07:15:06 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 07:15:06 [32m[INFO][0m Checkpoint files will always be loaded safely.
 07:15:06 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -76,6 +76,7 @@ No module named 'triton'", 'capabilities': []}
 08:10:29  92%|█████████▏| 11/12 [30:09<02:16, 136.42s/it]
 08:10:29 100%|██████████| 12/12 [31:40<00:00, 122.66s/it]
 08:10:29 100%|██████████| 12/12 [31:40<00:00, 158.35s/it]
+08:13:46 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5770        1340          49        9266       10212
+Mem:           15983        5554        2029          49        8793       10428
 Swap:          13311           0       13311
