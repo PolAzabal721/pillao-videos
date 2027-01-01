@@ -1,5 +1,4 @@
-on': 'CUDA not available on this system', 'capabilities': []}
-03:12:33 [32m[INFO][0m Checkpoint files will always be loaded safely.
+3:12:33 [32m[INFO][0m Checkpoint files will always be loaded safely.
 03:12:33 [32m[INFO][0m Total VRAM 15982 MB, total RAM 15982 MB
 03:12:33 [32m[INFO][0m pytorch version: 2.16.0+cpu
 03:12:33 [32m[INFO][0m Set vram state to: DISABLED
@@ -79,6 +78,7 @@ on': 'CUDA not available on this system', 'capabilities': []}
 03:40:15   0%|          | 0/12 [00:00<?, ?it/s]
 03:42:22   8%|▊         | 1/12 [02:05<23:05, 125.96s/it]
 03:44:28  17%|█▋        | 2/12 [04:12<21:05, 126.57s/it]
+03:46:35  25%|██▌       | 3/12 [06:19<18:58, 126.47s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5502        1585          50        9288       10479
+Mem:           15982        5630        1457          50        9289       10351
 Swap:          13311           0       13311
