@@ -1,5 +1,4 @@
-v3ViTModel
-06:43:49 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
+6 MB loaded, full load: True
 06:44:03 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 06:44:40 [32m[INFO][0m Found quantization metadata version 1
 06:44:40 [32m[INFO][0m Detected mixed precision quantization
@@ -82,6 +81,7 @@ v3ViTModel
 09:12:50 
 09:17:09   0%|          | 0/12 [00:00<?, ?it/s]
 09:21:30   8%|▊         | 1/12 [04:19<47:37, 259.78s/it]
+09:25:52  17%|█▋        | 2/12 [08:40<43:21, 260.10s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7475        1399          52        7504        8507
+Mem:           15983        7946        1038          52        7394        8036
 Swap:          13311           0       13311
