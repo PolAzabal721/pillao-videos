@@ -1,1 +1,1 @@
-[{"id": "buds-3-pro", "res": 768, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-b", "semilla": "0"}]
+[{"id": "airpods-4", "res": 512, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-c", "semilla": "0"}, {"id": "airpods-4", "res": 512, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-d", "semilla": "7"}]

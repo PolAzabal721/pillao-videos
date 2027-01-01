@@ -1,14 +1,15 @@
 # 36 fotogramas de cada modelo terminado (los que usa la web): vt/<id>/00..35.png
 import subprocess,os,sys,glob
 M='-768-int8_convrot-a'
-Q={'iphone-14-128':('iphone-14-128-medidas','frontal=1 liso=0 pantalla=rec/iphone-14-128_pan.png'),
+Q={'sony-xm5':('sony-xm5-claro'+M,'libre=1 tinte=.07,.07,.075'),
+'iphone-14-128':('iphone-14-128-medidas','frontal=1 liso=0 pantalla=rec/iphone-14-128_pan.png'),
 'iphone-15-128':('iphone-15-128-medidas','frontal=1 liso=0 pantalla=rec/iphone-15-128_pan.png'),
 'iphone-15-pro-256':('iphone-15-pro-256-medidas','frontal=1 liso=0 pantalla=rec/iphone-15-pro-256_pan.png'),
 'iphone-16-128':('iphone-16-128-medidas','frontal=1 liso=0 pantalla=rec/iphone-16-128_pan.png'),
 'iphone-16-pro-256':('iphone-16-pro-256-medidas','frontal=1 liso=0 pantalla=rec/iphone-16-pro-256_pan.png'),
 'iphone-17-256':('iphone-17-256-medidas','frontal=1 liso=0 pantalla=rec/iphone-17-256_pan.png'),
 'iphone-17-pro-256':('iphone-17-pro-256-medidas','frontal=1 liso=0 pantalla=rec/iphone-17-pro-256_pan.png'),
-'galaxy-s25-ultra-256':('galaxy-s25-ultra-256-medidas','frontal=1 liso=0 pantalla=negra'),
+'galaxy-s25-ultra-256':('galaxy-s25-ultra-256-medidas','frontal=1 liso=0 pantalla=rec/galaxy-s25-ultra-256_pan.png'),
 'galaxy-s24-ultra-256':('galaxy-s24-ultra-256-medidas','frontal=1 liso=0 pantalla=negra'),
 'pixel-9-128':('pixel-9-128-medidas','frontal=1 liso=0 pantalla=rec/pixel-9-128_pan.png'),
 'pixel-9-pro-256':('pixel-9-pro-256-medidas','frontal=1 liso=0 pantalla=rec/pixel-9-pro-256_pan.png'),
