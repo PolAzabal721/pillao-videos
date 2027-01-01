@@ -47,5 +47,5 @@ son': 'TileLang is not installed', 'capabilities': []}
 03:28:59 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 03:28:59 
                total        used        free      shared  buff/cache   available
-Mem:           15983        4824        2248          46        9300       11158
+Mem:           15983        5039        1999          46        9336       10943
 Swap:          13311           0       13311
