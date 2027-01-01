@@ -1,0 +1,203 @@
+{
+"ps5-disco": {
+"f": "ps5-d788de37"
+},
+"ps5-digital": {
+"f": "ps5d-0d5ebcc6"
+},
+"ps4-fat": {
+"f": "ps4-35f5868e",
+"sube": 0.03
+},
+"ps4-pro": {
+"f": "ps4p-b99fda6d",
+"r": [
+0,
+0,
+180
+],
+"sube": 0.03
+},
+"ps3": {
+"f": "ps3-16c8c981",
+"mat": {
+".*": {
+"Base Color": [
+0.028,
+0.028,
+0.03
+],
+"Roughness": 0.22
+}
+}
+},
+"ps2": {
+"f": "ps2-b20d0f22",
+"sube": 0.02
+},
+"ps1": {
+"f": "ps1-96bed828"
+},
+"psp": {
+"f": "psp-dca89d10",
+"no": "ground",
+"sube": 0.01
+},
+"ps-vita": {
+"f": "vita-d0241d08",
+"r": [
+70,
+0,
+0
+],
+"sube": 0.012
+},
+"xbox-series-x": {
+"f": "xsx-08d4fd56",
+"sube": 0.035
+},
+"xbox-series-s": {
+"f": "xss-c382c3f9",
+"r": [
+0,
+0,
+-55
+]
+},
+"xbox-one": {
+"f": "xone-485ddd9b",
+"r": [
+0,
+0,
+90
+]
+},
+"xbox-one-s": {
+"f": "xos-1472eaee"
+},
+"xbox-one-x": {
+"f": "xox-cf5b119b",
+"sube": 0.04
+},
+"xbox-360": {
+"f": "x360-f65ac472",
+"min": 0.03
+},
+"switch": {
+"f": "sw-39945fa1",
+"sube": 0.01
+},
+"switch-oled": {
+"f": "sw-353d01e8",
+"pantalla": [
+"Object_11$|Object_4$|Object_10$",
+0.116,
+0.066
+]
+},
+"switch-lite": {
+"f": "swl-70c9b6e1",
+"r": [
+0,
+0,
+-90
+]
+},
+"gamecube": {
+"f": "gc-adfb4f6c",
+"solo": "Gamecube|Inside|GreyThing",
+"col": {
+"Lila_plast_Gamecube": [
+0.02,
+0.006,
+0.11
+]
+}
+},
+"wii": {
+"f": "wii-b13a4c02",
+"r": [
+0,
+0,
+-30
+]
+},
+"n64": {
+"f": "n64-816d53ec",
+"solo": "console|cart_mat|on_off",
+"sube": 0.02
+},
+"3ds": {
+"f": "3dsxl-7efbbaee",
+"pinta": {
+"polySurface1_|screenBottom": [
+[
+0.03,
+0.03,
+0.032
+],
+0.1
+]
+}
+},
+"3ds-xl": {
+"f": "3ds-1e820d14",
+"no": "stilo|cartridge",
+"sube": 0.02
+},
+"ds-lite": {
+"f": "dsl-b13d2c9a",
+"sube": 0.015
+},
+"gba-sp": {
+"f": "gbasp-b79bb731"
+},
+"gbc": {
+"f": "gbc-03c6fe28"
+},
+"steam-deck-lcd": {
+"f": "deck-46e0c056",
+"sube": 0.02
+},
+"iphone-12-64": {
+"f": "ip12-07d486b0"
+},
+"iphone-13-128": {
+"f": "ip13-2cac26f4"
+},
+"airpods-max": {
+"f": "max-37a7f8a5"
+},
+"airpods-pro-2": {
+"f": "app-40b434f6"
+},
+"watch-9-45": {
+"f": "aw-28995aac"
+},
+"sony-xm4": {
+"f": "xm4-56c14e85",
+"mat": {
+"PLASTICO|suave|negro": {
+"Base Color": [
+0.03,
+0.03,
+0.032
+],
+"Roughness": 0.5,
+"Alpha": 1.0,
+"Emission Strength": 0.0,
+"Coat Weight": 0.0
+},
+"dorado": {
+"Base Color": [
+0.55,
+0.3,
+0.16
+],
+"Metallic": 1.0,
+"Roughness": 0.3
+}
+},
+"luz": 1
+}
+}

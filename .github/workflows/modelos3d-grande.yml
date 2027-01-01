@@ -1,0 +1,54 @@
+name: Modelos 3D en grande
+# Fotografía los modelos de Pillao hechos a mano (Blender) dando la vuelta: 36 vistas a tamaño grande.
+# Arranca al cambiar lista.json en la rama modelos3d-grande; las vistas quedan como archivos adjuntos de la ejecución.
+on:
+  push:
+    branches: [modelos3d-grande]
+    paths: [lista.json]
+permissions:
+  contents: read
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      l: ${{ steps.l.outputs.l }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "l=$(jq -c . lista.json)" >> "$GITHUB_OUTPUT"
+  vistas:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        x: ${{ fromJSON(needs.lista.outputs.l) }}
+    name: ${{ matrix.x.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Preparar
+        run: |
+          pip install -q bpy==5.3.1 numpy scipy scikit-image pillow
+          sudo apt-get install -y -q libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libice6 libegl1 >/dev/null
+          sudo mkdir -p /home/claude/pv/m3g_sal /tmp/fo; sudo chown -R "$USER" /home/claude; chmod 755 /home/claude
+          cp -r bl m3 /home/claude/pv/; cp -r rec /home/claude/pv/m3g_sal/rec; cp -r fo /tmp/fo/g1; sudo cp -r fuentes/usr /; mkdir -p /home/claude/pv/bl/s
+      - name: Vistas
+        run: |
+          A=$(python -c "print(','.join(str(-32+i*10) for i in range(36)))")
+          cd /home/claude/pv/bl; python ${{ matrix.x.p }} ${{ matrix.x.id }} ver " $A" 1300 56 | grep -v "Fra:\|Saved\|Time:" | tail -20
+          python - <<'P'
+          import glob,os
+          from PIL import Image
+          L=sorted(glob.glob('/home/claude/pv/bl/s/*.png'));print(len(L));assert len(L)==36
+          os.makedirs('/tmp/sal',exist_ok=True)
+          for f in L:Image.open(f).save('/tmp/sal/'+os.path.basename(f)[:-3]+'webp',quality=95,alpha_quality=100,method=5)
+          P
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.x.id }}
+          path: /tmp/sal
+          retention-days: 5
