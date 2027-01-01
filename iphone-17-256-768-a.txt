@@ -1,5 +1,4 @@
-/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-12:07:19 [32m[INFO][0m Requested to load DINOv3ViTModel
+o load DINOv3ViTModel
 12:07:19 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
 12:07:33 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 12:08:09 [32m[INFO][0m Found quantization metadata version 1
@@ -81,6 +80,8 @@
 13:21:31 [32m[INFO][0m Requested to load Trellis2
 13:21:31 
 13:23:12   0%|          | 0/12 [00:00<?, ?it/s]
+13:24:55   8%|▊         | 1/12 [01:41<18:31, 101.08s/it]
+13:26:38  17%|█▋        | 2/12 [03:24<17:03, 102.37s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7445        1067          51        7866        8537
+Mem:           15983        7518        1106          51        7754        8464
 Swap:          13311           0       13311
