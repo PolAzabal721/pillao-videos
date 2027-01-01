@@ -83,5 +83,5 @@ n, nvfp4
 11:11:27 [32m[INFO][0m Requested to load Trellis2
 11:11:27 
                total        used        free      shared  buff/cache   available
-Mem:           15983        8100        1384          50        6893        7882
+Mem:           15983        8003        1642          50        6732        7979
 Swap:          13311           0       13311
