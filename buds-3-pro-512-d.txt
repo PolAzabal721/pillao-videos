@@ -1,20 +1,4 @@
-15983 MB
-15:06:06 [32m[INFO][0m pytorch version: 2.16.0+cpu
-15:06:06 [32m[INFO][0m Set vram state to: DISABLED
-15:06:06 [32m[INFO][0m Device: cpu
-15:06:06 [32m[INFO][0m Using pytorch attention
-15:06:09 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-15:06:09 [32m[INFO][0m ComfyUI version: 0.50.0
-15:06:09 [32m[INFO][0m comfy-aimdo version: 0.6.2
-15:06:09 [32m[INFO][0m comfy-kitchen version: 0.2.45
-15:06:09 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-15:06:09 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
-15:06:09 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-15:06:09 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-15:06:09 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
-15:06:09 [32m[INFO][0m comfy-aimdo version: 0.6.2
-15:06:09 [32m[INFO][0m comfy-kitchen version: 0.2.45
-15:06:09 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
+] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
 15:06:09 [32m[INFO][0m Asset seeder disabled
 15:06:09 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
 15:06:10 [32m[INFO][0m Skipping loading of custom nodes
@@ -79,6 +63,19 @@
 16:13:42 QEM simplify:   4%|▍         | 4/100 [00:03<01:33,  1.03it/s]
 16:13:45 QEM simplify:   6%|▌         | 6/100 [00:07<01:52,  1.20s/it]
 16:14:12 QEM simplify:   6%|▌         | 6/100 [00:10<02:42,  1.73s/it]
+16:14:31 QEM simplify:  37%|███▋      | 37/100 [00:37<01:03,  1.01s/it]
+16:14:44 QEM simplify:  59%|█████▉    | 59/100 [00:56<00:39,  1.04it/s]
+16:14:52 QEM simplify:  74%|███████▍  | 74/100 [01:09<00:24,  1.07it/s]
+16:14:57 QEM simplify:  85%|████████▌ | 85/100 [01:17<00:13,  1.10it/s]
+16:15:00 QEM simplify:  93%|█████████▎| 93/100 [01:22<00:06,  1.13it/s]
+16:15:02 QEM simplify:  98%|█████████▊| 98/100 [01:25<00:01,  1.15it/s]
+16:15:02 QEM simplify: 100%|██████████| 100/100 [01:27<00:00,  1.15it/s]
+16:15:02                                                                
+16:15:06 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_texture_vae_bf16.safetensors']
+16:15:06 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+16:15:06 [32m[INFO][0m Requested to load Trellis2
+16:15:06 
+16:17:35   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6856        1067          50        8454        9126
+Mem:           15983        7532        1402          50        7443        8450
 Swap:          13311           0       13311
