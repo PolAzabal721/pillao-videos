@@ -13,6 +13,8 @@ def acc(i,t,k):V=j['bufferViews'][A[i]['bufferView']];return np.frombuffer(b,t,A
 at=j['meshes'][0]['primitives'][0];V=acc(at['attributes']['POSITION'],np.float32,3).reshape(-1,3).astype(float);V=np.stack([V[:,0],-V[:,2],V[:,1]],1);C=acc(at['attributes']['COLOR_0'],np.float32,3).reshape(-1,3);F=acc(at['indices'],np.uint32,1).reshape(-1,3)
 lo,hi=V.min(0),V.max(0);z=2/(hi-lo).max();V=(V-[(lo[0]+hi[0])/2,(lo[1]+hi[1])/2,lo[2]])*z;H=(hi-lo)[2]*z
 v,f=cierra(V,F,int(O['cub']),float(O['g']))
+if O.get('disco'):  # quita la sombra del suelo que el programa convirtió en un disco claro
+    lc=C[cKDTree(V).query(v,workers=-1)[1]].mean(1);ma=(v[:,2]<float(O['disco']))&((lc>float(O.get('claridad','.12')))|(np.abs(v[:,0]-v[:,0].mean())>float(O.get('ancho','9')))|(v[:,2]<float(O.get('suelo','-1'))));fv=ma[f].any(1);f=f[~fv];us=np.unique(f);mp9=-np.ones(len(v),int);mp9[us]=np.arange(len(us));v=v[us];f=mp9[f];v[:,2]-=v[:,2].min()
 # color del modelo sin motas: mediana de los puntos cercanos
 ix=cKDTree(V).query(v,k=9,workers=-1)[1];col=np.median(C[ix],axis=1)
 # normales por punto
@@ -36,7 +38,7 @@ if O.get('pantalla'):
     N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-12
 lin=lambda x:np.where(x<=.04045,x/12.92,((x+.055)/1.055)**2.4)
 def pega(ruta,vv,NN,giros,nombre):
-    c=(vv.max(0)+vv.min(0))/2;s=(vv.max(0)-vv.min(0)).max()/2;P=(vv-c)/s;R=ajusta(P,ruta,giros=(-4,5,4),alt=(-4,5,4),pen=.02) if O.get('frontal') else ajusta(P,ruta,giros=giros);e,p=R[0];S=1400;u,w,d=proy(P,p);zz,ox,oy=caja(u,w,S);X=u*zz+ox;Y=w*zz+oy
+    c=(vv.max(0)+vv.min(0))/2;s=(vv.max(0)-vv.min(0)).max()/2;P=(vv-c)/s;R=ajusta(P,ruta,giros=(-4,5,4),alt=(-4,5,4),pen=.02) if O.get('frontal') else ajusta(P,ruta,giros=(-180,180,10) if O.get('libre') else giros,alt=(-50,61,10) if O.get('libre') else (-20,46,8));e,p=R[0];S=1400;u,w,d=proy(P,p);zz,ox,oy=caja(u,w,S);X=u*zz+ox;Y=w*zz+oy
     print(nombre,'encaje',round(e,4),[round(float(np.degrees(a)),1) for a in p[:3]],round(p[3],2))
     q=4;B=np.full((S//q+2,S//q+2),9.);xi,yi=(X/q).astype(int),(Y/q).astype(int);np.minimum.at(B,(yi,xi),d);B=nd.minimum_filter(B,3)
     vis=np.clip(1-(d-B[yi,xi]-.03)/.03,0,1)

@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 3
       matrix:
         x: ${{ fromJSON(needs.lista.outputs.l) }}
     name: ${{ matrix.x.id }} ${{ matrix.x.res }} ${{ matrix.x.peso }}

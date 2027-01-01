@@ -1,0 +1,15 @@
+# 36 fotogramas de cada modelo terminado (los que usa la web): vt/<id>/00..35.png
+import subprocess,os,sys,glob
+Q={'switch-2':('switch-2-1024-int8_convrot-r','frontal=1'),'rog-ally':('rog-ally-1024-int8_convrot-t','limpio=.8'),'ps-portal':('ps-portal-1024-int8_convrot-t','negro=1'),
+'galaxy-s25-256':('','frontal=1 pantalla=rec/galaxy-s25-256_pan.png'),'galaxy-s24-ultra-256':('','frontal=1 pantalla=negra radio=.022'),'galaxy-s26-ultra-256':('','pantalla=negra'),
+'iphone-15-128':('','pantalla=rec/iphone-15-128_pan.png'),'iphone-16-128':('','pantalla=rec/iphone-16-128_pan.png liso=.67'),'iphone-16-pro-256':('','pantalla=rec/iphone-16-pro-256_pan.png'),
+'iphone-17-pro-256':('',''),'garmin-fenix-7':('','frontal=1 disco=.075 ancho=.26 suelo=.03 claridad=.09'),'watch-ultra-2':('watch-ultra-2-1024-int8_convrot-t',''),'wii-u':('wii-u-1024-int8_convrot-t',''),
+'galaxy-watch-ultra':('',''),'bose-qc-ultra':('',''),'ps5-pro':('ps5-pro-512-bf16-d','sua=14')}
+A=[str(-32+10*i) for i in range(36)]
+for k in sys.argv[1:] or Q:
+    g,o=Q[k];g=g or k+'-768-int8_convrot-m';d=f'vt/{k}';os.makedirs(d,exist_ok=True)
+    if len(glob.glob(d+'/??.png'))==36 and not sys.argv[1:]:continue
+    r=subprocess.run(['python3','final.py',os.path.abspath(g+'.glb'),f'rec/{k}.png',os.path.abspath(d)+'/a',','.join(A),'px=600','ms=28']+o.split(),capture_output=True,text=True)
+    for i,a in enumerate(A):
+        if os.path.exists(f'{d}/a_{a}.png'):os.replace(f'{d}/a_{a}.png',f'{d}/{i:02d}.png')
+    print(k,len(glob.glob(d+'/??.png')),[l for l in r.stdout.splitlines() if 'encaje' in l],r.stderr[-200:] if r.returncode else '',flush=True)
