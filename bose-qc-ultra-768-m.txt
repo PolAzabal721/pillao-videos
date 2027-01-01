@@ -78,5 +78,5 @@ r: No module named 'triton'", 'capabilities': []}
 05:19:38 100%|██████████| 12/12 [16:40<00:00, 83.37s/it]
 05:21:47 
                total        used        free      shared  buff/cache   available
-Mem:           15983        6058        1570          49        8756        9924
+Mem:           15983        6130        1498          49        8756        9852
 Swap:          13311           0       13311
