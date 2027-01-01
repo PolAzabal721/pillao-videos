@@ -22,6 +22,14 @@ fn=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]);N=np.zeros_like(v)
 for i in range(3):np.add.at(N,f[:,i],fn)
 N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-12
 if (N*(v-v.mean(0))).sum()<0:N=-N;f=f[:,::-1]
+# plano=x0,x1,z0,z1 (en partes de 0 a 1): alisa el relieve de un logotipo de la cara de delante; el dibujo ya lo pone la foto
+if O.get('plano'):
+    q0,q1,q2,q3=[float(t) for t in O['plano'].split(',')];e0=(v[:,0]-v[:,0].min())/np.ptp(v[:,0]);e2=(v[:,2]-v[:,2].min())/np.ptp(v[:,2]);h9=.006
+    en=(e0>q0-.03)&(e0<q1+.03)&(e2>q2-.05)&(e2<q3+.05);ii=np.where(en)[0];gx,gz=((v[ii,0]-v[ii,0].min())/h9).astype(int),((v[ii,2]-v[ii,2].min())/h9).astype(int);YM=np.full((gx.max()+1,gz.max()+1),9.);np.minimum.at(YM,(gx,gz),v[ii,1])
+    fu=v[ii,1]<YM[gx,gz]+.03;ii=ii[fu];de=(e0[ii]>q0)&(e0[ii]<q1)&(e2[ii]>q2)&(e2[ii]<q3);B9=lambda t:np.c_[np.ones(len(t)),t[:,0],t[:,2],t[:,0]**2,t[:,2]**2];ex=ii[~de&(N[ii,1]<-.8)];co=np.linalg.lstsq(B9(v[ex]),v[ex,1],rcond=None)[0];su=v[ii,1]-B9(v[ii])@co;print('relieve',np.percentile(su[de],[1,10,50,90,99]).round(4));fuera=su<float(O.get('hondo','.012'));v[ii[de],1]=B9(v[ii[de]])@co+np.where(fuera[de],0,np.maximum(su[de],.02));print('plano',de.sum())
+    fn=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]);N=np.zeros_like(v)
+    for i in range(3):np.add.at(N,f[:,i],fn)
+    N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-12
 # móviles: la cara de la pantalla se hace plana (el programa se inventa piezas) y se le pone la pantalla real; la trasera, lisa
 PAN=None
 if O.get('pantalla'):
@@ -64,6 +72,10 @@ if O.get('limpio'):
     w2=(N[:,1]>float(O['limpio']))&(sin>.5);ig[w2]=np.median(ig[w2],0) if O.get('claro') is None else np.percentile(ig[w2],float(O['claro']),axis=0)
 if O.get('dorso'):
     w2=(N[:,1]>float(O.get('corte','.3')))&(sin>.5);ig[w2]=[float(t) for t in O['dorso'].split(',')]
+if O.get('duo'):  # dorso de dos tonos (PS5 Pro): cada zona toma el claro o el oscuro que más se repite alrededor
+    u9,cla,osc9=float(O['duo']),[.62,.64,.68],[.012,.012,.014];h9=.01;gx,gz=((v[:,0]-v[:,0].min())/h9).astype(int),((v[:,2]-v[:,2].min())/h9).astype(int);YM=np.full((gx.max()+1,gz.max()+1),-9.);np.maximum.at(YM,(gx,gz),v[:,1]);bk=np.where((N[:,1]>.2)&(v[:,1]>nd.maximum_filter(YM,3)[gx,gz]-.06))[0];rs=np.random.default_rng(0);mu=rs.choice(bk,min(40000,len(bk)),False);lu=(ig[mu].mean(1)>u9).astype(float);fj=[float(t) for t in O.get('franja','0,0').split(',')];zz9=(v[bk,2]-v[:,2].min())/np.ptp(v[:,2]);fr=(1-np.clip((zz9-fj[0])/.004,0,1)*np.clip((fj[1]-zz9)/.004,0,1))[:,None];ig[bk]=fr*np.array(cla)+(1-fr)*np.array(osc9);print('duo',fr.mean().round(2))
+if O.get('sensor'):  # parte de atrás de un reloj: cerámica oscura con aro claro, sin los dibujos inventados
+    r1,r2=[float(t) for t in O['sensor'].split(',')];bk=(N[:,1]>.5)&(v[:,1]<np.percentile(v[:,1],45))&(sin>.5);cx,cz=[(np.percentile(v[bk,i],2)+np.percentile(v[bk,i],98))/2 for i in(0,2)];rr=np.hypot(v[:,0]-cx,v[:,2]-cz);ce=np.median(ig[bk&(rr>r2)],0);a9=np.clip((rr-r1)/.012,0,1)[:,None];ig[bk]=((1-a9)*np.array([.014,.014,.016])+a9*ce)[bk];print('sensor',bk.sum(),cx.round(3),cz.round(3),ce.round(2))
 bpy.ops.wm.read_factory_settings(use_empty=True);me=bpy.data.meshes.new('m');me.vertices.add(len(v));me.vertices.foreach_set('co',v.ravel());me.loops.add(f.size);me.loops.foreach_set('vertex_index',f.ravel().astype('i'));me.polygons.add(len(f));me.polygons.foreach_set('loop_start',np.arange(0,f.size,3,dtype='i'));me.update(calc_edges=True);me.validate();
 o=bpy.data.objects.new('m',me);bpy.context.collection.objects.link(o);me.shade_smooth();sm=o.modifiers.new('s','SMOOTH');sm.factor=.5;sm.iterations=int(O.get('sua','3'))
 L=np.empty(len(me.loops),'i');me.loops.foreach_get('vertex_index',L)

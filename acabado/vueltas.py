@@ -1,10 +1,10 @@
 # 36 fotogramas de cada modelo terminado (los que usa la web): vt/<id>/00..35.png
 import subprocess,os,sys,glob
-Q={'switch-2':('switch-2-1024-int8_convrot-r','frontal=1'),'rog-ally':('rog-ally-1024-int8_convrot-t','limpio=.8'),'ps-portal':('ps-portal-1024-int8_convrot-t','negro=1'),
+Q={'switch-2':('switch-2-1024-int8_convrot-r','frontal=1 plano=.38,.61,.2,.64'),'rog-ally':('rog-ally-1024-int8_convrot-t','limpio=.8'),'ps-portal':('ps-portal-1024-int8_convrot-t','negro=1'),
 'galaxy-s25-256':('','frontal=1 pantalla=rec/galaxy-s25-256_pan.png'),'galaxy-s24-ultra-256':('','frontal=1 pantalla=negra radio=.022'),'galaxy-s26-ultra-256':('','pantalla=negra'),
 'iphone-15-128':('','pantalla=rec/iphone-15-128_pan.png'),'iphone-16-128':('','pantalla=rec/iphone-16-128_pan.png liso=.67'),'iphone-16-pro-256':('','pantalla=rec/iphone-16-pro-256_pan.png'),
-'iphone-17-pro-256':('',''),'garmin-fenix-7':('','frontal=1 disco=.075 ancho=.26 suelo=.03 claridad=.09'),'watch-ultra-2':('watch-ultra-2-1024-int8_convrot-t',''),'wii-u':('wii-u-1024-int8_convrot-t',''),
-'galaxy-watch-ultra':('',''),'bose-qc-ultra':('',''),'ps5-pro':('ps5-pro-512-bf16-d','sua=14')}
+'iphone-17-pro-256':('','pantalla=negra'),'garmin-fenix-7':('','frontal=1 disco=.075 ancho=.26 suelo=.03 claridad=.09'),'watch-ultra-2':('watch-ultra-2-1024-int8_convrot-t','sensor=.27,.3'),'wii-u':('wii-u-1024-int8_convrot-t',''),
+'galaxy-watch-ultra':('',''),'bose-qc-ultra':('',''),'ps5-pro':('ps5-pro-512-bf16-d','sua=14 duo=.2 franja=.527,.602'),'watch-se-2-44':('',''),'galaxy-watch-7-44':('','')}
 A=[str(-32+10*i) for i in range(36)]
 for k in sys.argv[1:] or Q:
     g,o=Q[k];g=g or k+'-768-int8_convrot-m';d=f'vt/{k}';os.makedirs(d,exist_ok=True)
