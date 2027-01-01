@@ -1,25 +1,4 @@
-DA not available on this system', 'capabilities': []}
-12:54:04 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
-12:54:04 [32m[INFO][0m Checkpoint files will always be loaded safely.
-12:54:04 [32m[INFO][0m Total VRAM 15982 MB, total RAM 15982 MB
-12:54:04 [32m[INFO][0m pytorch version: 2.16.0+cpu
-12:54:04 [32m[INFO][0m Set vram state to: DISABLED
-12:54:04 [32m[INFO][0m Device: cpu
-12:54:04 [32m[INFO][0m Using pytorch attention
-12:54:07 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-12:54:07 [32m[INFO][0m ComfyUI version: 0.50.0
-12:54:07 [32m[INFO][0m comfy-aimdo version: 0.6.2
-12:54:07 [32m[INFO][0m comfy-kitchen version: 0.2.45
-12:54:07 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-12:54:07 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
-12:54:07 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-12:54:07 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-12:54:07 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
-12:54:07 [32m[INFO][0m comfy-aimdo version: 0.6.2
-12:54:07 [32m[INFO][0m comfy-kitchen version: 0.2.45
-12:54:07 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
-12:54:07 [32m[INFO][0m Asset seeder disabled
-12:54:07 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+amed 'OpenGL_accelerate'
 12:54:09 [32m[INFO][0m Skipping loading of custom nodes
 12:54:09 [32m[INFO][0m Using RAM pressure cache.
 12:54:09 [32m[INFO][0m Starting server
@@ -76,6 +55,27 @@ DA not available on this system', 'capabilities': []}
 13:48:10  92%|█████████▏| 11/12 [34:31<02:33, 153.62s/it]
 13:48:10 100%|██████████| 12/12 [36:17<00:00, 139.15s/it]
 13:48:10 100%|██████████| 12/12 [36:17<00:00, 181.42s/it]
+13:50:56 
+13:50:56 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+13:51:00 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+13:51:03 QEM simplify:   2%|▏         | 2/100 [00:03<03:06,  1.91s/it]
+13:51:35 QEM simplify:   3%|▎         | 3/100 [00:07<03:57,  2.45s/it]
+13:51:57 QEM simplify:  34%|███▍      | 34/100 [00:38<01:15,  1.14s/it]
+13:52:11 QEM simplify:  55%|█████▌    | 55/100 [01:00<00:49,  1.11s/it]
+13:52:21 QEM simplify:  70%|███████   | 70/100 [01:15<00:32,  1.08s/it]
+13:52:27 QEM simplify:  80%|████████  | 80/100 [01:25<00:21,  1.06s/it]
+13:52:30 QEM simplify:  87%|████████▋ | 87/100 [01:30<00:13,  1.04s/it]
+13:52:32 QEM simplify:  92%|█████████▏| 92/100 [01:34<00:08,  1.03s/it]
+13:52:34 QEM simplify:  95%|█████████▌| 95/100 [01:36<00:05,  1.02s/it]
+13:52:35 QEM simplify:  97%|█████████▋| 97/100 [01:38<00:03,  1.01s/it]
+13:52:36 QEM simplify:  98%|█████████▊| 98/100 [01:39<00:02,  1.01s/it]
+13:52:41 QEM simplify:  98%|█████████▊| 98/100 [01:40<00:02,  1.02s/it]
+13:52:41 QEM simplify: 100%|██████████| 100/100 [01:45<00:00,  1.05s/it]
+13:52:41                                                                
+13:52:47 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_texture_vae_bf16.safetensors']
+13:52:48 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+13:52:48 [32m[INFO][0m Requested to load Trellis2
+13:52:48 
                total        used        free      shared  buff/cache   available
-Mem:           15982        6300         854          51        9223        9681
+Mem:           15982        7378        1207          51        7793        8604
 Swap:          13311           0       13311
