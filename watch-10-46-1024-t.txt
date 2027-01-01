@@ -1,6 +1,4 @@
- For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
-21:36:54 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-21:36:54 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
+tes version: 0.11.145
 21:36:54 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
 21:36:54 [32m[INFO][0m comfy-aimdo version: 0.6.2
 21:36:54 [32m[INFO][0m comfy-kitchen version: 0.2.45
@@ -78,6 +76,10 @@
 00:48:20  92%|█████████▏| 11/12 [2:33:38<12:22, 742.98s/it]
 00:48:20 100%|██████████| 12/12 [2:41:02<00:00, 651.92s/it]
 00:48:20 100%|██████████| 12/12 [2:41:02<00:00, 805.19s/it]
+00:54:14 
+00:54:14 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+00:54:40 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+00:54:59 QEM simplify:  14%|█▍        | 14/100 [00:25<02:37,  1.84s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5995        2363          50        7731        9704
+Mem:           15700        7486        3464          50        5136        8214
 Swap:          13311           0       13311
