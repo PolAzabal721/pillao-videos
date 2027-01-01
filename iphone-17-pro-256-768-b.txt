@@ -1,6 +1,4 @@
-_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-11:02:46 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
-11:02:46 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+Error: No module named 'triton'", 'capabilities': []}
 11:02:46 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 11:02:46 [32m[INFO][0m Checkpoint files will always be loaded safely.
 11:02:46 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -68,6 +66,17 @@ _rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1
 11:21:48   8%|▊         | 1/12 [00:26<04:51, 26.47s/it]
 11:22:15  17%|█▋        | 2/12 [00:53<04:27, 26.71s/it]
 11:22:42  25%|██▌       | 3/12 [01:20<04:02, 26.89s/it]
+11:23:10  33%|███▎      | 4/12 [01:47<03:35, 26.96s/it]
+11:23:37  42%|████▏     | 5/12 [02:14<03:09, 27.02s/it]
+11:24:04  50%|█████     | 6/12 [02:42<02:42, 27.16s/it]
+11:24:31  58%|█████▊    | 7/12 [03:08<02:15, 27.05s/it]
+11:24:57  67%|██████▋   | 8/12 [03:35<01:47, 26.97s/it]
+11:25:11  75%|███████▌  | 9/12 [04:02<01:20, 26.92s/it]
+11:25:24  83%|████████▎ | 10/12 [04:16<00:45, 22.83s/it]
+11:25:38  92%|█████████▏| 11/12 [04:29<00:19, 19.94s/it]
+11:25:38 100%|██████████| 12/12 [04:42<00:00, 17.93s/it]
+11:25:38 100%|██████████| 12/12 [04:42<00:00, 23.58s/it]
+11:26:16 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5309        1935          49        9131       10673
+Mem:           15983        5395        1849          49        9132       10587
 Swap:          13311           0       13311
