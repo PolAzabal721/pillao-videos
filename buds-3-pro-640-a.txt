@@ -1,4 +1,4 @@
-', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 12:35:04 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 12:35:04 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 12:35:04 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
@@ -56,6 +56,16 @@
 12:46:17  42%|████▏     | 5/12 [08:40<12:06, 103.85s/it]
 12:48:11  50%|█████     | 6/12 [10:23<10:20, 103.48s/it]
 12:49:59  58%|█████▊    | 7/12 [12:17<08:54, 106.96s/it]
+12:51:46  67%|██████▋   | 8/12 [14:05<07:08, 107.22s/it]
+12:52:39  75%|███████▌  | 9/12 [15:52<05:21, 107.21s/it]
+12:53:31  83%|████████▎ | 10/12 [16:45<03:00, 90.48s/it]
+12:54:24  92%|█████████▏| 11/12 [17:37<01:18, 78.74s/it]
+12:54:24 100%|██████████| 12/12 [18:30<00:00, 70.89s/it]
+12:54:24 100%|██████████| 12/12 [18:30<00:00, 92.54s/it]
+12:54:24 [32m[INFO][0m Requested to load ShapeVae
+12:54:24 [32m[INFO][0m loaded completely;  2090.08 MB loaded, full load: True
+12:54:28 [32m[INFO][0m Requested to load Trellis2
+12:54:28 
                total        used        free      shared  buff/cache   available
-Mem:           15982        5201        1839          50        9336       10780
+Mem:           15982        5364        1664          50        9347       10617
 Swap:          13311           0       13311
