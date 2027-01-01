@@ -84,5 +84,5 @@ policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu
 01:50:02  17%|█▋        | 2/12 [16:41<1:23:25, 500.54s/it]
 01:58:27  25%|██▌       | 3/12 [25:08<1:15:31, 503.52s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        8258        1569          50        6550        7724
+Mem:           15983        8525        1354          50        6497        7457
 Swap:          13311           0       13311
