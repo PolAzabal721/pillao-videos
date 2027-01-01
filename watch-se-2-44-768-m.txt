@@ -1,19 +1,4 @@
- version: 0.5.21
-07:18:23 [32m[INFO][0m comfy-aimdo version: 0.6.2
-07:18:23 [32m[INFO][0m comfy-kitchen version: 0.2.45
-07:18:23 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
-07:18:23 [32m[INFO][0m Asset seeder disabled
-07:18:23 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-07:18:25 [32m[INFO][0m Skipping loading of custom nodes
-07:18:25 [32m[INFO][0m Using RAM pressure cache.
-07:18:25 [32m[INFO][0m Starting server
-07:18:25 
-07:18:25 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-07:18:27 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-07:18:27 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
-07:18:27 [32m[INFO][0m got prompt
-07:18:27 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-07:18:28 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+[32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 07:18:28 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
 07:18:28 [32m[INFO][0m Requested to load DINOv3ViTModel
 07:18:29 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
@@ -80,6 +65,21 @@
 09:06:38 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
 09:06:43 QEM simplify:   9%|▉         | 9/100 [00:06<01:01,  1.49it/s]
 09:06:47 QEM simplify:  13%|█▎        | 13/100 [00:10<01:12,  1.20it/s]
+09:06:51 QEM simplify:  16%|█▌        | 16/100 [00:14<01:18,  1.07it/s]
+09:06:54 QEM simplify:  17%|█▋        | 17/100 [00:18<01:31,  1.11s/it]
+09:07:24 QEM simplify:  18%|█▊        | 18/100 [00:22<01:42,  1.25s/it]
+09:07:45 QEM simplify:  44%|████▍     | 44/100 [00:51<01:06,  1.18s/it]
+09:08:00 QEM simplify:  63%|██████▎   | 63/100 [01:13<00:43,  1.16s/it]
+09:08:10 QEM simplify:  77%|███████▋  | 77/100 [01:28<00:26,  1.14s/it]
+09:08:16 QEM simplify:  87%|████████▋ | 87/100 [01:37<00:14,  1.12s/it]
+09:08:20 QEM simplify:  94%|█████████▍| 94/100 [01:44<00:06,  1.11s/it]
+09:08:22 QEM simplify:  99%|█████████▉| 99/100 [01:47<00:01,  1.09s/it]
+09:08:22 QEM simplify: 100%|██████████| 100/100 [01:50<00:00,  1.10s/it]
+09:08:22                                                                
+09:08:26 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_texture_vae_bf16.safetensors']
+09:08:27 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+09:08:27 [32m[INFO][0m Requested to load Trellis2
+09:08:27 
                total        used        free      shared  buff/cache   available
-Mem:           15983        7495         639          51        8244        8487
+Mem:           15983        7342        1241          51        7794        8640
 Swap:          13311           0       13311
