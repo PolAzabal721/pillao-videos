@@ -1,4 +1,4 @@
-p_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+ght', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 03:12:54 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 03:12:54 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 03:12:54 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
@@ -54,6 +54,17 @@ p_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_lin
 03:21:00  33%|███▎      | 4/12 [05:53<11:46, 88.33s/it]
 03:22:26  42%|████▏     | 5/12 [07:19<10:12, 87.47s/it]
 03:23:51  50%|█████     | 6/12 [08:45<08:40, 86.81s/it]
+03:25:16  58%|█████▊    | 7/12 [10:10<07:12, 86.41s/it]
+03:26:41  67%|██████▋   | 8/12 [11:36<05:43, 85.97s/it]
+03:27:23  75%|███████▌  | 9/12 [13:00<04:16, 85.41s/it]
+03:28:05  83%|████████▎ | 10/12 [13:42<02:24, 72.01s/it]
+03:28:47  92%|█████████▏| 11/12 [14:24<01:02, 62.98s/it]
+03:28:47 100%|██████████| 12/12 [15:07<00:00, 56.71s/it]
+03:28:47 100%|██████████| 12/12 [15:07<00:00, 75.59s/it]
+03:28:47 [32m[INFO][0m Requested to load ShapeVae
+03:28:47 [32m[INFO][0m loaded completely;  2090.08 MB loaded, full load: True
+03:28:50 [32m[INFO][0m Requested to load Trellis2
+03:28:50 
                total        used        free      shared  buff/cache   available
-Mem:           15982        4980        2133          46        9259       11001
+Mem:           15982        5411        1701          47        9261       10570
 Swap:          13311           0       13311
