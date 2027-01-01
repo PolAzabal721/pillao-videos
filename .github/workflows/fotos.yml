@@ -60,6 +60,10 @@ jobs:
               for i,z in enumerate(T[:mx]):
                   try:open(f'/tmp/f/{k}_{i:02d}.jpg','wb').write(w('https://commons.wikimedia.org/wiki/Special:FilePath/'+z+'?width=1280'));L.append(f'{k}_{i:02d} {z}')
                   except Exception as e:L.append(f'{k} {i} {z} {e}')
+          for k,N in D.get('wf',{}).items():
+              for i,z in enumerate(N):
+                  try:open(f'/tmp/f/{k}_{i:02d}.jpg','wb').write(w('https://commons.wikimedia.org/wiki/Special:FilePath/'+__import__("urllib.parse").parse.quote(z)+'?width=1600'));L.append(f'{k}_{i:02d} {z}')
+                  except Exception as e:L.append(f'{k} {i} {z} {e}')
           open('/tmp/f/lista.txt','w').write('\n'.join(L))
           P
           cat /tmp/f/lista.txt; cd /tmp/f && git init -q && git checkout -q -b modelos3d-fotos && git add -A && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm fotos && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" modelos3d-fotos
