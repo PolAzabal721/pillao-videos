@@ -1,4 +1,4 @@
-del storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
+/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
 07:18:28 [32m[INFO][0m Requested to load DINOv3ViTModel
 07:18:29 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
 07:18:42 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
@@ -81,6 +81,7 @@ del storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pill
 09:08:27 
 09:11:29   0%|          | 0/12 [00:00<?, ?it/s]
 09:14:28   8%|▊         | 1/12 [03:02<33:30, 182.76s/it]
+09:17:29  17%|█▋        | 2/12 [06:01<30:05, 180.56s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7770        1046          51        7562        8212
+Mem:           15983        7556        1260          51        7562        8426
 Swap:          13311           0       13311
