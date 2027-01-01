@@ -80,5 +80,5 @@ FO][0m Set vram state to: DISABLED
 23:35:11  42%|████▏     | 5/12 [1:13:19<1:42:07, 875.41s/it]
 23:49:45  50%|█████     | 6/12 [1:27:52<1:27:28, 874.83s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6364        2000          50        7726        9336
+Mem:           15700        6448        1912          50        7729        9251
 Swap:          13311           0       13311
