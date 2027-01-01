@@ -1,6 +1,4 @@
-ilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
-12:35:04 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
-12:35:04 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+le', 'capabilities': []}
 12:35:04 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 12:35:04 [32m[INFO][0m Checkpoint files will always be loaded safely.
 12:35:04 [32m[INFO][0m Total VRAM 15982 MB, total RAM 15982 MB
@@ -72,6 +70,12 @@ ilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang
 13:08:35  42%|████▏     | 5/12 [11:49<16:23, 140.48s/it]
 13:10:51  50%|█████     | 6/12 [14:06<13:56, 139.46s/it]
 13:13:14  58%|█████▊    | 7/12 [16:22<11:31, 138.28s/it]
+13:15:34  67%|██████▋   | 8/12 [18:45<09:18, 139.61s/it]
+13:16:44  75%|███████▌  | 9/12 [21:05<06:59, 139.82s/it]
+13:17:54  83%|████████▎ | 10/12 [22:15<03:56, 118.37s/it]
+13:19:07  92%|█████████▏| 11/12 [23:25<01:43, 103.50s/it]
+13:19:07 100%|██████████| 12/12 [24:38<00:00, 94.19s/it] 
+13:19:07 100%|██████████| 12/12 [24:38<00:00, 123.21s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5878        1149          51        9349       10103
+Mem:           15982        5577        1449          51        9351       10404
 Swap:          13311           0       13311
