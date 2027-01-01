@@ -71,5 +71,5 @@ _fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_
 16:05:22  50%|█████     | 6/12 [30:46<30:46, 307.79s/it]
 16:10:30  58%|█████▊    | 7/12 [35:54<25:39, 307.85s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5249        1822          50        9307       10733
+Mem:           15983        5321        1749          50        9307       10661
 Swap:          13311           0       13311
