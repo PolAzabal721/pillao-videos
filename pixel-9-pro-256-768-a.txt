@@ -1,7 +1,4 @@
-pose_backward', 'window_attention']}
-10:24:18 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
-10:24:18 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
-10:24:18 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+ 'TileLang is not installed', 'capabilities': []}
 10:24:18 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 10:24:18 [32m[INFO][0m Checkpoint files will always be loaded safely.
 10:24:18 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -72,6 +69,14 @@ pose_backward', 'window_attention']}
 10:50:51  33%|███▎      | 4/12 [02:42<05:25, 40.71s/it]
 10:51:32  42%|████▏     | 5/12 [03:23<04:44, 40.69s/it]
 10:52:13  50%|█████     | 6/12 [04:03<04:03, 40.62s/it]
+10:52:53  58%|█████▊    | 7/12 [04:44<03:23, 40.64s/it]
+10:53:34  67%|██████▋   | 8/12 [05:25<02:42, 40.68s/it]
+10:53:54  75%|███████▌  | 9/12 [06:06<02:02, 40.72s/it]
+10:54:14  83%|████████▎ | 10/12 [06:26<01:08, 34.33s/it]
+10:54:34  92%|█████████▏| 11/12 [06:45<00:29, 29.85s/it]
+10:54:34 100%|██████████| 12/12 [07:05<00:00, 26.80s/it]
+10:54:34 100%|██████████| 12/12 [07:05<00:00, 35.46s/it]
+10:55:33 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5469        1661          51        9247       10513
+Mem:           15983        5341        1787          51        9249       10641
 Swap:          13311           0       13311
