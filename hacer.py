@@ -1,6 +1,6 @@
 # Foto de un modelo -> modelo 3D con color (GLB), con TRELLIS.2 (Microsoft, MIT) dentro de ComfyUI, sin tarjeta gráfica
 # uso: python hacer.py <foto.png con el fondo quitado> <nombre> <resolución 1024> <peso del programa> [segundos máximos]
-import json, sys, time, urllib.request, urllib.error
+import json, os, sys, time, urllib.request, urllib.error
 foto, nombre, res, peso = sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4]
 tope = int(sys.argv[5]) if len(sys.argv) > 5 else 20000
 
@@ -50,6 +50,9 @@ if res == 512:  # vía rápida: sin la segunda pasada de forma
         del P[x]
     P["d3"]["inputs"]["samples"] = ["k2", 0]
     P["t1"] = nodo("Trellis2TextureStage", positive=["f1", 0], negative=["f1", 1], shape_latent=["k2", 0])
+for x in ("k1", "k2", "k3", "k4"):  # otra forma si la primera sale mal
+    if x in P:
+        P[x]["inputs"]["seed"] += int(os.environ.get("SEMILLA") or 0)
 U = "http://127.0.0.1:8188"
 
 

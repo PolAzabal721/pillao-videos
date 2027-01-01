@@ -50,6 +50,7 @@ jobs:
       - name: Crear el modelo
         env:
           GH_TOKEN: ${{ github.token }}
+          SEMILLA: ${{ matrix.x.semilla }}
         run: |
           cp fotos/*.png cu/input/; cd cu
           (python main.py --cpu ${{ matrix.x.ops }} --disable-all-custom-nodes --disable-auto-launch 2>&1 | tr '\r' '\n' | while IFS= read -r l; do echo "$(date +%H:%M:%S) $l"; done | tee ../diario.txt) &
