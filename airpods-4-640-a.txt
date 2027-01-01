@@ -66,5 +66,5 @@ okr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_
 11:00:45  17%|█▋        | 2/12 [15:03<1:15:16, 451.67s/it]
 11:08:18  25%|██▌       | 3/12 [22:34<1:07:43, 451.48s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5782        1269          51        9326       10200
+Mem:           15983        5682        1369          51        9326       10300
 Swap:          13311           0       13311
