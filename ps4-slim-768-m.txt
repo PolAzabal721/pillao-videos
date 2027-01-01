@@ -78,5 +78,5 @@ ound comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavail
 05:10:24 
 05:53:47   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6401        3681          50        6295        9581
+Mem:           15983        6826        3256          50        6295        9156
 Swap:          13311           0       13311
