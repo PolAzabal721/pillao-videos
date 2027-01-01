@@ -79,5 +79,5 @@ er setups add the --multi-user CLI argument to enable multiple user profiles. **
 06:46:34 100%|██████████| 12/12 [2:43:38<00:00, 660.66s/it]
 06:46:34 100%|██████████| 12/12 [2:43:38<00:00, 818.25s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6203        2092          50        7793        9496
+Mem:           15700        7971        6349          50        1765        7728
 Swap:          13311           0       13311
