@@ -1,7 +1,4 @@
-', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-05:15:07 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
-05:15:07 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
-05:15:07 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+ilities': []}
 05:15:07 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 05:15:07 [32m[INFO][0m Checkpoint files will always be loaded safely.
 05:15:07 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
@@ -71,6 +68,16 @@
 05:30:10  25%|██▌       | 3/12 [01:16<03:49, 25.46s/it]
 05:30:35  33%|███▎      | 4/12 [01:41<03:23, 25.44s/it]
 05:31:00  42%|████▏     | 5/12 [02:07<02:57, 25.42s/it]
+05:31:26  50%|█████     | 6/12 [02:32<02:32, 25.33s/it]
+05:31:51  58%|█████▊    | 7/12 [02:57<02:06, 25.35s/it]
+05:32:17  67%|██████▋   | 8/12 [03:23<01:41, 25.40s/it]
+05:32:28  75%|███████▌  | 9/12 [03:48<01:16, 25.47s/it]
+05:32:40  83%|████████▎ | 10/12 [04:00<00:42, 21.20s/it]
+05:32:52  92%|█████████▏| 11/12 [04:12<00:18, 18.26s/it]
+05:32:52 100%|██████████| 12/12 [04:23<00:00, 16.23s/it]
+05:32:52 100%|██████████| 12/12 [04:23<00:00, 21.98s/it]
+05:33:26 
+05:34:51   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5197        2103          48        8783       10503
+Mem:           15700        5277        2022          48        8784       10423
 Swap:          13311           0       13311
