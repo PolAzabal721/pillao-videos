@@ -78,5 +78,5 @@ m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled':
 02:07:48 
 02:30:30   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5859        2080          51        8438       10123
+Mem:           15983        6187        1752          51        8438        9795
 Swap:          13311           0       13311
