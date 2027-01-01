@@ -2,114 +2,24 @@
  "imagenes": {},
  "paginas": {},
  "wf": {
-  "x360": [
-   "Microsoft-Xbox-360-Elite-Console-FL.jpg",
-   "Microsoft-Xbox-360-Elite-Console-FR.jpg",
-   "Microsoft-Xbox-360-Elite-Console-BL.jpg",
-   "Microsoft-Xbox-360-Elite-Console-BR.jpg"
-  ],
-  "wiiu": [
-   "Nintendo-Wii-U-Console-FL.jpg",
-   "Nintendo-Wii-U-Console-BR.jpg",
-   "Nintendo_Wii_U_Xenoblade_Chronicles_X_Limited_Edition_Premium_Pack_32GB_(black)_-_console_side_view.jpg",
-   "Nintendo_Wii_U_Xenoblade_Chronicles_X_Limited_Edition_Premium_Pack_32GB_(black)_-_console_top_view.jpg",
-   "Nintendo_Wii_U_Xenoblade_Chronicles_X_Limited_Edition_Premium_Pack_32GB_(black)_-_gamepad_front_view.jpg",
-   "Nintendo_Wii_U_Xenoblade_Chronicles_X_Limited_Edition_Premium_Pack_32GB_(black)_-_gamepad_rear_view.jpg",
-   "Nintendo_Wii_U_Xenoblade_Chronicles_X_Limited_Edition_Premium_Pack_32GB_(black)_-_gamepad_top_view.jpg",
-   "Wii_U_Gamepad_schwarz.png",
-   "Nintendo_Wii_U_R\u00fcckansicht.jpg"
-  ],
-  "n2ds": [
-   "New_Nintendo_2DS_XL_top.jpg",
-   "New_Nintendo_2DS_XL_bottom.jpg",
-   "New_Nintendo_2DS_XL_open.jpg"
-  ],
-  "swo": [
-   "Nintendo_Switch_OLED_Model_-_1.jpg",
-   "Nintendo_Switch_OLED_Model_-_2.jpg",
-   "Nintendo_Switch_OLED_Model_-_3.jpg",
-   "Nintendo_Switch_OLED_Model_-_4.jpg",
-   "Nintendo_Switch_OLED_Model_-_5.jpg",
-   "Nintendo_Switch_OLED_Model_-_6.jpg",
-   "Nintendo_Switch_OLED_Model_-_7.jpg",
-   "Nintendo_Switch_OLED_model_(white).jpg"
-  ],
-  "sw": [
-   "Nintendo-Switch-Console-Bare-FL.jpg",
-   "Nintendo-Switch-Console-Bare-BR.jpg",
-   "Nintendo-Switch-Console-Flat-Top.jpg",
-   "Nintendo-Switch-Console-Flat-Bottom.jpg",
-   "Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
-   "NINTENDO_SWITCH_back.jpg",
-   "Nintendo-Switch-JoyCon-Grip-FL.jpg"
-  ],
-  "swl": [
-   "NintendoSwitchLiteConsole.png",
-   "Nintendo_Switch_Lite_Grey_-_01.jpg",
-   "Nintendo_Switch_Lite_Grey_-_02.jpg",
-   "Nintendo_Switch_Lite_(turquoise)_-_2.jpg",
-   "Nintendo_Switch_Lite_(turquoise)_-_4.jpg"
-  ],
-  "sp": [
-   "Game-Boy-Advance-SP-Mk1-Blue.jpg",
-   "Game-Boy-Advance-SP-Mk2.jpg",
-   "Gameboy-Advance-SP-Mk2.jpg",
-   "GBA_SP_case_close.jpg",
-   "GBA_SP_case_open.jpg",
-   "GBA_SP_NES_Unterseite.jpg",
-   "Nintendo_Game_Boy_Advance_SP_(2003)_1.jpg",
-   "Nintendo_Game_Boy_Advance_SP_(2003)_2.jpg"
-  ],
-  "gbc": [
-   "Nintendo-Game-Boy-Color-FL.jpg",
-   "Nintendo-Game-Boy-Color-FR.jpg",
-   "Nintendo-Game-Boy-Color-BL.jpg",
-   "Nintendo-Game-Boy-Color-BR.jpg",
-   "Game_Boy_Color_verde_trasera.jpg"
-  ],
-  "ps4s": [
-   "Sony_PlayStation_4_Slim_CUH-22xx_-_front_three-quarter_view.jpg",
-   "Sony_PlayStation_4_Slim_CUH-22xx_-_rear_view.jpg",
-   "Sony_PlayStation_4_Slim_CUH-22xx_-_side_view.jpg",
-   "Sony_PlayStation_4_Slim.jpg"
-  ],
-  "ps3": [
-   "Sony-PlayStation-PS3-Slim-Console-FL.jpg",
-   "Sony-PlayStation-PS3-Slim-Console-FR.jpg",
-   "Sony-PlayStation-PS3-Slim-Console-BL.jpg",
-   "Sony-PlayStation-PS3-Slim-Console-BR.jpg",
-   "PS3-Slim-Console-Vert.jpg"
-  ],
-  "ps1": [
-   "Sony-PlayStation-5501-Console-FL.jpg",
-   "Sony-PlayStation-5501-Console-FR.jpg",
-   "Sony-PlayStation-5501-Console-BL.jpg",
-   "Sony-PlayStation-5501-Console-BR.jpg"
-  ],
-  "awse": [
-   "Apple_Watch_SE_2_(GPS_+_Cellular,_40mm,_Midnight)_-_Backside.jpg",
-   "Watch_SE_(2nd_generation).jpg"
-  ],
-  "xsx": [
-   "Xbox_Series_X_2_(transparent_background).png"
-  ]
- },
- "gm": {
-  "ixss": [
-   "https://www.ifixit.com/Device/Xbox_Series_S",
-   "guide-images\\.cdn\\.ifixit\\.com/igi/\\w+\\.(standard|medium)"
-  ],
-  "ixsx": [
-   "https://www.ifixit.com/Device/Xbox_Series_X",
-   "guide-images\\.cdn\\.ifixit\\.com/igi/\\w+\\.(standard|medium)"
-  ],
-  "ixm4": [
-   "https://www.ifixit.com/Device/Sony_WH-1000XM4",
-   "guide-images\\.cdn\\.ifixit\\.com/igi/\\w+\\.(standard|medium)"
-  ],
-  "iaw": [
-   "https://www.ifixit.com/Device/Apple_Watch_Series_10",
-   "guide-images\\.cdn\\.ifixit\\.com/igi/\\w+\\.(standard|medium)"
+  "lg": [
+   "Xbox_one_logo.svg",
+   "Xbox_Logo.svg",
+   "Xbox_logo_(2019).svg",
+   "WiiU.svg",
+   "Wii_U_logo.svg",
+   "Game_Boy_Color_logo.svg",
+   "Game_Boy_Advance_SP_logo.svg",
+   "Gameboy_advance_SP_logo.svg",
+   "Game_Boy_Advance_logo.svg",
+   "Nintendo.svg",
+   "Nintendo_Switch_Logo.svg",
+   "PlayStation_3_Logo_neu.svg",
+   "PlayStation_3_logo_(2009).svg",
+   "Playstation_logo_colour.svg",
+   "PlayStation_logo_and_wordmark.svg",
+   "New_Nintendo_2DS_XL_logo.png",
+   "Xbox_360_logo.svg"
   ]
  }
 }
