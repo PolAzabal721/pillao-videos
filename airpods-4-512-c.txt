@@ -1,4 +1,4 @@
-t8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+e1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 12:53:54 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 12:53:54 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 12:53:54 [32m[INFO][0m Checkpoint files will always be loaded safely.
@@ -69,6 +69,7 @@ t8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rop
 13:38:21  25%|██▌       | 3/12 [15:47<47:21, 315.74s/it]
 13:43:36  33%|███▎      | 4/12 [21:03<42:05, 315.67s/it]
 13:48:54  42%|████▏     | 5/12 [26:18<36:48, 315.51s/it]
+13:54:11  50%|█████     | 6/12 [31:36<31:37, 316.23s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5452        1623          50        9302       10530
+Mem:           15983        5552        1523          50        9302       10430
 Swap:          13311           0       13311
