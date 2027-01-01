@@ -1,5 +1,4 @@
- precision operations
-06:44:40 [32m[INFO][0m Native ops: w3a8_int8, w5a8_int8, int8_tensorwise, w6a8_int8, convrot_w4a4, asym_w4a8_int8 , emulated ops: mxfp8, float8_e5m2, float8_e4m3fn, nvfp4
+8_int8, int8_tensorwise, w6a8_int8, convrot_w4a4, asym_w4a8_int8 , emulated ops: mxfp8, float8_e5m2, float8_e4m3fn, nvfp4
 06:44:40 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
 06:44:40 [32m[INFO][0m model_type FLOW
 06:44:40 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
@@ -84,6 +83,7 @@
 09:43:19  50%|█████     | 6/12 [26:04<26:06, 261.06s/it]
 09:47:41  58%|█████▊    | 7/12 [30:29<21:51, 262.33s/it]
 09:52:01  67%|██████▋   | 8/12 [34:51<17:28, 262.07s/it]
+09:56:22  75%|███████▌  | 9/12 [39:11<13:04, 261.62s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7782        1195          52        7401        8200
+Mem:           15983        7821        1157          52        7401        8161
 Swap:          13311           0       13311
