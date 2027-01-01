@@ -1,6 +1,4 @@
-50.0
-23:06:50 [32m[INFO][0m comfy-aimdo version: 0.6.2
-23:06:50 [32m[INFO][0m comfy-kitchen version: 0.2.45
+0m comfy-kitchen version: 0.2.45
 23:06:50 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
 23:06:50 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
 23:06:50 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
@@ -78,6 +76,7 @@
 02:07:05  58%|█████▊    | 7/12 [1:57:32<1:23:57, 1007.58s/it]
 02:23:59  67%|██████▋   | 8/12 [2:14:15<1:07:05, 1006.36s/it]
 02:40:50  75%|███████▌  | 9/12 [2:31:10<50:26, 1008.86s/it]  
+02:49:17  83%|████████▎ | 10/12 [2:48:00<33:38, 1009.43s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6021        1886          49        8469        9961
+Mem:           15983        7148         759          49        8469        8834
 Swap:          13311           0       13311
