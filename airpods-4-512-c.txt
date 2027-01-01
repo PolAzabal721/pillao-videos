@@ -1,4 +1,4 @@
-_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+ear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 12:53:54 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 12:53:54 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 12:53:54 [32m[INFO][0m Checkpoint files will always be loaded safely.
@@ -72,6 +72,8 @@ _convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4
 13:54:11  50%|█████     | 6/12 [31:36<31:37, 316.23s/it]
 13:59:29  58%|█████▊    | 7/12 [36:53<26:23, 316.71s/it]
 14:04:47  67%|██████▋   | 8/12 [42:11<21:07, 316.88s/it]
+14:07:25  75%|███████▌  | 9/12 [47:29<15:51, 317.21s/it]
+14:10:04  83%|████████▎ | 10/12 [50:07<08:56, 268.29s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5377        1698          50        9302       10605
+Mem:           15983        5526        1549          50        9303       10456
 Swap:          13311           0       13311
