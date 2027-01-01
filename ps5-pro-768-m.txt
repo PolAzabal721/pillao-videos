@@ -1,4 +1,4 @@
-ner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
+_2_int8_convrot.safetensors']
 05:32:50 [32m[INFO][0m Requested to load Trellis2
 05:32:50 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 05:32:50 
@@ -84,6 +84,7 @@ ner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_c
 08:24:59  42%|████▏     | 5/12 [20:39<28:57, 248.18s/it]
 08:29:07  50%|█████     | 6/12 [24:47<24:49, 248.21s/it]
 08:33:15  58%|█████▊    | 7/12 [28:56<20:41, 248.30s/it]
+08:37:23  67%|██████▋   | 8/12 [33:04<16:32, 248.15s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        8337         867          51        7173        7645
+Mem:           15983        7549        1655          51        7174        8433
 Swap:          13311           0       13311
