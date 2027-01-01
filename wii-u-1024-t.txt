@@ -80,5 +80,5 @@ s not installed: No module named 'torch_npu'", 'capabilities': []}
 02:10:34   8%|▊         | 1/12 [08:07<1:29:17, 487.02s/it]
 02:18:27  17%|█▋        | 2/12 [16:01<1:19:55, 479.58s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5996        1588          50        8573        9704
+Mem:           15700        6031        1620          50        8434        9669
 Swap:          13311           0       13311
