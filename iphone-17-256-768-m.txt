@@ -47,5 +47,5 @@ e named 'triton'", 'capabilities': []}
 01:57:07 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 01:57:07 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5284        1781          52        9314       10698
+Mem:           15983        4919        2145          52        9314       11063
 Swap:          13311           0       13311
