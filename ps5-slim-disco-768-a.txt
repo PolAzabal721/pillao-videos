@@ -1,0 +1,52 @@
+ies': []}
+10:18:19 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+10:18:19 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+10:18:19 [32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+10:18:19 [32m[INFO][0m Checkpoint files will always be loaded safely.
+10:18:19 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
+10:18:19 [32m[INFO][0m pytorch version: 2.16.0+cpu
+10:18:19 [32m[INFO][0m Set vram state to: DISABLED
+10:18:19 [32m[INFO][0m Device: cpu
+10:18:19 [32m[INFO][0m Using pytorch attention
+10:18:22 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
+10:18:22 [32m[INFO][0m ComfyUI version: 0.50.0
+10:18:22 [32m[INFO][0m comfy-aimdo version: 0.6.2
+10:18:22 [32m[INFO][0m comfy-kitchen version: 0.2.45
+10:18:22 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
+10:18:22 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+10:18:22 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
+10:18:22 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
+10:18:22 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
+10:18:22 [32m[INFO][0m comfy-aimdo version: 0.6.2
+10:18:22 [32m[INFO][0m comfy-kitchen version: 0.2.45
+10:18:22 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
+10:18:22 [32m[INFO][0m Asset seeder disabled
+10:18:22 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+10:18:24 [32m[INFO][0m Skipping loading of custom nodes
+10:18:24 [32m[INFO][0m Using RAM pressure cache.
+10:18:24 [32m[INFO][0m Starting server
+10:18:24 
+10:18:24 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+10:18:26 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
+10:18:26 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
+10:18:26 [32m[INFO][0m got prompt
+10:18:27 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
+10:18:27 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+10:18:28 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
+10:18:28 [32m[INFO][0m Requested to load DINOv3ViTModel
+10:18:28 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
+10:18:41 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+10:19:20 [32m[INFO][0m Found quantization metadata version 1
+10:19:20 [32m[INFO][0m Detected mixed precision quantization
+10:19:20 [32m[INFO][0m Using mixed precision operations
+10:19:20 [32m[INFO][0m Native ops: asym_w4a8_int8, w6a8_int8, int8_tensorwise, w3a8_int8, convrot_w4a4, w5a8_int8 , emulated ops: float8_e5m2, mxfp8, nvfp4, float8_e4m3fn
+10:19:20 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
+10:19:20 [32m[INFO][0m model_type FLOW
+10:19:20 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
+10:19:20 [32m[INFO][0m Requested to load Trellis2
+10:19:21 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
+10:19:21 
+10:21:31   0%|          | 0/12 [00:00<?, ?it/s]
+               total        used        free      shared  buff/cache   available
+Mem:           15983        5215        2068          48        9092       10767
+Swap:          13311           0       13311
