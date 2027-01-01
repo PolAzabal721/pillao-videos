@@ -64,5 +64,5 @@ e', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_i
 13:17:18 [32m[INFO][0m Requested to load Trellis2
 13:17:18 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5633        1459          49        9284       10349
+Mem:           15983        5648        1443          50        9285       10334
 Swap:          13311           0       13311
