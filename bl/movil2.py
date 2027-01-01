@@ -7,6 +7,8 @@ PW=[(1,.62,.86),(-1,.44,.50),(-1,.58,.73),(-1,.77,.92)];P6=PW[:1]+[(-1,.44,.50),
 def q(h):h=h.lstrip('#');return tuple(((v/12.92) if v<=.04045 else ((v+.055)/1.055)**2.4) for v in (int(h[i:i+2],16)/255 for i in(0,2,4)))
 I=lambda a,b,c,d,r,h:(a,b,c,d,r,h)
 D={
+'iphone-12-64':dict(mm=(146.7,71.5,7.4),rc=.19,e=.5,t='#14406c',m='#1d4a78',ru=.13,isla=I(.035,.47,.035,.475,.13,1.1),ic='#0f3860',L=[(.158,.160,.092,1.4),(.158,.348,.092,1.4)],fl=(.355,.262,.044),mi=(.355,.14),lg=('apple',1.0,.275,'#c9d4df',.25,.3),bo=PW),
+'iphone-13-128':dict(mm=(146.7,71.5,7.65),rc=.19,e=.5,t='#f6dedb',m='#e9c6c1',ru=.13,isla=I(.035,.47,.035,.475,.13,1.3),ic='#f0cfca',L=[(.160,.163,.098,1.6),(.343,.343,.098,1.6)],fl=(.365,.140,.044),mi=(.148,.36),lg=('apple',1.0,.275,'#fdf3f1',.25,.2),bo=PW),
 'iphone-14-128':dict(mm=(146.7,71.5,7.8),rc=.19,e=.7,t='#9fb4c6',m='#8ea6bb',ru=.13,isla=I(.035,.47,.035,.475,.13,1.4),ic='#a5bacb',L=[(.162,.165,.102,1.8),(.343,.343,.102,1.8)],fl=(.365,.138,.046),mi=(.148,.36),lg=('apple',1.0,.275,'#f4f7fa',.3,.15),bo=PW),
 'iphone-15-128':dict(mm=(147.6,71.6,7.8),rc=.19,e=1.5,t='#f6d6d7',m='#ecc3c5',ru=.42,isla=I(.053,.485,.053,.482,.13,1.4),ic='#f4c9cd',L=[(.175,.178,.104,1.8),(.355,.355,.104,1.8)],fl=(.386,.148,.046),mi=(.16,.37),lg=('apple',1.0,.275,'#f2bcc2',.25,.2),bo=PW),
 'iphone-15-pro-256':dict(mm=(146.6,70.6,8.25),rc=.19,e=1.5,t='#aea89c',m='#8f887b',ru=.44,isla=I(.055,.595,.055,.612,.15,1.8),ic='#a8a296',L=[(.2,.197,.112,2.1),(.2,.468,.112,2.1),(.455,.332,.114,2.1)],fl=(.46,.145,.05),li=(.455,.524,.05),mi=(.545,.47),lg=('apple',1.016,.28,'#8a857a',.25,.3),bo=PW),
@@ -61,6 +63,19 @@ for i in range(6):
     rev('alt',[(0,-.03),(.75,-.02)],SU,(12+i*2.5,0,0),'z',20)
     if IP:rev('alt',[(0,-.03),(.75,-.02)],SU,(-12-i*2.5,0,0),'z',20)
 # pantalla: la foto oficial del frente entero, con su borde negro
+def propia():   # fondo inventado y muesca de los iPhone 12 y 13
+    w,h=1150,int(1150*H/W);yy,xx=np.mgrid[0:h,0:w];u=xx/w;v=yy/h;D1=k=='iphone-12-64'
+    def mz(a,b,q):q=np.clip(q,0,1)[...,None];return np.array(a)*(1-q)+np.array(b)*q
+    im=mz((8,24,74),(20,70,150),v) if D1 else mz((250,214,206),(238,150,150),v)
+    capas=[((40,120,220),(120,200,250),.30,.20,2.1,0),((250,130,70),(255,200,110),.55,.16,1.7,1.4),((220,50,90),(250,120,110),.74,.13,2.4,2.9)] if D1 else [((255,240,232),(252,190,180),.28,.17,1.9,.6),((214,70,92),(250,140,120),.52,.15,2.2,2.0),((90,26,70),(190,50,90),.76,.12,1.8,3.6)]
+    for a_,b_,y0,am,fr_,fa in capas:
+        bo=y0+am*np.sin(u*fr_*2+fa)+.35*(u-.5)*am;s_=np.clip((v-bo)*h/1.5,0,1)[...,None];so=np.exp(-np.maximum(bo-v,0)*26)*(v<bo)*.34;im=im*(1-so[...,None]);im=im*(1-s_)+mz(a_,b_,(v-bo)*2.6+.25*u)*s_
+    im=Image.fromarray(np.clip(im,0,255).astype('uint8'));bz=int(w*.040);r_=int((E['rc']-.032)*w);ms=Image.new('L',(w*2,h*2),0);ImageDraw.Draw(ms).rounded_rectangle((bz*2,bz*2,(w-bz)*2,(h-bz)*2),r_*2,fill=255);Q=Image.new('RGB',(w,h),(3,3,4));Q.paste(im,(0,0),ms.resize((w,h),Image.LANCZOS));nw=(.44 if D1 else .35)*w;nh=(.072 if D1 else .078)*w
+    g=Image.new('L',(w*2,int(bz+nh+40)*2),0);dg=ImageDraw.Draw(g);x0,x1=w-nw,w+nw;y1=2*(bz+nh);dg.rounded_rectangle((x0,0,x1,y1),56,fill=255);rr_=26
+    for s_,x_ in((-1,x0),(1,x1)):dg.rectangle((min(x_,x_+s_*rr_),bz*2-4,max(x_,x_+s_*rr_),bz*2+rr_),fill=255);dg.ellipse((x_+(s_-1)*rr_,bz*2,x_+(s_+1)*rr_,bz*2+2*rr_),fill=0)
+    g=g.resize((w,g.height//2),Image.LANCZOS);Q.paste((3,3,4),(0,0),g);d=ImageDraw.Draw(Q);cx=w/2+nw*.30*(1 if D1 else -1);cy=bz+nh*.48;d.ellipse((cx-13,cy-13,cx+13,cy+13),fill=(10,14,34));d.ellipse((cx-5,cy-5,cx+5,cy+5),fill=(30,40,90));d.rounded_rectangle((w/2-60,cy-5,w/2+60,cy+5) if D1 else (w/2-60,bz-16,w/2+60,bz-8),5,fill=(22,22,24))
+    d.rounded_rectangle((w/2-190,h-bz-34,w/2+190,h-bz-24),5,fill=(255,255,255));Q.save(R0+k+'_pan.png')
+if k in('iphone-12-64','iphone-13-128'):propia()
 im=Image.open(R0+k+'_pan.png').convert('RGB')
 if k=='galaxy-s24-256':
     u=Image.open(R0+'galaxy-s24-ultra-256_pan.png').convert('RGB');a,c=u.size;w,h=1100,int(1100*H/W);bz=int(1100*.030);fo=u.crop((26,75,a-26,c-28)).resize((w-2*bz,h-2*bz),Image.LANCZOS);im=Image.new('RGB',(w,h),(3,3,4));ms=Image.new('L',(2*fo.width,2*fo.height),0);ImageDraw.Draw(ms).rounded_rectangle((0,0,2*fo.width-1,2*fo.height-1),2*int((E['rc']-.03)*1100),fill=255);im.paste(fo,(bz,bz),ms.resize(fo.size));d=ImageDraw.Draw(im);d.ellipse((522,78,578,134),fill=(2,2,3))
