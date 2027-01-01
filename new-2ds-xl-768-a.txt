@@ -77,5 +77,5 @@ mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_ro
 13:05:32 100%|██████████| 12/12 [17:59<00:00, 89.98s/it]
 13:07:33 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5511        1565          51        9302       10471
+Mem:           15983        5824        1239          51        9315       10158
 Swap:          13311           0       13311
