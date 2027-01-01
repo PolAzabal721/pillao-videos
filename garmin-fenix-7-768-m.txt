@@ -1,6 +1,4 @@
-Device: cpu
-03:12:54 [32m[INFO][0m Using pytorch attention
-03:12:57 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
+[32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
 03:12:57 [32m[INFO][0m ComfyUI version: 0.50.0
 03:12:57 [32m[INFO][0m comfy-aimdo version: 0.6.2
 03:12:57 [32m[INFO][0m comfy-kitchen version: 0.2.45
@@ -79,6 +77,7 @@ Device: cpu
 04:30:28  42%|████▏     | 5/12 [37:02<51:38, 442.65s/it]
 04:37:56  50%|█████     | 6/12 [44:28<44:23, 443.92s/it]
 04:45:24  58%|█████▊    | 7/12 [51:57<37:07, 445.43s/it]
+04:52:54  67%|██████▋   | 8/12 [59:24<29:44, 446.05s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        6981         564          49        8830        9000
+Mem:           15982        6011        1534          49        8830        9970
 Swap:          13311           0       13311
