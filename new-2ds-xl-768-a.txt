@@ -1,4 +1,4 @@
-mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 12:24:11 [32m[INFO][0m Checkpoint files will always be loaded safely.
 12:24:11 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 12:24:11 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -76,6 +76,7 @@ mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_ro
 13:05:32 100%|██████████| 12/12 [17:59<00:00, 65.68s/it]
 13:05:32 100%|██████████| 12/12 [17:59<00:00, 89.98s/it]
 13:07:33 
+13:14:55   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5824        1239          51        9315       10158
+Mem:           15983        5586        1477          51        9315       10396
 Swap:          13311           0       13311
