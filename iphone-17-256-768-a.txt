@@ -1,9 +1,4 @@
-[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-12:07:14 [32m[INFO][0m ComfyUI version: 0.50.0
-12:07:14 [32m[INFO][0m comfy-aimdo version: 0.6.2
-12:07:14 [32m[INFO][0m comfy-kitchen version: 0.2.45
-12:07:14 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-12:07:14 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+3m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
 12:07:14 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
 12:07:14 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
 12:07:14 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
@@ -78,6 +73,11 @@
 13:01:57  50%|█████     | 6/12 [20:06<20:07, 201.21s/it]
 13:05:18  58%|█████▊    | 7/12 [23:27<16:46, 201.21s/it]
 13:08:39  67%|██████▋   | 8/12 [26:48<13:24, 201.23s/it]
+13:12:01  75%|███████▌  | 9/12 [30:10<10:03, 201.26s/it]
+13:13:41  83%|████████▎ | 10/12 [33:31<06:42, 201.29s/it]
+13:15:22  92%|█████████▏| 11/12 [35:12<02:50, 170.48s/it]
+13:15:22 100%|██████████| 12/12 [36:52<00:00, 149.26s/it]
+13:15:22 100%|██████████| 12/12 [36:52<00:00, 184.41s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5221        1870          51        9287       10761
+Mem:           15983        5254        1831          51        9293       10728
 Swap:          13311           0       13311
