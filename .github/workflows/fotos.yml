@@ -55,7 +55,7 @@ jobs:
               T=[]
               for c in cats:
                   try:
-                      t=html.unescape(w('https://commons.wikimedia.org/wiki/Category:'+c).decode('utf8','ignore'));F=re.findall(r'href="/wiki/File:([^"]+?\.(?:jpe?g|png))"',t,re.I);S=re.findall(r'href="/wiki/Category:([^"]+)"',t);L.append(f'{k} CAT {c} {len(F)} SUB '+' '.join(dict.fromkeys(S))[:900]);T+=[z for z in F if z not in T]
+                      t=html.unescape(w('https://commons.wikimedia.org/wiki/Category:'+c).decode('utf8','ignore'));F=re.findall(r'href="/wiki/File:([^"]+?\.(?:jpe?g|png))"',t,re.I);S=re.findall(r'href="/wiki/Category:([^"]+)"',t);L.append(f'{k} CAT {c} {len(F)} SUB '+' '.join(dict.fromkeys(S))[:900]);T+=[z for z in dict.fromkeys(F) if z not in T];(mx or L.append(f'{k} NOMBRES '+' '.join(dict.fromkeys(F))))
                   except Exception as e:L.append(f'{k} CAT {c} {e}')
               for i,z in enumerate(T[:mx]):
                   try:open(f'/tmp/f/{k}_{i:02d}.jpg','wb').write(w('https://commons.wikimedia.org/wiki/Special:FilePath/'+z+'?width=1280'));L.append(f'{k}_{i:02d} {z}')

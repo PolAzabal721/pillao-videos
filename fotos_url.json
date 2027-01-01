@@ -2,125 +2,53 @@
  "imagenes": {},
  "paginas": {},
  "wk": {
-  "xss": [
+  "a": [
    [
-    "Xbox_Series_S"
+    "Xbox_Series_S",
+    "Xbox_Series_X",
+    "Xbox_360",
+    "Xbox_360_models",
+    "Xbox_360_(original)",
+    "Xbox_360_S"
    ],
-   14
+   0
   ],
-  "xsx": [
+  "b": [
    [
-    "Xbox_Series_X"
-   ],
-   14
-  ],
-  "x360": [
-   [
-    "Xbox_360_consoles",
-    "Xbox_360_Elite",
-    "Xbox_360_hardware",
-    "Xbox_360"
-   ],
-   24
-  ],
-  "wiiu": [
-   [
-    "Wii_U_consoles",
     "Wii_U",
-    "Wii_U_GamePad"
-   ],
-   24
-  ],
-  "n2ds": [
-   [
+    "Wii_U_GamePad",
     "New_Nintendo_2DS_XL",
-    "New_Nintendo_2DS"
+    "Nintendo_Switch_OLED_Model",
+    "Nintendo_Switch_Console",
+    "Nintendo_Switch_Lite",
+    "Joy-Con_controllers"
    ],
-   12
+   0
   ],
-  "swl": [
+  "c": [
    [
-    "Nintendo_Switch_Lite"
-   ],
-   14
-  ],
-  "swo": [
-   [
-    "Nintendo_Switch_OLED",
-    "Nintendo_Switch_OLED_model",
-    "Nintendo_Switch_(OLED_model)"
-   ],
-   14
-  ],
-  "sw": [
-   [
-    "Nintendo_Switch_consoles",
-    "Nintendo_Switch"
-   ],
-   16
-  ],
-  "sp": [
-   [
-    "Game_Boy_Advance_SP"
-   ],
-   20
-  ],
-  "gbc": [
-   [
-    "Game_Boy_Color"
-   ],
-   20
-  ],
-  "ps4s": [
-   [
+    "Game_Boy_Advance_SP",
+    "Game_Boy_Color",
     "PlayStation_4_Slim",
-    "PlayStation_4_consoles",
-    "PlayStation_4"
-   ],
-   18
-  ],
-  "ps3": [
-   [
     "PlayStation_3_Slim",
-    "PlayStation_3_consoles",
-    "PlayStation_3"
-   ],
-   24
-  ],
-  "ps1": [
-   [
-    "PlayStation_(console)",
-    "PlayStation_consoles",
-    "Sony_PlayStation"
-   ],
-   20
-  ],
-  "aw10": [
-   [
-    "Apple_Watch_Series_10"
-   ],
-   12
-  ],
-  "awse": [
-   [
-    "Apple_Watch_SE",
-    "Apple_Watch_SE_(2nd_generation)"
-   ],
-   12
-  ],
-  "xm4": [
-   [
-    "Sony_WH-1000XM4",
-    "Sony_WH-1000X_series"
-   ],
-   12
-  ],
-  "ps5d": [
-   [
-    "PlayStation_5_Digital_Edition",
+    "PlayStation_(original)",
+    "PlayStation_models",
+    "PlayStation_5_models",
     "PlayStation_5"
    ],
-   12
+   0
+  ],
+  "d": [
+   [
+    "Apple_Watch_Series_10",
+    "Apple_Watch_by_series",
+    "Apple_Watch",
+    "Sony_headphones",
+    "Photographs_by_Evan_Amos",
+    "Vanamo_Online_Game_Museum",
+    "Evan-Amos"
+   ],
+   0
   ]
  }
 }
