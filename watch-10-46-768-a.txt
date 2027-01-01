@@ -80,5 +80,5 @@ ght_decompose_backward', 'window_attention']}
 11:39:29   8%|▊         | 1/12 [09:08<1:40:29, 548.14s/it]
 11:48:32  17%|█▋        | 2/12 [18:29<1:32:36, 555.65s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5649        1924          50        8805       10333
+Mem:           15983        5924        1648          51        8805       10058
 Swap:          13311           0       13311
