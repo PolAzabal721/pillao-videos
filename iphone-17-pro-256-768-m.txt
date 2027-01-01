@@ -1,11 +1,4 @@
-tensors']
-04:25:26 [32m[INFO][0m Requested to load DINOv3ViTModel
-04:25:26 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-04:25:39 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
-04:26:16 [32m[INFO][0m Found quantization metadata version 1
-04:26:16 [32m[INFO][0m Detected mixed precision quantization
-04:26:16 [32m[INFO][0m Using mixed precision operations
-04:26:16 [32m[INFO][0m Native ops: w5a8_int8, w6a8_int8, asym_w4a8_int8, int8_tensorwise, convrot_w4a4, w3a8_int8 , emulated ops: mxfp8, float8_e4m3fn, float8_e5m2, nvfp4
+8_int8, w6a8_int8, asym_w4a8_int8, int8_tensorwise, convrot_w4a4, w3a8_int8 , emulated ops: mxfp8, float8_e4m3fn, float8_e5m2, nvfp4
 04:26:17 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
 04:26:17 [32m[INFO][0m model_type FLOW
 04:26:17 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
@@ -84,6 +77,14 @@ tensors']
 05:39:09  42%|████▏     | 5/12 [05:09<07:12, 61.79s/it]
 05:40:11  50%|█████     | 6/12 [06:09<06:06, 61.16s/it]
 05:41:14  58%|█████▊    | 7/12 [07:11<05:06, 61.40s/it]
+05:42:17  67%|██████▋   | 8/12 [08:14<04:07, 61.95s/it]
+05:43:18  75%|███████▌  | 9/12 [09:17<03:06, 62.13s/it]
+05:44:18  83%|████████▎ | 10/12 [10:17<02:03, 61.71s/it]
+05:45:19  92%|█████████▏| 11/12 [11:18<01:01, 61.35s/it]
+05:45:19 100%|██████████| 12/12 [12:18<00:00, 61.07s/it]
+05:45:19 100%|██████████| 12/12 [12:18<00:00, 61.57s/it]
+05:45:19 [32m[INFO][0m Requested to load TextureVae
+05:45:19 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15983        7076         973          51        8328        8906
+Mem:           15983        7359         791          51        8227        8623
 Swap:          13311           0       13311
