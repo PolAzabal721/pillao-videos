@@ -1,5 +1,4 @@
-pabilities': []}
-09:31:07 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+ties': []}
 09:31:07 [32m[INFO][0m Checkpoint files will always be loaded safely.
 09:31:07 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
 09:31:07 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -78,6 +77,9 @@ pabilities': []}
 09:49:18 100%|██████████| 12/12 [04:29<00:00, 22.43s/it]
 09:49:47 
 09:51:06   0%|          | 0/12 [00:00<?, ?it/s]
+09:52:26   8%|▊         | 1/12 [01:18<14:27, 78.82s/it]
+09:53:45  17%|█▋        | 2/12 [02:38<13:12, 79.22s/it]
+09:55:04  25%|██▌       | 3/12 [03:57<11:53, 79.25s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5546        1740          49        8813       10153
+Mem:           15700        5468        1819          49        8814       10232
 Swap:          13311           0       13311
