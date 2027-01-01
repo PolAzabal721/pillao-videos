@@ -1,9 +1,4 @@
-20:54 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-04:20:55 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-04:20:55 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-04:20:55 [32m[INFO][0m Requested to load DINOv3ViTModel
-04:20:55 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-04:21:09 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 04:21:45 [32m[INFO][0m Found quantization metadata version 1
 04:21:45 [32m[INFO][0m Detected mixed precision quantization
 04:21:45 [32m[INFO][0m Using mixed precision operations
@@ -81,6 +76,15 @@
 05:22:29  33%|███▎      | 4/12 [03:30<07:01, 52.72s/it]
 05:23:22  42%|████▏     | 5/12 [04:23<06:09, 52.85s/it]
 05:24:15  50%|█████     | 6/12 [05:16<05:17, 52.89s/it]
+05:25:08  58%|█████▊    | 7/12 [06:09<04:24, 52.94s/it]
+05:26:00  67%|██████▋   | 8/12 [07:02<03:31, 52.84s/it]
+05:26:53  75%|███████▌  | 9/12 [07:54<02:38, 52.76s/it]
+05:27:46  83%|████████▎ | 10/12 [08:47<01:45, 52.73s/it]
+05:28:38  92%|█████████▏| 11/12 [09:40<00:52, 52.68s/it]
+05:28:38 100%|██████████| 12/12 [10:32<00:00, 52.63s/it]
+05:28:38 100%|██████████| 12/12 [10:32<00:00, 52.71s/it]
+05:28:38 [32m[INFO][0m Requested to load TextureVae
+05:28:38 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15983        7092        1094          49        8190        8890
+Mem:           15983        7344         842          49        8190        8638
 Swap:          13311           0       13311
