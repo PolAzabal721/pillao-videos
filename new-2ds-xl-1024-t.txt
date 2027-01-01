@@ -1,5 +1,4 @@
- 26 2026, 02:48:44) [GCC 15.2.0]
-01:23:43 [32m[INFO][0m ComfyUI version: 0.50.0
+0.0
 01:23:43 [32m[INFO][0m comfy-aimdo version: 0.6.2
 01:23:43 [32m[INFO][0m comfy-kitchen version: 0.2.45
 01:23:43 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
@@ -78,6 +77,7 @@
 04:47:48  50%|█████     | 6/12 [2:17:05<2:17:18, 1373.12s/it]
 05:10:37  58%|█████▊    | 7/12 [2:39:59<1:54:27, 1373.41s/it]
 05:33:23  67%|██████▋   | 8/12 [3:02:48<1:31:27, 1371.99s/it]
+05:56:12  75%|███████▌  | 9/12 [3:25:35<1:08:31, 1370.34s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7140        1008          52        8231        8842
+Mem:           15983        5950        2198          52        8231       10032
 Swap:          13311           0       13311
