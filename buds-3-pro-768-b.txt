@@ -1,5 +1,4 @@
-, 'weight_decompose_backward', 'window_attention']}
-12:48:40 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+ 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 12:48:40 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 12:48:40 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 12:48:40 [32m[INFO][0m Checkpoint files will always be loaded safely.
@@ -73,6 +72,8 @@
 13:39:42  50%|█████     | 6/12 [26:48<26:39, 266.52s/it]
 13:44:05  58%|█████▊    | 7/12 [31:07<21:59, 263.89s/it]
 13:48:27  67%|██████▋   | 8/12 [35:29<17:33, 263.46s/it]
+13:50:38  75%|███████▌  | 9/12 [39:52<13:09, 263.03s/it]
+13:52:49  83%|████████▎ | 10/12 [42:03<07:24, 222.29s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5503        1648          50        9225       10479
+Mem:           15983        5442        1709          50        9226       10540
 Swap:          13311           0       13311
