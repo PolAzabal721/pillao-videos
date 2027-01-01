@@ -1,12 +1,4 @@
-er setups add the --multi-user CLI argument to enable multiple user profiles. ******
-10:37:51 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-10:37:51 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-10:37:51 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
-10:37:51 [32m[INFO][0m comfy-aimdo version: 0.6.2
-10:37:51 [32m[INFO][0m comfy-kitchen version: 0.2.45
-10:37:51 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
-10:37:51 [32m[INFO][0m Asset seeder disabled
-10:37:51 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
 10:37:52 [32m[INFO][0m Skipping loading of custom nodes
 10:37:53 [32m[INFO][0m Using RAM pressure cache.
 10:37:53 [32m[INFO][0m Starting server
@@ -78,6 +70,15 @@ er setups add the --multi-user CLI argument to enable multiple user profiles. **
 13:00:15  92%|█████████▏| 11/12 [1:34:44<07:34, 454.76s/it]
 13:00:15 100%|██████████| 12/12 [1:39:15<00:00, 398.96s/it]
 13:00:15 100%|██████████| 12/12 [1:39:15<00:00, 496.31s/it]
+13:05:19 
+13:05:19 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+13:05:34 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+13:05:43 QEM simplify:  16%|█▌        | 16/100 [00:14<01:17,  1.08it/s]
+13:05:49 QEM simplify:  27%|██▋       | 27/100 [00:24<01:05,  1.12it/s]
+13:05:54 QEM simplify:  32%|███▏      | 32/100 [00:30<01:03,  1.07it/s]
+13:05:58 QEM simplify:  35%|███▌      | 35/100 [00:34<01:04,  1.01it/s]
+13:06:02 QEM simplify:  37%|███▋      | 37/100 [00:39<01:06,  1.06s/it]
+13:06:06 QEM simplify:  38%|███▊      | 38/100 [00:43<01:10,  1.14s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6618        1046          51        8714        9364
+Mem:           15983        7438        1424          51        7532        8544
 Swap:          13311           0       13311
