@@ -1,4 +1,4 @@
-embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+f', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 10:07:10 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 10:07:10 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 10:07:10 [32m[INFO][0m Checkpoint files will always be loaded safely.
@@ -54,6 +54,23 @@ embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantiz
 10:19:14  50%|█████     | 6/12 [09:41<09:36, 96.07s/it]
 10:20:49  58%|█████▊    | 7/12 [11:18<08:01, 96.28s/it]
 10:22:25  67%|██████▋   | 8/12 [12:54<06:24, 96.03s/it]
+10:23:12  75%|███████▌  | 9/12 [14:29<04:47, 95.90s/it]
+10:24:00  83%|████████▎ | 10/12 [15:17<02:41, 80.90s/it]
+10:24:48  92%|█████████▏| 11/12 [16:04<01:10, 70.74s/it]
+10:24:48 100%|██████████| 12/12 [16:52<00:00, 63.76s/it]
+10:24:48 100%|██████████| 12/12 [16:52<00:00, 84.38s/it]
+10:24:48 [32m[INFO][0m Requested to load ShapeVae
+10:24:48 [32m[INFO][0m loaded completely;  2090.08 MB loaded, full load: True
+10:24:50 [32m[INFO][0m Requested to load Trellis2
+10:24:50 
+10:25:06   0%|          | 0/12 [00:00<?, ?it/s]
+10:25:22   8%|▊         | 1/12 [00:16<02:56, 16.00s/it]
+10:25:38  17%|█▋        | 2/12 [00:31<02:39, 15.99s/it]
+10:25:54  25%|██▌       | 3/12 [00:48<02:24, 16.05s/it]
+10:26:10  33%|███▎      | 4/12 [01:04<02:09, 16.13s/it]
+10:26:27  42%|████▏     | 5/12 [01:20<01:52, 16.09s/it]
+10:26:43  50%|█████     | 6/12 [01:36<01:36, 16.14s/it]
+10:26:59  58%|█████▊    | 7/12 [01:52<01:20, 16.08s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5276        1897          49        9203       10706
+Mem:           15983        4951        2221          49        9204       11031
 Swap:          13311           0       13311
