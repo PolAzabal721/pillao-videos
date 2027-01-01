@@ -2,18 +2,27 @@
  "imagenes": {},
  "paginas": {},
  "lh3": {},
- "sam": {
-  "s26": [
-   "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/buy/",
-   "s26"
+ "sam": {},
+ "gm": {
+  "pro": [
+   "https://www.playstation.com/en-gb/ps5/ps5-pro/",
+   "gmedia\\.playstation\\.com/is/image"
   ],
-  "s24": [
-   "https://www.samsung.com/uk/smartphones/galaxy-s24-ultra/buy/",
-   "s24|s928"
+  "por": [
+   "https://www.playstation.com/en-gb/accessories/playstation-portal-remote-player/",
+   "gmedia\\.playstation\\.com/is/image"
   ],
-  "s24b": [
-   "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s24-ultra-titanium-gray-256gb-sm-s928bztgeue/",
-   "s928|s24"
+  "ps5": [
+   "https://www.playstation.com/en-gb/ps5/",
+   "gmedia\\.playstation\\.com/is/image"
+  ],
+  "sw2": [
+   "https://www.nintendo.com/us/gaming-systems/switch-2/",
+   "assets\\.nintendo\\.com.*\\.(png|jpg|webp)|assets\\.nintendo\\.com/image"
+  ],
+  "sw2b": [
+   "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/",
+   "assets\\.nintendo\\.com"
   ]
  }
 }

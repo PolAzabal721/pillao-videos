@@ -41,6 +41,13 @@ jobs:
                       try:open(f'/tmp/f/{k}_{i:02d}.png','wb').write(g(z+'?$1600_1600_PNG$' if 'is/image' in z else z));L.append(f'{k}_{i:02d} {z}')
                       except Exception as e:L.append(f'{k} {i} {z} {e}')
               except Exception as e:L.append(f'{k} {e}')
+          for k,(x,fil) in D.get('gm',{}).items():
+              try:
+                  t=html.unescape(g(x).decode('utf8','ignore')).replace('\\/','/');U=[z.split('?')[0] for z in re.findall(r'https?://[^"\'\s<>\\)]+',t) if re.search(fil,z,re.I)];U=list(dict.fromkeys(U))[:70];L.append(f'{k} {len(t)} {len(U)}')
+                  for i,z in enumerate(U):
+                      try:open(f'/tmp/f/{k}_{i:02d}.png','wb').write(g(z+('?$1600px--t$' if 'gmedia' in z else '')));L.append(f'{k}_{i:02d} {z}')
+                      except Exception as e:L.append(f'{k} {i} {z} {e}')
+              except Exception as e:L.append(f'{k} {e}')
           open('/tmp/f/lista.txt','w').write('\n'.join(L))
           P
           cat /tmp/f/lista.txt; cd /tmp/f && git init -q && git checkout -q -b modelos3d-fotos && git add -A && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm fotos && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" modelos3d-fotos
