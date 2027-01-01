@@ -78,5 +78,5 @@ lled: No module named 'torch_npu'", 'capabilities': []}
 03:44:05 100%|██████████| 12/12 [15:15<00:00, 76.26s/it]
 03:45:59 
                total        used        free      shared  buff/cache   available
-Mem:           15982        5729        1822          48        8823       10252
+Mem:           15982        5384        2167          48        8823       10597
 Swap:          13311           0       13311
