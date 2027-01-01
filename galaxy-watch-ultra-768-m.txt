@@ -85,5 +85,5 @@
 06:57:31 [32m[INFO][0m Requested to load TextureVae
 06:57:31 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15982        8032        1669          51        6675        7949
-Swap:          13311           0       13311
+Mem:           15982        9411        1448          51        5518        6570
+Swap:          13311          22       13289
