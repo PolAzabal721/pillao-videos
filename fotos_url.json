@@ -3,17 +3,17 @@
  "paginas": {},
  "lh3": {},
  "sam": {
-  "b3": [
-   "https://www.samsung.com/se/audio-sound/galaxy-buds/galaxy-buds3-pro-silver-sm-r630nzaaeub/",
-   "buds3|r630"
+  "s26": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/buy/",
+   "s26"
   ],
-  "b3u": [
-   "https://www.samsung.com/uk/audio-sound/galaxy-buds/galaxy-buds3-pro-silver-sm-r630nzaaeua/",
-   "buds3|r630"
+  "s24": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s24-ultra/buy/",
+   "s24|s928"
   ],
-  "s25": [
-   "https://www.samsung.com/uk/smartphones/galaxy-s25-ultra/buy/",
-   "s25-?ultra|s938|s25u"
+  "s24b": [
+   "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s24-ultra-titanium-gray-256gb-sm-s928bztgeue/",
+   "s928|s24"
   ]
  }
 }

@@ -1,1 +1,1 @@
-[{"id": "new-2ds-xl", "res": 768, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-a", "semilla": "0"}, {"id": "buds-3-pro", "res": 640, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-a", "semilla": "0"}]
+[{"id": "buds-3-pro", "res": 768, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-b", "semilla": "0"}]
