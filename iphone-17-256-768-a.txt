@@ -1,7 +1,4 @@
-es': []}
-12:07:11 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
-12:07:11 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
-12:07:11 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+m/HIP runtime not available', 'capabilities': []}
 12:07:11 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 12:07:11 [32m[INFO][0m Checkpoint files will always be loaded safely.
 12:07:11 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -72,6 +69,14 @@ es': []}
 12:33:42  33%|███▎      | 4/12 [02:45<05:31, 41.48s/it]
 12:34:23  42%|████▏     | 5/12 [03:27<04:50, 41.50s/it]
 12:35:05  50%|█████     | 6/12 [04:08<04:08, 41.48s/it]
+12:35:46  58%|█████▊    | 7/12 [04:50<03:27, 41.51s/it]
+12:36:28  67%|██████▋   | 8/12 [05:31<02:45, 41.45s/it]
+12:36:48  75%|███████▌  | 9/12 [06:12<02:04, 41.45s/it]
+12:37:08  83%|████████▎ | 10/12 [06:33<01:10, 35.01s/it]
+12:37:28  92%|█████████▏| 11/12 [06:53<00:30, 30.46s/it]
+12:37:28 100%|██████████| 12/12 [07:13<00:00, 27.26s/it]
+12:37:28 100%|██████████| 12/12 [07:13<00:00, 36.13s/it]
+12:38:29 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5325        1769          50        9284       10657
+Mem:           15983        5333        1759          51        9285       10649
 Swap:          13311           0       13311
