@@ -78,5 +78,5 @@ ound comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unav
 07:55:56 
 08:01:59   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5760        1350          50        9267       10222
+Mem:           15983        6028        1082          50        9267        9954
 Swap:          13311           0       13311
