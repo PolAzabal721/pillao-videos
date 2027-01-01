@@ -1,9 +1,4 @@
-se paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-10:07:16 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-10:07:16 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-10:07:16 [32m[INFO][0m Requested to load DINOv3ViTModel
-10:07:16 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-10:07:30 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 10:07:55 [32m[INFO][0m Found quantization metadata version 1
 10:07:55 [32m[INFO][0m Detected mixed precision quantization
 10:07:55 [32m[INFO][0m Using mixed precision operations
@@ -82,6 +77,14 @@ se paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2
 10:53:51  42%|████▏     | 5/12 [03:46<05:14, 44.93s/it]
 10:54:35  50%|█████     | 6/12 [04:31<04:30, 45.01s/it]
 10:55:21  58%|█████▊    | 7/12 [05:15<03:43, 44.62s/it]
+10:56:05  67%|██████▋   | 8/12 [06:01<03:00, 45.17s/it]
+10:56:51  75%|███████▌  | 9/12 [06:45<02:14, 44.78s/it]
+10:57:36  83%|████████▎ | 10/12 [07:31<01:30, 45.18s/it]
+10:58:22  92%|█████████▏| 11/12 [08:16<00:44, 44.90s/it]
+10:58:22 100%|██████████| 12/12 [09:02<00:00, 45.41s/it]
+10:58:22 100%|██████████| 12/12 [09:02<00:00, 45.23s/it]
+10:58:22 [32m[INFO][0m Requested to load TextureVae
+10:58:22 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15983        7346         762          50        8289        8636
+Mem:           15983        7638        1047          50        7691        8344
 Swap:          13311           0       13311
