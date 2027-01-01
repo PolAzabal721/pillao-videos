@@ -1,5 +1,4 @@
-_attention']}
-15:06:06 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+iton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 15:06:06 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 15:06:06 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 15:06:06 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
@@ -72,6 +71,7 @@ _attention']}
 15:46:05  33%|███▎      | 4/12 [17:05<34:03, 255.42s/it]
 15:50:19  42%|████▏     | 5/12 [21:18<29:42, 254.58s/it]
 15:54:34  50%|█████     | 6/12 [25:33<25:27, 254.56s/it]
+15:58:51  58%|█████▊    | 7/12 [29:47<21:12, 254.53s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5552        1694          50        9131       10430
+Mem:           15983        5770        1476          50        9131       10212
 Swap:          13311           0       13311
