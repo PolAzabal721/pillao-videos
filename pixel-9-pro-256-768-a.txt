@@ -1,9 +1,4 @@
-home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-10:24:26 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-10:24:26 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-10:24:27 [32m[INFO][0m Requested to load DINOv3ViTModel
-10:24:27 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-10:24:40 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+ithout the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 10:25:16 [32m[INFO][0m Found quantization metadata version 1
 10:25:16 [32m[INFO][0m Detected mixed precision quantization
 10:25:16 [32m[INFO][0m Using mixed precision operations
@@ -82,6 +77,14 @@ home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_b
 11:26:19  42%|████▏     | 5/12 [04:32<06:21, 54.54s/it]
 11:27:13  50%|█████     | 6/12 [05:27<05:27, 54.63s/it]
 11:28:08  58%|█████▊    | 7/12 [06:22<04:33, 54.65s/it]
+11:29:02  67%|██████▋   | 8/12 [07:16<03:38, 54.66s/it]
+11:29:57  75%|███████▌  | 9/12 [08:11<02:43, 54.48s/it]
+11:30:51  83%|████████▎ | 10/12 [09:05<01:48, 54.46s/it]
+11:31:46  92%|█████████▏| 11/12 [10:00<00:54, 54.49s/it]
+11:31:46 100%|██████████| 12/12 [10:54<00:00, 54.52s/it]
+11:31:46 100%|██████████| 12/12 [10:54<00:00, 54.55s/it]
+11:31:46 [32m[INFO][0m Requested to load TextureVae
+11:31:46 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15983        7401         638          51        8340        8581
+Mem:           15983        7635         634          51        8109        8347
 Swap:          13311           0       13311
