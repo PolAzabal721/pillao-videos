@@ -1,4 +1,4 @@
-fp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+ear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 04:44:41 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 04:44:41 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 04:44:41 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
@@ -67,6 +67,8 @@ fp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_roun
 05:02:57 [32m[INFO][0m Requested to load Trellis2
 05:02:57 
 05:04:34   0%|          | 0/12 [00:00<?, ?it/s]
+05:06:12   8%|▊         | 1/12 [01:36<17:43, 96.67s/it]
+05:07:49  17%|█▋        | 2/12 [03:14<16:12, 97.29s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5347        1816          48        9212       10635
+Mem:           15983        5650        1512          48        9212       10332
 Swap:          13311           0       13311
