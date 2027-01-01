@@ -1,4 +1,4 @@
-ING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+led without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 03:13:40 [32m[INFO][0m Found quantization metadata version 1
 03:13:40 [32m[INFO][0m Detected mixed precision quantization
 03:13:40 [32m[INFO][0m Using mixed precision operations
@@ -82,6 +82,7 @@ ING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /
 05:19:11   0%|          | 0/12 [00:00<?, ?it/s]
 05:22:47   8%|▊         | 1/12 [03:39<40:11, 219.23s/it]
 05:26:31  17%|█▋        | 2/12 [07:15<36:13, 217.33s/it]
+05:30:22  25%|██▌       | 3/12 [10:59<33:03, 220.40s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        8430         935          49        7010        7551
+Mem:           15982        7672        1803          49        6900        8309
 Swap:          13311           0       13311
