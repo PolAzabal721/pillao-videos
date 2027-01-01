@@ -1,6 +1,4 @@
-:59 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-10:24:00 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-10:24:00 [32m[INFO][0m Requested to load DINOv3ViTModel
+ to load DINOv3ViTModel
 10:24:00 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
 10:24:14 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 10:24:38 [32m[INFO][0m Found quantization metadata version 1
@@ -82,6 +80,10 @@
 11:17:57  33%|███▎      | 4/12 [03:32<07:04, 53.08s/it]
 11:18:50  42%|████▏     | 5/12 [04:25<06:11, 53.13s/it]
 11:19:43  50%|█████     | 6/12 [05:18<05:19, 53.17s/it]
+11:20:36  58%|█████▊    | 7/12 [06:11<04:25, 53.17s/it]
+11:21:30  67%|██████▋   | 8/12 [07:05<03:32, 53.18s/it]
+11:22:25  75%|███████▌  | 9/12 [07:58<02:39, 53.21s/it]
+11:23:19  83%|████████▎ | 10/12 [08:53<01:47, 53.75s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7253        1137          50        7986        8729
+Mem:           15983        7350        1040          50        7987        8632
 Swap:          13311           0       13311
