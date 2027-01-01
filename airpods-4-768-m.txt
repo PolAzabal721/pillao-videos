@@ -1,16 +1,4 @@
-][0m comfy-kitchen version: 0.2.45
-03:12:13 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
-03:12:13 [32m[INFO][0m Asset seeder disabled
-03:12:13 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-03:12:15 [32m[INFO][0m Skipping loading of custom nodes
-03:12:15 [32m[INFO][0m Using RAM pressure cache.
-03:12:15 [32m[INFO][0m Starting server
-03:12:15 
-03:12:15 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-03:12:16 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-03:12:16 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
-03:12:16 [32m[INFO][0m got prompt
-03:12:16 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
+'/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
 03:12:17 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 03:12:17 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
 03:12:17 [32m[INFO][0m Requested to load DINOv3ViTModel
@@ -79,6 +67,19 @@
 06:56:31 QEM simplify:   4%|▍         | 4/100 [00:20<08:23,  5.24s/it]
 06:56:49 QEM simplify:   7%|▋         | 7/100 [00:39<08:45,  5.65s/it]
 06:57:05 QEM simplify:   9%|▉         | 9/100 [00:56<09:34,  6.31s/it]
+06:57:21 QEM simplify:  11%|█         | 11/100 [01:13<09:52,  6.66s/it]
+06:57:36 QEM simplify:  12%|█▏        | 12/100 [01:28<10:51,  7.41s/it]
+06:58:14 QEM simplify:  13%|█▎        | 13/100 [01:44<11:36,  8.01s/it]
+06:58:46 QEM simplify:  25%|██▌       | 25/100 [02:22<07:06,  5.69s/it]
+06:59:12 QEM simplify:  35%|███▌      | 35/100 [02:54<05:23,  4.98s/it]
+06:59:32 QEM simplify:  42%|████▏     | 42/100 [03:19<04:36,  4.76s/it]
+06:59:48 QEM simplify:  47%|████▋     | 47/100 [03:40<04:08,  4.69s/it]
+07:00:02 QEM simplify:  50%|█████     | 50/100 [03:56<03:56,  4.73s/it]
+07:00:13 QEM simplify:  53%|█████▎    | 53/100 [04:10<03:41,  4.72s/it]
+07:00:23 QEM simplify:  54%|█████▍    | 54/100 [04:21<03:42,  4.84s/it]
+07:00:33 QEM simplify:  55%|█████▌    | 55/100 [04:31<03:42,  4.94s/it]
+07:00:42 QEM simplify:  56%|█████▌    | 56/100 [04:41<03:40,  5.02s/it]
+07:01:06 QEM simplify:  56%|█████▌    | 56/100 [04:50<03:47,  5.18s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        8228        6418          50        1454        7471
+Mem:           15700        8888        5755          50        1457        6811
 Swap:          13311           0       13311
