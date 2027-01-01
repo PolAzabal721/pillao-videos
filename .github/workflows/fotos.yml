@@ -48,6 +48,18 @@ jobs:
                       try:open(f'/tmp/f/{k}_{i:02d}.png','wb').write(g(z+('?$1600px--t$' if 'gmedia' in z else '')));L.append(f'{k}_{i:02d} {z}')
                       except Exception as e:L.append(f'{k} {i} {z} {e}')
               except Exception as e:L.append(f'{k} {e}')
+          import time
+          def w(x):
+              time.sleep(1.3);r=u.Request(x,headers={'User-Agent':'PillaoBot/1.0 (https://pillaojuegos.com; referencias de modelado)'});return u.urlopen(r,timeout=40).read()
+          for k,(cats,mx) in D.get('wk',{}).items():
+              T=[]
+              for c in cats:
+                  try:
+                      t=html.unescape(w('https://commons.wikimedia.org/wiki/Category:'+c).decode('utf8','ignore'));F=re.findall(r'href="/wiki/File:([^"]+?\.(?:jpe?g|png))"',t,re.I);S=re.findall(r'href="/wiki/Category:([^"]+)"',t);L.append(f'{k} CAT {c} {len(F)} SUB '+' '.join(dict.fromkeys(S))[:900]);T+=[z for z in F if z not in T]
+                  except Exception as e:L.append(f'{k} CAT {c} {e}')
+              for i,z in enumerate(T[:mx]):
+                  try:open(f'/tmp/f/{k}_{i:02d}.jpg','wb').write(w('https://commons.wikimedia.org/wiki/Special:FilePath/'+z+'?width=1280'));L.append(f'{k}_{i:02d} {z}')
+                  except Exception as e:L.append(f'{k} {i} {z} {e}')
           open('/tmp/f/lista.txt','w').write('\n'.join(L))
           P
           cat /tmp/f/lista.txt; cd /tmp/f && git init -q && git checkout -q -b modelos3d-fotos && git add -A && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm fotos && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" modelos3d-fotos
