@@ -61,7 +61,8 @@ else:
     im=im.convert('RGB');d=ImageDraw.Draw(im);fu=ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf',400)
     for s,y in(('10',.33),('08',.475)):d.text((w/2,h*y),s,font=fu,fill=(16,58,66),anchor='mm')
     fp=ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf',46);d.text((70,150),'vie, 1 ene',font=fp,fill=(16,58,66))
-im.save(f'/tmp/p_{k}.png');pantalla('pan',pw,ph,E.r-E.bi+.6,f'/tmp/p_{k}.png',(0,f-.015,H/2),.05,.85);rev('ag',[(0,f-.03),(E.ho[2],f-.03)],NG,(E.ho[0],0,H-E.ho[1]))
+im.save(f'/tmp/p_{k}.png');pantalla('pan',pw,ph,E.r-E.bi+.6,f'/tmp/p_{k}.png',(0,f-.015,H/2),.05,.85)
+if k!='galaxy-s25':rev('ag',[(0,f-.03),(E.ho[2],f-.03)],NG,(E.ho[0],0,H-E.ho[1]))   # en la foto del S25 ya viene
 if k!='pixel-8':prisma('ra',rr(9,.45,.2,4),f-.02,f+.1,SU,en=(0,0,H-1.35))
 # cámaras
 def lente(x,zt,r,alto,bor,o=.66):
