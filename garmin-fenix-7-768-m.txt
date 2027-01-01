@@ -1,4 +1,4 @@
-led without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+ and will be removed; use /api/history/{prompt_id} instead.
 03:13:40 [32m[INFO][0m Found quantization metadata version 1
 03:13:40 [32m[INFO][0m Detected mixed precision quantization
 03:13:40 [32m[INFO][0m Using mixed precision operations
@@ -83,6 +83,7 @@ led without the /api prefix. Unprefixed API routes are deprecated and will be re
 05:22:47   8%|▊         | 1/12 [03:39<40:11, 219.23s/it]
 05:26:31  17%|█▋        | 2/12 [07:15<36:13, 217.33s/it]
 05:30:22  25%|██▌       | 3/12 [10:59<33:03, 220.40s/it]
+05:34:12  33%|███▎      | 4/12 [14:50<29:57, 224.63s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        7672        1803          49        6900        8309
+Mem:           15982        8052        1423          49        6900        7929
 Swap:          13311           0       13311
