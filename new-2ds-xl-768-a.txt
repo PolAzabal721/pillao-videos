@@ -1,4 +1,4 @@
-'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+e_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 12:24:11 [32m[INFO][0m Checkpoint files will always be loaded safely.
 12:24:11 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 12:24:11 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -68,6 +68,9 @@
 12:56:17  33%|███▎      | 4/12 [06:59<13:59, 104.90s/it]
 12:58:02  42%|████▏     | 5/12 [08:44<12:14, 104.93s/it]
 12:59:45  50%|█████     | 6/12 [10:28<10:28, 104.71s/it]
+13:01:30  58%|█████▊    | 7/12 [12:12<08:41, 104.37s/it]
+13:03:14  67%|██████▋   | 8/12 [13:56<06:57, 104.35s/it]
+13:03:59  75%|███████▌  | 9/12 [15:40<05:12, 104.28s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5559        1518          51        9300       10423
+Mem:           15983        5233        1843          51        9301       10749
 Swap:          13311           0       13311
