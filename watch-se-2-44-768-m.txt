@@ -1,4 +1,4 @@
-wise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 07:18:21 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 07:18:21 [32m[INFO][0m Checkpoint files will always be loaded safely.
 07:18:21 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -67,6 +67,8 @@ wise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize
 07:42:17  17%|█▋        | 2/12 [03:19<16:39, 99.98s/it]
 07:43:57  25%|██▌       | 3/12 [04:59<15:00, 100.03s/it]
 07:45:37  33%|███▎      | 4/12 [06:39<13:21, 100.17s/it]
+07:47:18  42%|████▏     | 5/12 [08:20<11:41, 100.28s/it]
+07:48:57  50%|█████     | 6/12 [10:01<10:02, 100.38s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5576        1535          49        9265       10406
+Mem:           15983        5731        1381          50        9266       10251
 Swap:          13311           0       13311
