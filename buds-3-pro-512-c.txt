@@ -1,7 +1,4 @@
-rate'
-15:06:19 [32m[INFO][0m Skipping loading of custom nodes
-15:06:19 [32m[INFO][0m Using RAM pressure cache.
-15:06:19 [32m[INFO][0m Starting server
+][0m Starting server
 15:06:19 
 15:06:19 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
 15:06:20 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
@@ -78,6 +75,8 @@ rate'
 16:38:27  17%|█▋        | 2/12 [06:04<30:25, 182.52s/it]
 16:41:30  25%|██▌       | 3/12 [09:07<27:23, 182.67s/it]
 16:44:32  33%|███▎      | 4/12 [12:10<24:21, 182.66s/it]
+16:47:35  42%|████▏     | 5/12 [15:13<21:19, 182.72s/it]
+16:50:38  50%|█████     | 6/12 [18:16<18:16, 182.71s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7491        1751          50        7135        8491
+Mem:           15983        7784        1459          50        7135        8198
 Swap:          13311           0       13311
