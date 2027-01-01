@@ -1,5 +1,4 @@
-ompose_backward', 'window_attention']}
-23:35:48 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
+rue, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 23:35:48 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 23:35:48 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 23:35:48 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
@@ -70,6 +69,8 @@ ompose_backward', 'window_attention']}
 23:58:32   8%|▊         | 1/12 [02:14<24:35, 134.18s/it]
 00:00:48  17%|█▋        | 2/12 [04:29<22:25, 134.59s/it]
 00:03:03  25%|██▌       | 3/12 [06:44<20:14, 134.94s/it]
+00:05:18  33%|███▎      | 4/12 [08:59<18:00, 135.11s/it]
+00:07:34  42%|████▏     | 5/12 [11:15<15:46, 135.16s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5500        1732          49        9144       10482
+Mem:           15982        6282         950          50        9146        9700
 Swap:          13311           0       13311
