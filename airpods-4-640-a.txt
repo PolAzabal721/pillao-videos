@@ -78,5 +78,5 @@ tic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weigh
 12:02:42 
 12:21:19   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6019        2316          51        8043        9963
+Mem:           15983        6125        2210          51        8043        9857
 Swap:          13311           0       13311
