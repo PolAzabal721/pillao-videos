@@ -66,5 +66,5 @@ near', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_
 03:45:06   0%|          | 0/12 [00:00<?, ?it/s]
 03:53:10   8%|▊         | 1/12 [08:01<1:28:20, 481.85s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5943        1546          49        8887       10040
+Mem:           15983        5486        2002          49        8887       10496
 Swap:          13311           0       13311
