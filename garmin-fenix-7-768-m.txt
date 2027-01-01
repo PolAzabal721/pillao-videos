@@ -1,5 +1,4 @@
-nsors']
-03:13:02 [32m[INFO][0m Requested to load DINOv3ViTModel
+ad DINOv3ViTModel
 03:13:02 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
 03:13:15 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 03:13:40 [32m[INFO][0m Found quantization metadata version 1
@@ -82,6 +81,7 @@ nsors']
 05:15:31 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 05:15:31 [32m[INFO][0m Requested to load Trellis2
 05:15:31 
+05:19:11   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15982        7940        1425          49        7009        8041
+Mem:           15982        7797        1569          49        7009        8184
 Swap:          13311           0       13311
