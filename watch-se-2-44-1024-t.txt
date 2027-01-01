@@ -78,5 +78,5 @@ a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4
 23:52:49 
 00:09:34   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5735        2068          49        8573       10247
+Mem:           15983        6289        1513          49        8573        9693
 Swap:          13311           0       13311
