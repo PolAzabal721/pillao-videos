@@ -1,4 +1,4 @@
-ound comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+alse, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 03:12:10 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 03:12:10 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 03:12:10 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
@@ -72,6 +72,7 @@ ound comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'un
 03:45:31  42%|████▏     | 5/12 [16:12<22:42, 194.58s/it]
 03:48:43  50%|█████     | 6/12 [19:24<19:22, 193.77s/it]
 03:51:57  58%|█████▊    | 7/12 [22:36<16:05, 193.18s/it]
+03:55:14  67%|██████▋   | 8/12 [25:51<12:54, 193.59s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5444        1607          49        9034       10256
+Mem:           15700        5376        1674          49        9034       10323
 Swap:          13311           0       13311
