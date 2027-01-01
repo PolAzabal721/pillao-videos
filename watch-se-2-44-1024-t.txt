@@ -80,5 +80,5 @@ _decompose_backward', 'window_attention']}
 00:26:13   8%|▊         | 1/12 [16:44<3:04:13, 1004.85s/it]
 00:43:09  17%|█▋        | 2/12 [33:24<2:46:57, 1001.78s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5641        2270          49        8465       10341
+Mem:           15983        6253        1658          49        8465        9729
 Swap:          13311           0       13311
