@@ -1,5 +1,4 @@
-, 'capabilities': []}
-03:19:22 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+ound comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 03:19:22 [32m[INFO][0m Checkpoint files will always be loaded safely.
 03:19:22 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 03:19:22 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -77,6 +76,7 @@
 05:04:32 100%|██████████| 12/12 [1:27:28<00:00, 335.56s/it]
 05:04:32 100%|██████████| 12/12 [1:27:28<00:00, 437.34s/it]
 05:10:24 
+05:53:47   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6301        3566          50        6509        9681
+Mem:           15983        6659        3327          50        6390        9323
 Swap:          13311           0       13311
