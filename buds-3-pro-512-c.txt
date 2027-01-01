@@ -1,4 +1,4 @@
- 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+'weight_decompose_backward', 'window_attention']}
 15:06:14 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 15:06:14 [32m[INFO][0m Checkpoint files will always be loaded safely.
 15:06:14 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -73,6 +73,9 @@
 16:15:37  67%|██████▋   | 8/12 [41:02<20:31, 307.90s/it]
 16:18:12  75%|███████▌  | 9/12 [46:09<15:23, 307.82s/it]
 16:20:46  83%|████████▎ | 10/12 [48:43<08:40, 260.34s/it]
+16:23:20  92%|█████████▏| 11/12 [51:17<03:47, 227.79s/it]
+16:23:20 100%|██████████| 12/12 [53:51<00:00, 205.37s/it]
+16:23:20 100%|██████████| 12/12 [53:51<00:00, 269.33s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5689        1381          50        9307       10294
+Mem:           15983        6719         476          50        9181        9263
 Swap:          13311           0       13311
