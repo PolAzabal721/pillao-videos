@@ -1,10 +1,4 @@
-32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-07:05:53 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-07:05:53 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-07:05:53 [32m[INFO][0m Requested to load DINOv3ViTModel
-07:05:53 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-07:06:07 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
-07:06:24 [32m[INFO][0m Found quantization metadata version 1
+INFO][0m Found quantization metadata version 1
 07:06:24 [32m[INFO][0m Detected mixed precision quantization
 07:06:24 [32m[INFO][0m Using mixed precision operations
 07:06:24 [32m[INFO][0m Native ops: w6a8_int8, asym_w4a8_int8, w3a8_int8, w5a8_int8, int8_tensorwise, convrot_w4a4 , emulated ops: mxfp8, float8_e5m2, float8_e4m3fn, nvfp4
@@ -81,6 +75,17 @@
 07:36:37  25%|██▌       | 3/12 [01:22<04:07, 27.48s/it]
 07:37:05  33%|███▎      | 4/12 [01:50<03:40, 27.54s/it]
 07:37:32  42%|████▏     | 5/12 [02:17<03:13, 27.58s/it]
+07:38:00  50%|█████     | 6/12 [02:45<02:45, 27.63s/it]
+07:38:28  58%|█████▊    | 7/12 [03:13<02:18, 27.62s/it]
+07:38:55  67%|██████▋   | 8/12 [03:40<01:50, 27.58s/it]
+07:39:22  75%|███████▌  | 9/12 [04:07<01:22, 27.52s/it]
+07:39:49  83%|████████▎ | 10/12 [04:35<00:54, 27.49s/it]
+07:40:17  92%|█████████▏| 11/12 [05:02<00:27, 27.36s/it]
+07:40:17 100%|██████████| 12/12 [05:29<00:00, 27.37s/it]
+07:40:17 100%|██████████| 12/12 [05:29<00:00, 27.49s/it]
+07:40:17 [32m[INFO][0m Requested to load TextureVae
+07:40:17 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
+07:41:19 [32m[INFO][0m [32mPrompt executed in 00:35:26[0m
                total        used        free      shared  buff/cache   available
-Mem:           15700        7026         833          49        8238        8674
+Mem:           15700        6728        2109          50        7262        8971
 Swap:          13311           0       13311
