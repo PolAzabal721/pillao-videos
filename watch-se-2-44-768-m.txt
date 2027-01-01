@@ -1,7 +1,4 @@
-***** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
-07:18:23 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-07:18:23 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-07:18:23 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
+ version: 0.5.21
 07:18:23 [32m[INFO][0m comfy-aimdo version: 0.6.2
 07:18:23 [32m[INFO][0m comfy-kitchen version: 0.2.45
 07:18:23 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
@@ -78,6 +75,11 @@
 09:02:30  92%|█████████▏| 11/12 [1:03:27<05:06, 306.53s/it]
 09:02:30 100%|██████████| 12/12 [1:06:33<00:00, 269.81s/it]
 09:02:30 100%|██████████| 12/12 [1:06:33<00:00, 332.80s/it]
+09:06:32 
+09:06:32 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+09:06:38 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+09:06:43 QEM simplify:   9%|▉         | 9/100 [00:06<01:01,  1.49it/s]
+09:06:47 QEM simplify:  13%|█▎        | 13/100 [00:10<01:12,  1.20it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5612        1421          51        9345       10370
+Mem:           15983        7495         639          51        8244        8487
 Swap:          13311           0       13311
