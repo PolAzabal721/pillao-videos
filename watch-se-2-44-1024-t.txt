@@ -1,4 +1,4 @@
- routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+{prompt_id} instead.
 23:07:45 [32m[INFO][0m Found quantization metadata version 1
 23:07:45 [32m[INFO][0m Detected mixed precision quantization
 23:07:45 [32m[INFO][0m Using mixed precision operations
@@ -82,6 +82,7 @@
 03:10:16 [32m[INFO][0m Requested to load Trellis2
 03:10:16 
 03:18:42   0%|          | 0/12 [00:00<?, ?it/s]
+03:27:09   8%|▊         | 1/12 [08:26<1:32:47, 506.17s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7873        2088          50        6416        8109
+Mem:           15983        7438        2522          50        6416        8544
 Swap:          13311           0       13311
