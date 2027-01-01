@@ -79,5 +79,5 @@ available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not ins
 06:25:13   0%|          | 0/12 [00:00<?, ?it/s]
 06:33:23   8%|▊         | 1/12 [08:08<1:29:33, 488.50s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6166        1212          51        8999        9816
+Mem:           15983        5602        1776          51        9000       10380
 Swap:          13311           0       13311
