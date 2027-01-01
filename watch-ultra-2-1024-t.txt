@@ -1,7 +1,4 @@
-on: 0.6.2
-21:36:53 [32m[INFO][0m comfy-kitchen version: 0.2.45
-21:36:53 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-21:36:53 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+ multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
 21:36:53 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
 21:36:53 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
 21:36:53 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
@@ -78,6 +75,9 @@ on: 0.6.2
 00:32:20  67%|██████▋   | 8/12 [2:10:56<1:05:37, 984.48s/it]
 00:48:34  75%|███████▌  | 9/12 [2:27:36<49:28, 989.35s/it]  
 00:56:35  83%|████████▎ | 10/12 [2:43:51<32:49, 984.74s/it]
+01:04:41  92%|█████████▏| 11/12 [2:51:51<13:50, 830.42s/it]
+01:04:41 100%|██████████| 12/12 [2:59:57<00:00, 725.66s/it]
+01:04:41 100%|██████████| 12/12 [2:59:57<00:00, 899.81s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6125        2350          50        7630        9575
+Mem:           15700        6513        1962          50        7630        9186
 Swap:          13311           0       13311
