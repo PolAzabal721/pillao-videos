@@ -48,5 +48,5 @@ _', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rop
 04:16:44 
 08:28:38   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5424        1572          50        9381       10558
+Mem:           15983        4857        2139          50        9381       11125
 Swap:          13311           0       13311
