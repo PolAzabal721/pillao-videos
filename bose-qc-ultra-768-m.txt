@@ -1,5 +1,4 @@
-ear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-04:44:41 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+: False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 04:44:41 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 04:44:41 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 04:44:41 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
@@ -69,6 +68,9 @@ ear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'wi
 05:04:34   0%|          | 0/12 [00:00<?, ?it/s]
 05:06:12   8%|▊         | 1/12 [01:36<17:43, 96.67s/it]
 05:07:49  17%|█▋        | 2/12 [03:14<16:12, 97.29s/it]
+05:09:26  25%|██▌       | 3/12 [04:51<14:33, 97.09s/it]
+05:11:02  33%|███▎      | 4/12 [06:28<12:57, 97.17s/it]
+05:12:36  42%|████▏     | 5/12 [08:04<11:17, 96.72s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5650        1512          48        9212       10332
+Mem:           15983        5164        1991          48        9220       10818
 Swap:          13311           0       13311
