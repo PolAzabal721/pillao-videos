@@ -80,5 +80,5 @@ INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 08:04:20  25%|██▌       | 3/12 [25:48<1:17:30, 516.74s/it]
 08:12:53  33%|███▎      | 4/12 [34:22<1:08:42, 515.34s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5579        1897          51        8901       10403
+Mem:           15983        5496        1980          51        8901       10486
 Swap:          13311           0       13311
