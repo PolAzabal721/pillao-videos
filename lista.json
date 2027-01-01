@@ -1,1 +1,1 @@
-[{"id": "iphone-16-pro-256", "res": 768, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-b", "semilla": "5"}, {"id": "iphone-17-pro-256", "res": 768, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-b", "semilla": "5"}]
+[{"id": "iphone-14-128", "res": 768, "peso": "int8_convrot", "ops": "--use-pytorch-cross-attention", "v": "-b", "semilla": "5"}]
