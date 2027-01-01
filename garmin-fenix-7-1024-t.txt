@@ -80,5 +80,5 @@ eckpoint files will always be loaded safely.
 23:53:03  17%|█▋        | 2/12 [58:55<4:54:36, 1767.62s/it]
 00:22:33  25%|██▌       | 3/12 [1:28:25<4:25:18, 1768.75s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6214        2648          51        7516        9768
+Mem:           15983        6177        2684          51        7516        9805
 Swap:          13311           0       13311
