@@ -1,11 +1,4 @@
-[32m[INFO][0m Device: cpu
-07:05:46 [32m[INFO][0m Using pytorch attention
-07:05:48 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-07:05:48 [32m[INFO][0m ComfyUI version: 0.50.0
-07:05:48 [32m[INFO][0m comfy-aimdo version: 0.6.2
-07:05:48 [32m[INFO][0m comfy-kitchen version: 0.2.45
-07:05:48 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-07:05:48 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+. ******
 07:05:48 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
 07:05:48 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
 07:05:48 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
@@ -79,6 +72,15 @@
 07:27:54  42%|████▏     | 5/12 [04:34<06:25, 55.07s/it]
 07:28:49  50%|█████     | 6/12 [05:28<05:27, 54.62s/it]
 07:29:43  58%|█████▊    | 7/12 [06:23<04:34, 54.96s/it]
+07:30:39  67%|██████▋   | 8/12 [07:16<03:37, 54.38s/it]
+07:31:32  75%|███████▌  | 9/12 [08:13<02:44, 54.94s/it]
+07:31:59  83%|████████▎ | 10/12 [09:06<01:48, 54.44s/it]
+07:32:27  92%|█████████▏| 11/12 [09:33<00:46, 46.09s/it]
+07:32:27 100%|██████████| 12/12 [10:00<00:00, 40.36s/it]
+07:32:27 100%|██████████| 12/12 [10:00<00:00, 50.07s/it]
+07:33:31 
+07:33:31 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+07:33:34 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5679        1467          48        8938       10021
+Mem:           15700        6708         667          49        8709        8992
 Swap:          13311           0       13311
