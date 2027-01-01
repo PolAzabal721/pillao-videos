@@ -35,7 +35,7 @@ jobs:
           pip install -q bpy==5.3.1 numpy scipy scikit-image pillow
           sudo apt-get install -y -q libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libice6 libegl1 >/dev/null
           sudo mkdir -p /home/claude/pv/m3g_sal /tmp/fo; sudo chown -R "$USER" /home/claude /tmp/fo; chmod 755 /home/claude
-          cp -r bl m3 /home/claude/pv/; cp -r rec /home/claude/pv/m3g_sal/rec; cp -r fo /tmp/fo/g1; sudo cp -r fuentes/usr /; mkdir -p /home/claude/pv/bl/s
+          cp -r bl m3 /home/claude/pv/; cp -r rec /home/claude/pv/m3g_sal/rec; cp otros/* /home/claude/pv/m3g_sal/; cp -r fo /tmp/fo/g1; sudo cp -r fuentes/usr /; mkdir -p /home/claude/pv/bl/s
       - name: Vistas
         run: |
           A=$(python -c "print(','.join(str(-32+i*10) for i in range(36)))")
