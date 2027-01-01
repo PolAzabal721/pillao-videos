@@ -1,5 +1,4 @@
-, 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-12:35:04 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+fy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 12:35:04 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 12:35:04 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 12:35:04 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
@@ -69,6 +68,8 @@
 12:56:53   0%|          | 0/12 [00:00<?, ?it/s]
 12:59:18   8%|▊         | 1/12 [02:24<26:29, 144.48s/it]
 13:01:41  17%|█▋        | 2/12 [04:49<24:07, 144.74s/it]
+13:04:00  25%|██▌       | 3/12 [07:12<21:37, 144.14s/it]
+13:06:18  33%|███▎      | 4/12 [09:31<18:57, 142.16s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5583        1445          50        9348       10398
+Mem:           15982        5567        1460          51        9349       10414
 Swap:          13311           0       13311
