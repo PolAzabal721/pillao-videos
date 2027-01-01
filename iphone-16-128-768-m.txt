@@ -1,4 +1,4 @@
-compose', 'weight_decompose_backward', 'window_attention']}
+}
 04:20:47 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 04:20:47 [32m[INFO][0m Checkpoint files will always be loaded safely.
 04:20:47 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -76,6 +76,8 @@ compose', 'weight_decompose_backward', 'window_attention']}
 04:52:00  92%|█████████▏| 11/12 [07:04<00:31, 31.61s/it]
 04:52:00 100%|██████████| 12/12 [07:25<00:00, 28.60s/it]
 04:52:00 100%|██████████| 12/12 [07:25<00:00, 37.16s/it]
+04:53:08 
+04:55:06   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5473        1648          49        9255       10509
+Mem:           15983        5598        1522          49        9256       10384
 Swap:          13311           0       13311
