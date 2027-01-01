@@ -84,5 +84,5 @@ dtype torch.float32, manual cast: torch.float32
 01:33:15   0%|          | 0/12 [00:00<?, ?it/s]
 01:41:35   8%|▊         | 1/12 [08:21<1:31:51, 501.05s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        8021        1816          50        6541        7961
+Mem:           15983        7767        2115          50        6494        8215
 Swap:          13311           0       13311
