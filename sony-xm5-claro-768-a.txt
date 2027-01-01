@@ -1,4 +1,4 @@
-rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+', 'weight_decompose_backward', 'window_attention']}
 09:54:16 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 09:54:16 [32m[INFO][0m Checkpoint files will always be loaded safely.
 09:54:16 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -71,6 +71,12 @@ rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_ro
 10:23:00  50%|█████     | 6/12 [08:04<08:06, 81.03s/it]
 10:24:22  58%|█████▊    | 7/12 [09:25<06:45, 81.05s/it]
 10:25:45  67%|██████▋   | 8/12 [10:47<05:25, 81.36s/it]
+10:26:19  75%|███████▌  | 9/12 [12:09<04:05, 81.68s/it]
+10:26:53  83%|████████▎ | 10/12 [12:44<02:14, 67.17s/it]
+10:27:29  92%|█████████▏| 11/12 [13:18<00:57, 57.06s/it]
+10:27:29 100%|██████████| 12/12 [13:53<00:00, 50.38s/it]
+10:27:29 100%|██████████| 12/12 [13:53<00:00, 69.48s/it]
+10:28:53 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5280        1831          50        9266       10702
+Mem:           15983        5681        1428          51        9268       10301
 Swap:          13311           0       13311
