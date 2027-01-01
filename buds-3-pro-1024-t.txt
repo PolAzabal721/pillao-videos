@@ -1,5 +1,4 @@
-][0m Checkpoint files will always be loaded safely.
-23:35:48 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
+FO][0m Total VRAM 15983 MB, total RAM 15983 MB
 23:35:48 [32m[INFO][0m pytorch version: 2.16.0+cpu
 23:35:48 [32m[INFO][0m Set vram state to: DISABLED
 23:35:48 [32m[INFO][0m Device: cpu
@@ -79,6 +78,7 @@
 01:30:40   8%|▊         | 1/12 [35:04<6:25:52, 2104.77s/it]
 02:06:05  17%|█▋        | 2/12 [1:10:10<5:50:55, 2105.57s/it]
 02:41:17  25%|██▌       | 3/12 [1:45:35<5:17:08, 2114.25s/it]
+03:17:09  33%|███▎      | 4/12 [2:20:47<4:41:47, 2113.50s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        6015        3293          51        7070        9967
+Mem:           15982        6201        3107          51        7070        9781
 Swap:          13311           0       13311
