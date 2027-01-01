@@ -85,5 +85,5 @@ t8, w6a8_int8, convrot_w4a4 , emulated ops: float8_e5m2, float8_e4m3fn, nvfp4, m
 06:31:57  50%|█████     | 6/12 [30:36<30:39, 306.51s/it]
 06:37:03  58%|█████▊    | 7/12 [35:43<25:32, 306.50s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        7984        1718          51        6675        7997
+Mem:           15982        7979        1722          51        6675        8002
 Swap:          13311           0       13311
