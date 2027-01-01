@@ -1,12 +1,4 @@
-etups add the --multi-user CLI argument to enable multiple user profiles. ******
-21:36:45 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-21:36:45 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-21:36:45 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
-21:36:45 [32m[INFO][0m comfy-aimdo version: 0.6.2
-21:36:45 [32m[INFO][0m comfy-kitchen version: 0.2.45
-21:36:45 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
-21:36:45 [32m[INFO][0m Asset seeder disabled
-21:36:46 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
 21:36:47 [32m[INFO][0m Skipping loading of custom nodes
 21:36:47 [32m[INFO][0m Using RAM pressure cache.
 21:36:47 [32m[INFO][0m Starting server
@@ -78,6 +70,15 @@ etups add the --multi-user CLI argument to enable multiple user profiles. ******
 01:44:27  92%|█████████▏| 11/12 [3:26:59<16:45, 1005.24s/it]
 01:44:27 100%|██████████| 12/12 [3:37:21<00:00, 888.68s/it] 
 01:44:27 100%|██████████| 12/12 [3:37:21<00:00, 1086.79s/it]
+01:52:22 
+01:52:22 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+01:52:41 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+01:52:58 QEM simplify:   8%|▊         | 8/100 [00:19<03:42,  2.42s/it]
+01:53:13 QEM simplify:  15%|█▌        | 15/100 [00:36<03:25,  2.41s/it]
+01:53:26 QEM simplify:  21%|██        | 21/100 [00:50<03:11,  2.42s/it]
+01:53:38 QEM simplify:  25%|██▌       | 25/100 [01:04<03:12,  2.56s/it]
+01:53:49 QEM simplify:  29%|██▉       | 29/100 [01:16<03:06,  2.63s/it]
+01:54:00 QEM simplify:  32%|███▏      | 32/100 [01:27<03:06,  2.74s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700       11862         420          50        3839        3838
+Mem:           15700        7774        4802          50        3507        7925
 Swap:          13311           0       13311
