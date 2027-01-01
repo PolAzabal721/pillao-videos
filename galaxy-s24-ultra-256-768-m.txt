@@ -1,4 +1,4 @@
-'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 03:05:18 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 03:05:18 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 03:05:18 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
@@ -55,6 +55,18 @@
 03:17:42  50%|█████     | 6/12 [09:55<10:00, 100.11s/it]
 03:19:24  58%|█████▊    | 7/12 [11:38<08:24, 100.98s/it]
 03:21:08  67%|██████▋   | 8/12 [13:20<06:45, 101.33s/it]
+03:22:02  75%|███████▌  | 9/12 [15:04<05:06, 102.06s/it]
+03:22:54  83%|████████▎ | 10/12 [15:58<02:54, 87.38s/it]
+03:23:47  92%|█████████▏| 11/12 [16:50<01:16, 76.59s/it]
+03:23:47 100%|██████████| 12/12 [17:43<00:00, 69.28s/it]
+03:23:47 100%|██████████| 12/12 [17:43<00:00, 88.61s/it]
+03:23:47 [32m[INFO][0m Requested to load ShapeVae
+03:23:47 [32m[INFO][0m loaded completely;  2090.08 MB loaded, full load: True
+03:23:49 [32m[INFO][0m Requested to load Trellis2
+03:23:49 
+03:24:13   0%|          | 0/12 [00:00<?, ?it/s]
+03:24:37   8%|▊         | 1/12 [00:23<04:23, 23.94s/it]
+03:25:00  17%|█▋        | 2/12 [00:47<03:56, 23.61s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5231        2156          49        8989       10751
+Mem:           15983        5190        2196          49        8990       10792
 Swap:          13311           0       13311
