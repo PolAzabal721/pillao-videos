@@ -72,5 +72,5 @@ alf1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_wei
 04:34:54  50%|█████     | 6/12 [49:35<50:12, 502.06s/it]
 04:43:45  58%|█████▊    | 7/12 [57:50<41:38, 499.66s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5859        1559          49        8958       10123
+Mem:           15983        5680        1738          49        8959       10302
 Swap:          13311           0       13311
