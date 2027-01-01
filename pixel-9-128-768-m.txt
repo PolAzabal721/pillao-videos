@@ -47,5 +47,5 @@ e, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply
 05:51:08 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 05:51:08 
                total        used        free      shared  buff/cache   available
-Mem:           15983        4721        2253          49        9401       11261
+Mem:           15983        4756        2218          49        9401       11226
 Swap:          13311           0       13311
