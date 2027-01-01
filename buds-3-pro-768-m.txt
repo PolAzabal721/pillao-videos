@@ -1,5 +1,4 @@
-n, nvfp4
-07:16:02 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
+type torch.float32, manual cast: torch.float32
 07:16:02 [32m[INFO][0m model_type FLOW
 07:16:02 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
 07:16:03 [32m[INFO][0m Requested to load Trellis2
@@ -82,6 +81,7 @@ n, nvfp4
 11:11:27 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 11:11:27 [32m[INFO][0m Requested to load Trellis2
 11:11:27 
+11:18:51   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        8003        1642          50        6732        7979
+Mem:           15983        7817        1936          50        6624        8165
 Swap:          13311           0       13311
