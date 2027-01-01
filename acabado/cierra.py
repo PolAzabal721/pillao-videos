@@ -16,6 +16,6 @@ def cierra(V,F,N=460,g=1.15,hincha=0,migas=True):  # hincha: rellena surcos de h
         if nm>1:
             ta=np.bincount(Lm.ravel());ta[0]=0;G[S&(ta[Lm]<ta.max()*.002)]=to
     if hincha:
-        S=G<=g;E9=nd.distance_transform_edt(S);G=np.where(S,g0+hincha-E9+.5,g0+.5).astype(np.float32);G=nd.gaussian_filter(G,1.3);g=g0
+        S=G<=g;E9=nd.distance_transform_edt(S);G=np.where(S,g0+hincha-E9+.5,g0+.5).astype(np.float32);G=nd.gaussian_filter(G,2.4);g=g0
     G=nd.gaussian_filter(G,.6);v,f,_,_=marching_cubes(G,g);v=o+(v+.5)*h
     L2=None;print('cerrado',len(v),'puntos');return v,f[:,::-1]

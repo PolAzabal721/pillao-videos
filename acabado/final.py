@@ -88,6 +88,8 @@ if O.get('limpio'):
     w2=(N[:,1]>float(O['limpio']))&(sin>.5);ig[w2]=np.median(ig[w2],0) if O.get('claro') is None else np.percentile(ig[w2],float(O['claro']),axis=0)
 if O.get('dorso'):
     w2=(N[:,1]>float(O.get('corte','.3')))&(sin>.5);ig[w2]=[float(t) for t in O['dorso'].split(',')]
+if O.get('tapa'):  # interior de la tapa que queda tapado en la foto: del mismo color que el que sí se ve cerca
+    z9,y9b=[float(t) for t in O['tapa'].split(',')];zo=(v[:,2]>z9)&(v[:,1]>y9b)&(N[:,1]<-.2);ve=np.where(zo&(K[0][1]>.85))[0];oc=np.where(zo&(K[0][1]<.85))[0];ve=np.random.default_rng(0).choice(ve,min(len(ve),40000),False);ig[oc]=np.median(K[0][2][ve][cKDTree(v[ve]).query(v[oc],k=300,workers=-1)[1]],1);print('tapa',len(oc),len(ve))
 if O.get('base'):  # peana de metal oscuro, sin restos de la foto
     w2=v[:,2]<float(O['base']);ig[w2]=(.06,.06,.065)
     for k9 in K:k9[1][w2]=0
