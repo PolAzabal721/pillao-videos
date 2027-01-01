@@ -1,9 +1,4 @@
- [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
-03:13:18 [32m[INFO][0m Requested to load Trellis2
-03:13:18 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
-03:13:18 
-03:15:05   0%|          | 0/12 [00:00<?, ?it/s]
-03:16:53   8%|▊         | 1/12 [01:47<19:37, 107.05s/it]
+  8%|▊         | 1/12 [01:47<19:37, 107.05s/it]
 03:18:41  17%|█▋        | 2/12 [03:34<17:55, 107.55s/it]
 03:20:29  25%|██▌       | 3/12 [05:22<16:08, 107.56s/it]
 03:22:17  33%|███▎      | 4/12 [07:10<14:21, 107.69s/it]
@@ -84,6 +79,11 @@
 06:42:10  67%|██████▋   | 8/12 [40:50<20:26, 306.53s/it]
 06:47:17  75%|███████▌  | 9/12 [45:56<15:19, 306.55s/it]
 06:52:24  83%|████████▎ | 10/12 [51:03<10:13, 306.70s/it]
+06:57:31  92%|█████████▏| 11/12 [56:11<05:06, 306.93s/it]
+06:57:31 100%|██████████| 12/12 [1:01:18<00:00, 307.00s/it]
+06:57:31 100%|██████████| 12/12 [1:01:18<00:00, 306.52s/it]
+06:57:31 [32m[INFO][0m Requested to load TextureVae
+06:57:31 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15982        8126        1576          51        6675        7855
+Mem:           15982        8032        1669          51        6675        7949
 Swap:          13311           0       13311
