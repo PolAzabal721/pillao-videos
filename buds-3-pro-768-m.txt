@@ -78,5 +78,5 @@ named 'triton'", 'capabilities': []}
 08:10:29 100%|██████████| 12/12 [31:40<00:00, 158.35s/it]
 08:13:46 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5554        2029          49        8793       10428
+Mem:           15983        5605        1978          49        8793       10377
 Swap:          13311           0       13311
