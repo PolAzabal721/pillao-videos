@@ -1,17 +1,4 @@
-r setups add the --multi-user CLI argument to enable multiple user profiles. ******
-06:43:43 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-06:43:43 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-06:43:43 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
-06:43:43 [32m[INFO][0m comfy-aimdo version: 0.6.2
-06:43:43 [32m[INFO][0m comfy-kitchen version: 0.2.45
-06:43:43 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
-06:43:43 [32m[INFO][0m Asset seeder disabled
-06:43:44 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-06:43:45 [32m[INFO][0m Skipping loading of custom nodes
-06:43:45 [32m[INFO][0m Using RAM pressure cache.
-06:43:45 [32m[INFO][0m Starting server
-06:43:45 
-06:43:45 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+6:43:45 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
 06:43:48 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
 06:43:48 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
 06:43:48 [32m[INFO][0m got prompt
@@ -78,6 +65,18 @@ r setups add the --multi-user CLI argument to enable multiple user profiles. ***
 09:04:22  92%|█████████▏| 11/12 [1:30:06<07:16, 436.41s/it]
 09:04:22 100%|██████████| 12/12 [1:34:23<00:00, 381.84s/it]
 09:04:22 100%|██████████| 12/12 [1:34:23<00:00, 471.99s/it]
+09:09:49 
+09:09:49 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+09:09:58 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+09:10:06 QEM simplify:   9%|▉         | 9/100 [00:09<01:35,  1.05s/it]
+09:10:13 QEM simplify:  15%|█▌        | 15/100 [00:17<01:38,  1.15s/it]
+09:10:19 QEM simplify:  18%|█▊        | 18/100 [00:24<01:50,  1.35s/it]
+09:10:25 QEM simplify:  20%|██        | 20/100 [00:30<02:01,  1.52s/it]
+09:10:31 QEM simplify:  21%|██        | 21/100 [00:36<02:16,  1.73s/it]
+09:11:14 QEM simplify:  22%|██▏       | 22/100 [00:41<02:28,  1.91s/it]
+09:11:46 QEM simplify:  45%|████▌     | 45/100 [01:25<01:44,  1.90s/it]
+09:12:08 QEM simplify:  62%|██████▏   | 62/100 [01:57<01:11,  1.89s/it]
+09:12:22 QEM simplify:  75%|███████▌  | 75/100 [02:19<00:46,  1.86s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6687        1181          52        8574        9295
+Mem:           15983        7320        1440          52        7618        8662
 Swap:          13311           0       13311
