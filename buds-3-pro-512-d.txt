@@ -1,4 +1,4 @@
-', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+chastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 15:06:06 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 15:06:06 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 15:06:06 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
@@ -69,6 +69,7 @@
 15:33:24   8%|▊         | 1/12 [04:20<47:50, 260.98s/it]
 15:37:37  17%|█▋        | 2/12 [08:37<43:05, 258.51s/it]
 15:41:51  25%|██▌       | 3/12 [12:51<38:25, 256.22s/it]
+15:46:05  33%|███▎      | 4/12 [17:05<34:03, 255.42s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6050        1198          50        9129        9932
+Mem:           15983        5673        1574          50        9129       10309
 Swap:          13311           0       13311
