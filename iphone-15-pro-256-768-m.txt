@@ -47,5 +47,5 @@ daln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_s
 04:16:43 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 04:16:44 
                total        used        free      shared  buff/cache   available
-Mem:           15983        4883        2116          49        9377       11099
+Mem:           15983        5042        1957          49        9377       10940
 Swap:          13311           0       13311
