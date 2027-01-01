@@ -1,6 +1,4 @@
-Found quantization metadata version 1
-12:35:53 [32m[INFO][0m Detected mixed precision quantization
-12:35:53 [32m[INFO][0m Using mixed precision operations
+mixed precision operations
 12:35:53 [32m[INFO][0m Native ops: w5a8_int8, w3a8_int8, int8_tensorwise, convrot_w4a4, asym_w4a8_int8, w6a8_int8 , emulated ops: float8_e5m2, nvfp4, float8_e4m3fn, mxfp8
 12:35:53 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
 12:35:53 [32m[INFO][0m model_type FLOW
@@ -83,6 +81,8 @@ Found quantization metadata version 1
 14:47:11   8%|▊         | 1/12 [02:56<32:24, 176.80s/it]
 14:50:05  17%|█▋        | 2/12 [05:47<28:51, 173.10s/it]
 14:53:06  25%|██▌       | 3/12 [08:41<26:03, 173.70s/it]
+14:56:07  33%|███▎      | 4/12 [11:42<23:32, 176.52s/it]
+14:59:09  42%|████▏     | 5/12 [14:43<20:47, 178.19s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        8249        1084          51        7044        7732
+Mem:           15982        8305        1028          51        7044        7676
 Swap:          13311           0       13311
