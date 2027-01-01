@@ -1,5 +1,4 @@
-le named 'torch_npu'", 'capabilities': []}
-12:48:40 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
+:40 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 12:48:40 [32m[INFO][0m Checkpoint files will always be loaded safely.
 12:48:40 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 12:48:40 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -77,6 +76,7 @@ le named 'torch_npu'", 'capabilities': []}
 13:55:00 100%|██████████| 12/12 [46:25<00:00, 175.09s/it]
 13:55:00 100%|██████████| 12/12 [46:25<00:00, 232.10s/it]
 13:58:40 
+14:19:34   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6314        1889          50        8173        9668
+Mem:           15983        5964        2239          50        8173       10018
 Swap:          13311           0       13311
