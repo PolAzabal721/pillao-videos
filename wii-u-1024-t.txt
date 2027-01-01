@@ -1,5 +1,4 @@
-16 MB loaded, full load: True
-01:30:03 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 01:30:21 [32m[INFO][0m Found quantization metadata version 1
 01:30:21 [32m[INFO][0m Detected mixed precision quantization
 01:30:21 [32m[INFO][0m Using mixed precision operations
@@ -81,6 +80,7 @@
 03:29:42 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 03:29:42 [32m[INFO][0m Requested to load Trellis2
 03:29:42 
+03:33:42   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15700        8133        1367          51        6603        7567
+Mem:           15700        7998        1592          51        6496        7702
 Swap:          13311           0       13311
