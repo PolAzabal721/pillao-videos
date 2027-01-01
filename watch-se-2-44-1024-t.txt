@@ -84,5 +84,5 @@ ision quantization
 03:35:34  17%|█▋        | 2/12 [16:53<1:24:27, 506.74s/it]
 03:43:57  25%|██▌       | 3/12 [25:17<1:15:52, 505.79s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        8147        1860          50        6370        7835
+Mem:           15983        7617        2438          50        6322        8365
 Swap:          13311           0       13311
