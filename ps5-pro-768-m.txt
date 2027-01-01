@@ -80,5 +80,5 @@ leLang is not installed', 'capabilities': []}
 06:33:23   8%|▊         | 1/12 [08:08<1:29:33, 488.50s/it]
 06:41:32  17%|█▋        | 2/12 [16:18<1:21:32, 489.24s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5515        1863          51        9000       10467
+Mem:           15983        6024        1354          51        9000        9958
 Swap:          13311           0       13311
