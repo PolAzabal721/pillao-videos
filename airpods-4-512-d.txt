@@ -1,5 +1,4 @@
-8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-12:54:04 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 12:54:04 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 12:54:04 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 12:54:04 [32m[INFO][0m Checkpoint files will always be loaded safely.
@@ -72,6 +71,8 @@
 13:32:34  42%|████▏     | 5/12 [17:14<24:07, 206.73s/it]
 13:36:02  50%|█████     | 6/12 [20:41<20:40, 206.73s/it]
 13:39:29  58%|█████▊    | 7/12 [24:09<17:15, 207.11s/it]
+13:42:55  67%|██████▋   | 8/12 [27:36<13:48, 207.06s/it]
+13:44:38  75%|███████▌  | 9/12 [31:02<10:20, 206.70s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5585        1571          51        9221       10396
+Mem:           15982        5590        1565          51        9221       10391
 Swap:          13311           0       13311
