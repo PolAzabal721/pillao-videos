@@ -47,5 +47,5 @@
 05:42:22 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 05:42:22 
                total        used        free      shared  buff/cache   available
-Mem:           15983        4949        2463          50        8964       11033
+Mem:           15983        4931        2481          50        8964       11051
 Swap:          13311           0       13311
