@@ -63,5 +63,5 @@ rm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated'
 12:22:16 
 12:26:32   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5848        1178          49        9350       10134
+Mem:           15983        5636        1390          49        9350       10346
 Swap:          13311           0       13311
