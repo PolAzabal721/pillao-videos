@@ -80,5 +80,5 @@ m Checkpoint files will always be loaded safely.
 13:40:26  17%|█▋        | 2/12 [20:05<1:40:29, 602.93s/it]
 13:50:35  25%|██▌       | 3/12 [30:15<1:30:57, 606.34s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5447        2058          50        8872       10535
+Mem:           15983        6139        1366          50        8872        9843
 Swap:          13311           0       13311
