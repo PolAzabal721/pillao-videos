@@ -1,22 +1,4 @@
- web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
-05:31:55 [32m[INFO][0m Asset seeder disabled
-05:31:56 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-05:31:57 [32m[INFO][0m Skipping loading of custom nodes
-05:31:57 [32m[INFO][0m Using RAM pressure cache.
-05:31:57 [32m[INFO][0m Starting server
-05:31:57 
-05:31:57 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-05:31:59 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-05:31:59 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
-05:31:59 [32m[INFO][0m got prompt
-05:31:59 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-05:32:00 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-05:32:00 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-05:32:00 [32m[INFO][0m Requested to load DINOv3ViTModel
-05:32:00 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-05:32:14 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
-05:32:49 [32m[INFO][0m Found quantization metadata version 1
-05:32:49 [32m[INFO][0m Detected mixed precision quantization
+:32:49 [32m[INFO][0m Detected mixed precision quantization
 05:32:49 [32m[INFO][0m Using mixed precision operations
 05:32:49 [32m[INFO][0m Native ops: asym_w4a8_int8, int8_tensorwise, w3a8_int8, convrot_w4a4, w6a8_int8, w5a8_int8 , emulated ops: nvfp4, mxfp8, float8_e5m2, float8_e4m3fn
 05:32:50 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
@@ -79,6 +61,26 @@
 07:54:12 QEM simplify:   5%|▌         | 5/100 [00:23<07:34,  4.79s/it]
 07:55:28 QEM simplify:   5%|▌         | 5/100 [00:34<10:51,  6.86s/it]
 07:56:39 QEM simplify:  33%|███▎      | 33/100 [01:50<03:43,  3.34s/it]
+07:57:36 QEM simplify:  52%|█████▏    | 52/100 [03:01<02:47,  3.50s/it]
+07:58:15 QEM simplify:  66%|██████▌   | 66/100 [03:58<02:02,  3.62s/it]
+07:58:43 QEM simplify:  75%|███████▌  | 75/100 [04:37<01:32,  3.70s/it]
+07:59:00 QEM simplify:  81%|████████  | 81/100 [05:05<01:11,  3.77s/it]
+07:59:10 QEM simplify:  85%|████████▌ | 85/100 [05:22<00:56,  3.80s/it]
+07:59:15 QEM simplify:  88%|████████▊ | 88/100 [05:32<00:45,  3.78s/it]
+07:59:19 QEM simplify:  90%|█████████ | 90/100 [05:37<00:37,  3.75s/it]
+07:59:21 QEM simplify:  91%|█████████ | 91/100 [05:41<00:33,  3.75s/it]
+07:59:24 QEM simplify:  91%|█████████ | 91/100 [05:43<00:34,  3.78s/it]
+07:59:38 QEM simplify:  91%|█████████ | 91/100 [05:46<00:34,  3.81s/it]
+07:59:47 QEM simplify:  95%|█████████▌| 95/100 [06:00<00:18,  3.79s/it]
+07:59:54 QEM simplify:  97%|█████████▋| 97/100 [06:09<00:11,  3.81s/it]
+07:59:59 QEM simplify:  98%|█████████▊| 98/100 [06:16<00:07,  3.84s/it]
+08:00:03 QEM simplify:  99%|█████████▉| 99/100 [06:21<00:03,  3.85s/it]
+08:00:03 QEM simplify: 100%|██████████| 100/100 [06:25<00:00,  3.85s/it]
+08:00:03                                                                
+08:00:08 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_texture_vae_bf16.safetensors']
+08:00:11 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+08:00:11 [32m[INFO][0m Requested to load Trellis2
+08:00:11 
                total        used        free      shared  buff/cache   available
-Mem:           15983        8236        1883          51        6258        7746
+Mem:           15983        7783        1431          51        7163        8199
 Swap:          13311           0       13311
