@@ -1,4 +1,4 @@
-sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+ompose_backward', 'window_attention']}
 23:35:48 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 23:35:48 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 23:35:48 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
@@ -68,6 +68,8 @@ sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_pac
 23:54:03 
 23:56:17   0%|          | 0/12 [00:00<?, ?it/s]
 23:58:32   8%|▊         | 1/12 [02:14<24:35, 134.18s/it]
+00:00:48  17%|█▋        | 2/12 [04:29<22:25, 134.59s/it]
+00:03:03  25%|██▌       | 3/12 [06:44<20:14, 134.94s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5641        1596          49        9139       10341
+Mem:           15982        5500        1732          49        9144       10482
 Swap:          13311           0       13311
