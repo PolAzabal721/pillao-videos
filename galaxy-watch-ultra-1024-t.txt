@@ -79,5 +79,5 @@ etups add the --multi-user CLI argument to enable multiple user profiles. ******
 01:44:27 100%|██████████| 12/12 [3:37:21<00:00, 888.68s/it] 
 01:44:27 100%|██████████| 12/12 [3:37:21<00:00, 1086.79s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5801        3286          50        6998        9899
+Mem:           15700       11862         420          50        3839        3838
 Swap:          13311           0       13311
