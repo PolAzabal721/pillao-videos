@@ -1,4 +1,4 @@
-ual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+pose_backward', 'window_attention']}
 10:24:18 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 10:24:18 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 10:24:18 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
@@ -66,6 +66,12 @@ ual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half',
 10:47:28 [32m[INFO][0m Requested to load Trellis2
 10:47:28 
 10:48:08   0%|          | 0/12 [00:00<?, ?it/s]
+10:48:49   8%|▊         | 1/12 [00:40<07:23, 40.28s/it]
+10:49:30  17%|█▋        | 2/12 [01:21<06:46, 40.68s/it]
+10:50:11  25%|██▌       | 3/12 [02:01<06:05, 40.64s/it]
+10:50:51  33%|███▎      | 4/12 [02:42<05:25, 40.71s/it]
+10:51:32  42%|████▏     | 5/12 [03:23<04:44, 40.69s/it]
+10:52:13  50%|█████     | 6/12 [04:03<04:03, 40.62s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5315        1816          50        9246       10667
+Mem:           15983        5469        1661          51        9247       10513
 Swap:          13311           0       13311
