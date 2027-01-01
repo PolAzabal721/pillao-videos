@@ -1,6 +1,4 @@
-amed 'OpenGL_accelerate'
-12:54:09 [32m[INFO][0m Skipping loading of custom nodes
-12:54:09 [32m[INFO][0m Using RAM pressure cache.
+ Using RAM pressure cache.
 12:54:09 [32m[INFO][0m Starting server
 12:54:09 
 12:54:09 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
@@ -76,6 +74,8 @@ amed 'OpenGL_accelerate'
 13:52:48 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 13:52:48 [32m[INFO][0m Requested to load Trellis2
 13:52:48 
+13:54:48   0%|          | 0/12 [00:00<?, ?it/s]
+13:56:50   8%|▊         | 1/12 [02:00<22:00, 120.08s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        7378        1207          51        7793        8604
+Mem:           15982        7431        1505          51        7441        8550
 Swap:          13311           0       13311
