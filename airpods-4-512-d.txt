@@ -1,5 +1,4 @@
-nprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-12:54:12 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
+NING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
 12:54:12 [32m[INFO][0m got prompt
 12:54:12 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
 12:54:13 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
@@ -76,6 +75,8 @@ nprefixed API routes are deprecated and will be removed; use /api/system_stats i
 14:00:53  25%|██▌       | 3/12 [06:03<18:11, 121.33s/it]
 14:02:56  33%|███▎      | 4/12 [08:05<16:12, 121.55s/it]
 14:04:58  42%|████▏     | 5/12 [10:07<14:13, 121.86s/it]
+14:06:59  50%|█████     | 6/12 [12:10<12:12, 122.04s/it]
+14:09:01  58%|█████▊    | 7/12 [14:11<10:09, 121.80s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        7342        1594          51        7442        8639
+Mem:           15982        7688        1244          51        7445        8293
 Swap:          13311           0       13311
