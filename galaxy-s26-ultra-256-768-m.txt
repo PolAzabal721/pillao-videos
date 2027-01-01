@@ -1,8 +1,4 @@
-evice: cpu
-05:33:00 [32m[INFO][0m Using pytorch attention
-05:33:02 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-05:33:02 [32m[INFO][0m ComfyUI version: 0.50.0
-05:33:02 [32m[INFO][0m comfy-aimdo version: 0.6.2
+][0m comfy-aimdo version: 0.6.2
 05:33:02 [32m[INFO][0m comfy-kitchen version: 0.2.45
 05:33:02 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
 05:33:02 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
@@ -79,6 +75,9 @@ evice: cpu
 06:11:01  42%|████▏     | 5/12 [10:51<15:14, 130.62s/it]
 06:13:10  50%|█████     | 6/12 [13:02<13:03, 130.53s/it]
 06:15:19  58%|█████▊    | 7/12 [15:11<10:50, 130.01s/it]
+06:17:28  67%|██████▋   | 8/12 [17:19<08:38, 129.59s/it]
+06:19:38  75%|███████▌  | 9/12 [19:29<06:28, 129.46s/it]
+06:20:37  83%|████████▎ | 10/12 [21:38<04:18, 129.48s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5480        1941          49        8954       10502
+Mem:           15983        5526        1896          49        8954       10456
 Swap:          13311           0       13311
