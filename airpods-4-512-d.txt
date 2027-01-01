@@ -1,4 +1,4 @@
-'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+lf_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 12:54:04 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 12:54:04 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 12:54:04 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
@@ -69,6 +69,7 @@
 13:22:14  17%|█▋        | 2/12 [06:54<34:33, 207.30s/it]
 13:25:41  25%|██▌       | 3/12 [10:20<31:01, 206.82s/it]
 13:29:08  33%|███▎      | 4/12 [13:48<27:36, 207.11s/it]
+13:32:34  42%|████▏     | 5/12 [17:14<24:07, 206.73s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5463        1692          51        9221       10518
+Mem:           15982        5433        1722          51        9221       10548
 Swap:          13311           0       13311
