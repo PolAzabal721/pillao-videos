@@ -65,5 +65,5 @@ pply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_an
 03:37:04 
 03:45:06   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5578        1911          48        8886       10404
+Mem:           15983        5759        1730          49        8886       10223
 Swap:          13311           0       13311
