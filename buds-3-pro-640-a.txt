@@ -79,5 +79,5 @@ or multi-user setups add the --multi-user CLI argument to enable multiple user p
 14:31:03 100%|██████████| 12/12 [1:09:37<00:00, 288.90s/it]
 14:31:03 100%|██████████| 12/12 [1:09:37<00:00, 348.11s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5662        1826          51        8889       10319
+Mem:           15982        8573         759          51        7069        7408
 Swap:          13311           0       13311
