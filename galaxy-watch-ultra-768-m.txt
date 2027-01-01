@@ -1,10 +1,4 @@
-er setups add the --multi-user CLI argument to enable multiple user profiles. ******
-03:12:28 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-03:12:28 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-03:12:28 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
-03:12:28 [32m[INFO][0m comfy-aimdo version: 0.6.2
-03:12:28 [32m[INFO][0m comfy-kitchen version: 0.2.45
-03:12:28 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
+mfyui_frontend_package/static
 03:12:28 [32m[INFO][0m Asset seeder disabled
 03:12:29 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
 03:12:30 [32m[INFO][0m Skipping loading of custom nodes
@@ -78,6 +72,14 @@ er setups add the --multi-user CLI argument to enable multiple user profiles. **
 05:46:22  92%|█████████▏| 11/12 [1:45:20<08:31, 511.89s/it]
 05:46:22 100%|██████████| 12/12 [1:50:23<00:00, 448.32s/it]
 05:46:22 100%|██████████| 12/12 [1:50:23<00:00, 551.95s/it]
+05:51:49 
+05:51:49 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+05:52:01 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+05:52:12 QEM simplify:   8%|▊         | 8/100 [00:12<02:25,  1.58s/it]
+05:52:20 QEM simplify:  14%|█▍        | 14/100 [00:22<02:20,  1.63s/it]
+05:52:29 QEM simplify:  17%|█▋        | 17/100 [00:31<02:34,  1.87s/it]
+05:52:36 QEM simplify:  20%|██        | 20/100 [00:39<02:39,  2.00s/it]
+05:52:43 QEM simplify:  21%|██        | 21/100 [00:47<02:58,  2.26s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        6356        1637          51        8384        9625
+Mem:           15982        7972        1559          51        6845        8009
 Swap:          13311           0       13311
