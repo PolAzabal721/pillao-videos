@@ -1,6 +1,6 @@
 # Modelo de TRELLIS.2 -> cerrado, con la foto real pegada desde el punto en que se hizo -> vuelta
 # uso: python3 final.py <glb> <foto.png> <salida> <ángulos> [px=520] [ms=28] [ru=.42] [cub=520] [espejo=y|x|no] [luz=1] [atras=foto.png]
-import sys,math,struct,json;sys.path[:0]=['/home/claude/pv/m3','/home/claude/pv/m3g_sal']
+import os,sys,math,struct,json;PID=os.getpid();sys.path[:0]=['/home/claude/pv/m3','/home/claude/pv/m3g_sal']
 import numpy as np,bpy,estudio2 as E
 from PIL import Image
 from scipy import ndimage as nd
@@ -52,7 +52,7 @@ def pega(ruta,vv,NN,giros,nombre):
     vis=np.clip(1-(d-B[yi,xi]-.03)/.03,0,1)
     g,el=p[0],p[1];ny=NN[:,0]*np.sin(g)+NN[:,1]*np.cos(g);ny=ny*np.cos(el)-NN[:,2]*np.sin(el);cara=np.clip((-ny-.12)/.3,0,1)
     im=np.asarray(foto(ruta,S)).astype(float);m=nd.binary_erosion(im[...,3]>225,iterations=7);k=nd.distance_transform_edt(~m,return_distances=False,return_indices=True);fi=im[k[0],k[1]][...,:3];dentro=np.clip(1-nd.distance_transform_edt(~m)/14,0,1)
-    Image.fromarray(fi.astype('uint8')).save(f'/tmp/{nombre}.png');Xi,Yi=np.clip(X.astype(int),0,S-1),np.clip(Y.astype(int),0,S-1)
+    Image.fromarray(fi.astype('uint8')).save(f'/tmp/{nombre}_{PID}.png');Xi,Yi=np.clip(X.astype(int),0,S-1),np.clip(Y.astype(int),0,S-1)
     return np.stack([X/S,1-Y/S],1),vis*cara*cara*(3-2*cara)*dentro[Yi,Xi],lin(fi[Yi,Xi]/255)
 K=[pega(ft,v,N,(-75,76,7.5),'frente')]
 if O['espejo'] in 'xy':
@@ -60,6 +60,8 @@ if O['espejo'] in 'xy':
 if O['atras']:
     s=np.array([-1,-1,1]);K.insert(1,pega(O['atras'],v*s,N*s,(-75,76,7.5),'atras'))
 if O.get('tinte'):col=col*np.array([float(t) for t in O['tinte'].split(',')])
+if O.get('sinrayas'):  # plástico blanco: fuera el tono azulado y las rayas negras finas que se inventa el programa
+    lu=col.mean(1);rs=np.random.default_rng(0);mu=rs.choice(len(v),min(60000,len(v)),False);q=cKDTree(np.c_[v[mu],N[mu]*.25]).query(np.c_[v,N*.25],k=81,workers=-1)[1];me9=np.median(lu[mu][q],1);fx=(me9>.3)&(lu<me9*.75);lu=np.where(fx,me9,lu);cl9=np.clip((lu-.15)/.1,0,1)[:,None];col=np.where(fx[:,None],me9[:,None],col);col=col*(1-cl9)+lu[:,None]*np.array([1,1,1.02])*cl9
 # el color inventado se iguala al de la foto donde coinciden
 w=K[0][1]>.9;a,c2=col[w],K[0][2][w]
 cl=np.median(a,0).mean()>.12;t=a.mean(1)>(np.median(a.mean(1))*.6 if cl else -1);g=np.clip(np.median(c2[t],0)/np.maximum(np.median(a[t],0),.02),.55,1.7) if cl else np.ones(3)
@@ -86,7 +88,7 @@ def punto(nom,datos):
 act=punto('base',ig)
 for i,(uv,pe,_) in reversed(list(enumerate(K))):
     l=me.uv_layers.new(name=f'u{i}');l.data.foreach_set('uv',uv[L].ravel().astype('f'));nom=['frente']+(['atras'] if O['atras'] else [])+(['espejo'] if O['espejo'] in 'xy' else [])
-    t=NN.new('ShaderNodeTexImage');t.image=bpy.data.images.load(f'/tmp/{nom[i]}.png');t.extension='EXTEND';t.interpolation='Cubic';u=NN.new('ShaderNodeUVMap');u.uv_map=f'u{i}';ln(u.outputs[0],t.inputs[0])
+    t=NN.new('ShaderNodeTexImage');t.image=bpy.data.images.load(f'/tmp/{nom[i]}_{PID}.png');t.extension='EXTEND';t.interpolation='Cubic';u=NN.new('ShaderNodeUVMap');u.uv_map=f'u{i}';ln(u.outputs[0],t.inputs[0])
     m=NN.new('ShaderNodeMix');m.data_type='RGBA';ln(punto(f'p{i}',np.repeat(pe[:,None],3,1)),m.inputs[0]);ln(act,m.inputs[6]);ln(t.outputs[0],m.inputs[7]);act=m.outputs[2]
 ln(act,bs.inputs['Base Color']);me.materials.append(mt)
 if PAN is not None:
