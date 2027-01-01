@@ -82,5 +82,5 @@ m[INFO][0m Native ops: int8_tensorwise, w5a8_int8, convrot_w4a4, w3a8_int8, asy
 00:58:48 [32m[INFO][0m Requested to load Trellis2
 00:58:48 
                total        used        free      shared  buff/cache   available
-Mem:           15700        8588        1546          50        5951        7112
-Swap:          13311           0       13311
+Mem:           15700        7560        2350          24        6147        8139
+Swap:          13311         221       13090
