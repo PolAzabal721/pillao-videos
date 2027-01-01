@@ -78,5 +78,5 @@ se_backward', 'window_attention']}
 03:53:35 100%|██████████| 12/12 [21:23<00:00, 106.96s/it]
 03:55:59 
                total        used        free      shared  buff/cache   available
-Mem:           15982        5927        2086          50        8363       10054
+Mem:           15982        6353        1660          50        8363        9628
 Swap:          13311           0       13311
