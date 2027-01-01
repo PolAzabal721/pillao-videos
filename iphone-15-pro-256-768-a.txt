@@ -1,6 +1,4 @@
-t_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-09:31:31 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-09:31:31 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
+e paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
 09:31:32 [32m[INFO][0m Requested to load DINOv3ViTModel
 09:31:32 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
 09:31:45 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
@@ -81,6 +79,10 @@ t_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae
 10:33:44  17%|█▋        | 2/12 [01:52<09:19, 55.99s/it]
 10:34:39  25%|██▌       | 3/12 [02:47<08:20, 55.65s/it]
 10:35:34  33%|███▎      | 4/12 [03:42<07:23, 55.42s/it]
+10:36:30  42%|████▏     | 5/12 [04:37<06:27, 55.40s/it]
+10:37:25  50%|█████     | 6/12 [05:33<05:32, 55.36s/it]
+10:38:20  58%|█████▊    | 7/12 [06:27<04:35, 55.19s/it]
+10:39:15  67%|██████▋   | 8/12 [07:23<03:40, 55.20s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7389         618          50        8369        8593
+Mem:           15983        7160         843          50        8373        8822
 Swap:          13311           0       13311
