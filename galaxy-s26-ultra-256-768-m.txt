@@ -1,7 +1,4 @@
-prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
-05:33:49 [32m[INFO][0m Found quantization metadata version 1
-05:33:49 [32m[INFO][0m Detected mixed precision quantization
-05:33:49 [32m[INFO][0m Using mixed precision operations
+NFO][0m Using mixed precision operations
 05:33:49 [32m[INFO][0m Native ops: w6a8_int8, asym_w4a8_int8, w3a8_int8, w5a8_int8, int8_tensorwise, convrot_w4a4 , emulated ops: float8_e4m3fn, float8_e5m2, nvfp4, mxfp8
 05:33:49 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
 05:33:49 [32m[INFO][0m model_type FLOW
@@ -83,6 +80,10 @@ prompt_id} was called without the /api prefix. Unprefixed API routes are depreca
 06:31:09  33%|███▎      | 4/12 [03:55<07:51, 58.91s/it]
 06:32:09  42%|████▏     | 5/12 [04:55<06:55, 59.34s/it]
 06:33:09  50%|█████     | 6/12 [05:56<05:58, 59.77s/it]
+06:34:09  58%|█████▊    | 7/12 [06:56<04:59, 59.84s/it]
+06:35:11  67%|██████▋   | 8/12 [07:56<03:59, 59.92s/it]
+06:36:11  75%|███████▌  | 9/12 [08:57<03:01, 60.37s/it]
+06:37:12  83%|████████▎ | 10/12 [09:58<02:00, 60.38s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7377         992          49        8007        8605
+Mem:           15983        7656         818          49        7901        8326
 Swap:          13311           0       13311
