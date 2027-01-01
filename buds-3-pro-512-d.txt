@@ -1,5 +1,4 @@
-e GUI go to: http://127.0.0.1:8188
-15:06:13 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
+nprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
 15:06:13 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
 15:06:13 [32m[INFO][0m got prompt
 15:06:13 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
@@ -76,6 +75,8 @@ e GUI go to: http://127.0.0.1:8188
 16:30:42  42%|████▏     | 5/12 [12:54<18:16, 156.71s/it]
 16:33:22  50%|█████     | 6/12 [15:35<15:48, 158.08s/it]
 16:36:01  58%|█████▊    | 7/12 [18:15<13:13, 158.71s/it]
+16:38:40  67%|██████▋   | 8/12 [20:54<10:35, 158.84s/it]
+16:41:17  75%|███████▌  | 9/12 [23:33<07:56, 158.94s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7835        1334          51        7217        8147
+Mem:           15983        7441        1724          51        7220        8541
 Swap:          13311           0       13311
