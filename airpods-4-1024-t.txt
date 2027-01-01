@@ -79,5 +79,5 @@ abled': False, 'unavailable_reason': "torch-npu is not installed: No module name
 23:31:01   0%|          | 0/12 [00:00<?, ?it/s]
 00:20:52   8%|▊         | 1/12 [49:42<9:06:46, 2982.45s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6814        4124          50        5150        8886
+Mem:           15700        6838        4099          50        5150        8861
 Swap:          13311           0       13311
