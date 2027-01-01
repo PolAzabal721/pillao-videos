@@ -1,6 +1,4 @@
-, 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-05:33:00 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
-05:33:00 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+5:33:00 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 05:33:00 [32m[INFO][0m Checkpoint files will always be loaded safely.
 05:33:00 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 05:33:00 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -74,6 +72,11 @@
 05:56:27  67%|██████▋   | 8/12 [04:17<02:08, 32.18s/it]
 05:56:42  75%|███████▌  | 9/12 [04:49<01:36, 32.13s/it]
 05:56:57  83%|████████▎ | 10/12 [05:04<00:53, 26.94s/it]
+05:57:13  92%|█████████▏| 11/12 [05:20<00:23, 23.38s/it]
+05:57:13 100%|██████████| 12/12 [05:35<00:00, 20.93s/it]
+05:57:13 100%|██████████| 12/12 [05:35<00:00, 27.95s/it]
+05:57:59 
+06:00:10   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5114        2310          48        8951       10868
+Mem:           15983        6093        1329          48        8953        9889
 Swap:          13311           0       13311
