@@ -1,4 +1,4 @@
-ROCm/HIP runtime not available', 'capabilities': []}
+untime not available', 'capabilities': []}
 03:12:10 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 03:12:10 [32m[INFO][0m Checkpoint files will always be loaded safely.
 03:12:10 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
@@ -76,6 +76,7 @@ ROCm/HIP runtime not available', 'capabilities': []}
 04:00:15  92%|█████████▏| 11/12 [32:28<02:25, 145.50s/it]
 04:00:15 100%|██████████| 12/12 [34:08<00:00, 131.63s/it]
 04:00:15 100%|██████████| 12/12 [34:08<00:00, 170.74s/it]
+04:02:55 
                total        used        free      shared  buff/cache   available
-Mem:           15700        5502        1548          49        9035       10198
+Mem:           15700        6113        1967          49        8008        9587
 Swap:          13311           0       13311
