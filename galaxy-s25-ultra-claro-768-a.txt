@@ -1,5 +1,4 @@
-f', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-10:07:10 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+ities': []}
 10:07:10 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 10:07:10 [32m[INFO][0m Checkpoint files will always be loaded safely.
 10:07:10 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -71,6 +70,14 @@ f', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'ro
 10:26:27  42%|████▏     | 5/12 [01:20<01:52, 16.09s/it]
 10:26:43  50%|█████     | 6/12 [01:36<01:36, 16.14s/it]
 10:26:59  58%|█████▊    | 7/12 [01:52<01:20, 16.08s/it]
+10:27:15  67%|██████▋   | 8/12 [02:08<01:04, 16.08s/it]
+10:27:23  75%|███████▌  | 9/12 [02:24<00:48, 16.10s/it]
+10:27:31  83%|████████▎ | 10/12 [02:32<00:27, 13.63s/it]
+10:27:39  92%|█████████▏| 11/12 [02:40<00:11, 11.90s/it]
+10:27:39 100%|██████████| 12/12 [02:49<00:00, 10.76s/it]
+10:27:39 100%|██████████| 12/12 [02:49<00:00, 14.09s/it]
+10:28:10 
+10:29:52   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        4951        2221          49        9204       11031
+Mem:           15983        5605        1565          49        9206       10377
 Swap:          13311           0       13311
