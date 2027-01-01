@@ -1,5 +1,4 @@
-32m[INFO][0m Set vram state to: DISABLED
-01:29:43 [32m[INFO][0m Device: cpu
+vice: cpu
 01:29:43 [32m[INFO][0m Using pytorch attention
 01:29:45 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
 01:29:45 [32m[INFO][0m ComfyUI version: 0.50.0
@@ -79,6 +78,7 @@
 02:34:47  33%|███▎      | 4/12 [32:10<1:04:32, 484.08s/it]
 02:42:55  42%|████▏     | 5/12 [40:14<56:30, 484.29s/it]  
 02:50:58  50%|█████     | 6/12 [48:22<48:32, 485.48s/it]
+02:58:58  58%|█████▊    | 7/12 [56:25<40:23, 484.65s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5890        1758          50        8438        9810
+Mem:           15700        5735        1912          51        8439        9965
 Swap:          13311           0       13311
