@@ -1,12 +1,4 @@
-3:12:33 [32m[INFO][0m Checkpoint files will always be loaded safely.
-03:12:33 [32m[INFO][0m Total VRAM 15982 MB, total RAM 15982 MB
-03:12:33 [32m[INFO][0m pytorch version: 2.16.0+cpu
-03:12:33 [32m[INFO][0m Set vram state to: DISABLED
-03:12:33 [32m[INFO][0m Device: cpu
-03:12:33 [32m[INFO][0m Using pytorch attention
-03:12:36 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-03:12:36 [32m[INFO][0m ComfyUI version: 0.50.0
-03:12:36 [32m[INFO][0m comfy-aimdo version: 0.6.2
+][0m comfy-aimdo version: 0.6.2
 03:12:36 [32m[INFO][0m comfy-kitchen version: 0.2.45
 03:12:36 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
 03:12:36 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
@@ -79,6 +71,13 @@
 03:42:22   8%|▊         | 1/12 [02:05<23:05, 125.96s/it]
 03:44:28  17%|█▋        | 2/12 [04:12<21:05, 126.57s/it]
 03:46:35  25%|██▌       | 3/12 [06:19<18:58, 126.47s/it]
+03:48:41  33%|███▎      | 4/12 [08:25<16:51, 126.46s/it]
+03:50:47  42%|████▏     | 5/12 [10:32<14:44, 126.42s/it]
+03:52:54  50%|█████     | 6/12 [12:38<12:38, 126.34s/it]
+03:55:01  58%|█████▊    | 7/12 [14:45<10:32, 126.50s/it]
+03:57:07  67%|██████▋   | 8/12 [16:52<08:26, 126.64s/it]
+03:59:13  75%|███████▌  | 9/12 [18:58<06:19, 126.54s/it]
+04:00:11  83%|████████▎ | 10/12 [21:04<04:12, 126.45s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5630        1457          50        9289       10351
+Mem:           15982        5463        1624          50        9289       10518
 Swap:          13311           0       13311
