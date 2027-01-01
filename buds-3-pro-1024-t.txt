@@ -78,5 +78,5 @@ ntime not available', 'capabilities': []}
 00:17:45 100%|██████████| 12/12 [23:42<00:00, 118.51s/it]
 00:20:29 
                total        used        free      shared  buff/cache   available
-Mem:           15982        7459        1740          50        7178        8523
+Mem:           15982        7418        1781          50        7178        8564
 Swap:          13311           0       13311
