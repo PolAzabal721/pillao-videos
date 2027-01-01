@@ -1,5 +1,4 @@
- 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
-12:48:40 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+d: No module named 'torch_npu'", 'capabilities': []}
 12:48:40 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 12:48:40 [32m[INFO][0m Checkpoint files will always be loaded safely.
 12:48:40 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -74,6 +73,9 @@
 13:48:27  67%|██████▋   | 8/12 [35:29<17:33, 263.46s/it]
 13:50:38  75%|███████▌  | 9/12 [39:52<13:09, 263.03s/it]
 13:52:49  83%|████████▎ | 10/12 [42:03<07:24, 222.29s/it]
+13:55:00  92%|█████████▏| 11/12 [44:14<03:14, 194.42s/it]
+13:55:00 100%|██████████| 12/12 [46:25<00:00, 175.09s/it]
+13:55:00 100%|██████████| 12/12 [46:25<00:00, 232.10s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5442        1709          50        9226       10540
+Mem:           15983        6046        1105          50        9226        9936
 Swap:          13311           0       13311
