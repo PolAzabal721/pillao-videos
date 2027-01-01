@@ -12,7 +12,10 @@ b=open(glb,'rb').read();n=struct.unpack('<I',b[12:16])[0];j=json.loads(b[20:20+n
 def acc(i,t,k):V=j['bufferViews'][A[i]['bufferView']];return np.frombuffer(b,t,A[i]['count']*k,28+n+V.get('byteOffset',0)+A[i].get('byteOffset',0))
 at=j['meshes'][0]['primitives'][0];V=acc(at['attributes']['POSITION'],np.float32,3).reshape(-1,3).astype(float);V=np.stack([V[:,0],-V[:,2],V[:,1]],1);C=acc(at['attributes']['COLOR_0'],np.float32,3).reshape(-1,3);F=acc(at['indices'],np.uint32,1).reshape(-1,3)
 lo,hi=V.min(0),V.max(0);z=2/(hi-lo).max();V=(V-[(lo[0]+hi[0])/2,(lo[1]+hi[1])/2,lo[2]])*z;H=(hi-lo)[2]*z
-v,f=cierra(V,F,int(O['cub']),float(O['g']))
+if O.get('lamina'):  # fuera la plancha que el programa se inventa cruzando el modelo
+    n9=np.cross(V[F[:,1]]-V[F[:,0]],V[F[:,2]]-V[F[:,0]]);a9=np.linalg.norm(n9,axis=1)+1e-15;pl=np.abs(n9[:,1])/a9>.97;c9=V[F].mean(1)[:,1];hh,bb=np.histogram(c9[pl],bins=400,weights=a9[pl]);y9=bb[hh.argmax()]+(bb[1]-bb[0])/2;q=pl&(np.abs(c9-y9)<.02);print('lamina',y9.round(3),q.sum(),len(F));F=F[~q];us=np.unique(F);m9=-np.ones(len(V),int);m9[us]=np.arange(len(us));V,C=V[us],C[us];F=m9[F]
+    lo,hi=V.min(0),V.max(0);z=2/(hi-lo).max();V=(V-[(lo[0]+hi[0])/2,(lo[1]+hi[1])/2,lo[2]])*z;H=(hi-lo)[2]*z
+v,f=cierra(V,F,int(O['cub']),float(O['g']),float(O.get('hincha','0')))
 if O.get('disco'):  # quita la sombra del suelo que el programa convirtió en un disco claro
     lc=C[cKDTree(V).query(v,workers=-1)[1]].mean(1);ma=(v[:,2]<float(O['disco']))&((lc>float(O.get('claridad','.12')))|(np.abs(v[:,0]-v[:,0].mean())>float(O.get('ancho','9')))|(v[:,2]<float(O.get('suelo','-1'))));fv=ma[f].any(1);f=f[~fv];us=np.unique(f);mp9=-np.ones(len(v),int);mp9[us]=np.arange(len(us));v=v[us];f=mp9[f];v[:,2]-=v[:,2].min()
 # color del modelo sin motas: mediana de los puntos cercanos
@@ -22,6 +25,16 @@ fn=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]);N=np.zeros_like(v)
 for i in range(3):np.add.at(N,f[:,i],fn)
 N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-12
 if (N*(v-v.mean(0))).sum()<0:N=-N;f=f[:,::-1]
+if O.get('pulir'):  # pulir=veces,y: alisa a fondo lo que mira hacia atrás (surcos inventados) por detrás de ese punto
+    from scipy import sparse as sp
+    q7,y7=[float(t) for t in O['pulir'].split(',')];e7=np.concatenate([f[:,[0,1]],f[:,[1,2]],f[:,[2,0]]]);W7=sp.coo_matrix((np.ones(len(e7)),(e7[:,0],e7[:,1])),(len(v),)*2).tocsr();W7=((W7+W7.T)>0).astype(float);W7=sp.diags(1/np.maximum(np.asarray(W7.sum(1)).ravel(),1))@W7
+    m7=np.clip((v[:,1]-y7)/.03,0,1)*(N[:,1]>-.35)
+    for _ in range(25):m7=W7@m7
+    m7=m7[:,None]
+    for _ in range(int(q7)):v+=m7*(W7@v-v)*.9
+    fn=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]);N=np.zeros_like(v)
+    for i in range(3):np.add.at(N,f[:,i],fn)
+    N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-12;print('pulido',(m7>.5).sum())
 # plano=x0,x1,z0,z1 (en partes de 0 a 1): alisa el relieve de un logotipo de la cara de delante; el dibujo ya lo pone la foto
 if O.get('plano'):
     q0,q1,q2,q3=[float(t) for t in O['plano'].split(',')];e0=(v[:,0]-v[:,0].min())/np.ptp(v[:,0]);e2=(v[:,2]-v[:,2].min())/np.ptp(v[:,2]);h9=.006
