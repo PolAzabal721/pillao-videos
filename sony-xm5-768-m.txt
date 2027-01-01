@@ -1,4 +1,4 @@
-nd_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
 06:14:07 [32m[INFO][0m Checkpoint files will always be loaded safely.
 06:14:07 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
 06:14:07 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -69,6 +69,13 @@ nd_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weigh
 06:34:39  42%|████▏     | 5/12 [05:48<08:08, 69.74s/it]
 06:35:49  50%|█████     | 6/12 [06:58<07:00, 70.09s/it]
 06:36:59  58%|█████▊    | 7/12 [08:09<05:50, 70.13s/it]
+06:38:21  67%|██████▋   | 8/12 [09:19<04:40, 70.11s/it]
+06:38:56  75%|███████▌  | 9/12 [10:41<03:41, 73.76s/it]
+06:39:31  83%|████████▎ | 10/12 [11:15<02:03, 61.73s/it]
+06:40:06  92%|█████████▏| 11/12 [11:50<00:53, 53.49s/it]
+06:40:06 100%|██████████| 12/12 [12:25<00:00, 47.92s/it]
+06:40:06 100%|██████████| 12/12 [12:25<00:00, 62.15s/it]
+06:41:30 
                total        used        free      shared  buff/cache   available
-Mem:           15700        5671        1658          48        8755       10029
+Mem:           15700        5420        1895          49        8769       10280
 Swap:          13311           0       13311
