@@ -1,8 +1,4 @@
-ected mixed precision quantization
-12:25:09 [32m[INFO][0m Using mixed precision operations
-12:25:09 [32m[INFO][0m Native ops: w6a8_int8, int8_tensorwise, convrot_w4a4, w3a8_int8, asym_w4a8_int8, w5a8_int8 , emulated ops: mxfp8, float8_e4m3fn, float8_e5m2, nvfp4
-12:25:10 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
-12:25:10 [32m[INFO][0m model_type FLOW
+NFO][0m model_type FLOW
 12:25:10 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
 12:25:10 [32m[INFO][0m Requested to load Trellis2
 12:25:10 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
@@ -84,6 +80,11 @@ ected mixed precision quantization
 15:10:17  67%|██████▋   | 8/12 [30:21<15:10, 227.55s/it]
 15:14:04  75%|███████▌  | 9/12 [34:11<11:24, 228.21s/it]
 15:17:51  83%|████████▎ | 10/12 [37:58<07:36, 228.01s/it]
+15:21:38  92%|█████████▏| 11/12 [41:45<03:47, 227.55s/it]
+15:21:38 100%|██████████| 12/12 [45:32<00:00, 227.50s/it]
+15:21:38 100%|██████████| 12/12 [45:32<00:00, 227.74s/it]
+15:21:38 [32m[INFO][0m Requested to load TextureVae
+15:21:38 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15983        7184        1805          51        7406        8798
+Mem:           15983        8356         949          51        7074        7626
 Swap:          13311           0       13311
