@@ -1,7 +1,4 @@
-nprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-15:06:13 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
-15:06:13 [32m[INFO][0m got prompt
-15:06:13 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
+llis_2_shape_vae_bf16.safetensors']
 15:06:14 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 15:06:14 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
 15:06:14 [32m[INFO][0m Requested to load DINOv3ViTModel
@@ -77,6 +74,12 @@ nprefixed API routes are deprecated and will be removed; use /api/system_stats i
 16:36:01  58%|█████▊    | 7/12 [18:15<13:13, 158.71s/it]
 16:38:40  67%|██████▋   | 8/12 [20:54<10:35, 158.84s/it]
 16:41:17  75%|███████▌  | 9/12 [23:33<07:56, 158.94s/it]
+16:43:52  83%|████████▎ | 10/12 [26:11<05:16, 158.46s/it]
+16:46:22  92%|█████████▏| 11/12 [28:45<02:37, 157.19s/it]
+16:46:22 100%|██████████| 12/12 [31:15<00:00, 155.04s/it]
+16:46:22 100%|██████████| 12/12 [31:15<00:00, 156.29s/it]
+16:46:22 [32m[INFO][0m Requested to load TextureVae
+16:46:22 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
                total        used        free      shared  buff/cache   available
-Mem:           15983        7441        1724          51        7220        8541
+Mem:           15983        7775        1391          51        7220        8207
 Swap:          13311           0       13311
