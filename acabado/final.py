@@ -20,6 +20,20 @@ fn=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]);N=np.zeros_like(v)
 for i in range(3):np.add.at(N,f[:,i],fn)
 N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-12
 if (N*(v-v.mean(0))).sum()<0:N=-N;f=f[:,::-1]
+# móviles: la cara de la pantalla se hace plana (el programa se inventa piezas) y se le pone la pantalla real; la trasera, lisa
+PAN=None
+if O.get('pantalla'):
+    h9=.004;nx,nz=int((v[:,0].max()-v[:,0].min())/h9)+9,int((v[:,2].max()-v[:,2].min())/h9)+9;ax,az=((v[:,0]-v[:,0].min())/h9).astype(int)+4,((v[:,2]-v[:,2].min())/h9).astype(int)+4
+    M=np.zeros((nx,nz),bool);M[ax,az]=True;M=nd.binary_fill_holes(nd.binary_closing(M,iterations=2));d=nd.distance_transform_edt(M)*h9
+    d=nd.map_coordinates(d,[(v[:,0]-v[:,0].min())/h9+4,(v[:,2]-v[:,2].min())/h9+4],order=1)
+    yt=np.percentile(v[(N[:,1]>.8)&(d>.03),1],98.5);YM=np.full((nx,nz),9.);np.minimum.at(YM,(ax,az),v[:,1]);dz=(d>.08)&(v[:,2]<.5*v[:,2].max());yd=np.median(YM[ax[dz],az[dz]]);print('grosor',round(yt-yd,3))
+    # trasera lisa: fuera el relieve del texto; las lentes sobresalen más y no se tocan
+    del_=(v[:,1]<(yt+yd)/2)&(d>.04);cerca=del_&(v[:,1]<yd+.014)&(v[:,1]<nd.minimum_filter(YM,3)[ax,az]+.0045)&(N[:,1]<.1)&((v[:,1]>yd-.009)|(v[:,2]<.6*v[:,2].max()));print('relieve',np.percentile(v[cerca,1]-yd,[1,50,99]).round(4));v[cerca,1]=yd;v[:,1]=np.minimum(v[:,1],yt)
+    fx=np.where(M[:,int(nz*.12)])[0];fz=np.where(M[nx//2])[0];x0,x1=[v[:,0].min()+(q-4)*h9 for q in(fx[0],fx[-1]+1)];z0,z1=[v[:,2].min()+(q-4)*h9 for q in(fz[0],fz[-1]+1)]
+    G9=nd.distance_transform_edt(M)>0;ar9=G9[fx[0]:fx[-1]+1,fz[0]:fz[-1]+1];ra=float(O.get('radio',np.sqrt(max((~ar9).sum()*h9*h9,1e-6)/(4-np.pi))));print('radio',round(ra,3),'cara',round((x1-x0)/(z1-z0),3));PAN=(x0,x1,z0,z1,ra,yt)
+    fn=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]);N=np.zeros_like(v)
+    for i in range(3):np.add.at(N,f[:,i],fn)
+    N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-12
 lin=lambda x:np.where(x<=.04045,x/12.92,((x+.055)/1.055)**2.4)
 def pega(ruta,vv,NN,giros,nombre):
     c=(vv.max(0)+vv.min(0))/2;s=(vv.max(0)-vv.min(0)).max()/2;P=(vv-c)/s;R=ajusta(P,ruta,giros=(-4,5,4),alt=(-4,5,4),pen=.02) if O.get('frontal') else ajusta(P,ruta,giros=giros);e,p=R[0];S=1400;u,w,d=proy(P,p);zz,ox,oy=caja(u,w,S);X=u*zz+ox;Y=w*zz+oy
@@ -40,7 +54,15 @@ w=K[0][1]>.9;a,c2=col[w],K[0][2][w]
 cl=np.median(a,0).mean()>.12;t=a.mean(1)>(np.median(a.mean(1))*.6 if cl else -1);g=np.clip(np.median(c2[t],0)/np.maximum(np.median(a[t],0),.02),.55,1.7) if cl else np.ones(3)
 ig=np.clip(col*g+(0 if cl else np.clip(np.median(c2,0)-np.median(a,0),0,.12)),.004,.9)
 print('igualado',g.round(2).tolist())
-bpy.ops.wm.read_factory_settings(use_empty=True);me=bpy.data.meshes.new('m');me.vertices.add(len(v));me.vertices.foreach_set('co',v.ravel());me.loops.add(f.size);me.loops.foreach_set('vertex_index',f.ravel().astype('i'));me.polygons.add(len(f));me.polygons.foreach_set('loop_start',np.arange(0,f.size,3,dtype='i'));me.update(calc_edges=True);me.validate()
+# retoques del lado que no sale en la foto: dorso=r,g,b pinta lo que mira hacia atrás y sale de color raro; negro=1 pasa a negro lo morado o azul; limpio=1 quita manchas del dorso plano
+sin=1-np.max([k[1] for k in K],axis=0)
+if O.get('negro'):
+    w2=(ig.max(1)-ig.min(1)>.25*ig.max(1)+.004)&(sin>.5)&(ig.mean(1)<.35);ig[w2]=np.clip(ig[w2].mean(1,keepdims=True)*.35,.006,.03)
+if O.get('limpio'):
+    w2=(N[:,1]>float(O['limpio']))&(sin>.5);ig[w2]=np.median(ig[w2],0) if O.get('claro') is None else np.percentile(ig[w2],float(O['claro']),axis=0)
+if O.get('dorso'):
+    w2=(N[:,1]>float(O.get('corte','.3')))&(sin>.5);ig[w2]=[float(t) for t in O['dorso'].split(',')]
+bpy.ops.wm.read_factory_settings(use_empty=True);me=bpy.data.meshes.new('m');me.vertices.add(len(v));me.vertices.foreach_set('co',v.ravel());me.loops.add(f.size);me.loops.foreach_set('vertex_index',f.ravel().astype('i'));me.polygons.add(len(f));me.polygons.foreach_set('loop_start',np.arange(0,f.size,3,dtype='i'));me.update(calc_edges=True);me.validate();
 o=bpy.data.objects.new('m',me);bpy.context.collection.objects.link(o);me.shade_smooth();sm=o.modifiers.new('s','SMOOTH');sm.factor=.5;sm.iterations=int(O.get('sua','3'))
 L=np.empty(len(me.loops),'i');me.loops.foreach_get('vertex_index',L)
 mt=bpy.data.materials.new('c');mt.use_nodes=True;NN=mt.node_tree.nodes;ln=mt.node_tree.links.new;bs=NN['Principled BSDF'];bs.inputs['Roughness'].default_value=float(O['ru'])
@@ -52,6 +74,27 @@ for i,(uv,pe,_) in reversed(list(enumerate(K))):
     t=NN.new('ShaderNodeTexImage');t.image=bpy.data.images.load(f'/tmp/{nom[i]}.png');t.extension='EXTEND';t.interpolation='Cubic';u=NN.new('ShaderNodeUVMap');u.uv_map=f'u{i}';ln(u.outputs[0],t.inputs[0])
     m=NN.new('ShaderNodeMix');m.data_type='RGBA';ln(punto(f'p{i}',np.repeat(pe[:,None],3,1)),m.inputs[0]);ln(act,m.inputs[6]);ln(t.outputs[0],m.inputs[7]);act=m.outputs[2]
 ln(act,bs.inputs['Base Color']);me.materials.append(mt)
+if PAN is not None:
+    x0,x1,z0,z1,ra,yt=PAN
+    def aro(i,y):
+        r=max(ra-i,.004);P=[]
+        for cx,cz,a0 in((x1-i-r,z1-i-r,0),(x0+i+r,z1-i-r,90),(x0+i+r,z0+i+r,180),(x1-i-r,z0+i+r,270)):
+            for k in range(25):t=math.radians(a0+k*3.75);P.append((cx+r*math.cos(t),y,cz+r*math.sin(t)))
+        return P
+    A9=[aro(.0005,yt-.02)]+[aro(.0005+.009*(1-math.cos(math.radians(q))),yt+.0035-.009*(1-math.sin(math.radians(q)))) for q in(0,22,45,67,90)];n9=100;V9=[p for r in A9 for p in r];F9=[]
+    for j in range(len(A9)-1):
+        for k in range(n9):F9.append((j*n9+k,j*n9+(k+1)%n9,(j+1)*n9+(k+1)%n9,(j+1)*n9+k))
+    F9.append(tuple((len(A9)-1)*n9+k for k in range(n9)));mp=bpy.data.meshes.new('pan');mp.from_pydata(V9,[],F9);mp.update();l=mp.uv_layers.new(name='u')
+    for lo9 in mp.loops:
+        c9=mp.vertices[lo9.vertex_index].co;l.data[lo9.index].uv=(1-(c9.x-x0)/(x1-x0),(c9.z-z0)/(z1-z0))
+    op=bpy.data.objects.new('pan',mp);bpy.context.collection.objects.link(op);op.parent=o
+    for p in mp.polygons[:-1]:p.use_smooth=True
+    m9=bpy.data.materials.new('pan');m9.use_nodes=True;n8=m9.node_tree.nodes;b9=n8['Principled BSDF'];b9.inputs['Roughness'].default_value=.18;b9.inputs['Base Color'].default_value=(.006,.006,.007,1)
+    if O['pantalla']!='negra':
+        t=n8.new('ShaderNodeTexImage');t.image=bpy.data.images.load('/home/claude/pv/m3g_sal/'+O['pantalla']);t.extension='EXTEND';t.interpolation='Cubic';m9.node_tree.links.new(t.outputs[0],b9.inputs['Base Color']);m9.node_tree.links.new(t.outputs[0],b9.inputs['Emission Color']);b9.inputs['Emission Strength'].default_value=.3
+    mp.materials.append(m9);m10=bpy.data.materials.new('aro');m10.use_nodes=True;q9=m10.node_tree.nodes['Principled BSDF'];q9.inputs['Base Color'].default_value=(.01,.01,.012,1);q9.inputs['Roughness'].default_value=.3;mp.materials.append(m10)
+    for p in mp.polygons[:-1]:p.material_index=1
+    bm=__import__('bmesh').new();bm.from_mesh(mp);__import__('bmesh').ops.recalc_face_normals(bm,faces=bm.faces);bm.to_mesh(mp);bm.free()
 an=2*np.hypot(v[:,0],v[:,1]).max();E.luces(H);s=E.camara(H,an,int(O['px']),int(O['ms']));osc=1.8 if K[0][2][w].mean()<.08 else 1;osc*=float(O['luz'])
 for l in bpy.data.lights:l.energy*=osc
 bpy.context.scene.world.node_tree.nodes['Background'].inputs[1].default_value*=osc**.8;o.rotation_mode='XYZ'
