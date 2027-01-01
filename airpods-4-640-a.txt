@@ -69,5 +69,5 @@ nt4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4
 11:23:25  42%|████▏     | 5/12 [37:42<52:52, 453.17s/it]  
 11:30:57  50%|█████     | 6/12 [45:14<45:16, 452.78s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5646        1401          51        9331       10336
+Mem:           15983        5780        1266          51        9331       10202
 Swap:          13311           0       13311
