@@ -79,5 +79,5 @@ nt8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backwar
 13:20:12   0%|          | 0/12 [00:00<?, ?it/s]
 13:30:16   8%|▊         | 1/12 [10:01<1:50:16, 601.50s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5850        1657          50        8870       10132
+Mem:           15983        5839        1667          50        8871       10143
 Swap:          13311           0       13311
