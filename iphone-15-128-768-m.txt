@@ -1,24 +1,4 @@
-][0m comfy-aimdo version: 0.6.2
-03:12:36 [32m[INFO][0m comfy-kitchen version: 0.2.45
-03:12:36 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-03:12:36 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
-03:12:36 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-03:12:36 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-03:12:36 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
-03:12:36 [32m[INFO][0m comfy-aimdo version: 0.6.2
-03:12:36 [32m[INFO][0m comfy-kitchen version: 0.2.45
-03:12:36 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
-03:12:36 [32m[INFO][0m Asset seeder disabled
-03:12:36 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-03:12:38 [32m[INFO][0m Skipping loading of custom nodes
-03:12:38 [32m[INFO][0m Using RAM pressure cache.
-03:12:38 [32m[INFO][0m Starting server
-03:12:38 
-03:12:38 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-03:12:39 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-03:12:39 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
-03:12:39 [32m[INFO][0m got prompt
-03:12:39 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
+afetensors']
 03:12:40 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 03:12:40 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
 03:12:40 [32m[INFO][0m Requested to load DINOv3ViTModel
@@ -78,6 +58,31 @@
 03:57:07  67%|██████▋   | 8/12 [16:52<08:26, 126.64s/it]
 03:59:13  75%|███████▌  | 9/12 [18:58<06:19, 126.54s/it]
 04:00:11  83%|████████▎ | 10/12 [21:04<04:12, 126.45s/it]
+04:01:09  92%|█████████▏| 11/12 [22:02<01:45, 105.46s/it]
+04:01:09 100%|██████████| 12/12 [23:00<00:00, 91.01s/it] 
+04:01:09 100%|██████████| 12/12 [23:00<00:00, 115.04s/it]
+04:02:54 
+04:02:54 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+04:02:57 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+04:03:38 QEM simplify:   0%|          | 0/100 [00:03<?, ?it/s]
+04:04:04 QEM simplify:  43%|████▎     | 43/100 [00:43<00:57,  1.01s/it]
+04:04:20 QEM simplify:  71%|███████   | 71/100 [01:10<00:28,  1.01it/s]
+04:04:29 QEM simplify:  89%|████████▉ | 89/100 [01:26<00:10,  1.03it/s]
+04:04:34 QEM simplify:  98%|█████████▊| 98/100 [01:35<00:01,  1.03it/s]
+04:04:34 QEM simplify: 100%|██████████| 100/100 [01:40<00:00,  1.00s/it]
+04:04:34                                                                
+04:04:41 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_texture_vae_bf16.safetensors']
+04:04:41 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+04:04:41 [32m[INFO][0m Requested to load Trellis2
+04:04:41 
+04:05:39   0%|          | 0/12 [00:00<?, ?it/s]
+04:06:36   8%|▊         | 1/12 [00:57<10:29, 57.18s/it]
+04:07:34  17%|█▋        | 2/12 [01:54<09:33, 57.30s/it]
+04:08:31  25%|██▌       | 3/12 [02:52<08:36, 57.39s/it]
+04:09:28  33%|███▎      | 4/12 [03:49<07:39, 57.38s/it]
+04:10:25  42%|████▏     | 5/12 [04:46<06:41, 57.32s/it]
+04:11:23  50%|█████     | 6/12 [05:43<05:43, 57.27s/it]
+04:12:20  58%|█████▊    | 7/12 [06:41<04:46, 57.33s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5463        1624          50        9289       10518
+Mem:           15982        7427         895          50        8079        8554
 Swap:          13311           0       13311
