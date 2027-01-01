@@ -1,4 +1,4 @@
-] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
+hon3.12/site-packages/comfyui_frontend_package/static
 15:06:09 [32m[INFO][0m Asset seeder disabled
 15:06:09 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
 15:06:10 [32m[INFO][0m Skipping loading of custom nodes
@@ -76,6 +76,7 @@
 16:15:06 [32m[INFO][0m Requested to load Trellis2
 16:15:06 
 16:17:35   0%|          | 0/12 [00:00<?, ?it/s]
+16:20:09   8%|▊         | 1/12 [02:28<27:17, 148.83s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7532        1402          50        7443        8450
+Mem:           15983        7894        1150          50        7333        8088
 Swap:          13311           0       13311
