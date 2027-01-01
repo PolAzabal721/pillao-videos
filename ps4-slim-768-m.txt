@@ -70,5 +70,5 @@ weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_
 04:18:06  33%|███▎      | 4/12 [32:35<1:05:25, 490.71s/it]
 04:26:39  42%|████▏     | 5/12 [41:02<57:54, 496.40s/it]  
                total        used        free      shared  buff/cache   available
-Mem:           15983        5507        1911          49        8958       10475
+Mem:           15983        6737         681          49        8958        9245
 Swap:          13311           0       13311
