@@ -78,5 +78,5 @@ le named 'torch_npu'", 'capabilities': []}
 13:55:00 100%|██████████| 12/12 [46:25<00:00, 232.10s/it]
 13:58:40 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5823        2145          50        8425       10159
+Mem:           15983        6333        1750          50        8295        9649
 Swap:          13311           0       13311
