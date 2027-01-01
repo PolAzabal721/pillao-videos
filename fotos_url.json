@@ -1,33 +1,19 @@
 {
- "imagenes": {
-  "00_lavender.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-lavender?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "01_lavender.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-1inch-lavender?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "02_lavender.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-3-inch-lavender?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "03_lavender.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone17-finish-select-202509-lavender?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "04_lavender.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-3inch-lavender_AV1?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "05_lavender.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-lavender-select-202509?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "06_sage.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-sage?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "07_sage.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-1inch-sage?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "08_sage.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-3-inch-sage?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "09_sage.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone17-finish-select-202509-sage?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "10_sage.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-3inch-sage_AV1?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "11_sage.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-sage-select-202509?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "12_mistblue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-mistblue?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "13_mistblue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-1inch-mistblue?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "14_mistblue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-3-inch-mistblue?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "15_mistblue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone17-finish-select-202509-mistblue?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "16_mistblue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-3inch-mistblue_AV1?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "17_mistblue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-mistblue-select-202509?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "18_mist-blue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-mist-blue?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "19_mist-blue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-1inch-mist-blue?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "20_mist-blue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-3-inch-mist-blue?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "21_mist-blue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone17-finish-select-202509-mist-blue?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "22_mist-blue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-202509-6-3inch-mist-blue_AV1?wid=5120&hei=2880&fmt=p-jpg&qlt=90",
-  "23_mist-blue.jpg": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-mist-blue-select-202509?wid=5120&hei=2880&fmt=p-jpg&qlt=90"
- },
- "paginas": {
-  "buy17": "https://www.apple.com/shop/buy-iphone/iphone-17",
-  "buyw": "https://www.apple.com/shop/buy-watch/apple-watch"
- },
- "lh3": {}
+ "imagenes": {},
+ "paginas": {},
+ "lh3": {},
+ "sam": {
+  "b3": [
+   "https://www.samsung.com/se/audio-sound/galaxy-buds/galaxy-buds3-pro-silver-sm-r630nzaaeub/",
+   "buds3|r630"
+  ],
+  "b3u": [
+   "https://www.samsung.com/uk/audio-sound/galaxy-buds/galaxy-buds3-pro-silver-sm-r630nzaaeua/",
+   "buds3|r630"
+  ],
+  "s25": [
+   "https://www.samsung.com/uk/smartphones/galaxy-s25-ultra/buy/",
+   "s25-?ultra|s938|s25u"
+  ]
+ }
 }
