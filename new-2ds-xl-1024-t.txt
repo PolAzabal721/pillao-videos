@@ -1,5 +1,4 @@
-ta version 1
-01:24:40 [32m[INFO][0m Detected mixed precision quantization
+ixed precision quantization
 01:24:40 [32m[INFO][0m Using mixed precision operations
 01:24:40 [32m[INFO][0m Native ops: int8_tensorwise, w3a8_int8, w5a8_int8, w6a8_int8, convrot_w4a4, asym_w4a8_int8 , emulated ops: float8_e5m2, mxfp8, nvfp4, float8_e4m3fn
 01:24:40 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
@@ -81,6 +80,7 @@ ta version 1
 06:35:08 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 06:35:08 [32m[INFO][0m Requested to load Trellis2
 06:35:08 
+06:46:42   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7778        1864          52        6738        8204
-Swap:          13311           0       13311
+Mem:           15983        8632        1209          33        6535        7350
+Swap:          13311          98       13213
