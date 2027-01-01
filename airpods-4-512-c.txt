@@ -1,4 +1,4 @@
-I routes are deprecated and will be removed; use /api/system_stats instead.
+instead.
 12:54:01 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
 12:54:01 [32m[INFO][0m got prompt
 12:54:01 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
@@ -76,6 +76,7 @@ I routes are deprecated and will be removed; use /api/system_stats instead.
 14:31:22  25%|██▌       | 3/12 [09:26<28:19, 188.89s/it]
 14:34:33  33%|███▎      | 4/12 [12:35<25:10, 188.87s/it]
 14:37:43  42%|████▏     | 5/12 [15:46<22:08, 189.72s/it]
+14:40:52  50%|█████     | 6/12 [18:56<18:58, 189.73s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7078        1879          51        7421        8904
+Mem:           15983        7392        1561          51        7424        8590
 Swap:          13311           0       13311
