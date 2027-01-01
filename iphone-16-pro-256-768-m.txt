@@ -1,5 +1,4 @@
-ilities': []}
-05:15:07 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
+ilable_reason': 'CUDA not available on this system', 'capabilities': []}
 05:15:07 [32m[INFO][0m Checkpoint files will always be loaded safely.
 05:15:07 [32m[INFO][0m Total VRAM 15701 MB, total RAM 15701 MB
 05:15:07 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -78,6 +77,8 @@ ilities': []}
 05:32:52 100%|██████████| 12/12 [04:23<00:00, 21.98s/it]
 05:33:26 
 05:34:51   0%|          | 0/12 [00:00<?, ?it/s]
+05:36:18   8%|▊         | 1/12 [01:25<15:41, 85.63s/it]
+05:37:45  17%|█▋        | 2/12 [02:52<14:22, 86.23s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        5277        2022          48        8784       10423
+Mem:           15700        5446        1841          48        8796       10254
 Swap:          13311           0       13311
