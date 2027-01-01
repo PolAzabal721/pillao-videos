@@ -69,5 +69,5 @@ ntize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'r
 04:09:40  25%|██▌       | 3/12 [24:23<1:13:28, 489.79s/it]
 04:18:06  33%|███▎      | 4/12 [32:35<1:05:25, 490.71s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5678        1740          49        8958       10304
+Mem:           15983        6714         704          49        8958        9268
 Swap:          13311           0       13311
