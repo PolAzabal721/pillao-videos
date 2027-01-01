@@ -1,4 +1,4 @@
-ound comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+bled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
 07:18:21 [32m[INFO][0m Checkpoint files will always be loaded safely.
 07:18:21 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
 07:18:21 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -77,6 +77,7 @@ ound comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unav
 07:54:17 100%|██████████| 12/12 [17:00<00:00, 85.02s/it]
 07:55:56 
 08:01:59   0%|          | 0/12 [00:00<?, ?it/s]
+08:08:08   8%|▊         | 1/12 [06:03<1:06:36, 363.32s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6028        1082          50        9267        9954
+Mem:           15983        5699        1410          50        9269       10283
 Swap:          13311           0       13311
