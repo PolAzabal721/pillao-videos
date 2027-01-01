@@ -1,5 +1,4 @@
-:37:57 [32m[INFO][0m Requested to load DINOv3ViTModel
-10:37:57 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
+37:57 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
 10:38:10 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 10:38:40 [32m[INFO][0m Found quantization metadata version 1
 10:38:40 [32m[INFO][0m Detected mixed precision quantization
@@ -81,6 +80,7 @@
 13:07:53 [32m[INFO][0m Requested to load Trellis2
 13:07:53 
 13:12:26   0%|          | 0/12 [00:00<?, ?it/s]
+13:17:02   8%|▊         | 1/12 [04:32<49:58, 272.58s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7366        1971          51        7041        8616
+Mem:           15983        7754        1582          51        7041        8228
 Swap:          13311           0       13311
