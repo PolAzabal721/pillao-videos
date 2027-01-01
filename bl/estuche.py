@@ -1,7 +1,8 @@
 import sys;sys.path.insert(0,'/home/claude/pv/bl')
 from lib import *
-k=sys.argv[1];nuevo();AP=k=='airpods-4'
-if AP:W,HH,T,ZC,RE,RF=50.1,46.2,21.2,28.6,19.5,8.6
+k=sys.argv[1];nuevo();P2=k=='airpods-pro-2';AP=k=='airpods-4' or P2
+if P2:W,HH,T,ZC,RE,RF=60.6,45.2,21.7,30.0,20.5,8.8
+elif AP:W,HH,T,ZC,RE,RF=50.1,46.2,21.2,28.6,19.5,8.6
 else:W,HH,T,ZC,RE,RF=58.9,48.7,24.4,27.0,20.5,9.5
 if AP:C1=mat('blanco',(.80,.80,.81),.16,capa=.6);C2=mat('dentro',(.74,.74,.76),.30);C3=mat('auric',(.84,.84,.85),.13,capa=.7);TA=C1
 else:C1=mat('plata',(.50,.51,.53),.34,.6);C2=mat('dentro',(.022,.022,.025),.33);C3=mat('auric',(.60,.61,.63),.24,.85);TA=mat('tapa',(.36,.365,.38),.22,.6,capa=.6)
@@ -39,7 +40,27 @@ def disco(c,R,d,u0,a,b,m,n='p',sube=1.006,nr=8,nt=48):   # parche ovalado sobre 
     for j in range(nr):
         for i in range(nt):F.append((j*nt+i,j*nt+(i+1)%nt,(j+1)*nt+(i+1)%nt,(j+1)*nt+i))
     return obj(n,V,F,m,ang=60)
-if AP:
+if P2:
+    def ban(x,y,z):
+        o=borde(cas(x,y,z,G-.1),z-(ZC-1.0),.3);h=9
+        for s in(-1,1):h=np.minimum(h,(np.sqrt(((x-s*15.5)/11.2)**2+((y+.2)/8.3)**2+((z-ZC-2.5)/8.5)**2)-1)*7);h=np.minimum(h,np.maximum(np.hypot(x-s*8.0,y-.3)-3.8,ZC-20-z))
+        return np.maximum(np.maximum(o,ZC-14-z),-h)
+    implic('ban',ban,(-W/2,-T/2,ZC-15),(W/2,T/2,ZC+.5),.25,C2,45);SB=mat('silicona2',(.66,.66,.68),.42)
+    for s in(-1,1):
+        c0=(s*14.6,-.3,ZC+4.4);R=(8.0,7.4,7.3)
+        def bud(x,y,z):   # cabeza, cuello y tallo metido en el estuche
+            e=(np.sqrt(((x-c0[0])/R[0])**2+((y-c0[1])/R[1])**2+((z-c0[2])/R[2])**2)-1)*7.2;st=np.sqrt(np.maximum(np.hypot(x-s*8.0,y-.3)-1.4,0)**2+np.maximum(z-(ZC+4.8),0)**2)-1.6;n=np.sqrt((x-s*20.0)**2+(y+.6)**2+(z-ZC-3.0)**2)-4.6
+            return sm(sm(e,st,2.4),n,3.0)
+        implic('bud',bud,(min(s*1,s*27),-9,ZC-13),(max(s*1,s*27),9,ZC+14),.25,C3,180)
+        def pu(x,y,z):   # almohadilla de silicona hacia fuera
+            a=s*x-23.4;b=z-(ZC+1.9);u=a*.93-b*.36;v=a*.36+b*.93;r=np.hypot(v,y+.5);return np.maximum((np.sqrt((np.maximum(u,0)/4.6)**2+(r/5.9)**2+(np.minimum(u,0)/3.2)**2)-1)*4.6,-(r-2.2+np.where(u>2.5,0,9)))
+        implic('punta',pu,(min(s*17,s*30),-8,ZC-6),(max(s*17,s*30),8,ZC+10),.22,SB,60)
+        disco(c0,R,(s*-.10,-.80,.62),(1,0,s*.28),.42,.15,GR,sube=1.008);disco(c0,R,(s*-.10,-.80,.62),(1,0,s*.28),.395,.125,NG,sube=1.014);disco(c0,R,(s*-.75,-.45,.62),(.3,0,1),.16,.16,NG,sube=1.012)
+    rev('led',[(0,-.02),(.62,0),(.75,.1)],mat('led',(.12,.85,.25),.3,luz=1.2),(0,-T/2-.005,ZC-4.6))
+    for i in range(5):rev('al',[(0,-.02),(.62,-.01)],SU,((i-2)*2.2+17,0,0),'z',24) if 0 else None
+    # enganche del cordón, a la derecha
+    o=prisma('enc',rr(6.6,8.6,2.2,10),0,.9,mat('ace',(.55,.55,.57),.22,1),.3,3,'x',(W/2-.72,0,17));prisma('enh',rr(3.8,1.8,.85,8),.3,1.02,NG,0,2,'x',(W/2-.72,0,18.4));prisma('enh',rr(3.8,1.8,.85,8),.3,1.02,NG,0,2,'x',(W/2-.72,0,15.4))
+elif AP:
     def ban(x,y,z):   # bandeja blanca con dos hoyos
         o=borde(cas(x,y,z,G-.1),z-(ZC-1.0),.3);h=9
         for s in(-1,1):h=np.minimum(h,(np.sqrt(((x-s*13.2)/10.6)**2+((y+.3)/8.0)**2+((z-ZC-3.5)/10.5)**2)-1)*7);h=np.minimum(h,np.maximum(np.hypot(x-s*4.9,y-.3)-3.6,ZC-20-z))
