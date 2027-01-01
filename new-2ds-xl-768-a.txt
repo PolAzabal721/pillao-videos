@@ -1,4 +1,4 @@
-k=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
+u/models/clip_vision/dino_v3_vit_l.safetensors']
 12:24:20 [32m[INFO][0m Requested to load DINOv3ViTModel
 12:24:20 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
 12:24:33 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
@@ -81,6 +81,7 @@ k=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vis
 14:39:52   0%|          | 0/12 [00:00<?, ?it/s]
 14:43:39   8%|▊         | 1/12 [03:47<41:39, 227.19s/it]
 14:47:26  17%|█▋        | 2/12 [07:33<37:47, 226.73s/it]
+14:51:15  25%|██▌       | 3/12 [11:20<34:01, 226.80s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7613        1134          51        7630        8369
+Mem:           15983        7623        1237          51        7518        8359
 Swap:          13311           0       13311
