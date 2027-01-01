@@ -1,5 +1,4 @@
-eckpoint files will always be loaded safely.
-21:36:59 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
+Total VRAM 15983 MB, total RAM 15983 MB
 21:36:59 [32m[INFO][0m pytorch version: 2.16.0+cpu
 21:36:59 [32m[INFO][0m Set vram state to: DISABLED
 21:36:59 [32m[INFO][0m Device: cpu
@@ -79,6 +78,7 @@ eckpoint files will always be loaded safely.
 23:23:33   8%|▊         | 1/12 [29:27<5:24:00, 1767.30s/it]
 23:53:03  17%|█▋        | 2/12 [58:55<4:54:36, 1767.62s/it]
 00:22:33  25%|██▌       | 3/12 [1:28:25<4:25:18, 1768.75s/it]
+00:52:02  33%|███▎      | 4/12 [1:57:54<3:55:52, 1769.01s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6004        2858          51        7516        9978
+Mem:           15983        7235        1626          51        7516        8747
 Swap:          13311           0       13311
