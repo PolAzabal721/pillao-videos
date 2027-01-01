@@ -1,5 +1,4 @@
-ym_w4a8_int8 , emulated ops: nvfp4, mxfp8, float8_e4m3fn, float8_e5m2
-03:13:40 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
+40 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
 03:13:40 [32m[INFO][0m model_type FLOW
 03:13:40 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
 03:13:40 [32m[INFO][0m Requested to load Trellis2
@@ -85,6 +84,7 @@ ym_w4a8_int8 , emulated ops: nvfp4, mxfp8, float8_e4m3fn, float8_e5m2
 05:45:25  58%|█████▊    | 7/12 [26:16<18:55, 227.17s/it]
 05:49:04  67%|██████▋   | 8/12 [29:53<14:56, 224.16s/it]
 05:52:42  75%|███████▌  | 9/12 [33:32<11:07, 222.42s/it]
+05:56:22  83%|████████▎ | 10/12 [37:10<07:22, 221.12s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        7829        1643          49        6903        8152
+Mem:           15982        7792        1788          49        6795        8189
 Swap:          13311           0       13311
