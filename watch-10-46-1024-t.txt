@@ -83,5 +83,5 @@ t8, convrot_w4a4, w3a8_int8, asym_w4a8_int8, w6a8_int8 , emulated ops: mxfp8, fl
 00:58:48 
 01:06:15   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15700        7490        1995          24        6622        8210
-Swap:          13311        1134       12177
+Mem:           15700        7542        1880          24        6636        8158
+Swap:          13311        1262       12049
