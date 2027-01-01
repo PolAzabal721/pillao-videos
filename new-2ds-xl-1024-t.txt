@@ -1,5 +1,4 @@
-_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-01:23:40 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+ 'torch_npu'", 'capabilities': []}
 01:23:40 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 01:23:40 [32m[INFO][0m Checkpoint files will always be loaded safely.
 01:23:40 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -72,6 +71,12 @@ _mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochasti
 01:59:57  50%|█████     | 6/12 [10:36<10:37, 106.19s/it]
 02:01:42  58%|█████▊    | 7/12 [12:23<08:52, 106.47s/it]
 02:03:28  67%|██████▋   | 8/12 [14:09<07:05, 106.27s/it]
+02:04:14  75%|███████▌  | 9/12 [15:54<05:18, 106.04s/it]
+02:05:00  83%|████████▎ | 10/12 [16:41<02:55, 87.60s/it]
+02:05:47  92%|█████████▏| 11/12 [17:26<01:14, 74.78s/it]
+02:05:47 100%|██████████| 12/12 [18:13<00:00, 66.36s/it]
+02:05:47 100%|██████████| 12/12 [18:13<00:00, 91.17s/it]
+02:07:48 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5200        2208          50        8989       10782
+Mem:           15983        6329        1078          50        8990        9653
 Swap:          13311           0       13311
