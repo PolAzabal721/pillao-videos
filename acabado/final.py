@@ -46,7 +46,7 @@ if O.get('pantalla'):
     N/=np.linalg.norm(N,axis=1,keepdims=True)+1e-12
 lin=lambda x:np.where(x<=.04045,x/12.92,((x+.055)/1.055)**2.4)
 def pega(ruta,vv,NN,giros,nombre):
-    c=(vv.max(0)+vv.min(0))/2;s=(vv.max(0)-vv.min(0)).max()/2;P=(vv-c)/s;R=ajusta(P,ruta,giros=(-4,5,4),alt=(-4,5,4),pen=.02) if O.get('frontal') else ajusta(P,ruta,giros=(-180,180,10) if O.get('libre') else giros,alt=(-50,61,10) if O.get('libre') else (-20,46,8));e,p=R[0];S=1400;u,w,d=proy(P,p);zz,ox,oy=caja(u,w,S);X=u*zz+ox;Y=w*zz+oy
+    c=(vv.max(0)+vv.min(0))/2;s=(vv.max(0)-vv.min(0)).max()/2;P=(vv-c)/s;R=ajusta(P,ruta,giros=(-4,5,4),alt=(-4,5,4),pen=.02) if O.get('frontal') else ajusta(P,ruta,giros=(-180,180,10) if O.get('libre') else giros,alt=(-30,31,10) if O.get('libre') else (-20,46,8));e,p=R[0];S=1400;u,w,d=proy(P,p);zz,ox,oy=caja(u,w,S);X=u*zz+ox;Y=w*zz+oy
     print(nombre,'encaje',round(e,4),[round(float(np.degrees(a)),1) for a in p[:3]],round(p[3],2))
     q=4;B=np.full((S//q+2,S//q+2),9.);xi,yi=(X/q).astype(int),(Y/q).astype(int);np.minimum.at(B,(yi,xi),d);B=nd.minimum_filter(B,3)
     vis=np.clip(1-(d-B[yi,xi]-.03)/.03,0,1)
@@ -59,6 +59,7 @@ if O['espejo'] in 'xy':
     s=np.array([-1,1,1]) if O['espejo']=='x' else np.array([1,-1,1]);K.append(pega(ft,v*s,N*s,(-75,76,7.5),'espejo'))
 if O['atras']:
     s=np.array([-1,-1,1]);K.insert(1,pega(O['atras'],v*s,N*s,(-75,76,7.5),'atras'))
+if O.get('tinte'):col=col*np.array([float(t) for t in O['tinte'].split(',')])
 # el color inventado se iguala al de la foto donde coinciden
 w=K[0][1]>.9;a,c2=col[w],K[0][2][w]
 cl=np.median(a,0).mean()>.12;t=a.mean(1)>(np.median(a.mean(1))*.6 if cl else -1);g=np.clip(np.median(c2[t],0)/np.maximum(np.median(a[t],0),.02),.55,1.7) if cl else np.ones(3)
