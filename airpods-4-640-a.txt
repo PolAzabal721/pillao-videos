@@ -79,5 +79,5 @@ ed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']
 12:21:19   0%|          | 0/12 [00:00<?, ?it/s]
 12:39:59   8%|▊         | 1/12 [18:37<3:24:56, 1117.86s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        6152        2182          51        8044        9830
+Mem:           15983        6906        1428          51        8044        9076
 Swap:          13311           0       13311
