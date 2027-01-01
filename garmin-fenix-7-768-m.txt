@@ -1,4 +1,4 @@
-son': "ImportError: No module named 'triton'", 'capabilities': []}
+}
 03:12:54 [32m[INFO][0m Checkpoint files will always be loaded safely.
 03:12:54 [32m[INFO][0m Total VRAM 15982 MB, total RAM 15982 MB
 03:12:54 [32m[INFO][0m pytorch version: 2.16.0+cpu
@@ -79,6 +79,7 @@ son': "ImportError: No module named 'triton'", 'capabilities': []}
 03:53:29   0%|          | 0/12 [00:00<?, ?it/s]
 04:00:57   8%|▊         | 1/12 [07:29<1:22:25, 449.57s/it]
 04:08:22  17%|█▋        | 2/12 [14:57<1:14:46, 448.63s/it]
+04:15:42  25%|██▌       | 3/12 [22:22<1:07:03, 447.06s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5743        1806          49        8826       10238
+Mem:           15982        5930        1616          49        8828       10051
 Swap:          13311           0       13311
