@@ -1,6 +1,4 @@
- backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
-03:12:54 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
-03:12:54 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+ not installed: No module named 'torch_npu'", 'capabilities': []}
 03:12:54 [32m[INFO][0m Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
 03:12:54 [32m[INFO][0m Checkpoint files will always be loaded safely.
 03:12:54 [32m[INFO][0m Total VRAM 15982 MB, total RAM 15982 MB
@@ -72,6 +70,12 @@
 03:37:34  42%|████▏     | 5/12 [07:15<10:13, 87.70s/it]
 03:39:01  50%|█████     | 6/12 [08:43<08:48, 88.03s/it]
 03:40:27  58%|█████▊    | 7/12 [10:10<07:18, 87.68s/it]
+03:41:54  67%|██████▋   | 8/12 [11:37<05:49, 87.31s/it]
+03:42:38  75%|███████▌  | 9/12 [13:04<04:21, 87.22s/it]
+03:43:21  83%|████████▎ | 10/12 [13:47<02:27, 73.74s/it]
+03:44:05  92%|█████████▏| 11/12 [14:31<01:04, 64.50s/it]
+03:44:05 100%|██████████| 12/12 [15:15<00:00, 58.20s/it]
+03:44:05 100%|██████████| 12/12 [15:15<00:00, 76.26s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        5520        1581          48        9273       10461
+Mem:           15982        6320         778          48        9275        9661
 Swap:          13311           0       13311
