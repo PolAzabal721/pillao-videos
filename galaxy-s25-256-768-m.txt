@@ -1,7 +1,4 @@
-cated and will be removed; use /api/prompt instead.
-01:34:46 [32m[INFO][0m got prompt
-01:34:46 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-01:34:47 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+dtype: torch.float32
 01:34:47 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
 01:34:47 [32m[INFO][0m Requested to load DINOv3ViTModel
 01:34:48 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
@@ -81,6 +78,11 @@ cated and will be removed; use /api/prompt instead.
 02:21:12   0%|          | 0/12 [00:00<?, ?it/s]
 02:21:58   8%|▊         | 1/12 [00:45<08:22, 45.71s/it]
 02:22:44  17%|█▋        | 2/12 [01:31<07:37, 45.79s/it]
+02:23:30  25%|██▌       | 3/12 [02:17<06:52, 45.81s/it]
+02:24:16  33%|███▎      | 4/12 [03:03<06:07, 45.88s/it]
+02:25:02  42%|████▏     | 5/12 [03:49<05:21, 45.89s/it]
+02:25:48  50%|█████     | 6/12 [04:35<04:35, 45.98s/it]
+02:26:34  58%|█████▊    | 7/12 [05:21<03:50, 46.01s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        7326         861          50        8190        8655
+Mem:           15982        7500         685          50        8191        8481
 Swap:          13311           0       13311
