@@ -1,14 +1,4 @@
-04:44:41 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
-04:44:41 [32m[INFO][0m pytorch version: 2.16.0+cpu
-04:44:41 [32m[INFO][0m Set vram state to: DISABLED
-04:44:41 [32m[INFO][0m Device: cpu
-04:44:41 [32m[INFO][0m Using pytorch attention
-04:44:44 [32m[INFO][0m Python version: 3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]
-04:44:44 [32m[INFO][0m ComfyUI version: 0.50.0
-04:44:44 [32m[INFO][0m comfy-aimdo version: 0.6.2
-04:44:44 [32m[INFO][0m comfy-kitchen version: 0.2.45
-04:44:44 [1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
-04:44:44 [1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+***** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
 04:44:44 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
 04:44:44 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
 04:44:44 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
@@ -79,6 +69,15 @@
 05:44:13  17%|█▋        | 2/12 [14:52<1:14:40, 448.07s/it]
 05:51:55  25%|██▌       | 3/12 [22:25<1:07:31, 450.19s/it]
 05:59:20  33%|███▎      | 4/12 [30:07<1:00:39, 454.89s/it]
+06:06:48  42%|████▏     | 5/12 [37:32<52:38, 451.14s/it]  
+06:14:21  50%|█████     | 6/12 [45:00<45:00, 450.10s/it]
+06:21:51  58%|█████▊    | 7/12 [52:33<37:34, 450.97s/it]
+06:29:16  67%|██████▋   | 8/12 [1:00:03<30:02, 450.67s/it]
+06:36:42  75%|███████▌  | 9/12 [1:07:28<22:27, 449.14s/it]
+06:40:34  83%|████████▎ | 10/12 [1:14:54<14:56, 448.04s/it]
+06:44:13  92%|█████████▏| 11/12 [1:18:47<06:22, 382.08s/it]
+06:44:13 100%|██████████| 12/12 [1:22:25<00:00, 332.47s/it]
+06:44:13 100%|██████████| 12/12 [1:22:25<00:00, 412.17s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5687        1934          49        8763       10295
+Mem:           15983        6264        1353          49        8768        9718
 Swap:          13311           0       13311
