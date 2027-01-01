@@ -1,4 +1,4 @@
-lao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
+ors']
 21:37:38 [32m[INFO][0m Requested to load Trellis2
 21:37:38 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 21:37:38 
@@ -84,6 +84,7 @@ lao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
 01:50:02  17%|█▋        | 2/12 [16:41<1:23:25, 500.54s/it]
 01:58:27  25%|██▌       | 3/12 [25:08<1:15:31, 503.52s/it]
 02:06:45  33%|███▎      | 4/12 [33:32<1:07:11, 503.90s/it]
+02:15:04  42%|████▏     | 5/12 [41:50<58:31, 501.68s/it]  
                total        used        free      shared  buff/cache   available
-Mem:           15983        7658        2219          50        6500        8324
+Mem:           15983        8186        1690          50        6500        7796
 Swap:          13311           0       13311
