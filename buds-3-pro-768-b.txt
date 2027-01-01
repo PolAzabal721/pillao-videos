@@ -65,5 +65,5 @@ weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 
 13:08:35 [32m[INFO][0m Requested to load Trellis2
 13:08:35 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5581        1596          49        9198       10401
+Mem:           15983        5769        1399          49        9208       10213
 Swap:          13311           0       13311
