@@ -1,4 +1,4 @@
-[DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+ithout the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 03:13:17 [32m[INFO][0m Found quantization metadata version 1
 03:13:17 [32m[INFO][0m Detected mixed precision quantization
 03:13:17 [32m[INFO][0m Using mixed precision operations
@@ -81,6 +81,7 @@
 05:56:13 [32m[INFO][0m Requested to load Trellis2
 05:56:13 
 06:01:19   0%|          | 0/12 [00:00<?, ?it/s]
+06:06:25   8%|▊         | 1/12 [05:05<56:02, 305.68s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15982        7950        1652          51        6775        8031
+Mem:           15982        7823        1776          51        6778        8158
 Swap:          13311           0       13311
