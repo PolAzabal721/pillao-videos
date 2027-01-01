@@ -1,6 +1,4 @@
-[DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-03:05:23 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
-03:05:23 [32m[INFO][0m got prompt
+got prompt
 03:05:23 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
 03:05:23 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 03:05:24 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
@@ -78,6 +76,12 @@
 03:48:23 [32m[INFO][0m Requested to load Trellis2
 03:48:23 
 03:49:04   0%|          | 0/12 [00:00<?, ?it/s]
+03:49:44   8%|▊         | 1/12 [00:40<07:23, 40.35s/it]
+03:50:25  17%|█▋        | 2/12 [01:20<06:42, 40.28s/it]
+03:51:05  25%|██▌       | 3/12 [02:01<06:04, 40.51s/it]
+03:51:44  33%|███▎      | 4/12 [02:41<05:21, 40.24s/it]
+03:52:24  42%|████▏     | 5/12 [03:20<04:40, 40.07s/it]
+03:53:04  50%|█████     | 6/12 [04:01<04:00, 40.09s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7465         465          50        8447        8517
+Mem:           15983        7583         346          50        8448        8399
 Swap:          13311           0       13311
