@@ -1,31 +1,4 @@
-[0m Asset seeder disabled
-10:14:48 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-10:14:49 [32m[INFO][0m Skipping loading of custom nodes
-10:14:49 [32m[INFO][0m Using RAM pressure cache.
-10:14:49 [32m[INFO][0m Starting server
-10:14:49 
-10:14:49 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-10:14:51 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-10:14:51 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
-10:14:51 [32m[INFO][0m got prompt
-10:14:51 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-10:14:52 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-10:14:52 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-10:14:52 [32m[INFO][0m Requested to load DINOv3ViTModel
-10:14:52 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-10:15:06 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
-10:15:42 [32m[INFO][0m Found quantization metadata version 1
-10:15:42 [32m[INFO][0m Detected mixed precision quantization
-10:15:42 [32m[INFO][0m Using mixed precision operations
-10:15:42 [32m[INFO][0m Native ops: int8_tensorwise, w6a8_int8, w3a8_int8, convrot_w4a4, w5a8_int8, asym_w4a8_int8 , emulated ops: float8_e5m2, mxfp8, nvfp4, float8_e4m3fn
-10:15:43 [32m[INFO][0m model weight dtype torch.float32, manual cast: torch.float32
-10:15:43 [32m[INFO][0m model_type FLOW
-10:15:43 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/diffusion_models/trellis_2_int8_convrot.safetensors']
-10:15:43 [32m[INFO][0m Requested to load Trellis2
-10:15:43 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
-10:15:43 
-10:17:51   0%|          | 0/12 [00:00<?, ?it/s]
-10:19:58   8%|▊         | 1/12 [02:07<23:23, 127.63s/it]
+     | 1/12 [02:07<23:23, 127.63s/it]
 10:22:06  17%|█▋        | 2/12 [04:15<21:14, 127.49s/it]
 10:24:14  25%|██▌       | 3/12 [06:22<19:07, 127.55s/it]
 10:26:23  33%|███▎      | 4/12 [08:30<17:02, 127.83s/it]
@@ -79,6 +52,34 @@
 15:39:51 QEM simplify:  12%|█▏        | 12/100 [00:33<04:04,  2.77s/it]
 15:40:18 QEM simplify:  13%|█▎        | 13/100 [00:41<04:40,  3.22s/it]
 15:40:39 QEM simplify:  27%|██▋       | 27/100 [01:08<03:06,  2.55s/it]
+15:40:55 QEM simplify:  36%|███▌      | 36/100 [01:30<02:40,  2.51s/it]
+15:41:07 QEM simplify:  41%|████      | 41/100 [01:45<02:32,  2.58s/it]
+15:41:16 QEM simplify:  44%|████▍     | 44/100 [01:57<02:29,  2.68s/it]
+15:41:24 QEM simplify:  46%|████▌     | 46/100 [02:07<02:29,  2.77s/it]
+15:41:31 QEM simplify:  47%|████▋     | 47/100 [02:15<02:32,  2.88s/it]
+15:41:37 QEM simplify:  48%|████▊     | 48/100 [02:22<02:33,  2.96s/it]
+15:41:54 QEM simplify:  49%|████▉     | 49/100 [02:28<02:34,  3.03s/it]
+15:42:04 QEM simplify:  57%|█████▋    | 57/100 [02:44<02:04,  2.89s/it]
+15:42:12 QEM simplify:  61%|██████    | 61/100 [02:55<01:52,  2.88s/it]
+15:42:19 QEM simplify:  64%|██████▍   | 64/100 [03:03<01:43,  2.87s/it]
+15:42:25 QEM simplify:  65%|██████▌   | 65/100 [03:10<01:42,  2.93s/it]
+15:42:31 QEM simplify:  65%|██████▌   | 65/100 [03:16<01:45,  3.02s/it]
+15:42:46 QEM simplify:  66%|██████▌   | 66/100 [03:22<01:44,  3.06s/it]
+15:42:55 QEM simplify:  71%|███████   | 71/100 [03:37<01:28,  3.06s/it]
+15:43:02 QEM simplify:  74%|███████▍  | 74/100 [03:46<01:19,  3.06s/it]
+15:43:08 QEM simplify:  75%|███████▌  | 75/100 [03:53<01:17,  3.11s/it]
+15:43:13 QEM simplify:  75%|███████▌  | 75/100 [03:58<01:19,  3.18s/it]
+15:43:23 QEM simplify:  76%|███████▌  | 76/100 [04:04<01:17,  3.21s/it]
+15:43:29 QEM simplify:  79%|███████▉  | 79/100 [04:13<01:07,  3.21s/it]
+15:43:35 QEM simplify:  81%|████████  | 81/100 [04:20<01:01,  3.21s/it]
+15:43:39 QEM simplify:  81%|████████  | 81/100 [04:25<01:02,  3.28s/it]
+15:44:05 QEM simplify:  81%|████████  | 81/100 [04:30<01:03,  3.34s/it]
+15:44:22 QEM simplify:  90%|█████████ | 90/100 [04:56<00:32,  3.29s/it]
+15:44:32 QEM simplify:  95%|█████████▌| 95/100 [05:12<00:16,  3.29s/it]
+15:44:38 QEM simplify:  98%|█████████▊| 98/100 [05:22<00:06,  3.29s/it]
+15:44:43 QEM simplify:  99%|█████████▉| 99/100 [05:29<00:03,  3.32s/it]
+15:44:48 QEM simplify:  99%|█████████▉| 99/100 [05:34<00:03,  3.38s/it]
+15:44:53 QEM simplify:  99%|█████████▉| 99/100 [05:39<00:03,  3.43s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        8095        2240          52        6091        7887
+Mem:           15983        5848        4487          52        6091       10134
 Swap:          13311           0       13311
