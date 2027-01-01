@@ -1,21 +1,4 @@
-. ******
-02:34:06 [32m[INFO][0m comfyui-frontend-package version: 1.62.4
-02:34:06 [32m[INFO][0m comfyui-workflow-templates version: 0.11.145
-02:34:06 [32m[INFO][0m comfyui-embedded-docs version: 0.5.21
-02:34:06 [32m[INFO][0m comfy-aimdo version: 0.6.2
-02:34:06 [32m[INFO][0m comfy-kitchen version: 0.2.45
-02:34:06 [32m[INFO][0m [Prompt Server] web root: /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/comfyui_frontend_package/static
-02:34:06 [32m[INFO][0m Asset seeder disabled
-02:34:06 [32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
-02:34:08 [32m[INFO][0m Skipping loading of custom nodes
-02:34:08 [32m[INFO][0m Using RAM pressure cache.
-02:34:08 [32m[INFO][0m Starting server
-02:34:08 
-02:34:08 [32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
-02:34:09 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /system_stats was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/system_stats instead.
-02:34:09 [1m[33m[WARNING][0m [DEPRECATION WARNING] POST /prompt was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/prompt instead.
-02:34:09 [32m[INFO][0m got prompt
-02:34:09 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
+videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
 02:34:10 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 02:34:10 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
 02:34:10 [32m[INFO][0m Requested to load DINOv3ViTModel
@@ -81,6 +64,25 @@
 02:57:59 
 02:57:59 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
 02:58:01 QEM simplify:   0%|          | 0/100 [00:00<?, ?it/s]
+02:58:20 QEM simplify:   1%|          | 1/100 [00:01<02:43,  1.65s/it]
+02:58:32 QEM simplify:  63%|██████▎   | 63/100 [00:20<00:12,  3.04it/s]
+02:58:32 QEM simplify: 100%|██████████| 100/100 [00:32<00:00,  3.07it/s]
+02:58:32                                                                
+02:58:39 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_texture_vae_bf16.safetensors']
+02:58:40 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
+02:58:40 [32m[INFO][0m Requested to load Trellis2
+02:58:40 
+02:58:59   0%|          | 0/12 [00:00<?, ?it/s]
+02:59:18   8%|▊         | 1/12 [00:18<03:27, 18.91s/it]
+02:59:37  17%|█▋        | 2/12 [00:37<03:08, 18.89s/it]
+02:59:56  25%|██▌       | 3/12 [00:56<02:50, 18.90s/it]
+03:00:14  33%|███▎      | 4/12 [01:15<02:30, 18.87s/it]
+03:00:33  42%|████▏     | 5/12 [01:34<02:11, 18.84s/it]
+03:00:52  50%|█████     | 6/12 [01:53<01:52, 18.83s/it]
+03:01:11  58%|█████▊    | 7/12 [02:12<01:34, 18.89s/it]
+03:01:29  67%|██████▋   | 8/12 [02:30<01:15, 18.81s/it]
+03:01:48  75%|███████▌  | 9/12 [02:49<00:56, 18.72s/it]
+03:02:07  83%|████████▎ | 10/12 [03:08<00:37, 18.73s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15700        6321        1082          48        8681        9379
+Mem:           15700        6995         509          49        8580        8704
 Swap:          13311           0       13311
