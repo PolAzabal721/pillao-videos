@@ -1,7 +1,4 @@
-os/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-05:33:07 [32m[INFO][0m Requested to load DINOv3ViTModel
-05:33:07 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-05:33:21 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
 05:33:49 [32m[INFO][0m Found quantization metadata version 1
 05:33:49 [32m[INFO][0m Detected mixed precision quantization
 05:33:49 [32m[INFO][0m Using mixed precision operations
@@ -82,6 +79,10 @@ os/cu/models/clip_vision/dino_v3_vit_l.safetensors']
 06:27:13   0%|          | 0/12 [00:00<?, ?it/s]
 06:28:11   8%|▊         | 1/12 [01:00<11:04, 60.40s/it]
 06:29:09  17%|█▋        | 2/12 [01:57<09:47, 58.71s/it]
+06:30:09  25%|██▌       | 3/12 [02:56<08:46, 58.49s/it]
+06:31:09  33%|███▎      | 4/12 [03:55<07:51, 58.91s/it]
+06:32:09  42%|████▏     | 5/12 [04:55<06:55, 59.34s/it]
+06:33:09  50%|█████     | 6/12 [05:56<05:58, 59.77s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7658         711          49        8007        8324
+Mem:           15983        7377         992          49        8007        8605
 Swap:          13311           0       13311
