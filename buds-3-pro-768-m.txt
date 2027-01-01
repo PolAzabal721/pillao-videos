@@ -1,4 +1,4 @@
-'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+ward', 'window_attention']}
 07:15:06 [32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': False, 'disabled': False, 'unavailable_reason': 'TileLang is not installed', 'capabilities': []}
 07:15:06 [32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
 07:15:06 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
@@ -68,6 +68,8 @@
 07:38:49 
 07:41:49   0%|          | 0/12 [00:00<?, ?it/s]
 07:44:45   8%|▊         | 1/12 [03:00<33:09, 180.82s/it]
+07:47:40  17%|█▋        | 2/12 [05:56<29:35, 177.53s/it]
+07:50:37  25%|██▌       | 3/12 [08:51<26:29, 176.62s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5806        1312          49        9257       10176
+Mem:           15983        6088        1030          49        9257        9894
 Swap:          13311           0       13311
