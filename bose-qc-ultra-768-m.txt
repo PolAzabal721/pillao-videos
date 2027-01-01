@@ -1,5 +1,4 @@
-.safetensors']
-04:45:31 [32m[INFO][0m Requested to load Trellis2
+d to load Trellis2
 04:45:31 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 04:45:32 
 04:47:13   0%|          | 0/12 [00:00<?, ?it/s]
@@ -83,6 +82,7 @@
 06:52:59 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
 06:52:59 [32m[INFO][0m Requested to load Trellis2
 06:52:59 
+06:56:45   0%|          | 0/12 [00:00<?, ?it/s]
                total        used        free      shared  buff/cache   available
-Mem:           15983        7790        1023          50        7563        8192
+Mem:           15983        7721        1316          50        7340        8261
 Swap:          13311           0       13311
