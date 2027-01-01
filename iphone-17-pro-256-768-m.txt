@@ -1,5 +1,4 @@
-s_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
-04:25:18 [32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+o module named 'torch_npu'", 'capabilities': []}
 04:25:18 [32m[INFO][0m Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
 04:25:18 [32m[INFO][0m Checkpoint files will always be loaded safely.
 04:25:18 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
@@ -71,6 +70,13 @@ s_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'sca
 04:56:02  42%|████▏     | 5/12 [03:23<04:40, 40.05s/it]
 04:56:41  50%|█████     | 6/12 [04:01<03:57, 39.61s/it]
 04:57:20  58%|█████▊    | 7/12 [04:40<03:16, 39.29s/it]
+04:57:57  67%|██████▋   | 8/12 [05:19<02:36, 39.05s/it]
+04:58:16  75%|███████▌  | 9/12 [05:56<01:55, 38.53s/it]
+04:58:35  83%|████████▎ | 10/12 [06:15<01:05, 32.62s/it]
+04:58:53  92%|█████████▏| 11/12 [06:34<00:28, 28.33s/it]
+04:58:53 100%|██████████| 12/12 [06:52<00:00, 25.24s/it]
+04:58:53 100%|██████████| 12/12 [06:52<00:00, 34.39s/it]
+04:59:47 
                total        used        free      shared  buff/cache   available
-Mem:           15983        5408        1812          50        9158       10574
+Mem:           15983        5847        1371          50        9159       10135
 Swap:          13311           0       13311
