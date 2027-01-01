@@ -1,10 +1,4 @@
-got prompt
-03:05:23 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/vae/trellis_2_shape_vae_bf16.safetensors']
-03:05:23 [32m[INFO][0m VAE load device: cpu, offload device: cpu, dtype: torch.float32
-03:05:24 [32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/runner/work/pillao-videos/pillao-videos/cu/models/clip_vision/dino_v3_vit_l.safetensors']
-03:05:24 [32m[INFO][0m Requested to load DINOv3ViTModel
-03:05:24 [32m[INFO][0m loaded completely;  578.16 MB loaded, full load: True
-03:05:38 [1m[33m[WARNING][0m [DEPRECATION WARNING] GET /history/{prompt_id} was called without the /api prefix. Unprefixed API routes are deprecated and will be removed; use /api/history/{prompt_id} instead.
+re deprecated and will be removed; use /api/history/{prompt_id} instead.
 03:06:03 [32m[INFO][0m Found quantization metadata version 1
 03:06:03 [32m[INFO][0m Detected mixed precision quantization
 03:06:03 [32m[INFO][0m Using mixed precision operations
@@ -82,6 +76,16 @@ got prompt
 03:51:44  33%|███▎      | 4/12 [02:41<05:21, 40.24s/it]
 03:52:24  42%|████▏     | 5/12 [03:20<04:40, 40.07s/it]
 03:53:04  50%|█████     | 6/12 [04:01<04:00, 40.09s/it]
+03:53:44  58%|█████▊    | 7/12 [04:41<03:20, 40.05s/it]
+03:54:24  67%|██████▋   | 8/12 [05:20<02:39, 39.88s/it]
+03:55:03  75%|███████▌  | 9/12 [06:00<01:59, 39.84s/it]
+03:55:43  83%|████████▎ | 10/12 [06:39<01:19, 39.71s/it]
+03:56:22  92%|█████████▏| 11/12 [07:19<00:39, 39.64s/it]
+03:56:22 100%|██████████| 12/12 [07:58<00:00, 39.68s/it]
+03:56:22 100%|██████████| 12/12 [07:58<00:00, 39.92s/it]
+03:56:22 [32m[INFO][0m Requested to load TextureVae
+03:56:22 [32m[INFO][0m loaded completely;  1808.99 MB loaded, full load: True
+03:57:33 [32m[INFO][0m [32mPrompt executed in 00:52:09[0m
                total        used        free      shared  buff/cache   available
-Mem:           15983        7583         346          50        8448        8399
+Mem:           15983        7282        1708          50        7403        8700
 Swap:          13311           0       13311
