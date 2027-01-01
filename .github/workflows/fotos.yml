@@ -1,0 +1,31 @@
+name: Bajar fotos de referencia para los modelos
+on:
+  push:
+    branches: [modelos3d]
+    paths: [fotos_url.json]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: modelos3d}
+      - run: |
+          mkdir -p /tmp/f && python3 - <<'P'
+          import json,re,urllib.request as u,html
+          def g(x):
+              r=u.Request(x,headers={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/142 Safari/537.36','Accept':'image/png,image/*,text/html'});return u.urlopen(r,timeout=40).read()
+          D=json.load(open('fotos_url.json'));L=[]
+          for k,x in D['imagenes'].items():
+              try:b=g(x);open('/tmp/f/'+k,'wb').write(b);L.append(f'{k} {len(b)}')
+              except Exception as e:L.append(f'{k} {e}')
+          for k,x in D['paginas'].items():
+              try:
+                  t=html.unescape(g(x).decode('utf8','ignore'));S=re.findall(r'https?:[^"\'\s<>\\]+?(?:\.(?:jpg|png|webp)|googleusercontent[^"\'\s<>\\]+)',t)
+                  A=re.findall(r'<img[^>]*>',t);open('/tmp/f/'+k+'.txt','w').write('\n'.join(dict.fromkeys(S))+'\n----\n'+'\n'.join(a[:600] for a in A));L.append(f'{k} {len(t)}')
+              except Exception as e:L.append(f'{k} {e}')
+          open('/tmp/f/lista.txt','w').write('\n'.join(L))
+          P
+          cat /tmp/f/lista.txt; cd /tmp/f && git init -q && git checkout -q -b modelos3d-fotos && git add -A && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm fotos && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" modelos3d-fotos
