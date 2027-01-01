@@ -47,5 +47,5 @@ orch ROCm/HIP runtime not available', 'capabilities': []}
 03:13:32 [32m[INFO][0m loaded completely;  5144.05 MB loaded, full load: True
 03:13:32 
                total        used        free      shared  buff/cache   available
-Mem:           15983        4964        2248          49        9165       11018
+Mem:           15983        4956        2255          49        9165       11026
 Swap:          13311           0       13311
