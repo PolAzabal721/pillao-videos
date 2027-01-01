@@ -28,7 +28,7 @@ if O.get('pantalla'):
     d=nd.map_coordinates(d,[(v[:,0]-v[:,0].min())/h9+4,(v[:,2]-v[:,2].min())/h9+4],order=1)
     yt=np.percentile(v[(N[:,1]>.8)&(d>.03),1],98.5);YM=np.full((nx,nz),9.);np.minimum.at(YM,(ax,az),v[:,1]);dz=(d>.08)&(v[:,2]<.5*v[:,2].max());yd=np.median(YM[ax[dz],az[dz]]);print('grosor',round(yt-yd,3))
     # trasera lisa: fuera el relieve del texto; las lentes sobresalen más y no se tocan
-    del_=(v[:,1]<(yt+yd)/2)&(d>.04);cerca=del_&(v[:,1]<yd+.014)&(v[:,1]<nd.minimum_filter(YM,3)[ax,az]+.0045)&(N[:,1]<.1)&((v[:,1]>yd-.009)|(v[:,2]<.6*v[:,2].max()));print('relieve',np.percentile(v[cerca,1]-yd,[1,50,99]).round(4));v[cerca,1]=yd;v[:,1]=np.minimum(v[:,1],yt)
+    del_=(v[:,1]<(yt+yd)/2)&(d>.04);cerca=del_&(v[:,1]<yd+.014)&(v[:,1]<nd.minimum_filter(YM,3)[ax,az]+np.where(v[:,2]<float(O.get('liso','.6'))*v[:,2].max(),.008,.0045))&(N[:,1]<.1)&((v[:,1]>yd-.009)|(v[:,2]<float(O.get('liso','.6'))*v[:,2].max()));print('relieve',np.percentile(v[cerca,1]-yd,[1,50,99]).round(4));v[cerca,1]=yd;v[:,1]=np.minimum(v[:,1],yt)
     fx=np.where(M[:,int(nz*.12)])[0];fz=np.where(M[nx//2])[0];x0,x1=[v[:,0].min()+(q-4)*h9 for q in(fx[0],fx[-1]+1)];z0,z1=[v[:,2].min()+(q-4)*h9 for q in(fz[0],fz[-1]+1)]
     G9=nd.distance_transform_edt(M)>0;ar9=G9[fx[0]:fx[-1]+1,fz[0]:fz[-1]+1];ra=float(O.get('radio',np.sqrt(max((~ar9).sum()*h9*h9,1e-6)/(4-np.pi))));print('radio',round(ra,3),'cara',round((x1-x0)/(z1-z0),3));PAN=(x0,x1,z0,z1,ra,yt)
     fn=np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]);N=np.zeros_like(v)
