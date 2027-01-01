@@ -1,5 +1,4 @@
-y.
-12:07:11 [32m[INFO][0m Total VRAM 15983 MB, total RAM 15983 MB
+
 12:07:11 [32m[INFO][0m pytorch version: 2.16.0+cpu
 12:07:11 [32m[INFO][0m Set vram state to: DISABLED
 12:07:11 [32m[INFO][0m Device: cpu
@@ -80,6 +79,7 @@ y.
 12:48:32  17%|█▋        | 2/12 [06:41<33:28, 200.83s/it]
 12:51:53  25%|██▌       | 3/12 [10:02<30:08, 200.96s/it]
 12:55:14  33%|███▎      | 4/12 [13:23<26:48, 201.09s/it]
+12:58:36  42%|████▏     | 5/12 [16:45<23:28, 201.16s/it]
                total        used        free      shared  buff/cache   available
-Mem:           15983        5499        1592          51        9286       10483
+Mem:           15983        5248        1844          51        9286       10734
 Swap:          13311           0       13311
