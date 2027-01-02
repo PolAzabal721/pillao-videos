@@ -1,0 +1,30 @@
+name: Bajar modelos 3D libres de Sketchfab
+# Baja los modelos de bajar.json (todos CC BY: hay que nombrar al autor). Arranca al cambiar bajar.json en esta rama
+on:
+  push:
+    branches: [ipads-sketchfab]
+    paths: [bajar.json]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar
+        env:
+          T: ${{ secrets.SKETCHFAB_TOKEN }}
+        run: |
+          [ -n "$T" ] || { echo "::error::Falta el secreto SKETCHFAB_TOKEN"; exit 1; }
+          T=$(printf '%s' "$T" | tr -d '[:space:]'); mkdir -p glb
+          for u in $(jq -r '.[].u' bajar.json); do
+            C=$(curl -s -o r.json -w '%{http_code}' -H "Authorization: Token $T" "https://api.sketchfab.com/v3/models/$u/download")
+            G=$(jq -r '.glb.url // empty' r.json); echo "$u: $C, glb $([ -n "$G" ] && echo si || echo no), formatos: $(jq -r 'keys|join(",")' r.json)"
+            [ -n "$G" ] && curl -sf -o glb/$u.glb "$G"; sleep 1
+          done
+          ls -la glb; [ "$(ls glb | wc -l)" -gt 0 ]
+      - name: Guardar
+        run: |
+          find glb -size +95M -delete; cp bajar.json glb/autores.json; cd glb; git init -q -b ipads-salida; git config user.name github-actions; git config user.email actions@users.noreply.github.com
+          git add .; git commit -qm "Modelos de Sketchfab"; git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" ipads-salida
